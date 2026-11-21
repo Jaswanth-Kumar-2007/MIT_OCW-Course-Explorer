@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-106-neutron-interactions-and-applications-spring-2010/",
+  "final_url": "https://ocw.mit.edu/courses/22-106-neutron-interactions-and-applications-spring-2010/",
+  "extracted_at": "2026-11-21T20:18:00.650219+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Neutron Interactions and Applications",
+    "course_number": "22.106",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2010",
+    "level": "Graduate",
+    "description": "This course is intended to introduce the student to the concepts and methods of transport theory needed in neutron science applications. This course is a foundational study of the effects of multiple interactions on neutron distributions and their applications to problems across the Nuclear Engineering department. …Show more This course is intended to introduce the student to the concepts and methods of transport theory needed in neutron science applications. This course is a foundational study of the effects of multiple interactions on neutron distributions and their applications to problems across the Nuclear Engineering department. Stochastic and deterministic simulation techniques will be introduced to the students.Show less",
+    "instructors": [],
+    "departments": [
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Transport Processes",
+      "Nuclear Engineering",
+      "Science",
+      "Chemistry",
+      "Physical Chemistry"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-106-neutron-interactions-and-applications-spring-2010/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/22-106-neutron-interactions-and-applications-spring-2010/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/22-106-neutron-interactions-and-applications-spring-2010/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/22-106-neutron-interactions-and-applications-spring-2010/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-106-neutron-interactions-and-applications-spring-2010/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/22-106-neutron-interactions-and-applications-spring-2010/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/22-106-neutron-interactions-and-applications-spring-2010/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/22-106-neutron-interactions-and-applications-spring-2010/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Neutron Interactions and Applications",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

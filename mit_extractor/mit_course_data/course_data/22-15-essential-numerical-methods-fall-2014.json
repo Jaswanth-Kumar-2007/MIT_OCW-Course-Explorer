@@ -1,0 +1,115 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/",
+  "extracted_at": "2026-11-21T20:18:32.170630+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Essential Numerical Methods",
+    "course_number": "22.15",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Graduate",
+    "description": "This half-semester course introduces computational methods for solving physical problems, especially in nuclear applications. The course covers ordinary and partial differential equations for particle orbit, and fluid, field, and particle conservation problems; their representation and solution by finite difference …Show more This half-semester course introduces computational methods for solving physical problems, especially in nuclear applications. The course covers ordinary and partial differential equations for particle orbit, and fluid, field, and particle conservation problems; their representation and solution by finite difference numerical approximations; iterative matrix inversion methods; stability, convergence, accuracy and statistics; and particle representations of Boltzmann’s equation and methods of solution such as Monte-Carlo and particle-in-cell techniques.Show less",
+    "instructors": [],
+    "departments": [
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Nuclear Engineering",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Numerical Simulation",
+      "Mathematics",
+      "Differential Equations"
+    ],
+    "learning_resource_types": [
+      "Exams Instructor Insights Problem Sets Programming Assignments Tutorial Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Course Notes | Tutorial Videos | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/pages/instructor-insights/"
+      },
+      {
+        "title": "Course Notes",
+        "url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/pages/lecture-notes/"
+      },
+      {
+        "title": "Tutorial Videos",
+        "url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/video_galleries/tutorial-videos/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/pages/instructor-insights/"
+    },
+    {
+      "title": "Course Notes",
+      "url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/pages/lecture-notes/"
+    },
+    {
+      "title": "Tutorial Videos",
+      "url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/video_galleries/tutorial-videos/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/22-15-essential-numerical-methods-fall-2014/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Essential Numerical Methods",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

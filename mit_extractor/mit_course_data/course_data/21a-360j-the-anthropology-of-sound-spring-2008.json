@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21a-360j-the-anthropology-of-sound-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/21a-360j-the-anthropology-of-sound-spring-2008/",
+  "extracted_at": "2026-11-21T19:13:48.120404+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology",
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "The Anthropology of Sound",
+    "course_number": "21A.360J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "This class examines the ways humans experience the realm of sound and how perceptions and technologies of sound emerge from cultural, economic, and historical worlds. In addition to learning about how environmental, linguistic, and musical sounds are construed cross-culturally, students learn about the rise of …Show more This class examines the ways humans experience the realm of sound and how perceptions and technologies of sound emerge from cultural, economic, and historical worlds. In addition to learning about how environmental, linguistic, and musical sounds are construed cross-culturally, students learn about the rise of telephony, architectural acoustics, and sound recording, as well as about the globalized travel of these technologies. Questions of ownership, property, authorship, and copyright in the age of digital file sharing are also addressed. A major concern will be with how the sound/noise boundary has been imagined, created, and modeled across diverse sociocultural and scientific contexts. Auditory examples — sound art, environmental recordings, music — will be provided and invited throughout the term.Show less",
+    "instructors": [],
+    "departments": [
+      "Anthropology",
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Music",
+      "Music Theory",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Listening, Readings and Films | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21a-360j-the-anthropology-of-sound-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Listening, Readings and Films",
+        "url": "https://ocw.mit.edu/courses/21a-360j-the-anthropology-of-sound-spring-2008/pages/listening-readings-and-films/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21a-360j-the-anthropology-of-sound-spring-2008/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21a-360j-the-anthropology-of-sound-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Listening, Readings and Films",
+      "url": "https://ocw.mit.edu/courses/21a-360j-the-anthropology-of-sound-spring-2008/pages/listening-readings-and-films/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21a-360j-the-anthropology-of-sound-spring-2008/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Anthropology of Sound",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

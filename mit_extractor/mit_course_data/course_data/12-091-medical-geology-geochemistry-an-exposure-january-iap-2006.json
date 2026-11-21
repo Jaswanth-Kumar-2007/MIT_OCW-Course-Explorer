@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-091-medical-geology-geochemistry-an-exposure-january-iap-2006/",
+  "final_url": "https://ocw.mit.edu/courses/12-091-medical-geology-geochemistry-an-exposure-january-iap-2006/",
+  "extracted_at": "2026-11-21T17:54:55.209753+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Medical Geology/Geochemistry: An Exposure",
+    "course_number": "12.091",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This course introduces students to the basic concepts of Medical Geology/Geochemistry. Medical Geology/Geochemistry is the study of the interaction between abundances of elements and isotopes and the health of humans and plants.",
+    "instructors": [],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Biomedicine",
+      "Cellular and Molecular Medicine",
+      "Science",
+      "Biology",
+      "Biochemistry",
+      "Earth Science",
+      "Geochemistry"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-091-medical-geology-geochemistry-an-exposure-january-iap-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/12-091-medical-geology-geochemistry-an-exposure-january-iap-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/12-091-medical-geology-geochemistry-an-exposure-january-iap-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/12-091-medical-geology-geochemistry-an-exposure-january-iap-2006/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/12-091-medical-geology-geochemistry-an-exposure-january-iap-2006/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-091-medical-geology-geochemistry-an-exposure-january-iap-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/12-091-medical-geology-geochemistry-an-exposure-january-iap-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/12-091-medical-geology-geochemistry-an-exposure-january-iap-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/12-091-medical-geology-geochemistry-an-exposure-january-iap-2006/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/12-091-medical-geology-geochemistry-an-exposure-january-iap-2006/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Medical Geology/Geochemistry: An Exposure",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

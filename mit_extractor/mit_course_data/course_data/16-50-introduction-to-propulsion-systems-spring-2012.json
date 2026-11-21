@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/",
+  "final_url": "https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/",
+  "extracted_at": "2026-11-21T18:21:52.843693+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "Introduction to Propulsion Systems",
+    "course_number": "16.50",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "This course presents aerospace propulsive devices as systems, with functional requirements and engineering and environmental limitations along with requirements and limitations that constrain design choices. Both air-breathing and rocket engines are covered, at a level which enables rational integration of the …Show more This course presents aerospace propulsive devices as systems, with functional requirements and engineering and environmental limitations along with requirements and limitations that constrain design choices. Both air-breathing and rocket engines are covered, at a level which enables rational integration of the propulsive system into an overall vehicle design. Mission analysis, fundamental performance relations, and exemplary design solutions are presented.Show less",
+    "instructors": [],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Propulsion Systems"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Propulsion Systems",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

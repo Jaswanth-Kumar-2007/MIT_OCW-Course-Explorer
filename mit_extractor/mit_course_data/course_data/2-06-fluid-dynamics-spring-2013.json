@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/",
+  "extracted_at": "2026-11-21T18:57:22.933020+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Fluid Dynamics",
+    "course_number": "2.06",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "This class provides students with an introduction to principal concepts and methods of fluid mechanics. Topics covered in the course include pressure, hydrostatics, and buoyancy; open systems and control volume analysis; mass conservation and momentum conservation for moving fluids; viscous fluid flows, flow through …Show more This class provides students with an introduction to principal concepts and methods of fluid mechanics. Topics covered in the course include pressure, hydrostatics, and buoyancy; open systems and control volume analysis; mass conservation and momentum conservation for moving fluids; viscous fluid flows, flow through pipes; dimensional analysis; boundary layers, and lift and drag on objects. Students will work to formulate the models necessary to study, analyze, and design fluid systems through the application of these concepts, and to develop the problem-solving skills essential to good engineering practice of fluid mechanics in practical applications.Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Fluid Mechanics",
+      "Ocean Engineering",
+      "Hydrodynamics"
+    ],
+    "learning_resource_types": [
+      "Exams Instructor Insights Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Recitations | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/readings/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/readings/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Fluid Dynamics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

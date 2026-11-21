@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-601-islam-the-middle-east-and-the-west-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/21h-601-islam-the-middle-east-and-the-west-fall-2006/",
+  "extracted_at": "2026-11-21T19:39:45.253891+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "Islam, the Middle East, and the West",
+    "course_number": "21H.601",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This course aims to provide students with a general overview of basic themes and issues in Middle Eastern history from the rise of Islam to the present, with an emphasis on the encounters and exchanges between the “Middle East” (Southwest Asia and North Africa) and the “West” (Europe and the United States).",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "Middle Eastern History",
+      "World History",
+      "Society",
+      "Middle Eastern Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-601-islam-the-middle-east-and-the-west-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-601-islam-the-middle-east-and-the-west-fall-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-601-islam-the-middle-east-and-the-west-fall-2006/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/21h-601-islam-the-middle-east-and-the-west-fall-2006/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-601-islam-the-middle-east-and-the-west-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-601-islam-the-middle-east-and-the-west-fall-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-601-islam-the-middle-east-and-the-west-fall-2006/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/21h-601-islam-the-middle-east-and-the-west-fall-2006/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Islam, the Middle East, and the West",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

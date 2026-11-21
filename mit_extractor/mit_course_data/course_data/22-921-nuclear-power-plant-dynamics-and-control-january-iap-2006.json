@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-921-nuclear-power-plant-dynamics-and-control-january-iap-2006/",
+  "final_url": "https://ocw.mit.edu/courses/22-921-nuclear-power-plant-dynamics-and-control-january-iap-2006/",
+  "extracted_at": "2026-11-21T20:23:33.752468+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Nuclear Power Plant Dynamics and Control",
+    "course_number": "22.921",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This short course provides an introduction to reactor dynamics including subcritical multiplication, critical operation in absence of thermal feedback effects and effects of Xenon, fuel and moderator temperature, etc. Topics include the derivation of point kinetics and dynamic period equations; techniques for reactor …Show more This short course provides an introduction to reactor dynamics including subcritical multiplication, critical operation in absence of thermal feedback effects and effects of Xenon, fuel and moderator temperature, etc. Topics include the derivation of point kinetics and dynamic period equations; techniques for reactor control including signal validation, supervisory algorithms, model-based trajectory tracking, and rule-based control; and an overview of light-water reactor startup. Lectures and demonstrations employ computer simulation and the use of the MIT Research Reactor. This course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month. Show less",
+    "instructors": [],
+    "departments": [
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Energy",
+      "Nuclear Energy",
+      "Engineering",
+      "Mechanical Engineering",
+      "Dynamics and Control",
+      "Nuclear Engineering"
+    ],
+    "learning_resource_types": [
+      "Problem Set Solutions Problem Sets Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-921-nuclear-power-plant-dynamics-and-control-january-iap-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/22-921-nuclear-power-plant-dynamics-and-control-january-iap-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/22-921-nuclear-power-plant-dynamics-and-control-january-iap-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-921-nuclear-power-plant-dynamics-and-control-january-iap-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/22-921-nuclear-power-plant-dynamics-and-control-january-iap-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/22-921-nuclear-power-plant-dynamics-and-control-january-iap-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Nuclear Power Plant Dynamics and Control",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-916-modularity-domain-specificity-and-the-organization-of-knowledge-fall-2001/",
+  "final_url": "https://ocw.mit.edu/courses/9-916-modularity-domain-specificity-and-the-organization-of-knowledge-fall-2001/",
+  "extracted_at": "2026-11-21T22:26:04.421142+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Modularity, Domain-specificity, and the Organization of Knowledge",
+    "course_number": "9.916",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2001",
+    "level": "Graduate",
+    "description": "This course will consider the degree and nature of the modular organization of the mind and brain. We will focus in detail on the domains of objects, number, places, and people, drawing on evidence from behavioral studies in human infants, children, normal adults, neurological patients, and animals, as well as from …Show more This course will consider the degree and nature of the modular organization of the mind and brain. We will focus in detail on the domains of objects, number, places, and people, drawing on evidence from behavioral studies in human infants, children, normal adults, neurological patients, and animals, as well as from studies using neural measures such as functional brain imaging and ERPs. With these domains as examples, we will address broader questions about the role of domain-general and domain-specific processing systems in mature human performance, the innateness vs. plasticity of encapsulated cognitive systems, the nature of the evidence for such systems, and the processes by which people link information flexibly across domains.Show less",
+    "instructors": [
+      "Prof. Elizabeth S. Spelke",
+      "Prof. Nancy Kanwisher"
+    ],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-916-modularity-domain-specificity-and-the-organization-of-knowledge-fall-2001/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/9-916-modularity-domain-specificity-and-the-organization-of-knowledge-fall-2001/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-916-modularity-domain-specificity-and-the-organization-of-knowledge-fall-2001/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/9-916-modularity-domain-specificity-and-the-organization-of-knowledge-fall-2001/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-916-modularity-domain-specificity-and-the-organization-of-knowledge-fall-2001/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/9-916-modularity-domain-specificity-and-the-organization-of-knowledge-fall-2001/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-916-modularity-domain-specificity-and-the-organization-of-knowledge-fall-2001/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/9-916-modularity-domain-specificity-and-the-organization-of-knowledge-fall-2001/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Modularity, Domain-specificity, and the Organization of Knowledge",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

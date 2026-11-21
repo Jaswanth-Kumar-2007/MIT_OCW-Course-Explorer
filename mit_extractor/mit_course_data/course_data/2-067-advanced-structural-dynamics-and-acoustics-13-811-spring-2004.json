@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-067-advanced-structural-dynamics-and-acoustics-13-811-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/2-067-advanced-structural-dynamics-and-acoustics-13-811-spring-2004/",
+  "extracted_at": "2026-11-21T18:57:43.728411+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Advanced Structural Dynamics and Acoustics (13.811)",
+    "course_number": "2.067",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This course begins with the foundations of 3D elasticity, fluid and elastic wave equations, elastic and plastic waves in rods and beams, waves in plates, and dynamics and acoustics of cylindrical shells. The course considers acoustic fluids effects such as radiation and scattering by submerged plates and shells, and …Show more This course begins with the foundations of 3D elasticity, fluid and elastic wave equations, elastic and plastic waves in rods and beams, waves in plates, and dynamics and acoustics of cylindrical shells. The course considers acoustic fluids effects such as radiation and scattering by submerged plates and shells, and interaction between structural elements. Finally, it covers the response of plates and shells to high-intensity loads, dynamic plasticity and fracture, and structural damage caused by implosive and impact loads. This course was originally offered in Course 13 (Department of Ocean Engineering) as 13.811. In 2005, ocean engineering subjects became part of Course 2 (Department of Mechanical Engineering), and this course was renumbered 2.067. Show less",
+    "instructors": [
+      "Dr. David Battle",
+      "Prof. Henrik Schmidt",
+      "Prof. Tomasz Wierzbicki"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Fluid Mechanics",
+      "Solid Mechanics",
+      "Ocean Engineering",
+      "Ocean Structures",
+      "Science",
+      "Physics",
+      "Quantum Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-067-advanced-structural-dynamics-and-acoustics-13-811-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-067-advanced-structural-dynamics-and-acoustics-13-811-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-067-advanced-structural-dynamics-and-acoustics-13-811-spring-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-067-advanced-structural-dynamics-and-acoustics-13-811-spring-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/2-067-advanced-structural-dynamics-and-acoustics-13-811-spring-2004/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-067-advanced-structural-dynamics-and-acoustics-13-811-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-067-advanced-structural-dynamics-and-acoustics-13-811-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-067-advanced-structural-dynamics-and-acoustics-13-811-spring-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-067-advanced-structural-dynamics-and-acoustics-13-811-spring-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/2-067-advanced-structural-dynamics-and-acoustics-13-811-spring-2004/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Advanced Structural Dynamics and Acoustics (13.811)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

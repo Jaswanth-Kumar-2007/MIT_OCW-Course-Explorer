@@ -1,0 +1,74 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-7-008-7-28x-molecular-biology/",
+  "final_url": "https://ocw.mit.edu/courses/res-7-008-7-28x-molecular-biology/",
+  "extracted_at": "2026-11-21T23:07:15.281172+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Biology"
+  ],
+  "course_information": {
+    "title": "7.28x Molecular Biology",
+    "course_number": "RES.7-008",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "Undergraduate, Graduate",
+    "description": "This course is an in-depth adventure through the molecular mechanisms that control the maintenance, expression, and evolution of prokaryotic and eukaryotic genomes. Through lectures and readings of relevant literature, students will explore gene regulation, DNA replication, genetic recombination, transcription, and …Show more This course is an in-depth adventure through the molecular mechanisms that control the maintenance, expression, and evolution of prokaryotic and eukaryotic genomes. Through lectures and readings of relevant literature, students will explore gene regulation, DNA replication, genetic recombination, transcription, and mRNA translation. The quizzes are designed to build students’ experimental design and data analysis skills. This course, based on the MIT course 7.28/7.58 Molecular Biology taken by enrolled MIT students, was organized as a three-part series offered through the MITx program by MIT’s Department of Biology. It is self-paced and free as long as you enroll in the Audit Track option, which you can select after creating a free account on MITx Online. Show less",
+    "instructors": [
+      "Prof. Stephen P. Bell",
+      "Prof. Tania Baker",
+      "Dr. Mary Ellen Wiltrout",
+      "Dr. Sera Thornton",
+      "Dr. Nathaniel Schafheimer",
+      "Dr. Swati Carr"
+    ],
+    "departments": [
+      "Biology"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Cell Biology",
+      "Genetics",
+      "Molecular Biology"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "7.28x Molecular Biology",
+        "url": "https://ocw.mit.edu/courses/res-7-008-7-28x-molecular-biology/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "7.28x Molecular Biology",
+      "url": "https://ocw.mit.edu/courses/res-7-008-7-28x-molecular-biology/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "7.28x Molecular Biology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

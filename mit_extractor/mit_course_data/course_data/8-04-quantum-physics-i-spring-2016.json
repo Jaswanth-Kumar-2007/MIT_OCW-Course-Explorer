@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/",
+  "final_url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/",
+  "extracted_at": "2026-11-21T22:09:34.837579+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Quantum Physics I",
+    "course_number": "8.04",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "This is the first course in the undergraduate Quantum Physics sequence. It introduces the basic features of quantum mechanics. It covers the experimental basis of quantum physics, introduces wave mechanics, Schrödinger’s equation in a single dimension, and Schrödinger’s equation in three dimensions. The …Show more This is the first course in the undergraduate Quantum Physics sequence. It introduces the basic features of quantum mechanics. It covers the experimental basis of quantum physics, introduces wave mechanics, Schrödinger’s equation in a single dimension, and Schrödinger’s equation in three dimensions. The lectures and lecture notes for this course form the basis of Zwiebach’s textbook Mastering Quantum Mechanics published by MIT Press in April 2022. This presentation of 8.04 by Barton Zwiebach (2016) differs somewhat and complements nicely the presentation of Allan Adams (2013). Adams covers a larger set of ideas; Zwiebach tends to go deeper into a smaller set of ideas, offering a systematic and detailed treatment. Adams begins with the subtleties of superpostion, while Zwiebach discusses the surprises of interaction-free measurements. While both courses overlap over a sizable amount of standard material, Adams discussed applications to condensed matter physics, while Zwiebach focused on scattering and resonances. The different perspectives of the instructors make the problem sets in the two courses rather different. Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Quantum Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Video Lectures | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/lecture-notes/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/video-lectures/"
+      },
+      {
+        "title": "Basic Concepts",
+        "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/video-lectures/part-1/"
+      },
+      {
+        "title": "Quantum Physics in One-dimensional Potentials",
+        "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/video-lectures/part-2/"
+      },
+      {
+        "title": "One-dimensional Scattering, Angular Momentum & Central Potentials",
+        "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/video-lectures/part-3/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/lecture-notes/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/video-lectures/"
+    },
+    {
+      "title": "Basic Concepts",
+      "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/video-lectures/part-1/"
+    },
+    {
+      "title": "Quantum Physics in One-dimensional Potentials",
+      "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/video-lectures/part-2/"
+    },
+    {
+      "title": "One-dimensional Scattering, Angular Momentum & Central Potentials",
+      "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/video-lectures/part-3/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Quantum Physics I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

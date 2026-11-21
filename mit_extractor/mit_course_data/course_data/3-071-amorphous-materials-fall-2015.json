@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/",
+  "extracted_at": "2026-11-21T20:42:42.736489+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Amorphous Materials",
+    "course_number": "3.071",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "This course discusses the fundamental material science behind amorphous solids, or non-crystalline materials. It covers formation of amorphous solids; amorphous structures and their electrical and optical properties; and characterization methods and technical applications.",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Materials Science and Engineering",
+      "Polymeric Materials"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/pages/exams/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/pages/exams/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-fall-2015/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Amorphous Materials",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

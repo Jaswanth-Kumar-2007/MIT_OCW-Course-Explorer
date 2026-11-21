@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/",
+  "final_url": "https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/",
+  "extracted_at": "2026-11-21T23:06:45.989393+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Introduction to Probability",
+    "course_number": "RES.6-012",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2018",
+    "level": "Undergraduate",
+    "description": "The tools of probability theory, and of the related field of statistical inference, are the keys for being able to analyze and make sense of data. These tools underlie important advances in many fields, from the basic sciences to engineering and management. This resource is a companion site to 6.041SC Probabilistic …Show more The tools of probability theory, and of the related field of statistical inference, are the keys for being able to analyze and make sense of data. These tools underlie important advances in many fields, from the basic sciences to engineering and management. This resource is a companion site to 6.041SC Probabilistic Systems Analysis and Applied Probability. It covers the same content, using videos developed for an edX version of the course. Show less",
+    "instructors": [
+      "Prof. John Tsitsiklis",
+      "Prof. Patrick Jaillet"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Systems Engineering",
+      "Mathematics",
+      "Probability and Statistics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Part I: The Fundamentals | Part II: Inference & Limit Theorems | Part III: Random Processes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Part I: The Fundamentals",
+        "url": "https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/pages/part-i-the-fundamentals/"
+      },
+      {
+        "title": "Part II: Inference & Limit Theorems",
+        "url": "https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/pages/part-ii-inference-limit-theorems/"
+      },
+      {
+        "title": "Part III: Random Processes",
+        "url": "https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/pages/part-iii-random-processes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Part I: The Fundamentals",
+      "url": "https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/pages/part-i-the-fundamentals/"
+    },
+    {
+      "title": "Part II: Inference & Limit Theorems",
+      "url": "https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/pages/part-ii-inference-limit-theorems/"
+    },
+    {
+      "title": "Part III: Random Processes",
+      "url": "https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/pages/part-iii-random-processes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Probability",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

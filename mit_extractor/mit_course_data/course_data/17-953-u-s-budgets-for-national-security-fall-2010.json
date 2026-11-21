@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-953-u-s-budgets-for-national-security-fall-2010/",
+  "final_url": "https://ocw.mit.edu/courses/17-953-u-s-budgets-for-national-security-fall-2010/",
+  "extracted_at": "2026-11-21T18:37:17.206272+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "U.S. Budgets for National Security",
+    "course_number": "17.953",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2010",
+    "level": "Graduate",
+    "description": "This course is for students who want to know how the dollars we spend on national security relate to military forces, systems, and policy choices, and who wish to develop a personal tool kit for framing and assessing defense policy alternatives.",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Political Economy",
+      "Public Economics",
+      "Public Administration",
+      "Military Studies",
+      "Public Policy",
+      "Security Studies"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-953-u-s-budgets-for-national-security-fall-2010/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-953-u-s-budgets-for-national-security-fall-2010/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-953-u-s-budgets-for-national-security-fall-2010/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/17-953-u-s-budgets-for-national-security-fall-2010/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-953-u-s-budgets-for-national-security-fall-2010/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-953-u-s-budgets-for-national-security-fall-2010/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-953-u-s-budgets-for-national-security-fall-2010/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/17-953-u-s-budgets-for-national-security-fall-2010/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "U.S. Budgets for National Security",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

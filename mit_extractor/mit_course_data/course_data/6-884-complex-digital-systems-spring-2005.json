@@ -1,0 +1,125 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/",
+  "extracted_at": "2026-11-21T23:12:54.936018+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Complex Digital Systems",
+    "course_number": "6.884",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course is offered to graduates and is a project-oriented course to teach new methodologies for designing multi-million-gate CMOS VLSI chips using high-level synthesis tools in conjunction with standard commercial EDA tools. The emphasis is on modular and robust designs, reusable modules, correctness by …Show more This course is offered to graduates and is a project-oriented course to teach new methodologies for designing multi-million-gate CMOS VLSI chips using high-level synthesis tools in conjunction with standard commercial EDA tools. The emphasis is on modular and robust designs, reusable modules, correctness by construction, architectural exploration, and meeting the area, timing, and power constraints within standard cell and FPGA frameworks.Show less",
+    "instructors": [
+      "Chris Terman",
+      "Prof. Krste Asanovic",
+      "Prof. Arvind"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Computer Design and Engineering",
+      "Electrical Engineering",
+      "Digital Systems",
+      "Mathematics",
+      "Discrete Mathematics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Labs | Exams | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/labs/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/labs/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/6-884-complex-digital-systems-spring-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Complex Digital Systems",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

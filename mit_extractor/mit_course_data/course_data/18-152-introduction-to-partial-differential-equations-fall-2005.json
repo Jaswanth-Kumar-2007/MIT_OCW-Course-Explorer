@@ -1,0 +1,85 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2005/",
+  "extracted_at": "2026-11-21T18:44:50.661844+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Introduction to Partial Differential Equations",
+    "course_number": "18.152",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course provides a solid introduction to Partial Differential Equations for advanced undergraduate students. The focus is on linear second order uniformly elliptic and parabolic equations.",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Differential Equations"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Partial Differential Equations",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/mas-714j-technologies-for-creative-learning-fall-2009/",
+  "final_url": "https://ocw.mit.edu/courses/mas-714j-technologies-for-creative-learning-fall-2009/",
+  "extracted_at": "2026-11-21T23:00:52.300166+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Media_Arts_and_Sciences",
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Technologies for Creative Learning",
+    "course_number": "MAS.714J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2009",
+    "level": "Graduate",
+    "description": "This course explores the design of innovative educational technologies and creative learning environments, drawing on specific case studies such as the LEGO® Programmable Brick, Scratch software and Computer Clubhouse after-school learning centers. Includes activities with new educational technologies, reflections on …Show more This course explores the design of innovative educational technologies and creative learning environments, drawing on specific case studies such as the LEGO® Programmable Brick, Scratch software and Computer Clubhouse after-school learning centers. Includes activities with new educational technologies, reflections on learning experiences, and discussion of strategies and principles underlying the design of new tools and activities.Show less",
+    "instructors": [
+      "Prof. Mitchel Resnick",
+      "Karen Brennan"
+    ],
+    "departments": [
+      "Media_Arts_and_Sciences",
+      "Science_Technology_and_Society",
+      "Media Arts and Sciences",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Teaching and Education",
+      "Educational Technology"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments with Examples Problem Set Solutions Problem Sets Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/mas-714j-technologies-for-creative-learning-fall-2009/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/mas-714j-technologies-for-creative-learning-fall-2009/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/mas-714j-technologies-for-creative-learning-fall-2009/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/mas-714j-technologies-for-creative-learning-fall-2009/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/mas-714j-technologies-for-creative-learning-fall-2009/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/mas-714j-technologies-for-creative-learning-fall-2009/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/mas-714j-technologies-for-creative-learning-fall-2009/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/mas-714j-technologies-for-creative-learning-fall-2009/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/mas-714j-technologies-for-creative-learning-fall-2009/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/mas-714j-technologies-for-creative-learning-fall-2009/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Technologies for Creative Learning",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

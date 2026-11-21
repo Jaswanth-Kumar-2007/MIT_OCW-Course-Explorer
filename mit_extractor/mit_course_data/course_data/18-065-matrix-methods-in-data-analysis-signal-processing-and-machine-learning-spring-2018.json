@@ -1,0 +1,122 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/",
+  "final_url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/",
+  "extracted_at": "2026-11-21T18:40:54.355961+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Matrix Methods in Data Analysis, Signal Processing, and Machine Learning",
+    "course_number": "18.065",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2018",
+    "level": "Undergraduate",
+    "description": "Linear algebra concepts are key for understanding and creating machine learning algorithms, especially as applied to deep learning and neural networks. This course reviews linear algebra with applications to probability and statistics and optimization–and above all a full explanation of deep learning.",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Signal Processing",
+      "Mathematics",
+      "Applied Mathematics",
+      "Computation",
+      "Linear Algebra"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Videos Podcasts Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Video Lectures | Assignments | Final Project | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/readings/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/assignments/"
+      },
+      {
+        "title": "Final Project",
+        "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/final-project/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/readings/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/assignments/"
+    },
+    {
+      "title": "Final Project",
+      "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/final-project/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Matrix Methods in Data Analysis, Signal Processing, and Machine Learning",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

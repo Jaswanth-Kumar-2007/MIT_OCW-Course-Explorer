@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/20-180-biological-engineering-programming-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/20-180-biological-engineering-programming-spring-2006/",
+  "extracted_at": "2026-11-21T19:06:34.853342+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Biological_Engineering"
+  ],
+  "course_information": {
+    "title": "Biological Engineering Programming",
+    "course_number": "20.180",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "In this course problems from biological engineering are used to develop structured computer programming skills and explore the theory and practice of complex systems design and construction. The official course Web site can be viewed at: BE.180 Biological Engineering Programming. Show more In this course problems from biological engineering are used to develop structured computer programming skills and explore the theory and practice of complex systems design and construction. The official course Web site can be viewed at: BE.180 Biological Engineering Programming. Show less",
+    "instructors": [],
+    "departments": [
+      "Biological_Engineering",
+      "Biological Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Computer Science",
+      "Theory of Computation",
+      "Systems Engineering",
+      "Computational Science and Engineering",
+      "Systems Design"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Programming Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Exams | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/20-180-biological-engineering-programming-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/20-180-biological-engineering-programming-spring-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/20-180-biological-engineering-programming-spring-2006/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/20-180-biological-engineering-programming-spring-2006/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/20-180-biological-engineering-programming-spring-2006/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/20-180-biological-engineering-programming-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/20-180-biological-engineering-programming-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/20-180-biological-engineering-programming-spring-2006/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/20-180-biological-engineering-programming-spring-2006/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/20-180-biological-engineering-programming-spring-2006/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Biological Engineering Programming",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

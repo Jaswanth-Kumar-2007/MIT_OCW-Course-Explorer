@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/",
+  "extracted_at": "2026-11-21T18:59:21.543062+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics",
+    "Civil_and_Environmental_ENgineering",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Computational Geometry",
+    "course_number": "2.158J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "Topics in surface modeling: b-splines, non-uniform rational b-splines, physically based deformable surfaces, sweeps and generalized cylinders, offsets, blending and filleting surfaces. Non-linear solvers and intersection problems. Solid modeling: constructive solid geometry, boundary representation, non-manifold and …Show more Topics in surface modeling: b-splines, non-uniform rational b-splines, physically based deformable surfaces, sweeps and generalized cylinders, offsets, blending and filleting surfaces. Non-linear solvers and intersection problems. Solid modeling: constructive solid geometry, boundary representation, non-manifold and mixed-dimension boundary representation models, octrees. Robustness of geometric computations. Interval methods. Finite and boundary element discretization methods for continuum mechanics problems. Scientific visualization. Variational geometry. Tolerances. Inspection methods. Feature representation and recognition. Shape interrogation for design, analysis, and manufacturing. Involves analytical and programming assignments. This course was originally offered in Course 13 (Department of Ocean Engineering) as 13.472J. In 2005, ocean engineering subjects became part of Course 2 (Department of Mechanical Engineering), and this course was renumbered 2.158J. Show less",
+    "instructors": [
+      "Prof. Nicholas Patrikalakis",
+      "Prof. Takashi Maekawa"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Civil_and_Environmental_ENgineering",
+      "Mechanical_ENgineering",
+      "Mechanical Engineering",
+      "Civil and Environmental Engineering",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures",
+      "Graphics and Visualization",
+      "Mathematics",
+      "Computation",
+      "Topology and Geometry"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/2-158j-computational-geometry-spring-2003/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Computational Geometry",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

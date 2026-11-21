@@ -1,0 +1,80 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-15-004-system-dynamics-systems-thinking-and-modeling-for-a-complex-world-january-iap-2020/",
+  "final_url": "https://ocw.mit.edu/courses/res-15-004-system-dynamics-systems-thinking-and-modeling-for-a-complex-world-january-iap-2020/",
+  "extracted_at": "2026-11-21T23:03:53.656397+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "System Dynamics: Systems Thinking and Modeling for a Complex World",
+    "course_number": "RES.15-004",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2020",
+    "level": "Graduate",
+    "description": "This one-day workshop provides a brief overview of system dynamics and a hands-on simulation experience. It also serves as a preview of the more in-depth coverage of the subject available in other courses offered at MIT Sloan.",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Management",
+      "Operations Management",
+      "Organizational Behavior"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Session Information and Resources | Session Video and Slides"
+      }
+    ],
+    "links": [
+      {
+        "title": "Session Information and Resources",
+        "url": "https://ocw.mit.edu/courses/res-15-004-system-dynamics-systems-thinking-and-modeling-for-a-complex-world-january-iap-2020/pages/session-info-resources/"
+      },
+      {
+        "title": "Session Video and Slides",
+        "url": "https://ocw.mit.edu/courses/res-15-004-system-dynamics-systems-thinking-and-modeling-for-a-complex-world-january-iap-2020/pages/session-video-and-slides/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Session Information and Resources",
+      "url": "https://ocw.mit.edu/courses/res-15-004-system-dynamics-systems-thinking-and-modeling-for-a-complex-world-january-iap-2020/pages/session-info-resources/"
+    },
+    {
+      "title": "Session Video and Slides",
+      "url": "https://ocw.mit.edu/courses/res-15-004-system-dynamics-systems-thinking-and-modeling-for-a-complex-world-january-iap-2020/pages/session-video-and-slides/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "System Dynamics: Systems Thinking and Modeling for a Complex World",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

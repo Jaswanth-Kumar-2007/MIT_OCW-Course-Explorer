@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21w-775-writing-about-nature-and-environmental-issues-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/21w-775-writing-about-nature-and-environmental-issues-fall-2006/",
+  "extracted_at": "2026-11-21T20:15:01.452228+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Writing about Nature and Environmental Issues",
+    "course_number": "21W.775",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This course focuses on traditional nature writing and the environmentalist essay. Students will keep a Web log as a journal. Writings are drawn from the tradition of nature writing and from contemporary forms of the environmentalist essay.",
+    "instructors": [],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Creative Writing",
+      "Criticism",
+      "Nonfiction Prose"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21w-775-writing-about-nature-and-environmental-issues-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21w-775-writing-about-nature-and-environmental-issues-fall-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21w-775-writing-about-nature-and-environmental-issues-fall-2006/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21w-775-writing-about-nature-and-environmental-issues-fall-2006/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21w-775-writing-about-nature-and-environmental-issues-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21w-775-writing-about-nature-and-environmental-issues-fall-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21w-775-writing-about-nature-and-environmental-issues-fall-2006/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21w-775-writing-about-nature-and-environmental-issues-fall-2006/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Writing about Nature and Environmental Issues",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

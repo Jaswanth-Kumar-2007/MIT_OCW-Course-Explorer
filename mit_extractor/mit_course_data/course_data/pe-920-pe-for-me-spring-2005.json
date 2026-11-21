@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/pe-920-pe-for-me-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/pe-920-pe-for-me-spring-2005/",
+  "extracted_at": "2026-11-21T23:02:54.871621+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Athletics_Physical_Education_and_Recreation"
+  ],
+  "course_information": {
+    "title": "PE for ME",
+    "course_number": "PE.920",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "The sensing, thinking, moving body is the basis of our experience in the world; it is the very foundation on which cognitive intelligence is built. Physical Intelligence, then, is the inherent ability of the human organism to function in extraordinary accord with its physical environment. This class–a joint …Show more The sensing, thinking, moving body is the basis of our experience in the world; it is the very foundation on which cognitive intelligence is built. Physical Intelligence, then, is the inherent ability of the human organism to function in extraordinary accord with its physical environment. This class–a joint offering from the Department of Athletics, Physical Education and Recreation (DAPER) and Department of Mechanical Engineering (ME) for both PE and academic credit–uses the MIT gymnastics gym as a laboratory to explore Physical Intelligence as applied to Mechanical Engineering and design. Readings, discussions and experiential learning introduce various dimensions of Physical Intelligence which students then apply to the design of innovative exercise equipment.Show less",
+    "instructors": [
+      "Noah Riskin",
+      "Prof. Alex Slocum",
+      "Aline Newton"
+    ],
+    "departments": [
+      "Athletics_Physical_Education_and_Recreation",
+      "Athletics, Physical Education and Recreation"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Health and Medicine",
+      "Physical Education and Recreation"
+    ],
+    "learning_resource_types": [
+      "Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Summaries | Labs | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/pe-920-pe-for-me-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Summaries",
+        "url": "https://ocw.mit.edu/courses/pe-920-pe-for-me-spring-2005/pages/lecture-summaries/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/pe-920-pe-for-me-spring-2005/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/pe-920-pe-for-me-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/pe-920-pe-for-me-spring-2005/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/pe-920-pe-for-me-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Summaries",
+      "url": "https://ocw.mit.edu/courses/pe-920-pe-for-me-spring-2005/pages/lecture-summaries/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/pe-920-pe-for-me-spring-2005/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/pe-920-pe-for-me-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/pe-920-pe-for-me-spring-2005/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "PE for ME",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

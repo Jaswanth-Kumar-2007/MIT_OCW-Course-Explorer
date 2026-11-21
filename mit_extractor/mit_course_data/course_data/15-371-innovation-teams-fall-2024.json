@@ -1,0 +1,179 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/",
+  "final_url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/",
+  "extracted_at": "2026-11-21T18:12:42.074635+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "CHemical_ENgineering",
+    "Mechanical_ENgineering",
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Innovation Teams",
+    "course_number": "10.807",
+    "cross_listed_numbers": [
+      "2.907",
+      "15.371"
+    ],
+    "semester": "Fall",
+    "year": "2024",
+    "level": "Graduate",
+    "description": "Do you wonder how technology makes it out of the lab? This course introduces skills and capabilities for real-world problem-solving and taking technology from lab to societal impact. Innovation Teams is MIT’s original deep technology to impact innovation factory, the longest-running lab-to-market class at MIT, and is a …Show more Do you wonder how technology makes it out of the lab? This course introduces skills and capabilities for real-world problem-solving and taking technology from lab to societal impact. Innovation Teams is MIT’s original deep technology to impact innovation factory, the longest-running lab-to-market class at MIT, and is a collaboration between the School of Engineering and the Sloan School of Management. Luis Perez-Breva’s Home Page Show less",
+    "instructors": [],
+    "departments": [
+      "CHemical_ENgineering",
+      "Mechanical_ENgineering",
+      "SLoan_School_of_Management",
+      "Sloan School of Management",
+      "Chemical Engineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Business",
+      "Entrepreneurship",
+      "Innovation",
+      "Project Management",
+      "Engineering",
+      "Science"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Projects Videos Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Course Schedule | Video Modules | Assignments | About the iTeams Experience | About Luis"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/syllabus/"
+      },
+      {
+        "title": "Course Schedule",
+        "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/course-schedule/"
+      },
+      {
+        "title": "Level 0: Understanding Innovating",
+        "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/level-0-understanding-innovating-team-building/"
+      },
+      {
+        "title": "Level 1: Exploring for Opportunities",
+        "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/level-1-exploring-for-opportunities/"
+      },
+      {
+        "title": "Level 2: Innovating as Scaling-Up",
+        "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/level-2-innovating-as-scaling-up/"
+      },
+      {
+        "title": "Level 3: Systematizing For Impact at Scale",
+        "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/level-3-systematizing-for-impact-at-scale/"
+      },
+      {
+        "title": "Video Modules",
+        "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/video-modules/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/iteams-project-and-final-deliverables/"
+      },
+      {
+        "title": "iTeams Final Deliverables Checklist",
+        "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/iteams-final-deliverables-checklist/"
+      },
+      {
+        "title": "Mingling Event Guidelines",
+        "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/iteams-presentation-to-middle-school-guidelines/"
+      },
+      {
+        "title": "FAQs",
+        "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/frequently-asked-questions/"
+      },
+      {
+        "title": "Intellectual Property Notice for MIT Participants",
+        "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/intellectual-property-notice-for-mit-participants/"
+      },
+      {
+        "title": "About the iTeams Experience",
+        "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/about-the-iteams-experience/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/syllabus/"
+    },
+    {
+      "title": "Course Schedule",
+      "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/course-schedule/"
+    },
+    {
+      "title": "Level 0: Understanding Innovating",
+      "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/level-0-understanding-innovating-team-building/"
+    },
+    {
+      "title": "Level 1: Exploring for Opportunities",
+      "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/level-1-exploring-for-opportunities/"
+    },
+    {
+      "title": "Level 2: Innovating as Scaling-Up",
+      "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/level-2-innovating-as-scaling-up/"
+    },
+    {
+      "title": "Level 3: Systematizing For Impact at Scale",
+      "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/level-3-systematizing-for-impact-at-scale/"
+    },
+    {
+      "title": "Video Modules",
+      "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/video-modules/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/iteams-project-and-final-deliverables/"
+    },
+    {
+      "title": "iTeams Final Deliverables Checklist",
+      "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/iteams-final-deliverables-checklist/"
+    },
+    {
+      "title": "Mingling Event Guidelines",
+      "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/iteams-presentation-to-middle-school-guidelines/"
+    },
+    {
+      "title": "FAQs",
+      "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/frequently-asked-questions/"
+    },
+    {
+      "title": "Intellectual Property Notice for MIT Participants",
+      "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/intellectual-property-notice-for-mit-participants/"
+    },
+    {
+      "title": "About the iTeams Experience",
+      "url": "https://ocw.mit.edu/courses/15-371-innovation-teams-fall-2024/pages/about-the-iteams-experience/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Innovation Teams",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

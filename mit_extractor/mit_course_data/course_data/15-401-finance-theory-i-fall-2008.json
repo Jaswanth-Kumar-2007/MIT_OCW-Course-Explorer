@@ -1,0 +1,217 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/",
+  "final_url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/",
+  "extracted_at": "2026-11-21T18:13:26.496982+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Finance Theory I",
+    "course_number": "15.401",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2008",
+    "level": "Graduate",
+    "description": "This course introduces the core theory of modern financial economics and financial management, with a focus on capital markets and investments. Topics include functions of capital markets and financial intermediaries, asset valuation, fixed-income securities, common stocks, capital budgeting, diversification and …Show more This course introduces the core theory of modern financial economics and financial management, with a focus on capital markets and investments. Topics include functions of capital markets and financial intermediaries, asset valuation, fixed-income securities, common stocks, capital budgeting, diversification and portfolio selection, equilibrium pricing of risky assets, the theory of efficient markets, and an introduction to derivatives and options.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Finance",
+      "Social Science",
+      "Economics",
+      "Financial Economics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Lecture Videos Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Recitations | Problem Sets | Exams | Video Lectures and Slides"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/readings/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/recitations/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/problem-sets/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/exams/"
+      },
+      {
+        "title": "Video Lectures and Slides",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/"
+      },
+      {
+        "title": "Introduction and Course Overview",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/introduction-and-course-overview/"
+      },
+      {
+        "title": "Present Value Relations",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/present-value-relations/"
+      },
+      {
+        "title": "Fixed-Income Securities",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/fixed-income-securities/"
+      },
+      {
+        "title": "Equities",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/equities/"
+      },
+      {
+        "title": "Forward and Futures Contracts",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/forward-and-futures-contracts/"
+      },
+      {
+        "title": "Options",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/options/"
+      },
+      {
+        "title": "Risk and Return",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/risk-and-return/"
+      },
+      {
+        "title": "Portfolio Theory",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/portfolio-theory/"
+      },
+      {
+        "title": "The CAPM and APT",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/the-capm-and-apt/"
+      },
+      {
+        "title": "Capital Budgeting",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/capital-budgeting/"
+      },
+      {
+        "title": "Efficient Markets",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/efficient-markets/"
+      },
+      {
+        "title": "Course Summary",
+        "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/course-summary/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/readings/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/recitations/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/problem-sets/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/exams/"
+    },
+    {
+      "title": "Video Lectures and Slides",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/"
+    },
+    {
+      "title": "Introduction and Course Overview",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/introduction-and-course-overview/"
+    },
+    {
+      "title": "Present Value Relations",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/present-value-relations/"
+    },
+    {
+      "title": "Fixed-Income Securities",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/fixed-income-securities/"
+    },
+    {
+      "title": "Equities",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/equities/"
+    },
+    {
+      "title": "Forward and Futures Contracts",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/forward-and-futures-contracts/"
+    },
+    {
+      "title": "Options",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/options/"
+    },
+    {
+      "title": "Risk and Return",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/risk-and-return/"
+    },
+    {
+      "title": "Portfolio Theory",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/portfolio-theory/"
+    },
+    {
+      "title": "The CAPM and APT",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/the-capm-and-apt/"
+    },
+    {
+      "title": "Capital Budgeting",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/capital-budgeting/"
+    },
+    {
+      "title": "Efficient Markets",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/efficient-markets/"
+    },
+    {
+      "title": "Course Summary",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/video-lectures-and-slides/course-summary/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Finance Theory I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

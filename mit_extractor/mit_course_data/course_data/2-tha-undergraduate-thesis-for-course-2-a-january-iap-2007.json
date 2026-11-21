@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-tha-undergraduate-thesis-for-course-2-a-january-iap-2007/",
+  "final_url": "https://ocw.mit.edu/courses/2-tha-undergraduate-thesis-for-course-2-a-january-iap-2007/",
+  "extracted_at": "2026-11-21T19:05:48.145213+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Undergraduate Thesis for Course 2-A",
+    "course_number": "2.THA",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "This course is taken by mechanical engineering majors during their senior year to prepare a detailed thesis proposal under the guidance of staff from the Writing Program. The thesis proposal must bear the endorsement of the thesis supervisor and indicate the number of units planned. This course is offered during the …Show more This course is taken by mechanical engineering majors during their senior year to prepare a detailed thesis proposal under the guidance of staff from the Writing Program. The thesis proposal must bear the endorsement of the thesis supervisor and indicate the number of units planned. This course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month. Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Humanities",
+      "Literature",
+      "Academic Writing"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-tha-undergraduate-thesis-for-course-2-a-january-iap-2007/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-tha-undergraduate-thesis-for-course-2-a-january-iap-2007/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/2-tha-undergraduate-thesis-for-course-2-a-january-iap-2007/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-tha-undergraduate-thesis-for-course-2-a-january-iap-2007/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-tha-undergraduate-thesis-for-course-2-a-january-iap-2007/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/2-tha-undergraduate-thesis-for-course-2-a-january-iap-2007/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Undergraduate Thesis for Course 2-A",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

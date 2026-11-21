@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-302-french-ii-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/21g-302-french-ii-fall-2004/",
+  "extracted_at": "2026-11-21T19:24:12.056017+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "French II",
+    "course_number": "21G.302",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "21G.302/352 is the second part of an introductory course to the French language and culture with an emphasis on the acquisition of vocabulary and grammatical concepts through active communication. The course is conducted entirely in French and students interact in French with their classmates from the very beginning. …Show more 21G.302/352 is the second part of an introductory course to the French language and culture with an emphasis on the acquisition of vocabulary and grammatical concepts through active communication. The course is conducted entirely in French and students interact in French with their classmates from the very beginning. They also receive exposure to the language via a variety of authentic sources such as the Internet, audio, video and printed materials which help them develop cultural awareness as well as linguistic proficiency. There is a coordinated language lab program. This course is taught in rotation by the following instructors: Laura Ceia-Minjares, Cathy Culot, Gilberte Furstenberg, and Johann Sadock. Show less",
+    "instructors": [
+      "Laura Ceia-Minjares",
+      "Cathy Culot",
+      "Gilberte Furstenberg",
+      "Johann Sadock"
+    ],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "French"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-302-french-ii-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21g-302-french-ii-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-302-french-ii-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21g-302-french-ii-fall-2004/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-302-french-ii-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21g-302-french-ii-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-302-french-ii-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21g-302-french-ii-fall-2004/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "French II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

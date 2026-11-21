@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/",
+  "final_url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/",
+  "extracted_at": "2026-11-21T18:53:03.164857+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Algebraic Topology II",
+    "course_number": "18.906",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2020",
+    "level": "Graduate",
+    "description": "This is the second part of the two-course series on algebraic topology. Topics include basic homotopy theory, obstruction theory, classifying spaces, spectral sequences, characteristic classes, and Steenrod operations.",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Topology and Geometry"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | References | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/pages/syllabus/"
+      },
+      {
+        "title": "References",
+        "url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/pages/references/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/pages/syllabus/"
+    },
+    {
+      "title": "References",
+      "url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/pages/references/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Algebraic Topology II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/",
+  "extracted_at": "2026-11-21T17:34:37.361928+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering"
+  ],
+  "course_information": {
+    "title": "Structural Engineering Design",
+    "course_number": "1.051",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Undergraduate",
+    "description": "This course aims at providing students with a solid background on the principles of structural engineering design. Students will be exposed to the theories and concepts of both concrete and steel design and analysis both at the element and system levels. Hands-on design experience and skills will be gained and learned …Show more This course aims at providing students with a solid background on the principles of structural engineering design. Students will be exposed to the theories and concepts of both concrete and steel design and analysis both at the element and system levels. Hands-on design experience and skills will be gained and learned through problem sets and a comprehensive design project. An understanding of real-world open-ended design issues will be developed. Besides regular lectures, weekly recitations and project discussion sessions will be held.Show less",
+    "instructors": [],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Civil Engineering",
+      "Structural Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Recitations | Assignments | Exams | Projects | Lecture Notes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/readings/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/projects/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/lecture-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/readings/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/projects/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/1-051-structural-engineering-design-fall-2003/pages/lecture-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Structural Engineering Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

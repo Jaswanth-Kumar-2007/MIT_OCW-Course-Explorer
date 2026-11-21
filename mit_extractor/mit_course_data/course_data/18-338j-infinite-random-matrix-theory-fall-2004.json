@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-338j-infinite-random-matrix-theory-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/18-338j-infinite-random-matrix-theory-fall-2004/",
+  "extracted_at": "2026-11-21T18:48:40.257429+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics",
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Infinite Random Matrix Theory",
+    "course_number": "18.338J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "In this course on the mathematics of infinite random matrices, students will learn about the tools such as the Stieltjes transform and Free Probability used to characterize infinite random matrices.",
+    "instructors": [
+      "Prof. Moe Win",
+      "Prof. Alan Edelman"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Mathematics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Algebra and Number Theory",
+      "Differential Equations",
+      "Linear Algebra",
+      "Probability and Statistics",
+      "Science",
+      "Physics",
+      "Theoretical Physics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-338j-infinite-random-matrix-theory-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/18-338j-infinite-random-matrix-theory-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/18-338j-infinite-random-matrix-theory-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/18-338j-infinite-random-matrix-theory-fall-2004/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/18-338j-infinite-random-matrix-theory-fall-2004/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-338j-infinite-random-matrix-theory-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/18-338j-infinite-random-matrix-theory-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-338j-infinite-random-matrix-theory-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/18-338j-infinite-random-matrix-theory-fall-2004/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/18-338j-infinite-random-matrix-theory-fall-2004/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Infinite Random Matrix Theory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

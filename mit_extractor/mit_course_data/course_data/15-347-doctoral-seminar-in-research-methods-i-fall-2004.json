@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-347-doctoral-seminar-in-research-methods-i-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/15-347-doctoral-seminar-in-research-methods-i-fall-2004/",
+  "extracted_at": "2026-11-21T18:11:58.411132+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Doctoral Seminar in Research Methods I",
+    "course_number": "15.347",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This course is designed to lay the foundations of good empirical research in the social sciences. It does not deal with specific techniques per se, but rather with the assumptions and the logic underlying social research. Students become acquainted with a variety of approaches to research design, and are helped to …Show more This course is designed to lay the foundations of good empirical research in the social sciences. It does not deal with specific techniques per se, but rather with the assumptions and the logic underlying social research. Students become acquainted with a variety of approaches to research design, and are helped to develop their own research projects and to evaluate the products of empirical research.Show less",
+    "instructors": [
+      "Prof. Jesper B. Sorensen",
+      "Prof. Lotte Bailyn"
+    ],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Social Science"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-347-doctoral-seminar-in-research-methods-i-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-347-doctoral-seminar-in-research-methods-i-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-347-doctoral-seminar-in-research-methods-i-fall-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-347-doctoral-seminar-in-research-methods-i-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-347-doctoral-seminar-in-research-methods-i-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-347-doctoral-seminar-in-research-methods-i-fall-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Doctoral Seminar in Research Methods I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

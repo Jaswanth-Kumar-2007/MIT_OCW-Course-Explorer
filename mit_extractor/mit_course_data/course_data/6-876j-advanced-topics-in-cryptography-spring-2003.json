@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-876j-advanced-topics-in-cryptography-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/6-876j-advanced-topics-in-cryptography-spring-2003/",
+  "extracted_at": "2026-11-21T21:44:05.022478+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Advanced Topics in Cryptography",
+    "course_number": "6.876J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "The topics covered in this course include interactive proofs, zero-knowledge proofs, zero-knowledge proofs of knowledge, non-interactive zero-knowledge proofs, secure protocols, two-party secure computation, multiparty secure computation, and chosen-ciphertext security.",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Mathematics",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Cryptography",
+      "Theory of Computation"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-876j-advanced-topics-in-cryptography-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-876j-advanced-topics-in-cryptography-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-876j-advanced-topics-in-cryptography-spring-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/6-876j-advanced-topics-in-cryptography-spring-2003/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-876j-advanced-topics-in-cryptography-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-876j-advanced-topics-in-cryptography-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-876j-advanced-topics-in-cryptography-spring-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/6-876j-advanced-topics-in-cryptography-spring-2003/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Advanced Topics in Cryptography",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

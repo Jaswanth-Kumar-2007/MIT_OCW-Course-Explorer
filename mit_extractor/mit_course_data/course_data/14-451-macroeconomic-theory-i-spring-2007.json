@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/",
+  "extracted_at": "2026-11-21T18:04:03.335127+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Macroeconomic Theory I",
+    "course_number": "14.451",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "Introduction to the theories of economic growth. Topics will include basic facts of economic growth and long-run economic development; brief overview of optimal control theory and dynamic programming; basic neoclassical growth model under a variety of market structures; human capital and economic growth; endogenous …Show more Introduction to the theories of economic growth. Topics will include basic facts of economic growth and long-run economic development; brief overview of optimal control theory and dynamic programming; basic neoclassical growth model under a variety of market structures; human capital and economic growth; endogenous growth models; models with endogenous technology; models of directed technical change; competition, market structure and growth; financial and economic development; international trade and economic growth; institutions and economic development. This is a half-term subject. The class size is limited.Show less",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Macroeconomics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/pages/exams/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/pages/exams/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/14-451-macroeconomic-theory-i-spring-2007/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Macroeconomic Theory I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

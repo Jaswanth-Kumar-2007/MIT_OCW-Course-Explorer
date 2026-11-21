@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/",
+  "extracted_at": "2026-11-21T22:30:11.630963+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Game Design",
+    "course_number": "CMS.608",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "An historical examination and analysis of the evolution and development of games and game mechanics. Topics include a large breadth of genres and types of games, including sports, game shows, games of chance, schoolyard games, board games, roleplaying games, and digital games. Students submit essays documenting …Show more An historical examination and analysis of the evolution and development of games and game mechanics. Topics include a large breadth of genres and types of games, including sports, game shows, games of chance, schoolyard games, board games, roleplaying games, and digital games. Students submit essays documenting research and analysis of a variety of traditional and eclectic games. Project teams required to design, develop, and thoroughly test their original games.Show less",
+    "instructors": [
+      "Clara Fernandez-Vara",
+      "Doris Rusch",
+      "Jesper Juul",
+      "Philip B. Tan"
+    ],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Game Design",
+      "Media Studies"
+    ],
+    "learning_resource_types": [
+      "Design Assignments with Examples Image Gallery Lecture Notes Projects with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects | Image Gallery"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/pages/projects/"
+      },
+      {
+        "title": "Image Gallery",
+        "url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/pages/image-gallery/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/pages/projects/"
+    },
+    {
+      "title": "Image Gallery",
+      "url": "https://ocw.mit.edu/courses/cms-608-game-design-spring-2008/pages/image-gallery/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Game Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

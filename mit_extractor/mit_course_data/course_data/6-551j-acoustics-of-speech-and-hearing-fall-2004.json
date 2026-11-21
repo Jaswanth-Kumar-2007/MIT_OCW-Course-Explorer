@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/",
+  "extracted_at": "2026-11-21T21:29:36.700126+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Acoustics of Speech and Hearing",
+    "course_number": "6.551J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "The Acoustics of Speech and Hearing is an H-Level graduate course that reviews the physical processes involved in the production, propagation and reception of human speech. Particular attention is paid to how the acoustics and mechanics of the speech and auditory system define what sounds we are capable of producing …Show more The Acoustics of Speech and Hearing is an H-Level graduate course that reviews the physical processes involved in the production, propagation and reception of human speech. Particular attention is paid to how the acoustics and mechanics of the speech and auditory system define what sounds we are capable of producing and what sounds we can sense. Areas of discussion include: the acoustic cues used in determining the direction of a sound source, the acoustic and mechanical mechanisms involved in speech production and the acoustic and mechanical mechanism used to transduce and analyze sounds in the ear. Show less",
+    "instructors": [
+      "Prof. Christopher Shera",
+      "Prof. John Rosowski",
+      "Prof. Kenneth Stevens",
+      "Prof. Louis Braida"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Health_Sciences_and_Technology",
+      "Electrical Engineering and Computer Science",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Signal Processing",
+      "Health and Medicine",
+      "Anatomy and Physiology",
+      "Science",
+      "Biology",
+      "Biophysics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Labs | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Acoustics of Speech and Hearing",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

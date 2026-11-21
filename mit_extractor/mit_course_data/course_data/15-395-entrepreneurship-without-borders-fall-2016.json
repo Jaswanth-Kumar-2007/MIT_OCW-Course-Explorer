@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-395-entrepreneurship-without-borders-fall-2016/",
+  "final_url": "https://ocw.mit.edu/courses/15-395-entrepreneurship-without-borders-fall-2016/",
+  "extracted_at": "2026-11-21T18:13:23.103670+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Entrepreneurship Without Borders",
+    "course_number": "15.395",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2016",
+    "level": "Graduate",
+    "description": "This course examines opportunities and problems for entrepreneurs globally, including Europe, Latin America, and Asia. Linkages between the business environment, the institutional framework, and new venture creation are covered with a special focus on blockchain technology. In addition to discussing a range of global …Show more This course examines opportunities and problems for entrepreneurs globally, including Europe, Latin America, and Asia. Linkages between the business environment, the institutional framework, and new venture creation are covered with a special focus on blockchain technology. In addition to discussing a range of global entrepreneurial situations, student groups pick one particular cluster on which to focus and to understand what further development would entail. Classroom interactions are based primarily on case studies.Show less",
+    "instructors": [
+      "Michael Casey",
+      "Brian Forde",
+      "Prof. Simon Johnson"
+    ],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Entrepreneurship",
+      "Finance",
+      "Social Science",
+      "Economics"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Study Questions | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-395-entrepreneurship-without-borders-fall-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Study Questions",
+        "url": "https://ocw.mit.edu/courses/15-395-entrepreneurship-without-borders-fall-2016/pages/readings-and-study-questions/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-395-entrepreneurship-without-borders-fall-2016/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-395-entrepreneurship-without-borders-fall-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Study Questions",
+      "url": "https://ocw.mit.edu/courses/15-395-entrepreneurship-without-borders-fall-2016/pages/readings-and-study-questions/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-395-entrepreneurship-without-borders-fall-2016/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Entrepreneurship Without Borders",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

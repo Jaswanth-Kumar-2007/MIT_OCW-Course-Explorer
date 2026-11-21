@@ -1,0 +1,159 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/",
+  "final_url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/",
+  "extracted_at": "2026-11-21T20:24:02.726373+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Do-It-Yourself (DIY) Geiger Counters",
+    "course_number": "22.S902",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "This experimental one-week course is a freshman-accessible hands-on introduction to Nuclear Science and Engineering at MIT. Students build and test their own Geiger Counter, and so doing, they explore different types and sources of radiation, how to detect them, how to shield them, how to accurately count / measure …Show more This experimental one-week course is a freshman-accessible hands-on introduction to Nuclear Science and Engineering at MIT. Students build and test their own Geiger Counter, and so doing, they explore different types and sources of radiation, how to detect them, how to shield them, how to accurately count / measure their activity, and explore cryptographical applications of radiation. This course is meant to be enjoyable and rigorous at the same time. This course was offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs during January each year. WARNING NOTICE: An activity described in this course is potentially hazardous and requires a high level of safety training, special facilities and equipment, and supervision by appropriate individuals. You bear the sole responsibility, liability, and risk for the implementation of such safety procedures and measures. MIT shall have no responsibility, liability, or risk for the content or implementation of any of the material presented. Legal Notice Show less",
+    "instructors": [
+      "Prof. Michael Short",
+      "Mark Chilenski",
+      "Matthew D'Asaro"
+    ],
+    "departments": [
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Energy",
+      "Nuclear Energy",
+      "Engineering",
+      "Electrical Engineering",
+      "Electronics",
+      "Nuclear Engineering",
+      "Science",
+      "Physics",
+      "Nuclear Physics"
+    ],
+    "learning_resource_types": [
+      "Image Gallery Instructor Insights Lecture Notes Problem Sets Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Notes | Assignments | Labs"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/instructor-insights/"
+      },
+      {
+        "title": "Course History and Future Iteration",
+        "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/instructor-insights/course-history-and-future-iteration/"
+      },
+      {
+        "title": "Developing and Teaching Hands-on Courses",
+        "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/instructor-insights/developing-and-teaching-hands-on-courses/"
+      },
+      {
+        "title": "Learning to Ask the Questions",
+        "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/instructor-insights/learning-to-ask-the-questions/"
+      },
+      {
+        "title": "Keeping Students Interested, and Talking",
+        "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/instructor-insights/keeping-students-interested-and-talking/"
+      },
+      {
+        "title": "The After Life of Geiger Counters",
+        "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/instructor-insights/the-after-life-of-geiger-counters/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/assignments/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/labs/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/instructor-insights/"
+    },
+    {
+      "title": "Course History and Future Iteration",
+      "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/instructor-insights/course-history-and-future-iteration/"
+    },
+    {
+      "title": "Developing and Teaching Hands-on Courses",
+      "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/instructor-insights/developing-and-teaching-hands-on-courses/"
+    },
+    {
+      "title": "Learning to Ask the Questions",
+      "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/instructor-insights/learning-to-ask-the-questions/"
+    },
+    {
+      "title": "Keeping Students Interested, and Talking",
+      "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/instructor-insights/keeping-students-interested-and-talking/"
+    },
+    {
+      "title": "The After Life of Geiger Counters",
+      "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/instructor-insights/the-after-life-of-geiger-counters/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/assignments/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/22-s902-do-it-yourself-diy-geiger-counters-january-iap-2015/pages/labs/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Do-It-Yourself (DIY) Geiger Counters",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

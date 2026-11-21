@@ -1,0 +1,119 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/",
+  "extracted_at": "2026-11-21T22:38:03.505892+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Edgerton_Center"
+  ],
+  "course_information": {
+    "title": "Photovoltaic Solar Energy Systems",
+    "course_number": "EC.S07",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This class will study the behavior of photovoltaic solar energy systems, focusing on the behavior of “stand-alone” systems. The design of stand-alone photovoltaic systems will be covered. This will include estimation of costs and benefits, taking into account any available government subsidies. Introduction …Show more This class will study the behavior of photovoltaic solar energy systems, focusing on the behavior of “stand-alone” systems. The design of stand-alone photovoltaic systems will be covered. This will include estimation of costs and benefits, taking into account any available government subsidies. Introduction to the hardware elements and their behavior will be included.Show less",
+    "instructors": [],
+    "departments": [
+      "Edgerton_Center",
+      "Edgerton Center"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Transport Processes",
+      "Electrical Engineering",
+      "Electric Power",
+      "Materials Science and Engineering",
+      "Electronic Materials",
+      "Science",
+      "Physics",
+      "Atomic, Molecular, Optical Physics",
+      "Electromagnetism"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Tools | Study Materials | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/pages/tools/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/pages/study-materials/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/pages/tools/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/pages/study-materials/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/ec-s07-photovoltaic-solar-energy-systems-fall-2004/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Photovoltaic Solar Energy Systems",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-947-new-century-cities-real-estate-digital-technology-and-design-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/11-947-new-century-cities-real-estate-digital-technology-and-design-fall-2004/",
+  "extracted_at": "2026-11-21T17:51:51.035104+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "New Century Cities: Real Estate, Digital Technology, and Design",
+    "course_number": "11.947",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "The course draws on faculty members from the Center for Real Estate, the City Design and Development Group (Department of Urban Studies and Planning), and the Media Lab to explore extraordinary projects that challenge conventional approaches to real estate development, urban design, and advanced digital technology.",
+    "instructors": [
+      "Prof. David Geltner",
+      "Prof. Dennis Frenchman",
+      "Susanne Seitinger",
+      "Prof. William Mitchell"
+    ],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Business",
+      "Real Estate",
+      "Fine Arts",
+      "Architecture",
+      "Environmental Design",
+      "Media Studies",
+      "Digital Media",
+      "Social Science",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-947-new-century-cities-real-estate-digital-technology-and-design-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-947-new-century-cities-real-estate-digital-technology-and-design-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-947-new-century-cities-real-estate-digital-technology-and-design-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-947-new-century-cities-real-estate-digital-technology-and-design-fall-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-947-new-century-cities-real-estate-digital-technology-and-design-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-947-new-century-cities-real-estate-digital-technology-and-design-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-947-new-century-cities-real-estate-digital-technology-and-design-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-947-new-century-cities-real-estate-digital-technology-and-design-fall-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "New Century Cities: Real Estate, Digital Technology, and Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

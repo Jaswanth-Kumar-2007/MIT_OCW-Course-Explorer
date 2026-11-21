@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-420-literary-studies-the-legacy-of-england-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/21l-420-literary-studies-the-legacy-of-england-spring-2006/",
+  "extracted_at": "2026-11-21T19:47:21.618821+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Literary Studies: The Legacy of England",
+    "course_number": "21L.420",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "Topic: The English sense of humor. This course examines English literature across genre and historical periods. It is designed for students who want to study English literature or writing in some depth, or to know more about English literary culture and history. Students will also learn about the relationships between …Show more Topic: The English sense of humor. This course examines English literature across genre and historical periods. It is designed for students who want to study English literature or writing in some depth, or to know more about English literary culture and history. Students will also learn about the relationships between literary themes, forms, and conventions and the times in which they were produced. Materials include: Medieval tales, riddles, and character sketches; Renaissance lyrics and a play, 18th-century satires in words and images, 19th century irony, modern stories and film.Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Comparative Literature",
+      "Criticism",
+      "International Literature"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-420-literary-studies-the-legacy-of-england-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-420-literary-studies-the-legacy-of-england-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-420-literary-studies-the-legacy-of-england-spring-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-420-literary-studies-the-legacy-of-england-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-420-literary-studies-the-legacy-of-england-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-420-literary-studies-the-legacy-of-england-spring-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Literary Studies: The Legacy of England",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

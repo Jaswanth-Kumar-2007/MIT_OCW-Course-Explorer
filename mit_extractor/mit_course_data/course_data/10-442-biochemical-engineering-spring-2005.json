@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/10-442-biochemical-engineering-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/10-442-biochemical-engineering-spring-2005/",
+  "extracted_at": "2026-11-21T17:40:36.143329+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "CHemical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Biochemical Engineering",
+    "course_number": "10.442",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course focuses on the interaction of chemical engineering, biochemistry, and microbiology. Mathematical representations of microbial systems are featured among lecture topics. Kinetics of growth, death, and metabolism are also covered. Continuous fermentation, agitation, mass transfer, and scale-up in fermentation …Show more This course focuses on the interaction of chemical engineering, biochemistry, and microbiology. Mathematical representations of microbial systems are featured among lecture topics. Kinetics of growth, death, and metabolism are also covered. Continuous fermentation, agitation, mass transfer, and scale-up in fermentation systems, and enzyme technology round out the subject material.Show less",
+    "instructors": [],
+    "departments": [
+      "CHemical_ENgineering",
+      "Chemical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Science",
+      "Biology",
+      "Biochemistry",
+      "Microbiology"
+    ],
+    "learning_resource_types": [
+      "Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/10-442-biochemical-engineering-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/10-442-biochemical-engineering-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/10-442-biochemical-engineering-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/10-442-biochemical-engineering-spring-2005/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/10-442-biochemical-engineering-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/10-442-biochemical-engineering-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/10-442-biochemical-engineering-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/10-442-biochemical-engineering-spring-2005/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Biochemical Engineering",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

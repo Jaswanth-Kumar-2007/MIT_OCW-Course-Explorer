@@ -1,0 +1,215 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/",
+  "final_url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/",
+  "extracted_at": "2026-11-21T22:59:51.485090+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Institute_for_Data_SYstems_and_SOciety"
+  ],
+  "course_information": {
+    "title": "IDS.333 Risk and Decision Analysis",
+    "course_number": "IDS.333",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2021",
+    "level": "Graduate",
+    "description": "The course addresses a fundamental issue in system design and management, the need for engineering leaders to recognize uncertainty in the performance of their plans or designs. It presents discounted cash flow (DCF) Excel models, simulation, and decision analysis as primary ways to analyze possible outcomes of design …Show more The course addresses a fundamental issue in system design and management, the need for engineering leaders to recognize uncertainty in the performance of their plans or designs. It presents discounted cash flow (DCF) Excel models, simulation, and decision analysis as primary ways to analyze possible outcomes of design and management strategies. It also addresses how we should analyze possible performance outcomes and cope with risks in demand, requirements, cost, technology, etc.Show less",
+    "instructors": [],
+    "departments": [
+      "Institute_for_Data_SYstems_and_SOciety",
+      "Institute for Data, Systems, and Society"
+    ],
+    "topics": [
+      "Engineering",
+      "Systems Engineering",
+      "Systems Design"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Instructor Insights Lecture Notes Media Assignments Projects with Examples Video Materials"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Units | Lecture Notes | Assignments | Quizzes | Student Projects | Videos"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/instructor-insights/"
+      },
+      {
+        "title": "Units",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/unit-orientations/"
+      },
+      {
+        "title": "Unit 2",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/orientation-2/"
+      },
+      {
+        "title": "Unit 3",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/assignment-2/"
+      },
+      {
+        "title": "Unit 4",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/orientation-4/"
+      },
+      {
+        "title": "Unit 5",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/assignment-5/"
+      },
+      {
+        "title": "Unit 7",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/assignment-7/"
+      },
+      {
+        "title": "Unit 8",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/assignment-8/"
+      },
+      {
+        "title": "Unit 10",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/orientation-9/"
+      },
+      {
+        "title": "Unit 11",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/orientation-10/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/assignments/"
+      },
+      {
+        "title": "Homework 1",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/homework-1/"
+      },
+      {
+        "title": "Homework 2",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/homework-2/"
+      },
+      {
+        "title": "Homework 3",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/homework-3/"
+      },
+      {
+        "title": "Quizzes",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/quizzes/"
+      },
+      {
+        "title": "Student Projects",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/student-projects/"
+      },
+      {
+        "title": "Videos",
+        "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/video_galleries/videos/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/instructor-insights/"
+    },
+    {
+      "title": "Units",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/unit-orientations/"
+    },
+    {
+      "title": "Unit 2",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/orientation-2/"
+    },
+    {
+      "title": "Unit 3",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/assignment-2/"
+    },
+    {
+      "title": "Unit 4",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/orientation-4/"
+    },
+    {
+      "title": "Unit 5",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/assignment-5/"
+    },
+    {
+      "title": "Unit 7",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/assignment-7/"
+    },
+    {
+      "title": "Unit 8",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/assignment-8/"
+    },
+    {
+      "title": "Unit 10",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/orientation-9/"
+    },
+    {
+      "title": "Unit 11",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/orientation-10/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/assignments/"
+    },
+    {
+      "title": "Homework 1",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/homework-1/"
+    },
+    {
+      "title": "Homework 2",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/homework-2/"
+    },
+    {
+      "title": "Homework 3",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/homework-3/"
+    },
+    {
+      "title": "Quizzes",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/quizzes/"
+    },
+    {
+      "title": "Student Projects",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/pages/student-projects/"
+    },
+    {
+      "title": "Videos",
+      "url": "https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/video_galleries/videos/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "IDS.333 Risk and Decision Analysis",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

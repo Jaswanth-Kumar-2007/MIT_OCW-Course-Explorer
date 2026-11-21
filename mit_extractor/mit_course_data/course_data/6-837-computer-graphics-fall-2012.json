@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/",
+  "extracted_at": "2026-11-21T21:40:59.630142+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Computer Graphics",
+    "course_number": "6.837",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "This course provides introduction to computer graphics algorithms, software and hardware. Topics include: ray tracing, the graphics pipeline, transformations, texture mapping, shadows, sampling, global illumination, splines, animation and color. This course offers 6 Engineering Design Points in MIT’s EECS program.",
+    "instructors": [
+      "Prof. Wojciech Matusik",
+      "Prof. Frédo Durand"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures",
+      "Graphics and Visualization",
+      "Programming Languages"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Programming Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Prior Year Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/pages/assignments/"
+      },
+      {
+        "title": "Prior Year Exams",
+        "url": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/pages/old-exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/pages/assignments/"
+    },
+    {
+      "title": "Prior Year Exams",
+      "url": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/pages/old-exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Computer Graphics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

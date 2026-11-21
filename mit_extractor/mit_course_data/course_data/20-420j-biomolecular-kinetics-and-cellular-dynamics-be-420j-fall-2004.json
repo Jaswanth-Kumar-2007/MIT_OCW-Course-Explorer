@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/20-420j-biomolecular-kinetics-and-cellular-dynamics-be-420j-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/20-420j-biomolecular-kinetics-and-cellular-dynamics-be-420j-fall-2004/",
+  "extracted_at": "2026-11-21T19:07:23.685722+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biological_Engineering",
+    "CHemical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Biomolecular Kinetics and Cellular Dynamics (BE.420J)",
+    "course_number": "20.420J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This subject deals primarily with kinetic and equilibrium mathematical models of biomolecular interactions, as well as the application of these quantitative analyses to biological problems across a wide range of levels of organization, from individual molecular interactions to populations of cells.",
+    "instructors": [
+      "Prof. Bruce Tidor",
+      "Prof. Karl Wittrup"
+    ],
+    "departments": [
+      "Biological_Engineering",
+      "CHemical_ENgineering",
+      "Biological Engineering",
+      "Chemical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Biomechanics",
+      "Computational Biology",
+      "Science",
+      "Biology",
+      "Biophysics",
+      "Cell Biology",
+      "Molecular Biology"
+    ],
+    "learning_resource_types": [
+      "Problem Sets Programming Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/20-420j-biomolecular-kinetics-and-cellular-dynamics-be-420j-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/20-420j-biomolecular-kinetics-and-cellular-dynamics-be-420j-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/20-420j-biomolecular-kinetics-and-cellular-dynamics-be-420j-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/20-420j-biomolecular-kinetics-and-cellular-dynamics-be-420j-fall-2004/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/20-420j-biomolecular-kinetics-and-cellular-dynamics-be-420j-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/20-420j-biomolecular-kinetics-and-cellular-dynamics-be-420j-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/20-420j-biomolecular-kinetics-and-cellular-dynamics-be-420j-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/20-420j-biomolecular-kinetics-and-cellular-dynamics-be-420j-fall-2004/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Biomolecular Kinetics and Cellular Dynamics (BE.420J)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

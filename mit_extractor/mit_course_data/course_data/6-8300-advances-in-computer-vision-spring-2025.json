@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-8300-advances-in-computer-vision-spring-2025/",
+  "final_url": "https://ocw.mit.edu/courses/6-8300-advances-in-computer-vision-spring-2025/",
+  "extracted_at": "2026-11-21T21:40:11.584359+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Advances in Computer Vision",
+    "course_number": "6.8300",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2025",
+    "level": "Graduate",
+    "description": "This course dives into advanced concepts in computer vision. A first focus is geometry in computer vision, including image formation, representation theory for vision, classic multi-view geometry, multi-view geometry in the age of deep learning, differentiable rendering, neural scene representations, correspondence …Show more This course dives into advanced concepts in computer vision. A first focus is geometry in computer vision, including image formation, representation theory for vision, classic multi-view geometry, multi-view geometry in the age of deep learning, differentiable rendering, neural scene representations, correspondence estimation, optical flow computation, and point tracking. Next, we explore generative modeling and representation learning including image and video generation, guidance in diffusion models, and conditional probabilistic models, as well as representation learning in the form of contrastive and masking-based methods. Finally, we will explore the intersection of robotics and computer vision with “vision for embodied agents,” investigating the role of vision for decision-making, planning and control. Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Advances in Computer Vision",
+        "url": "https://ocw.mit.edu/courses/6-8300-advances-in-computer-vision-spring-2025/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Advances in Computer Vision",
+      "url": "https://ocw.mit.edu/courses/6-8300-advances-in-computer-vision-spring-2025/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Advances in Computer Vision",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

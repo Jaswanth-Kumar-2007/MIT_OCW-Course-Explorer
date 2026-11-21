@@ -1,0 +1,163 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/",
+  "extracted_at": "2026-11-21T23:04:36.672904+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Learn Differential Equations: Up Close with Gilbert Strang and Cleve Moler",
+    "course_number": "RES.18-009",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "Learn Differential Equations: Up Close with _Gilbert Strang and_ Cleve Moler is an in-depth series of videos about differential equations and the MATLAB® ODE suite. These videos are suitable for students and life-long learners to enjoy. About the Instructors Gilbert Strang is the MathWorks Professor of Mathematics at …Show more Learn Differential Equations: Up Close with _Gilbert Strang and_ Cleve Moler is an in-depth series of videos about differential equations and the MATLAB® ODE suite. These videos are suitable for students and life-long learners to enjoy. About the Instructors Gilbert Strang is the MathWorks Professor of Mathematics at MIT. His research focuses on mathematical analysis, linear algebra and PDEs. He has written textbooks on linear algebra, computational science, finite elements, wavelets, GPS, and calculus. Cleve Moler is chief mathematician, chairman, and cofounder of MathWorks. He was a professor of math and computer science for almost 20 years at the University of Michigan, Stanford University, and the University of New Mexico. These videos were produced by The MathWorks® and are also available on The MathWorks website. Show less",
+    "instructors": [
+      "Prof. Gilbert Strang",
+      "Dr. Cleve Moler"
+    ],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Programming Languages",
+      "Mathematics",
+      "Applied Mathematics",
+      "Differential Equations",
+      "Linear Algebra"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Video Series Overview | Differential Equations and Linear Algebra | Solving ODEs in MATLAB | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Video Series Overview",
+        "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/video-series-overview/"
+      },
+      {
+        "title": "Differential Equations and Linear Algebra",
+        "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/"
+      },
+      {
+        "title": "Introduction",
+        "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/introduction/"
+      },
+      {
+        "title": "First Order Equations",
+        "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/first-order-equations/"
+      },
+      {
+        "title": "Second Order Equations",
+        "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/second-order-equations/"
+      },
+      {
+        "title": "Graphical and Numerical Methods",
+        "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/graphical-and-numerical-methods/"
+      },
+      {
+        "title": "Vector Spaces and Subspaces",
+        "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/vector-spaces-and-subspaces/"
+      },
+      {
+        "title": "Eigenvalues and Eigenvectors",
+        "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/eigenvalues-and-eigenvectors/"
+      },
+      {
+        "title": "Applied Mathematics and ATA",
+        "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/applied-mathematics-and-ata/"
+      },
+      {
+        "title": "Fourier and Laplace Transforms",
+        "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/fourier-and-laplace-transforms/"
+      },
+      {
+        "title": "Solving ODEs in MATLAB",
+        "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/video_galleries/solving-odes-in-matlab/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Video Series Overview",
+      "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/video-series-overview/"
+    },
+    {
+      "title": "Differential Equations and Linear Algebra",
+      "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/"
+    },
+    {
+      "title": "Introduction",
+      "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/introduction/"
+    },
+    {
+      "title": "First Order Equations",
+      "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/first-order-equations/"
+    },
+    {
+      "title": "Second Order Equations",
+      "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/second-order-equations/"
+    },
+    {
+      "title": "Graphical and Numerical Methods",
+      "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/graphical-and-numerical-methods/"
+    },
+    {
+      "title": "Vector Spaces and Subspaces",
+      "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/vector-spaces-and-subspaces/"
+    },
+    {
+      "title": "Eigenvalues and Eigenvectors",
+      "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/eigenvalues-and-eigenvectors/"
+    },
+    {
+      "title": "Applied Mathematics and ATA",
+      "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/applied-mathematics-and-ata/"
+    },
+    {
+      "title": "Fourier and Laplace Transforms",
+      "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/differential-equations-and-linear-algebra/fourier-and-laplace-transforms/"
+    },
+    {
+      "title": "Solving ODEs in MATLAB",
+      "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/video_galleries/solving-odes-in-matlab/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/res-18-009-learn-differential-equations-up-close-with-gilbert-strang-and-cleve-moler-fall-2015/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Learn Differential Equations: Up Close with Gilbert Strang and Cleve Moler",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

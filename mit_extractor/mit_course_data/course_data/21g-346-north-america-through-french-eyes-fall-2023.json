@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-346-north-america-through-french-eyes-fall-2023/",
+  "final_url": "https://ocw.mit.edu/courses/21g-346-north-america-through-french-eyes-fall-2023/",
+  "extracted_at": "2026-11-21T19:24:59.046239+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "North America through French Eyes",
+    "course_number": "21G.346",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2023",
+    "level": "Undergraduate",
+    "description": "The course offers an analysis of the keen interest shown by France and the French in North American cultures since the 18th century. Not only did France contribute to the construction of both Canadian and American nations, but it has also constantly delineated its identity by way of praising or criticizing North …Show more The course offers an analysis of the keen interest shown by France and the French in North American cultures since the 18th century. Not only did France contribute to the construction of both Canadian and American nations, but it has also constantly delineated its identity by way of praising or criticizing North American cultures. Using materials drawn from literature, comics, TV shows, and series as well as political debates, the course will historically trace this ambivalent relation exploring various themes such as liberalism, entertainment and the media, trade and cultural goods, transatlantic intellectual encounters, and translation. The course is taught entirely in French. About the instructor: Bruno Perreau is the Cynthia L. Reed Associate Professor of French Studies at MIT. He is also an Affiliate Faculty at the Center for European Studies, Harvard. Perreau recently published The Politics of Adoption: Gender and the Making of French Citizenship (MIT Press, 2014), Queer Theory: The French Response (Stanford University Press, 2016), Les Défis de la République (ed. with Joan W. Scott, Presses de Sciences Po, 2017), Qui a peur de la théorie queer ? (Presses de Sciences Po, 2018), Sphères d’injustice. Pour un universalisme minoritaire (La Découverte, 2023). Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "French",
+      "Literature",
+      "International Literature",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology"
+    ],
+    "learning_resource_types": [
+      "Readings Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Topics, Readings, and Media | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-346-north-america-through-french-eyes-fall-2023/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/21g-346-north-america-through-french-eyes-fall-2023/pages/instructor-insights/"
+      },
+      {
+        "title": "Topics, Readings, and Media",
+        "url": "https://ocw.mit.edu/courses/21g-346-north-america-through-french-eyes-fall-2023/pages/topics-and-readingsmedia/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-346-north-america-through-french-eyes-fall-2023/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-346-north-america-through-french-eyes-fall-2023/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/21g-346-north-america-through-french-eyes-fall-2023/pages/instructor-insights/"
+    },
+    {
+      "title": "Topics, Readings, and Media",
+      "url": "https://ocw.mit.edu/courses/21g-346-north-america-through-french-eyes-fall-2023/pages/topics-and-readingsmedia/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-346-north-america-through-french-eyes-fall-2023/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "North America through French Eyes",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

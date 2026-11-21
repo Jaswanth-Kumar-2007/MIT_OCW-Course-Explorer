@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/",
+  "final_url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/",
+  "extracted_at": "2026-11-21T18:39:13.187910+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Multivariable Calculus",
+    "course_number": "18.02",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "This course covers vector and multi-variable calculus. It is the second semester in the freshman calculus sequence. Topics include vectors and matrices, partial derivatives, double and triple integrals, and vector calculus in 2 and 3-space. MIT OpenCourseWare offers another version of 18.02, from the Spring 2006 term. …Show more This course covers vector and multi-variable calculus. It is the second semester in the freshman calculus sequence. Topics include vectors and matrices, partial derivatives, double and triple integrals, and vector calculus in 2 and 3-space. MIT OpenCourseWare offers another version of 18.02, from the Spring 2006 term. Both versions cover the same material, although they are taught by different faculty and rely on different textbooks. Multivariable Calculus (18.02) is taught during the Fall and Spring terms at MIT, and is a required subject for all MIT undergraduates. Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Calculus",
+      "Differential Equations",
+      "Linear Algebra"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams | Video Lectures"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/pages/exams/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/video_galleries/video-lectures/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/pages/exams/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/video_galleries/video-lectures/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Multivariable Calculus",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

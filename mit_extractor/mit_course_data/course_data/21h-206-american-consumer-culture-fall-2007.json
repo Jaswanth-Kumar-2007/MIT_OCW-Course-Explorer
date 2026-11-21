@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-206-american-consumer-culture-fall-2007/",
+  "final_url": "https://ocw.mit.edu/courses/21h-206-american-consumer-culture-fall-2007/",
+  "extracted_at": "2026-11-21T19:30:27.564289+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "American Consumer Culture",
+    "course_number": "21H.206",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "This class examines how and why twentieth-century Americans came to define the “good life” through consumption, leisure, and material abundance. We will explore how such things as department stores, nationally advertised brand-name goods, mass-produced cars, and suburbs transformed the American economy, …Show more This class examines how and why twentieth-century Americans came to define the “good life” through consumption, leisure, and material abundance. We will explore how such things as department stores, nationally advertised brand-name goods, mass-produced cars, and suburbs transformed the American economy, society, and politics. The course is organized both thematically and chronologically. Each period deals with a new development in the history of consumer culture. Throughout we explore both celebrations and critiques of mass consumption and abundance.Show less",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "American History",
+      "Philosophy",
+      "Political Philosophy",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Social Anthropology"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-206-american-consumer-culture-fall-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-206-american-consumer-culture-fall-2007/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-206-american-consumer-culture-fall-2007/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21h-206-american-consumer-culture-fall-2007/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-206-american-consumer-culture-fall-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-206-american-consumer-culture-fall-2007/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-206-american-consumer-culture-fall-2007/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21h-206-american-consumer-culture-fall-2007/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "American Consumer Culture",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

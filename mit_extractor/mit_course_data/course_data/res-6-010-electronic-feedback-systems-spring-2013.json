@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-6-010-electronic-feedback-systems-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/res-6-010-electronic-feedback-systems-spring-2013/",
+  "extracted_at": "2026-11-21T23:06:39.654497+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Electronic Feedback Systems",
+    "course_number": "RES.6-010",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "Feedback control is an important technique that is used in many modern electronic and electromechanical systems. The successful inclusion of this technique improves performance, reliability, and cost effectiveness of many designs. In this series of lectures we introduce the analytical concepts that underlie classical …Show more Feedback control is an important technique that is used in many modern electronic and electromechanical systems. The successful inclusion of this technique improves performance, reliability, and cost effectiveness of many designs. In this series of lectures we introduce the analytical concepts that underlie classical feedback system design. The application of these concepts is illustrated by a variety of experiments and demonstration systems. The diversity of the demonstration systems reinforces the value of the analytic methods.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Electronics"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Open Textbooks Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Course Videos | Video Course Manual | Open Textbook: Operational Amplifiers"
+      }
+    ],
+    "links": [
+      {
+        "title": "Course Videos",
+        "url": "https://ocw.mit.edu/courses/res-6-010-electronic-feedback-systems-spring-2013/video_galleries/course-videos/"
+      },
+      {
+        "title": "Video Course Manual",
+        "url": "https://ocw.mit.edu/courses/res-6-010-electronic-feedback-systems-spring-2013/pages/video-course-manual/"
+      },
+      {
+        "title": "Open Textbook: Operational Amplifiers",
+        "url": "https://ocw.mit.edu/courses/res-6-010-electronic-feedback-systems-spring-2013/resources/res6_010_s_13_coursetextbook_pdf/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Course Videos",
+      "url": "https://ocw.mit.edu/courses/res-6-010-electronic-feedback-systems-spring-2013/video_galleries/course-videos/"
+    },
+    {
+      "title": "Video Course Manual",
+      "url": "https://ocw.mit.edu/courses/res-6-010-electronic-feedback-systems-spring-2013/pages/video-course-manual/"
+    },
+    {
+      "title": "Open Textbook: Operational Amplifiers",
+      "url": "https://ocw.mit.edu/courses/res-6-010-electronic-feedback-systems-spring-2013/resources/res6_010_s_13_coursetextbook_pdf/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Electronic Feedback Systems",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

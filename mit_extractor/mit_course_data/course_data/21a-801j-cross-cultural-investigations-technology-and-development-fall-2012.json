@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21a-801j-cross-cultural-investigations-technology-and-development-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/21a-801j-cross-cultural-investigations-technology-and-development-fall-2012/",
+  "extracted_at": "2026-11-21T19:15:18.146569+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology",
+    "Edgerton_Center",
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Cross-Cultural Investigations: Technology and Development",
+    "course_number": "21A.801J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Undergraduate, Graduate",
+    "description": "This course enhances cross-cultural understanding through the discussion of practical, ethical, and epistemological issues in conducting social science and applied research in foreign countries or unfamiliar communities. It includes a research practicum to help students develop interviewing, participant-observation, …Show more This course enhances cross-cultural understanding through the discussion of practical, ethical, and epistemological issues in conducting social science and applied research in foreign countries or unfamiliar communities. It includes a research practicum to help students develop interviewing, participant-observation, and other qualitative research skills, as well as critical discussion of case studies. The course is open to all interested students, but intended particularly for those planning to undertake exploratory research or applied work abroad. Students taking the graduate version complete additional assignments.Show less",
+    "instructors": [],
+    "departments": [
+      "Anthropology",
+      "Edgerton_Center",
+      "Science_Technology_and_Society",
+      "Edgerton Center",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Ethnography"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21a-801j-cross-cultural-investigations-technology-and-development-fall-2012/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21a-801j-cross-cultural-investigations-technology-and-development-fall-2012/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21a-801j-cross-cultural-investigations-technology-and-development-fall-2012/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21a-801j-cross-cultural-investigations-technology-and-development-fall-2012/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21a-801j-cross-cultural-investigations-technology-and-development-fall-2012/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21a-801j-cross-cultural-investigations-technology-and-development-fall-2012/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Cross-Cultural Investigations: Technology and Development",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-067-competitive-decision-making-and-negotiation-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/15-067-competitive-decision-making-and-negotiation-spring-2011/",
+  "extracted_at": "2026-11-21T18:07:47.694647+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Competitive Decision-Making and Negotiation",
+    "course_number": "15.067",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Graduate",
+    "description": "This course aims to develop negotiation skills by active participation in a variety of negotiation settings, and a series of integrative bargaining cases between two and more than two parties over multiple issues. Ethical dilemmas in negotiation are discussed at various times throughout the course.",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Business Ethics",
+      "Management"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-067-competitive-decision-making-and-negotiation-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-067-competitive-decision-making-and-negotiation-spring-2011/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-067-competitive-decision-making-and-negotiation-spring-2011/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-067-competitive-decision-making-and-negotiation-spring-2011/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-067-competitive-decision-making-and-negotiation-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-067-competitive-decision-making-and-negotiation-spring-2011/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-067-competitive-decision-making-and-negotiation-spring-2011/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-067-competitive-decision-making-and-negotiation-spring-2011/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Competitive Decision-Making and Negotiation",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/",
+  "extracted_at": "2026-11-21T18:56:52.603465+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Dynamics",
+    "course_number": "2.032",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This course reviews momentum and energy principles, and then covers the following topics: Hamilton’s principle and Lagrange’s equations; three-dimensional kinematics and dynamics of rigid bodies; steady motions and small deviations therefrom, gyroscopic effects, and causes of instability; free and forced …Show more This course reviews momentum and energy principles, and then covers the following topics: Hamilton’s principle and Lagrange’s equations; three-dimensional kinematics and dynamics of rigid bodies; steady motions and small deviations therefrom, gyroscopic effects, and causes of instability; free and forced vibrations of lumped-parameter and continuous systems; nonlinear oscillations and the phase plane; nonholonomic systems; and an introduction to wave propagation in continuous systems. This course was originally developed by Professor T. Akylas. Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Dynamics and Control",
+      "Science",
+      "Physics",
+      "Classical Mechanics",
+      "Quantum Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/2-032-dynamics-fall-2004/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Dynamics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

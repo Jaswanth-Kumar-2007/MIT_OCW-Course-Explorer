@@ -1,0 +1,118 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/",
+  "final_url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/",
+  "extracted_at": "2026-11-21T17:54:03.912229+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Atmosphere, Ocean and Climate Dynamics",
+    "course_number": "12.003",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "This undergraduate class is designed to introduce students to the physics that govern the circulation of the ocean and atmosphere. The focus of the course is on the processes that control the climate of the planet. Acknowledgments Prof. Ferrari wishes to acknowledge that this course was originally designed and taught …Show more This undergraduate class is designed to introduce students to the physics that govern the circulation of the ocean and atmosphere. The focus of the course is on the processes that control the climate of the planet. Acknowledgments Prof. Ferrari wishes to acknowledge that this course was originally designed and taught by Prof. John Marshall. Show less",
+    "instructors": [],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Ocean Engineering",
+      "Hydrodynamics",
+      "Science",
+      "Earth Science",
+      "Atmospheric Science",
+      "Climate Studies",
+      "Environmental Science",
+      "Geophysics",
+      "Oceanography"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos Exams Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Labs | Assignments | Exams | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/pages/readings/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/pages/readings/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/12-003-atmosphere-ocean-and-climate-dynamics-fall-2008/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Atmosphere, Ocean and Climate Dynamics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

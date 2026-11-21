@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/pe-740-fencing-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/pe-740-fencing-spring-2007/",
+  "extracted_at": "2026-11-21T23:02:45.762289+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Athletics_Physical_Education_and_Recreation"
+  ],
+  "course_information": {
+    "title": "Fencing",
+    "course_number": "PE.740",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "This course is intended to provide students with the fundamentals of fencing, including footwork, bladework, bouting and refereeing. It will allow students to develop the ability to analyze a fencing bout, and promotes creativity in applying acquired skills in a fencing bout.",
+    "instructors": [],
+    "departments": [
+      "Athletics_Physical_Education_and_Recreation",
+      "Athletics, Physical Education and Recreation"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Physical Education and Recreation"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Related Resources | Video"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/pe-740-fencing-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/pe-740-fencing-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/pe-740-fencing-spring-2007/pages/related-resources/"
+      },
+      {
+        "title": "Video",
+        "url": "https://ocw.mit.edu/courses/pe-740-fencing-spring-2007/pages/video/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/pe-740-fencing-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/pe-740-fencing-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/pe-740-fencing-spring-2007/pages/related-resources/"
+    },
+    {
+      "title": "Video",
+      "url": "https://ocw.mit.edu/courses/pe-740-fencing-spring-2007/pages/video/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Fencing",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

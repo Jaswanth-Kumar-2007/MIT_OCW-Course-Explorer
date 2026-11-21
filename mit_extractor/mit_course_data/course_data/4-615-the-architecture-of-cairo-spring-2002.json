@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-615-the-architecture-of-cairo-spring-2002/",
+  "final_url": "https://ocw.mit.edu/courses/4-615-the-architecture-of-cairo-spring-2002/",
+  "extracted_at": "2026-11-21T21:01:46.451756+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "The Architecture of Cairo",
+    "course_number": "4.615",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2002",
+    "level": "Undergraduate",
+    "description": "Cairo is the quintessential Islamic city. Founded in 634 at the strategic head of the Nile Delta, the city evolved from an Islamic military outpost to the seat of the ambitious Fatimid caliphate which flourished between the 10th and 12th century. Its most spectacular age, however, was the Mamluk period (1250-1517), …Show more Cairo is the quintessential Islamic city. Founded in 634 at the strategic head of the Nile Delta, the city evolved from an Islamic military outpost to the seat of the ambitious Fatimid caliphate which flourished between the 10th and 12th century. Its most spectacular age, however, was the Mamluk period (1250-1517), when it became the uncontested center of a resurgent Islam and acquired an architectural character that symbolized the image of the Islamic city for centuries to come. Cairo today still shines as a cultural and political center in its three spheres of influence: the Arab world, Africa, and the Islamic world. Moreover, many of its monuments (456 registered by the 1951 Survey of the Islamic Monuments of Cairo) still stand, although they remain largely unknown to the world’s architectural community and their numbers are dwindling at an exceedingly alarming pace. Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural History and Criticism",
+      "Religious Architecture",
+      "Humanities",
+      "History",
+      "Middle Eastern History"
+    ],
+    "learning_resource_types": [
+      "Image Gallery"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Related Resources | Image Credits"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-615-the-architecture-of-cairo-spring-2002/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-615-the-architecture-of-cairo-spring-2002/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/4-615-the-architecture-of-cairo-spring-2002/pages/lecture-notes/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/4-615-the-architecture-of-cairo-spring-2002/pages/related-resources/"
+      },
+      {
+        "title": "Image Credits",
+        "url": "https://ocw.mit.edu/courses/4-615-the-architecture-of-cairo-spring-2002/pages/image-credits/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-615-the-architecture-of-cairo-spring-2002/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-615-the-architecture-of-cairo-spring-2002/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/4-615-the-architecture-of-cairo-spring-2002/pages/lecture-notes/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/4-615-the-architecture-of-cairo-spring-2002/pages/related-resources/"
+    },
+    {
+      "title": "Image Credits",
+      "url": "https://ocw.mit.edu/courses/4-615-the-architecture-of-cairo-spring-2002/pages/image-credits/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Architecture of Cairo",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

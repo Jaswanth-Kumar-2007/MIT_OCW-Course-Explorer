@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-cms-502-competency-based-education-the-why-what-and-how-spring-2020/",
+  "final_url": "https://ocw.mit.edu/courses/res-cms-502-competency-based-education-the-why-what-and-how-spring-2020/",
+  "extracted_at": "2026-11-21T23:08:30.844088+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Competency-Based Education: The Why, What, and How",
+    "course_number": "RES.CMS-502",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2020",
+    "level": "NA",
+    "description": "This course will help you develop an understanding of the characteristic elements of competency-based education (CBE) and how schools are implementing it. You will learn about CBE’s potential for closing opportunity gaps, as well as challenges and concerns. You will get a closer look at what the implementation of …Show more This course will help you develop an understanding of the characteristic elements of competency-based education (CBE) and how schools are implementing it. You will learn about CBE’s potential for closing opportunity gaps, as well as challenges and concerns. You will get a closer look at what the implementation of CBE looks and feels like for students, teachers, administrators, families, and community members. You will consider the kinds of system-wide shifts necessary to support this innovation in education. By looking at research and hearing from experts and voices in schools, you will leave the course equipped to start or continue conversations about whether CBE is a good fit in your context. This course is part of the Open Learning Library, which is free to use. You have the option to sign up and enroll in the course if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [
+      "Prof. Justin Reich",
+      "Elizabeth Huttner-Loan"
+    ],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Teaching and Education"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Competency-Based Education: The Why, What, and How",
+        "url": "https://ocw.mit.edu/courses/res-cms-502-competency-based-education-the-why-what-and-how-spring-2020/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Competency-Based Education: The Why, What, and How",
+      "url": "https://ocw.mit.edu/courses/res-cms-502-competency-based-education-the-why-what-and-how-spring-2020/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Competency-Based Education: The Why, What, and How",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

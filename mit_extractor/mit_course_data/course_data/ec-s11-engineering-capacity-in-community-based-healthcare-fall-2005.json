@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/ec-s11-engineering-capacity-in-community-based-healthcare-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/ec-s11-engineering-capacity-in-community-based-healthcare-fall-2005/",
+  "extracted_at": "2026-11-21T22:38:08.307887+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Edgerton_Center"
+  ],
+  "course_information": {
+    "title": "Engineering Capacity in Community-Based Healthcare",
+    "course_number": "EC.S11",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This multidisciplinary seminar addresses fundamental issues in global health faced by community-based healthcare programs in developing countries. Students will broadly explore topics with expert lecturers and guided readings. Topics will be further illuminated with case studies from healthcare programs in urban …Show more This multidisciplinary seminar addresses fundamental issues in global health faced by community-based healthcare programs in developing countries. Students will broadly explore topics with expert lecturers and guided readings. Topics will be further illuminated with case studies from healthcare programs in urban centers of Zambia. Multidisciplinary teams will be formed to develop feasible solutions to specific health challenges posed in the case studies and encouraged to pursue their ideas beyond the seminar. Possible global health topics include community-based AIDS/HIV management, maternity care, health diagnostics, and information technology in patient management and tracking. Students from Medicine, Public Health, Engineering, Management, and Social Sciences are encouraged to enroll. No specific background experience is expected, but students should have some relevant skills or experiences.Show less",
+    "instructors": [
+      "Ms. Christina DeFilippo",
+      "Mr. Eric Soller",
+      "Ms. Kathie Dionisio",
+      "Ms. MaryAnn Dakkak",
+      "Mr. Peter J. Mack",
+      "Mr. Sankey Chibale",
+      "Mr. Will DelHagen"
+    ],
+    "departments": [
+      "Edgerton_Center",
+      "Edgerton Center"
+    ],
+    "topics": [
+      "Business",
+      "Health Care Management",
+      "Health and Medicine",
+      "Biomedical Enterprise",
+      "Public Health",
+      "Society",
+      "The Developing World"
+    ],
+    "learning_resource_types": [
+      "Projects Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/ec-s11-engineering-capacity-in-community-based-healthcare-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/ec-s11-engineering-capacity-in-community-based-healthcare-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/ec-s11-engineering-capacity-in-community-based-healthcare-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/ec-s11-engineering-capacity-in-community-based-healthcare-fall-2005/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/ec-s11-engineering-capacity-in-community-based-healthcare-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/ec-s11-engineering-capacity-in-community-based-healthcare-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/ec-s11-engineering-capacity-in-community-based-healthcare-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/ec-s11-engineering-capacity-in-community-based-healthcare-fall-2005/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Engineering Capacity in Community-Based Healthcare",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

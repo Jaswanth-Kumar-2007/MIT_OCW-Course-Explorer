@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/es-292-writing-workshop-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/es-292-writing-workshop-spring-2008/",
+  "extracted_at": "2026-11-21T22:40:44.611410+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Experimental_Study_Group"
+  ],
+  "course_information": {
+    "title": "Writing Workshop",
+    "course_number": "ES.292",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "MIT students are challenged daily to solve for x, to complete four problem sets, two papers, and prepare for an exam worth 30% of their grade… all in one night. When they do stop to breathe, it’s for a shower or a meal. What does this have to do with creative writing? Everything. Creative writing and MIT …Show more MIT students are challenged daily to solve for x, to complete four problem sets, two papers, and prepare for an exam worth 30% of their grade… all in one night. When they do stop to breathe, it’s for a shower or a meal. What does this have to do with creative writing? Everything. Creative writing and MIT go together better than you might imagine.Show less",
+    "instructors": [],
+    "departments": [
+      "Experimental_Study_Group",
+      "Experimental Study Group"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Creative Writing"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Calendar and Assignments | Readings | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/es-292-writing-workshop-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/es-292-writing-workshop-spring-2008/pages/instructor-insights/"
+      },
+      {
+        "title": "Calendar and Assignments",
+        "url": "https://ocw.mit.edu/courses/es-292-writing-workshop-spring-2008/pages/calendar-and-assignments/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/es-292-writing-workshop-spring-2008/pages/readings/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/es-292-writing-workshop-spring-2008/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/es-292-writing-workshop-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/es-292-writing-workshop-spring-2008/pages/instructor-insights/"
+    },
+    {
+      "title": "Calendar and Assignments",
+      "url": "https://ocw.mit.edu/courses/es-292-writing-workshop-spring-2008/pages/calendar-and-assignments/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/es-292-writing-workshop-spring-2008/pages/readings/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/es-292-writing-workshop-spring-2008/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Writing Workshop",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

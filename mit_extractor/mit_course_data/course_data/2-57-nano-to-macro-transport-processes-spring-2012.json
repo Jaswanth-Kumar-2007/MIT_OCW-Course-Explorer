@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/",
+  "final_url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/",
+  "extracted_at": "2026-11-21T19:00:59.832143+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Nano-to-Macro Transport Processes",
+    "course_number": "2.57",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2012",
+    "level": "Graduate",
+    "description": "Parallel treatments of photons, electrons, phonons, and molecules as energy carriers, aiming at fundamental understanding and descriptive tools for energy and heat transport processes from nanoscale continuously to macroscale. Topics include the energy levels, the statistical behavior and internal energy, energy …Show more Parallel treatments of photons, electrons, phonons, and molecules as energy carriers, aiming at fundamental understanding and descriptive tools for energy and heat transport processes from nanoscale continuously to macroscale. Topics include the energy levels, the statistical behavior and internal energy, energy transport in the forms of waves and particles, scattering and heat generation processes, Boltzmann equation and derivation of classical laws, deviation from classical laws at nanoscale and their appropriate descriptions, with applications in nano- and microtechnology.Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Energy",
+      "Technology",
+      "Engineering",
+      "Mechanical Engineering",
+      "Nanotechnology",
+      "Science",
+      "Physics",
+      "Quantum Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Lecture Videos Problem Sets Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Homework | Exams | Projects | Video Lectures | Lecture Notes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/pages/readings/"
+      },
+      {
+        "title": "Homework",
+        "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/pages/homework/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/pages/projects/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/pages/lecture-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/pages/readings/"
+    },
+    {
+      "title": "Homework",
+      "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/pages/homework/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/pages/projects/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-57-nano-to-macro-transport-processes-spring-2012/pages/lecture-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Nano-to-Macro Transport Processes",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

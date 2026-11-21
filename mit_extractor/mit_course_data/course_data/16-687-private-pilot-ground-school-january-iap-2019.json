@@ -1,0 +1,143 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/",
+  "final_url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/",
+  "extracted_at": "2026-11-21T18:22:38.729457+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "Private Pilot Ground School",
+    "course_number": "16.687",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2019",
+    "level": "Undergraduate",
+    "description": "This is a three-day workshop that took place during the MIT Independent Activities Period (IAP) in January, 2019. This workshop aims to provide information for students to prepare for the FAA Private Pilot Knowledge Test. Topics include airplane aerodynamics, aircraft systems, navigation, meteorology, aircraft …Show more This is a three-day workshop that took place during the MIT Independent Activities Period (IAP) in January, 2019. This workshop aims to provide information for students to prepare for the FAA Private Pilot Knowledge Test. Topics include airplane aerodynamics, aircraft systems, navigation, meteorology, aircraft ownership and maintenance, aircraft performance, multi-engine and jets.Show less",
+    "instructors": [
+      "Dr. Philip Greenspun",
+      "Dr. Tina Srivastava"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Lecture Videos Podcasts"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lecture Notes | Class Videos"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/"
+      },
+      {
+        "title": "Goals for Student Learning",
+        "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/goals-for-student-learning/"
+      },
+      {
+        "title": "Offering an Intensive Learning Experience",
+        "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/offering-an-intensive-learning-experience/"
+      },
+      {
+        "title": "Engaging Students in a Large Lecture",
+        "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/engaging-students-in-a-large-lecture/"
+      },
+      {
+        "title": "Using a Spiraling Curriculum to Teach Complex Material",
+        "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/using-a-spiraling-curriculum-to-teach-complex-material/"
+      },
+      {
+        "title": "Inviting Students into the Aviation Community",
+        "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/inviting-students-into-the-aviation-community/"
+      },
+      {
+        "title": "Course Iteration: Considering an Extension",
+        "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/course-iteration-considering-an-extension/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/lecture-notes/"
+      },
+      {
+        "title": "Class Videos",
+        "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/video_galleries/class-videos/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/"
+    },
+    {
+      "title": "Goals for Student Learning",
+      "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/goals-for-student-learning/"
+    },
+    {
+      "title": "Offering an Intensive Learning Experience",
+      "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/offering-an-intensive-learning-experience/"
+    },
+    {
+      "title": "Engaging Students in a Large Lecture",
+      "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/engaging-students-in-a-large-lecture/"
+    },
+    {
+      "title": "Using a Spiraling Curriculum to Teach Complex Material",
+      "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/using-a-spiraling-curriculum-to-teach-complex-material/"
+    },
+    {
+      "title": "Inviting Students into the Aviation Community",
+      "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/inviting-students-into-the-aviation-community/"
+    },
+    {
+      "title": "Course Iteration: Considering an Extension",
+      "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/instructor-insights/course-iteration-considering-an-extension/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/pages/lecture-notes/"
+    },
+    {
+      "title": "Class Videos",
+      "url": "https://ocw.mit.edu/courses/16-687-private-pilot-ground-school-january-iap-2019/video_galleries/class-videos/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Private Pilot Ground School",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

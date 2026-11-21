@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2004/",
+  "final_url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2004/",
+  "extracted_at": "2026-11-21T22:43:37.217560+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Engineering_System_and_Divison"
+  ],
+  "course_information": {
+    "title": "Systems Engineering",
+    "course_number": "ESD.33",
+    "cross_listed_numbers": [],
+    "semester": "Summer",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "Systems engineering is an interdisciplinary approach and means to enable the realization of successful systems. It focuses on defining customer needs and required functionality early in the development cycle, documenting requirements, then proceeding with design synthesis and reliability improvement while considering …Show more Systems engineering is an interdisciplinary approach and means to enable the realization of successful systems. It focuses on defining customer needs and required functionality early in the development cycle, documenting requirements, then proceeding with design synthesis and reliability improvement while considering the complete problem including operations, performance, test, manufacturing, cost, and schedule. This course emphasizes the links of systems engineering to fundamentals of decision theory, statistics, and optimization. The course also introduces the most current, commercially successful techniques for systems engineering.Show less",
+    "instructors": [],
+    "departments": [
+      "Engineering_System_and_Divison",
+      "Engineering Systems Division"
+    ],
+    "topics": [
+      "Engineering",
+      "Systems Engineering"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Exams Lecture Notes Problem Sets Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2004/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/esd-33-systems-engineering-summer-2004/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Systems Engineering",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-838-algorithms-for-computer-animation-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/6-838-algorithms-for-computer-animation-fall-2002/",
+  "extracted_at": "2026-11-21T21:41:07.635023+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Algorithms for Computer Animation",
+    "course_number": "6.838",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Graduate",
+    "description": "Animation is a compelling and effective form of expression; it engages viewers and makes difficult concepts easier to grasp. Today’s animation industry creates films, special effects, and games with stunning visual detail and quality. This graduate class will investigate the algorithms that make these animations …Show more Animation is a compelling and effective form of expression; it engages viewers and makes difficult concepts easier to grasp. Today’s animation industry creates films, special effects, and games with stunning visual detail and quality. This graduate class will investigate the algorithms that make these animations possible: keyframing, inverse kinematics, physical simulation, optimization, optimal control, motion capture, and data-driven methods. Our study will also reveal the shortcomings of these sophisticated tools. The students will propose improvements and explore new methods for computer animation in semester-long research projects. The course should appeal to both students with general interest in computer graphics and students interested in new applications of machine learning, robotics, biomechanics, physics, applied mathematics and scientific computing.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures",
+      "Graphics and Visualization",
+      "Programming Languages"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-838-algorithms-for-computer-animation-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-838-algorithms-for-computer-animation-fall-2002/pages/readings/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/6-838-algorithms-for-computer-animation-fall-2002/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/6-838-algorithms-for-computer-animation-fall-2002/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-838-algorithms-for-computer-animation-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-838-algorithms-for-computer-animation-fall-2002/pages/readings/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/6-838-algorithms-for-computer-animation-fall-2002/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/6-838-algorithms-for-computer-animation-fall-2002/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Algorithms for Computer Animation",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-033-introduction-to-relativity-and-spacetime-physics-fall-2024/",
+  "final_url": "https://ocw.mit.edu/courses/8-033-introduction-to-relativity-and-spacetime-physics-fall-2024/",
+  "extracted_at": "2026-11-21T22:09:01.659281+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Introduction to Relativity and Spacetime Physics",
+    "course_number": "8.033",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2024",
+    "level": "Undergraduate",
+    "description": "The goal of this course is to give you a thorough introduction to Einstein’s special theory of relativity, and to give you a brief introduction to core concepts of Einstein’s general theory of relativity. The course is designed to be accessible to first-semester sophomores, and suitable as one of the first “core major” …Show more The goal of this course is to give you a thorough introduction to Einstein’s special theory of relativity, and to give you a brief introduction to core concepts of Einstein’s general theory of relativity. The course is designed to be accessible to first-semester sophomores, and suitable as one of the first “core major” courses students encounter after completing the physics General Institute Requirement.Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Electromagnetism",
+      "Particle Physics",
+      "Relativity"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-033-introduction-to-relativity-and-spacetime-physics-fall-2024/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/8-033-introduction-to-relativity-and-spacetime-physics-fall-2024/pages/lecture-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-033-introduction-to-relativity-and-spacetime-physics-fall-2024/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/8-033-introduction-to-relativity-and-spacetime-physics-fall-2024/pages/lecture-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Relativity and Spacetime Physics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

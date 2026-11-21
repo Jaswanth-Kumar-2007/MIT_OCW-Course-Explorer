@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-5660-computer-systems-security-spring-2024/",
+  "final_url": "https://ocw.mit.edu/courses/6-5660-computer-systems-security-spring-2024/",
+  "extracted_at": "2026-11-21T21:30:57.764657+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Computer Systems Security",
+    "course_number": "6.5660",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2024",
+    "level": "Undergraduate, Graduate",
+    "description": "This course covers design and implementation of secure computer systems. The lectures cover attacks that compromise security as well as techniques for achieving security, based on recent research papers. Topics include operating system security, privilege separation, capabilities, language-based security, cryptographic …Show more This course covers design and implementation of secure computer systems. The lectures cover attacks that compromise security as well as techniques for achieving security, based on recent research papers. Topics include operating system security, privilege separation, capabilities, language-based security, cryptographic network protocols, trusted hardware, and security in web applications and mobile phones. The labs involve implementing and compromising a web application that sandboxes arbitrary code, supporting TLS certificates, and adding two-factor authentication. The course materials, which can be accessed via the external link to the left, are available for reuse under a Creative Commons Attribution 3.0 license. Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Computer Design and Engineering",
+      "Software Design and Engineering"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Instructor Insights"
+      }
+    ],
+    "links": [
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/6-5660-computer-systems-security-spring-2024/pages/instructor-insights/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/6-5660-computer-systems-security-spring-2024/pages/instructor-insights/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Computer Systems Security",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-641j-introduction-to-neural-networks-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/9-641j-introduction-to-neural-networks-spring-2005/",
+  "extracted_at": "2026-11-21T22:23:48.761454+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science",
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Introduction to Neural Networks",
+    "course_number": "9.641J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course explores the organization of synaptic connectivity as the basis of neural computation and learning. Perceptrons and dynamical theories of recurrent networks including amplifiers, attractors, and hybrid computation are covered. Additional topics include backpropagation and Hebbian learning, as well as models …Show more This course explores the organization of synaptic connectivity as the basis of neural computation and learning. Perceptrons and dynamical theories of recurrent networks including amplifiers, attractors, and hybrid computation are covered. Additional topics include backpropagation and Hebbian learning, as well as models of perception, motor control, memory, and neural development.Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Physics",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Neuroscience",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-641j-introduction-to-neural-networks-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/9-641j-introduction-to-neural-networks-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/9-641j-introduction-to-neural-networks-spring-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-641j-introduction-to-neural-networks-spring-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-641j-introduction-to-neural-networks-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/9-641j-introduction-to-neural-networks-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/9-641j-introduction-to-neural-networks-spring-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-641j-introduction-to-neural-networks-spring-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Neural Networks",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/sts-310-history-of-science-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/sts-310-history-of-science-fall-2015/",
+  "extracted_at": "2026-11-21T23:10:41.514800+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "History of Science",
+    "course_number": "STS.310",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Graduate",
+    "description": "This course offers an introduction to the history and historiography of science from ancient Greece to the present. It is designed to serve as an introduction for those who have no prior background in the field and to deepen the knowledge of those who already do. We will consider how the history of science has …Show more This course offers an introduction to the history and historiography of science from ancient Greece to the present. It is designed to serve as an introduction for those who have no prior background in the field and to deepen the knowledge of those who already do. We will consider how the history of science has responded to its encounters with philosophy, sociology, economics, and anthropology. Our readings and discussions will focus on determining what makes particular works effective, understanding major contemporary trends and debates in the history of science, and establishing resources for further research.Show less",
+    "instructors": [],
+    "departments": [
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "History of Science and Technology",
+      "Intellectual History"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Calendar and Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/sts-310-history-of-science-fall-2015/pages/syllabus/"
+      },
+      {
+        "title": "Calendar and Readings",
+        "url": "https://ocw.mit.edu/courses/sts-310-history-of-science-fall-2015/pages/calendar-and-readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/sts-310-history-of-science-fall-2015/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/sts-310-history-of-science-fall-2015/pages/syllabus/"
+    },
+    {
+      "title": "Calendar and Readings",
+      "url": "https://ocw.mit.edu/courses/sts-310-history-of-science-fall-2015/pages/calendar-and-readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/sts-310-history-of-science-fall-2015/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "History of Science",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

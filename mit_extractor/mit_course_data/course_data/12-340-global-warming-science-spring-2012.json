@@ -1,0 +1,118 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/",
+  "final_url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/",
+  "extracted_at": "2026-11-21T17:56:27.235619+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Global Warming Science",
+    "course_number": "12.340",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "This course provides students with a scientific foundation of anthropogenic climate change and an introduction to climate models. It focuses on fundamental physical processes that shape climate (e.g. solar variability, orbital mechanics, greenhouse gases, atmospheric and oceanic circulation, and volcanic and soil …Show more This course provides students with a scientific foundation of anthropogenic climate change and an introduction to climate models. It focuses on fundamental physical processes that shape climate (e.g. solar variability, orbital mechanics, greenhouse gases, atmospheric and oceanic circulation, and volcanic and soil aerosols) and on evidence for past and present climate change. During the course they discuss material consequences of climate change, including sea level change, variations in precipitation, vegetation, storminess, and the incidence of disease. This course also examines the science behind mitigation and adaptation proposals.Show less",
+    "instructors": [
+      "Prof. Kerry Emanuel",
+      "Prof. Sara Seager",
+      "Prof. Daniel Cziczo",
+      "Prof. David McGee"
+    ],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Energy",
+      "Climate",
+      "Science",
+      "Earth Science",
+      "Atmospheric Science",
+      "Climate Studies",
+      "Environmental Science"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/pages/projects/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/pages/projects/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Global Warming Science",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

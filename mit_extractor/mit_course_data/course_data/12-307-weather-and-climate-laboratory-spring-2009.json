@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2009/",
+  "extracted_at": "2026-11-21T17:56:10.501748+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Weather and Climate Laboratory",
+    "course_number": "12.307",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "Course 12.307 is an undergraduate course intended to illustrate, by means of ‘hands on’ projects, the basic dynamical and physical principles that govern the general circulation of the atmosphere and ocean and the day to day sequence of weather events. The course parallels the content of the new …Show more Course 12.307 is an undergraduate course intended to illustrate, by means of ‘hands on’ projects, the basic dynamical and physical principles that govern the general circulation of the atmosphere and ocean and the day to day sequence of weather events. The course parallels the content of the new undergraduate textbook Atmosphere, Ocean and Climate Dynamics by John Marshall and R. Alan Plumb.Show less",
+    "instructors": [
+      "Prof. John Marshall",
+      "Dr. Lodovica Illari"
+    ],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Atmospheric Science",
+      "Climate Studies",
+      "Oceanography"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2009/pages/syllabus/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2009/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2009/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2009/pages/syllabus/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2009/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2009/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Weather and Climate Laboratory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

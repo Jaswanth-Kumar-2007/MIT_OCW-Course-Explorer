@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/",
+  "extracted_at": "2026-11-21T20:32:50.317629+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science",
+    "Electrical_Engineering_and_Computer_Science",
+    "Health_Sciences_and_Technology",
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "The Lexicon and Its Features",
+    "course_number": "24.941J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "This course provides an overview of the distinctive features which distinguish sound categories of languages of the world. Theories which relate these categories to their acoustic and articulatory correlates, both universally and in particular languages, are covered. Models of word recognition by listeners, features, …Show more This course provides an overview of the distinctive features which distinguish sound categories of languages of the world. Theories which relate these categories to their acoustic and articulatory correlates, both universally and in particular languages, are covered. Models of word recognition by listeners, features, and phonological structure are also discussed. In addition, the course offers a variety of perspectives on these issues, drawn from Electrical Engineering, Linguistics and Cognitive Science.Show less",
+    "instructors": [
+      "Dr. David Gow",
+      "Prof. Donca Steriade",
+      "Prof. Edward Flemming",
+      "Prof. Kenneth Stevens",
+      "Dr. Stefanie Shattuck-Hufnagel"
+    ],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Electrical_Engineering_and_Computer_Science",
+      "Health_Sciences_and_Technology",
+      "Linguisitics_and_Philosophy",
+      "Linguistics and Philosophy",
+      "Electrical Engineering and Computer Science",
+      "Brain and Cognitive Sciences",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Humanities",
+      "Linguistics",
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Lexicon and Its Features",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

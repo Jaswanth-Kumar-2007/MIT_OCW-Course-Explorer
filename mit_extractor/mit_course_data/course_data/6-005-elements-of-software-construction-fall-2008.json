@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/",
+  "final_url": "https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/",
+  "extracted_at": "2026-11-21T21:14:06.372796+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Elements of Software Construction",
+    "course_number": "6.005",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "This course provides an introduction to the fundamental principles and techniques of software development that have greatest impact on practice. Topics include capturing the essence of a problem by recognizing and inventing suitable abstractions; key paradigms, including state machines, functional programming, and …Show more This course provides an introduction to the fundamental principles and techniques of software development that have greatest impact on practice. Topics include capturing the essence of a problem by recognizing and inventing suitable abstractions; key paradigms, including state machines, functional programming, and object-oriented programming; use of design patterns to bridge gap between models and code; the role of interfaces and specification in achieving modularity and decoupling; reasoning about code using invariants; testing, test-case generation and coverage; and essentials of programming with objects, functions, and abstract types. The course includes exercises in modeling, design, implementation and reasoning.Show less",
+    "instructors": [
+      "Prof. Daniel Jackson",
+      "Prof. Robert Miller"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Programming Languages",
+      "Software Design and Engineering"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Programming Assignments with Examples Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Labs and Projects | Pedagogy"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/pages/assignments/"
+      },
+      {
+        "title": "Labs and Projects",
+        "url": "https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/pages/labs-and-projects/"
+      },
+      {
+        "title": "Pedagogy",
+        "url": "https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/pages/pedagogy/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/pages/assignments/"
+    },
+    {
+      "title": "Labs and Projects",
+      "url": "https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/pages/labs-and-projects/"
+    },
+    {
+      "title": "Pedagogy",
+      "url": "https://ocw.mit.edu/courses/6-005-elements-of-software-construction-fall-2008/pages/pedagogy/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Elements of Software Construction",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-451-introduction-to-literary-theory-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/21l-451-introduction-to-literary-theory-fall-2014/",
+  "extracted_at": "2026-11-21T19:48:40.293447+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Introduction to Literary Theory",
+    "course_number": "21L.451",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "This subject examines the ways in which we read. It introduces some important strategies for engaging with literary texts developed in the twentieth century, paying special attention to poststructuralist theories and their legacy. The course is organized around specific theoretical paradigms. In general, we will: (1) …Show more This subject examines the ways in which we read. It introduces some important strategies for engaging with literary texts developed in the twentieth century, paying special attention to poststructuralist theories and their legacy. The course is organized around specific theoretical paradigms. In general, we will: (1) work through the selected readings in order to see how they construe what literary interpretation is; (2) locate the limits of each particular approach; and (3) trace the emergence of subsequent theoretical paradigms as responses to what came before.Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Visual Arts",
+      "Film and Video",
+      "Humanities",
+      "Literature",
+      "Philosophy"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-451-introduction-to-literary-theory-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-451-introduction-to-literary-theory-fall-2014/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-451-introduction-to-literary-theory-fall-2014/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-451-introduction-to-literary-theory-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-451-introduction-to-literary-theory-fall-2014/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-451-introduction-to-literary-theory-fall-2014/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Literary Theory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

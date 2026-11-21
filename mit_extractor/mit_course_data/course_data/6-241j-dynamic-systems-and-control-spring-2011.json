@@ -1,0 +1,122 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/",
+  "extracted_at": "2026-11-21T21:23:40.938533+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics",
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Dynamic Systems and Control",
+    "course_number": "6.241J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Graduate",
+    "description": "The course addresses dynamic systems, i.e., systems that evolve with time. Typically these systems have inputs and outputs; it is of interest to understand how the input affects the output (or, vice-versa, what inputs should be given to generate a desired output). In particular, we will concentrate on systems that can …Show more The course addresses dynamic systems, i.e., systems that evolve with time. Typically these systems have inputs and outputs; it is of interest to understand how the input affects the output (or, vice-versa, what inputs should be given to generate a desired output). In particular, we will concentrate on systems that can be modeled by Ordinary Differential Equations (ODEs), and that satisfy certain linearity and time-invariance conditions. We will analyze the response of these systems to inputs and initial conditions. It is of particular interest to analyze systems obtained as interconnections (e.g., feedback) of two or more other systems. We will learn how to design (control) systems that ensure desirable properties (e.g., stability, performance) of the interconnection with a given dynamic system. Show less",
+    "instructors": [
+      "Prof. Emilio Frazzoli",
+      "Prof. Munther Dahleh"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Theory of Computation",
+      "Electrical Engineering",
+      "Robotics and Control Systems",
+      "Systems Engineering",
+      "Systems Optimization",
+      "Mathematics",
+      "Discrete Mathematics",
+      "Probability and Statistics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Open Textbooks Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Open Textbook | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/pages/readings/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/resources/mit6_24js11_coursetextbook_pdf/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/pages/readings/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/resources/mit6_24js11_coursetextbook_pdf/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Dynamic Systems and Control",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

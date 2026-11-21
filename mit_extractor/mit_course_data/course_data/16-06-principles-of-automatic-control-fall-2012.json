@@ -1,0 +1,143 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/",
+  "extracted_at": "2026-11-21T18:20:06.071626+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "Principles of Automatic Control",
+    "course_number": "16.06",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "This course introduces the design of feedback control systems as applied to a variety of air and spacecraft systems. Topics include the properties and advantages of feedback systems, time-domain and frequency-domain performance measures, stability and degree of stability, the Root locus method, Nyquist criterion, …Show more This course introduces the design of feedback control systems as applied to a variety of air and spacecraft systems. Topics include the properties and advantages of feedback systems, time-domain and frequency-domain performance measures, stability and degree of stability, the Root locus method, Nyquist criterion, frequency-domain design, and state space methods.Show less",
+    "instructors": [],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Guidance and Control Systems"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Recitations | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/instructor-insights/"
+      },
+      {
+        "title": "Acclimating Students to Active Learning",
+        "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/instructor-insights/acclimating-students/"
+      },
+      {
+        "title": "Adapting the Classroom for Active Learning",
+        "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/instructor-insights/adapting-the-classroom-for-active-learning/"
+      },
+      {
+        "title": "The Advantages of Active Learning",
+        "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/instructor-insights/the-advantages-of-active-learning/"
+      },
+      {
+        "title": "The Experience of Teaching an Active Learning Recitation",
+        "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/instructor-insights/the-experience-of-teaching/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/readings/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/recitations/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/instructor-insights/"
+    },
+    {
+      "title": "Acclimating Students to Active Learning",
+      "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/instructor-insights/acclimating-students/"
+    },
+    {
+      "title": "Adapting the Classroom for Active Learning",
+      "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/instructor-insights/adapting-the-classroom-for-active-learning/"
+    },
+    {
+      "title": "The Advantages of Active Learning",
+      "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/instructor-insights/the-advantages-of-active-learning/"
+    },
+    {
+      "title": "The Experience of Teaching an Active Learning Recitation",
+      "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/instructor-insights/the-experience-of-teaching/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/readings/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/recitations/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Principles of Automatic Control",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

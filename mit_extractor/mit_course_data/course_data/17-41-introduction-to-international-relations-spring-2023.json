@@ -1,0 +1,143 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/",
+  "extracted_at": "2026-11-21T18:28:48.303552+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Introduction to International Relations",
+    "course_number": "17.41",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "Undergraduate",
+    "description": "This course provides an introduction to the causes of international conflict and cooperation. Topics include war initiation, crisis bargaining, international terrorism, nuclear strategy, interstate economic relations, economic growth, international law, human rights, and environmental politics.",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science",
+      "Political Science",
+      "International Relations"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Readings Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Slides | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/readings/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/lists/lecture-slides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/assignments/"
+      },
+      {
+        "title": "Short Policy Memos",
+        "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/short-policy-memo-instructions/"
+      },
+      {
+        "title": "Policy Memo 1",
+        "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/policy-memo-1/"
+      },
+      {
+        "title": "Policy Memo 2",
+        "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/policy-memo-2/"
+      },
+      {
+        "title": "Policy Memo 3",
+        "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/policy-memo-3/"
+      },
+      {
+        "title": "Long Policy Memo",
+        "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/long-policy-memo-instructions/"
+      },
+      {
+        "title": "Oral Presentation",
+        "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/oral-presentation-instructions/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/readings/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/lists/lecture-slides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/assignments/"
+    },
+    {
+      "title": "Short Policy Memos",
+      "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/short-policy-memo-instructions/"
+    },
+    {
+      "title": "Policy Memo 1",
+      "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/policy-memo-1/"
+    },
+    {
+      "title": "Policy Memo 2",
+      "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/policy-memo-2/"
+    },
+    {
+      "title": "Policy Memo 3",
+      "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/policy-memo-3/"
+    },
+    {
+      "title": "Long Policy Memo",
+      "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/long-policy-memo-instructions/"
+    },
+    {
+      "title": "Oral Presentation",
+      "url": "https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/oral-presentation-instructions/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to International Relations",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/",
+  "extracted_at": "2026-11-21T21:18:29.449718+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Computational Biology",
+    "course_number": "6.047",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "This course covers the algorithmic and machine learning foundations of computational biology combining theory with practice. We cover both foundational topics in computational biology, and current research frontiers. We study fundamental techniques, recent advances in the field, and work directly with current …Show more This course covers the algorithmic and machine learning foundations of computational biology combining theory with practice. We cover both foundational topics in computational biology, and current research frontiers. We study fundamental techniques, recent advances in the field, and work directly with current large-scale biological datasets.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Health_Sciences_and_Technology",
+      "Electrical Engineering and Computer Science",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Computational Biology"
+    ],
+    "learning_resource_types": [
+      "Open Textbooks Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Open Textbook | Lecture Slides | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/pages/readings/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/resources/mit6_047f15_compiled_pdf/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/pages/lectures_slides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/pages/readings/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/resources/mit6_047f15_compiled_pdf/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/pages/lectures_slides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Computational Biology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

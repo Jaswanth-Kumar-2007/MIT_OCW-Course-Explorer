@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/",
+  "extracted_at": "2026-11-21T22:16:13.499672+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Strong Interactions: Effective Field Theories of QCD",
+    "course_number": "8.851",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This is a course in the construction and application of effective field theories, which are the modern tool of choice in making predictions based on the Standard Model. Concepts such as matching, renormalization, the operator product expansion, power counting, and running with the renormalization group will be …Show more This is a course in the construction and application of effective field theories, which are the modern tool of choice in making predictions based on the Standard Model. Concepts such as matching, renormalization, the operator product expansion, power counting, and running with the renormalization group will be discussed. Topics will be taken from factorization in hard processes relevant for the LHC, heavy quark decays and CP violation, chiral perturbation theory, non-relativistic bound states in field theory (QED and QCD), nucleon effective theories with a fine-tuning, and possibly other subjects from QCD, electroweak physics, and gravity.Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Particle Physics",
+      "Quantum Mechanics",
+      "Theoretical Physics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Strong Interactions: Effective Field Theories of QCD",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

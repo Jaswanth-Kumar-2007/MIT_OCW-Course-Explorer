@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-422-human-supervisory-control-of-automated-systems-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/16-422-human-supervisory-control-of-automated-systems-spring-2004/",
+  "extracted_at": "2026-11-21T18:21:32.872939+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "Human Supervisory Control of Automated Systems",
+    "course_number": "16.422",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "Human Supervisory Control of Automated Systems discusses elements of the interactions between humans and machines. These elements include: assignment of roles and authority; tradeoffs between human control and human monitoring; and human intervention in automatic processes. Further topics comprise: performance, …Show more Human Supervisory Control of Automated Systems discusses elements of the interactions between humans and machines. These elements include: assignment of roles and authority; tradeoffs between human control and human monitoring; and human intervention in automatic processes. Further topics comprise: performance, optimization and social implications of the system; enhanced human interfaces; decision aiding; and automated alterting systems. Topics refer to applications in aerospace, industrial and transportation systems.Show less",
+    "instructors": [
+      "Prof. John Hansman",
+      "Prof. Missy Cummings"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Guidance and Control Systems",
+      "Computer Science",
+      "Human-Computer Interfaces",
+      "Electrical Engineering",
+      "Robotics and Control Systems",
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-422-human-supervisory-control-of-automated-systems-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/16-422-human-supervisory-control-of-automated-systems-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-422-human-supervisory-control-of-automated-systems-spring-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/16-422-human-supervisory-control-of-automated-systems-spring-2004/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-422-human-supervisory-control-of-automated-systems-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/16-422-human-supervisory-control-of-automated-systems-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-422-human-supervisory-control-of-automated-systems-spring-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/16-422-human-supervisory-control-of-automated-systems-spring-2004/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Human Supervisory Control of Automated Systems",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

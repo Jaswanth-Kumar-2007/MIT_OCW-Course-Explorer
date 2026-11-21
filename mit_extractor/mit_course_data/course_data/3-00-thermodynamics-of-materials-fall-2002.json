@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-00-thermodynamics-of-materials-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/3-00-thermodynamics-of-materials-fall-2002/",
+  "extracted_at": "2026-11-21T20:37:48.904121+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Thermodynamics of Materials",
+    "course_number": "3.00",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Undergraduate",
+    "description": "Treatment of the laws of thermodynamics and their applications to equilibrium and the properties of materials. Provides a foundation to treat general phenomena in materials science and engineering, including chemical reactions, magnetism, polarizability, and elasticity. Develops relations pertaining to multiphase …Show more Treatment of the laws of thermodynamics and their applications to equilibrium and the properties of materials. Provides a foundation to treat general phenomena in materials science and engineering, including chemical reactions, magnetism, polarizability, and elasticity. Develops relations pertaining to multiphase equilibria as determined by a treatment of solution thermodynamics. Develops graphical constructions that are essential for the interpretation of phase diagrams. Treatment includes electrochemical equilibria and surface thermodynamics. Introduces aspects of statistical thermodynamics as they relate to macroscopic equilibrium phenomena.Show less",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Materials Science and Engineering",
+      "Science",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Recitations | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-00-thermodynamics-of-materials-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/3-00-thermodynamics-of-materials-fall-2002/pages/lecture-notes/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/3-00-thermodynamics-of-materials-fall-2002/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/3-00-thermodynamics-of-materials-fall-2002/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-00-thermodynamics-of-materials-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/3-00-thermodynamics-of-materials-fall-2002/pages/lecture-notes/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/3-00-thermodynamics-of-materials-fall-2002/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/3-00-thermodynamics-of-materials-fall-2002/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Thermodynamics of Materials",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

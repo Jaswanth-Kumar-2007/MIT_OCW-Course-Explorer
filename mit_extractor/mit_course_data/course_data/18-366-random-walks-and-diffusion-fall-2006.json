@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-366-random-walks-and-diffusion-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/18-366-random-walks-and-diffusion-fall-2006/",
+  "extracted_at": "2026-11-21T18:48:59.797260+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Random Walks and Diffusion",
+    "course_number": "18.366",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This graduate-level subject explores various mathematical aspects of (discrete) random walks and (continuum) diffusion. Applications include polymers, disordered media, turbulence, diffusion-limited aggregation, granular flow, and derivative securities.",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Transport Processes",
+      "Mechanical Engineering",
+      "Fluid Mechanics",
+      "Mathematics",
+      "Applied Mathematics",
+      "Probability and Statistics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Exams | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-366-random-walks-and-diffusion-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/18-366-random-walks-and-diffusion-fall-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-366-random-walks-and-diffusion-fall-2006/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/18-366-random-walks-and-diffusion-fall-2006/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/18-366-random-walks-and-diffusion-fall-2006/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-366-random-walks-and-diffusion-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-366-random-walks-and-diffusion-fall-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-366-random-walks-and-diffusion-fall-2006/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/18-366-random-walks-and-diffusion-fall-2006/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/18-366-random-walks-and-diffusion-fall-2006/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Random Walks and Diffusion",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

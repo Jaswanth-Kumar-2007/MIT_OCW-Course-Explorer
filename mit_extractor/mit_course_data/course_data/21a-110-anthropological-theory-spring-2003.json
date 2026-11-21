@@ -1,0 +1,83 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21a-110-anthropological-theory-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/21a-110-anthropological-theory-spring-2003/",
+  "extracted_at": "2026-11-21T19:08:44.934096+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology"
+  ],
+  "course_information": {
+    "title": "Anthropological Theory",
+    "course_number": "21A.110",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Undergraduate",
+    "description": "This course introduces students to some of the major social theories and debates that inspire and inform anthropological analysis. Over the course of the semester, we will investigate a range of theoretical propositions concerning such topics as agency, structure, subjectivity, history, social change, power, culture, …Show more This course introduces students to some of the major social theories and debates that inspire and inform anthropological analysis. Over the course of the semester, we will investigate a range of theoretical propositions concerning such topics as agency, structure, subjectivity, history, social change, power, culture, and the politics of representation. Ultimately, all theories can be read as statements about human beings and the worlds they create and inhabit. We will approach each theoretical perspective or proposition on three levels: (1) in terms of its analytical or explanatory power for understanding human behavior and the social world; (2) in the context of the social and historical circumstances in which they were produced; and (3) as contributions to ongoing dialogues and debate.Show less",
+    "instructors": [],
+    "departments": [
+      "Anthropology"
+    ],
+    "topics": [
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21a-110-anthropological-theory-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21a-110-anthropological-theory-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/21a-110-anthropological-theory-spring-2003/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21a-110-anthropological-theory-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21a-110-anthropological-theory-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/21a-110-anthropological-theory-spring-2003/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Anthropological Theory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

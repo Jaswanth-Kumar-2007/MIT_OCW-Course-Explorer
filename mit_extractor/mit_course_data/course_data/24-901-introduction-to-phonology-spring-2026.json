@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-901-introduction-to-phonology-spring-2026/",
+  "final_url": "https://ocw.mit.edu/courses/24-901-introduction-to-phonology-spring-2026/",
+  "extracted_at": "2026-11-21T20:30:24.389302+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "Introduction to Phonology",
+    "course_number": "24.901",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2026",
+    "level": "Undergraduate",
+    "description": "This is an introduction to the scientific study of phonological grammars, the component of speakers’ knowledge of language that models the system of speech sounds they use to communicate. In class exercises and assignments, students develop grammars that characterize sound inventories, sound distributions, and …Show more This is an introduction to the scientific study of phonological grammars, the component of speakers’ knowledge of language that models the system of speech sounds they use to communicate. In class exercises and assignments, students develop grammars that characterize sound inventories, sound distributions, and alternations in a language. They explore systems of phonological representations that allow simple statements of segment inventories, sound distributions, and alternations. The course compares two types of grammatical formalisms, rule-based and constraint-based, and evaluates their success in analyzing different processes that occur in human phonologies. We explore sound laws that govern the structure of all human spoken languages and discuss their significance for the formulation of individual grammars. In the last part of the course, we study the interaction between phonology and other components of a grammar, such as morphology and syntax.Show less",
+    "instructors": [],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Linguistics and Philosophy"
+    ],
+    "topics": [
+      "Humanities",
+      "Linguistics",
+      "Phonology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Readings | Problem Sets"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-901-introduction-to-phonology-spring-2026/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/24-901-introduction-to-phonology-spring-2026/lists/lecture-notes/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/24-901-introduction-to-phonology-spring-2026/pages/readings/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/24-901-introduction-to-phonology-spring-2026/lists/problem-sets/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-901-introduction-to-phonology-spring-2026/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/24-901-introduction-to-phonology-spring-2026/lists/lecture-notes/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/24-901-introduction-to-phonology-spring-2026/pages/readings/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/24-901-introduction-to-phonology-spring-2026/lists/problem-sets/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Phonology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

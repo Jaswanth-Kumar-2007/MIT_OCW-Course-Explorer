@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-15-networks-spring-2022/",
+  "final_url": "https://ocw.mit.edu/courses/14-15-networks-spring-2022/",
+  "extracted_at": "2026-11-21T18:02:42.584470+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics",
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Networks",
+    "course_number": "14.15",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2022",
+    "level": "Undergraduate, Graduate",
+    "description": "Networks are ubiquitous in our modern society. The World Wide Web that links us to the rest of the world is the most visible example. But it is only one of many networks in which we are situated. Our social life is organized around networks of friends and colleagues. These networks determine our information, influence …Show more Networks are ubiquitous in our modern society. The World Wide Web that links us to the rest of the world is the most visible example. But it is only one of many networks in which we are situated. Our social life is organized around networks of friends and colleagues. These networks determine our information, influence our opinions, and shape our political attitudes. They also link us, often through weak but important ties, to everybody else in the United States and in the world. This course will introduce the tools for the study of networks. It will show how certain common principles permeate the functioning of these diverse networks and how the same issues related to robustness, fragility, and interlinkages arise in many different types of networks. Show less",
+    "instructors": [],
+    "departments": [
+      "Economics",
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Computer Networks",
+      "Social Science",
+      "Economics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Slides | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-15-networks-spring-2022/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-15-networks-spring-2022/pages/readings/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/14-15-networks-spring-2022/pages/lecture-slides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-15-networks-spring-2022/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-15-networks-spring-2022/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-15-networks-spring-2022/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-15-networks-spring-2022/pages/readings/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/14-15-networks-spring-2022/pages/lecture-slides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-15-networks-spring-2022/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-15-networks-spring-2022/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Networks",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

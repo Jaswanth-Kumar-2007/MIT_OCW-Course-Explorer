@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/",
+  "extracted_at": "2026-11-21T21:15:32.631161+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Electromagnetics and Applications",
+    "course_number": "6.013",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "This course explores electromagnetic phenomena in modern applications, including wireless and optical communications, circuits, computer interconnects and peripherals, microwave communications and radar, antennas, sensors, micro-electromechanical systems, and power generation and transmission. Fundamentals include …Show more This course explores electromagnetic phenomena in modern applications, including wireless and optical communications, circuits, computer interconnects and peripherals, microwave communications and radar, antennas, sensors, micro-electromechanical systems, and power generation and transmission. Fundamentals include quasistatic and dynamic solutions to Maxwell’s equations; waves, radiation, and diffraction; coupling to media and structures; guided waves; resonance; acoustic analogs; and forces, power, and energy.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Science",
+      "Physics",
+      "Electromagnetism"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos Exam Solutions Exams Lecture Notes Open Textbooks Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Open Textbook | Lecture Notes | Assignments | Exams | Movie Demonstrations"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/pages/syllabus/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/resources/mit6_013_s09_coursetextbook_pdf/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/pages/exams/"
+      },
+      {
+        "title": "Movie Demonstrations",
+        "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/pages/movie-demonstrations/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/pages/syllabus/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/resources/mit6_013_s09_coursetextbook_pdf/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/pages/exams/"
+    },
+    {
+      "title": "Movie Demonstrations",
+      "url": "https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/pages/movie-demonstrations/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Electromagnetics and Applications",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

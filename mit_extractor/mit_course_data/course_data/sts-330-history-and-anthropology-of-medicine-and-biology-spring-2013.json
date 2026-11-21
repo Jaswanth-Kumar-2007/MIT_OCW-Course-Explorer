@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/sts-330-history-and-anthropology-of-medicine-and-biology-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/sts-330-history-and-anthropology-of-medicine-and-biology-spring-2013/",
+  "extracted_at": "2026-11-21T23:10:44.786745+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Anthropology",
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "History and Anthropology of Medicine and Biology",
+    "course_number": "STS.330",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Graduate",
+    "description": "This course explores recent historical and anthropological approaches to the study of medicine and biology. Topics might include interaction of disease and society; science, colonialism, and international health; impact of new technologies on medicine and the life sciences; neuroscience and psychiatry; race, biology …Show more This course explores recent historical and anthropological approaches to the study of medicine and biology. Topics might include interaction of disease and society; science, colonialism, and international health; impact of new technologies on medicine and the life sciences; neuroscience and psychiatry; race, biology and medicine. Specific emphasis varies from year to year.Show less",
+    "instructors": [
+      "Prof. Stefan Helmreich",
+      "Prof. David Jones"
+    ],
+    "departments": [
+      "Anthropology",
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "History of Science and Technology"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/sts-330-history-and-anthropology-of-medicine-and-biology-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/sts-330-history-and-anthropology-of-medicine-and-biology-spring-2013/pages/readings/"
+      },
+      {
+        "title": "Further Readings",
+        "url": "https://ocw.mit.edu/courses/sts-330-history-and-anthropology-of-medicine-and-biology-spring-2013/pages/readings/further-readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/sts-330-history-and-anthropology-of-medicine-and-biology-spring-2013/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/sts-330-history-and-anthropology-of-medicine-and-biology-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/sts-330-history-and-anthropology-of-medicine-and-biology-spring-2013/pages/readings/"
+    },
+    {
+      "title": "Further Readings",
+      "url": "https://ocw.mit.edu/courses/sts-330-history-and-anthropology-of-medicine-and-biology-spring-2013/pages/readings/further-readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/sts-330-history-and-anthropology-of-medicine-and-biology-spring-2013/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "History and Anthropology of Medicine and Biology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

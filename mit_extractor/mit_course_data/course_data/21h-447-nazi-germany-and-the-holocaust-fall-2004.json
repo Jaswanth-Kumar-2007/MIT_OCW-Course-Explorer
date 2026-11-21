@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-447-nazi-germany-and-the-holocaust-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/21h-447-nazi-germany-and-the-holocaust-fall-2004/",
+  "extracted_at": "2026-11-21T19:38:24.111933+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "Nazi Germany and the Holocaust",
+    "course_number": "21H.447",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "The rise and fall of National Socialism is one of the most intensively-studied topics in European history. Nevertheless, after more than half a century, popular views of Nazism in the media and among the public remain simplistic-essentialized by equal parts fascination and horror. Adolf Hitler, for instance, is often …Show more The rise and fall of National Socialism is one of the most intensively-studied topics in European history. Nevertheless, after more than half a century, popular views of Nazism in the media and among the public remain simplistic-essentialized by equal parts fascination and horror. Adolf Hitler, for instance, is often portrayed as an evil genius of supernatural ability; while the Nazi state is similarly imagined to have held absolute power over every aspect of its subjects’ lives. Such characterizations allow ordinary Germans to be portrayed as helpless victims of Nazism, ensnared or coerced into submission by forces beyond their control. Another popular characterization is that German culture itself is fundamentally flawed - that all Germans were basically Nazis at heart. This schema conveniently erases the manifestations of fascism in other Western nations, and allows Americans and other Westerners to reassure themselves that the horrors of Nazism could never emerge in their own enlightened national cultures.Show less",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "European History",
+      "Modern History",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Political Science"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-447-nazi-germany-and-the-holocaust-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-447-nazi-germany-and-the-holocaust-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-447-nazi-germany-and-the-holocaust-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/21h-447-nazi-germany-and-the-holocaust-fall-2004/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-447-nazi-germany-and-the-holocaust-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-447-nazi-germany-and-the-holocaust-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-447-nazi-germany-and-the-holocaust-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/21h-447-nazi-germany-and-the-holocaust-fall-2004/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Nazi Germany and the Holocaust",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

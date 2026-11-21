@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-64-labor-economics-and-public-policy-fall-2009/",
+  "final_url": "https://ocw.mit.edu/courses/14-64-labor-economics-and-public-policy-fall-2009/",
+  "extracted_at": "2026-11-21T18:05:06.135572+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Labor Economics and Public Policy",
+    "course_number": "14.64",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "This course is an introduction to labor economics with an emphasis on applied microeconomic theory and empirical analysis. We are especially interested in the link between research and public policy. Topics to be covered include: labor supply and demand, taxes and transfers, minimum wages, immigration, human capital, …Show more This course is an introduction to labor economics with an emphasis on applied microeconomic theory and empirical analysis. We are especially interested in the link between research and public policy. Topics to be covered include: labor supply and demand, taxes and transfers, minimum wages, immigration, human capital, education production, inequality, discrimination, unions and strikes, and unemployment.Show less",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Econometrics",
+      "Labor Economics",
+      "Microeconomics",
+      "Public Administration",
+      "Public Policy"
+    ],
+    "learning_resource_types": [
+      "Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-64-labor-economics-and-public-policy-fall-2009/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-64-labor-economics-and-public-policy-fall-2009/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-64-labor-economics-and-public-policy-fall-2009/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-64-labor-economics-and-public-policy-fall-2009/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-64-labor-economics-and-public-policy-fall-2009/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-64-labor-economics-and-public-policy-fall-2009/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Labor Economics and Public Policy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-spring-2003/",
+  "extracted_at": "2026-11-21T19:50:22.466798+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Contemporary Literature",
+    "course_number": "21L.488",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Undergraduate",
+    "description": "This semester, Contemporary Literature (21L.488) deals with Irish literature, a subject broad and deep. To achieve a manageable volume of study, the course focuses primarily on poetry and prose, at drama’s expense, and on living writers, at the expense of their predecessors. Each class session follows a …Show more This semester, Contemporary Literature (21L.488) deals with Irish literature, a subject broad and deep. To achieve a manageable volume of study, the course focuses primarily on poetry and prose, at drama’s expense, and on living writers, at the expense of their predecessors. Each class session follows a discussion format, often with students assigned to lead-off or summarize the day’s topic.Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Criticism",
+      "Fiction",
+      "International Literature",
+      "Poetry"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-spring-2003/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-spring-2003/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-spring-2003/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-spring-2003/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Contemporary Literature",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

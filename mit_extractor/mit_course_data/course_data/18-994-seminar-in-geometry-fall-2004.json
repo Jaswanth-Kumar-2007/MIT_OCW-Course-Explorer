@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/",
+  "extracted_at": "2026-11-21T18:53:34.529626+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Seminar in Geometry",
+    "course_number": "18.994",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "In this course, students take turns in giving lectures. For the most part, the lectures are based on Robert Osserman’s classic book A Survey of Minimal Surfaces, Dover Phoenix Editions. New York: Dover Publications, May 1, 2002. ISBN: 0486495140.",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Calculus",
+      "Differential Equations",
+      "Linear Algebra",
+      "Mathematical Analysis",
+      "Topology and Geometry"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/18-994-seminar-in-geometry-fall-2004/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Seminar in Geometry",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

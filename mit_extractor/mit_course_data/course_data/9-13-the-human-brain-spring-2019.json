@@ -1,0 +1,186 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/",
+  "final_url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/",
+  "extracted_at": "2026-11-21T22:19:33.978708+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "The Human Brain",
+    "course_number": "9.13",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2019",
+    "level": "Undergraduate",
+    "description": "This course surveys the core perceptual and cognitive abilities of the human mind and asks how they are implemented in the brain. Key themes include the representations, development, and degree of functional specificity of these components of mind and brain. The course will take students straight to the cutting edge of …Show more This course surveys the core perceptual and cognitive abilities of the human mind and asks how they are implemented in the brain. Key themes include the representations, development, and degree of functional specificity of these components of mind and brain. The course will take students straight to the cutting edge of the field, empowering them to understand and critically evaluate empirical articles in the current literature.Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Sensory-Neural Systems",
+      "Science",
+      "Biology",
+      "Neuroscience",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Lecture Videos Podcasts Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Videos | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/readings/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/"
+      },
+      {
+        "title": "Assignment 1",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-1/"
+      },
+      {
+        "title": "Assignment 2",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-2/"
+      },
+      {
+        "title": "Assignment 3",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-3/"
+      },
+      {
+        "title": "Assignment 4",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-4/"
+      },
+      {
+        "title": "Assignment 5",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-5/"
+      },
+      {
+        "title": "Assignment 6",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-6/"
+      },
+      {
+        "title": "Assignment 7",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-7/"
+      },
+      {
+        "title": "Assignment 8",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-8/"
+      },
+      {
+        "title": "Experimental Design Assignment",
+        "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/experimental-design-assignment/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/readings/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/"
+    },
+    {
+      "title": "Assignment 1",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-1/"
+    },
+    {
+      "title": "Assignment 2",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-2/"
+    },
+    {
+      "title": "Assignment 3",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-3/"
+    },
+    {
+      "title": "Assignment 4",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-4/"
+    },
+    {
+      "title": "Assignment 5",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-5/"
+    },
+    {
+      "title": "Assignment 6",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-6/"
+    },
+    {
+      "title": "Assignment 7",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-7/"
+    },
+    {
+      "title": "Assignment 8",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/assignment-8/"
+    },
+    {
+      "title": "Experimental Design Assignment",
+      "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/pages/assignments/experimental-design-assignment/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Human Brain",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

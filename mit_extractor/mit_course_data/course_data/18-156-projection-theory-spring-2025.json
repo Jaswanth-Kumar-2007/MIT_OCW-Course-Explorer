@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/",
+  "final_url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/",
+  "extracted_at": "2026-11-21T18:45:27.028931+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Projection Theory",
+    "course_number": "18.156",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2025",
+    "level": "Graduate",
+    "description": "The class studies projection theory, starting from the first questions and building up to recent developments. Projection theory studies how a set X behaves under different orthogonal projections. Questions of this type aren’t usually emphasized in the graduate analysis curriculum, but they come up in many areas …Show more The class studies projection theory, starting from the first questions and building up to recent developments. Projection theory studies how a set X behaves under different orthogonal projections. Questions of this type aren’t usually emphasized in the graduate analysis curriculum, but they come up in many areas of math, including harmonic analysis, analytic number theory, additive combinatorics, and homogeneous dynamics. We will survey several applications of projection theory. For each topic, we will introduce and motivate the topic and see how it connects with projection theory. We will prove something about each topic but not necessarily the strongest results. Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Differential Equations",
+      "Mathematical Analysis"
+    ],
+    "learning_resource_types": [
+      "Editable Files Lecture Notes Lecture Videos Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Videos | Lecture Notes | Problem Sets | Final Project"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/lists/lecture-notes/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/lists/problem-sets/"
+      },
+      {
+        "title": "Final Project",
+        "url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/pages/final-project/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/lists/lecture-notes/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/lists/problem-sets/"
+    },
+    {
+      "title": "Final Project",
+      "url": "https://ocw.mit.edu/courses/18-156-projection-theory-spring-2025/pages/final-project/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Projection Theory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

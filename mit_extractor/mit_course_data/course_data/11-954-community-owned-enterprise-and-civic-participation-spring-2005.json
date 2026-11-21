@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-954-community-owned-enterprise-and-civic-participation-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/11-954-community-owned-enterprise-and-civic-participation-spring-2005/",
+  "extracted_at": "2026-11-21T17:52:37.192290+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Community-Owned Enterprise and Civic Participation",
+    "course_number": "11.954",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course will examine literature and practice regarding community-owned enterprise as an alternative means of increasing community participation and development. The use of cooperatives, credit unions, land trusts, and limited stock ownership enterprises for increasing community participation and empowerment will be …Show more This course will examine literature and practice regarding community-owned enterprise as an alternative means of increasing community participation and development. The use of cooperatives, credit unions, land trusts, and limited stock ownership enterprises for increasing community participation and empowerment will be examined.Show less",
+    "instructors": [],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Public Economics",
+      "Political Science",
+      "Public Administration",
+      "Public Policy",
+      "Sociology",
+      "Community Development"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Workshop Videos | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-954-community-owned-enterprise-and-civic-participation-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-954-community-owned-enterprise-and-civic-participation-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Workshop Videos",
+        "url": "https://ocw.mit.edu/courses/11-954-community-owned-enterprise-and-civic-participation-spring-2005/pages/workshop-videos/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-954-community-owned-enterprise-and-civic-participation-spring-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-954-community-owned-enterprise-and-civic-participation-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-954-community-owned-enterprise-and-civic-participation-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Workshop Videos",
+      "url": "https://ocw.mit.edu/courses/11-954-community-owned-enterprise-and-civic-participation-spring-2005/pages/workshop-videos/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-954-community-owned-enterprise-and-civic-participation-spring-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Community-Owned Enterprise and Civic Participation",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

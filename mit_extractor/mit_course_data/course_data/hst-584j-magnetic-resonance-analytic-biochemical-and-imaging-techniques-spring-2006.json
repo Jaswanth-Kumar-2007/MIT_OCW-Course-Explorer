@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-584j-magnetic-resonance-analytic-biochemical-and-imaging-techniques-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/hst-584j-magnetic-resonance-analytic-biochemical-and-imaging-techniques-spring-2006/",
+  "extracted_at": "2026-11-21T22:50:24.993363+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology",
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Magnetic Resonance Analytic, Biochemical, and Imaging Techniques",
+    "course_number": "HST.584J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This course is an introduction to basic NMR theory. Examples of biochemical data obtained using NMR are summarized along with other related experiments. Students participate in detailed study of NMR imaging techniques, including discussions of basic cross-sectional image reconstruction, image contrast, flow and …Show more This course is an introduction to basic NMR theory. Examples of biochemical data obtained using NMR are summarized along with other related experiments. Students participate in detailed study of NMR imaging techniques, including discussions of basic cross-sectional image reconstruction, image contrast, flow and real-time imaging, and hardware design considerations. Exposure to laboratory NMR spectroscopic and imaging equipment is included.Show less",
+    "instructors": [
+      "Prof. Bruce Rosen",
+      "Prof. Lawrence Wald"
+    ],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Nuclear_Science_and_ENgineering",
+      "Health Sciences and Technology",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Biomedical Instrumentation",
+      "Biomedical Signal and Image Processing",
+      "Medical Imaging",
+      "Spectroscopy",
+      "Science",
+      "Biology",
+      "Biochemistry"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Problem Set Solutions Problem Sets Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Exams | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/hst-584j-magnetic-resonance-analytic-biochemical-and-imaging-techniques-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/hst-584j-magnetic-resonance-analytic-biochemical-and-imaging-techniques-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/hst-584j-magnetic-resonance-analytic-biochemical-and-imaging-techniques-spring-2006/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/hst-584j-magnetic-resonance-analytic-biochemical-and-imaging-techniques-spring-2006/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/hst-584j-magnetic-resonance-analytic-biochemical-and-imaging-techniques-spring-2006/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/hst-584j-magnetic-resonance-analytic-biochemical-and-imaging-techniques-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/hst-584j-magnetic-resonance-analytic-biochemical-and-imaging-techniques-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/hst-584j-magnetic-resonance-analytic-biochemical-and-imaging-techniques-spring-2006/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/hst-584j-magnetic-resonance-analytic-biochemical-and-imaging-techniques-spring-2006/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/hst-584j-magnetic-resonance-analytic-biochemical-and-imaging-techniques-spring-2006/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Magnetic Resonance Analytic, Biochemical, and Imaging Techniques",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

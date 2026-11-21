@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-118-paradox-and-infinity-spring-2019/",
+  "final_url": "https://ocw.mit.edu/courses/24-118-paradox-and-infinity-spring-2019/",
+  "extracted_at": "2026-11-21T20:25:45.847347+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "Paradox and Infinity",
+    "course_number": "24.118",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2019",
+    "level": "Undergraduate",
+    "description": "This course presents highlights of the more technical side of philosophy. It studies a cluster of puzzles, paradoxes, and intellectual wonders — from the higher infinite to Gödel’s Theorem — and discusses their philosophical implications.",
+    "instructors": [],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Linguistics and Philosophy"
+    ],
+    "topics": [
+      "Humanities",
+      "Philosophy",
+      "Metaphysics",
+      "Mathematics",
+      "Computation",
+      "Mathematical Logic",
+      "Social Science",
+      "Game Theory"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Other Version"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-118-paradox-and-infinity-spring-2019/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/24-118-paradox-and-infinity-spring-2019/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/24-118-paradox-and-infinity-spring-2019/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/24-118-paradox-and-infinity-spring-2019/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-118-paradox-and-infinity-spring-2019/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/24-118-paradox-and-infinity-spring-2019/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/24-118-paradox-and-infinity-spring-2019/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/24-118-paradox-and-infinity-spring-2019/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Paradox and Infinity",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

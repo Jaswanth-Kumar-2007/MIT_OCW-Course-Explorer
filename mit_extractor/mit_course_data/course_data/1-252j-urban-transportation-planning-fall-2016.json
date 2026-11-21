@@ -1,0 +1,184 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/",
+  "final_url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/",
+  "extracted_at": "2026-11-21T17:37:02.990873+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Urban Transportation Planning",
+    "course_number": "1.252J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2016",
+    "level": "Graduate",
+    "description": "This course examines the policy, politics, planning, and engineering of transportation systems in urban areas, with a special focus on the Boston area. It covers the role of the federal, state, and local government and the MPO, public transit in the era of the automobile, analysis of current trends and pattern breaks; …Show more This course examines the policy, politics, planning, and engineering of transportation systems in urban areas, with a special focus on the Boston area. It covers the role of the federal, state, and local government and the MPO, public transit in the era of the automobile, analysis of current trends and pattern breaks; analytical tools for transportation planning, traffic engineering, and policy analysis; the contribution of transportation to air pollution, social costs, and climate change; land use and transportation interactions, and more. Transportation sustainability is a central theme throughout the course, as well as consideration of if and how it is possible to resolve the tension between the three E’s (environment, economy, and equity). The goal of this course is to elicit discussion, stimulate independent thinking, and encourage students to understand and challenge the “conventional wisdom” of transportation planning.Show less",
+    "instructors": [],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Urban_Studies_and_Planning",
+      "Civil and Environmental Engineering",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Engineering",
+      "Civil Engineering",
+      "Transportation Engineering",
+      "Social Science",
+      "Public Administration",
+      "Public Policy",
+      "Urban Studies",
+      "Transportation Planning",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Slides | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/instructor-insights/"
+      },
+      {
+        "title": "Out of the Classroom, Into the City",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/instructor-insights/out-of-the-classroom-into-the-city/"
+      },
+      {
+        "title": "Walking Tours",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/instructor-insights/walking-tours/"
+      },
+      {
+        "title": "Attending Public Meetings",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/instructor-insights/attending-public-meetings/"
+      },
+      {
+        "title": "Drawing from Research and Experience",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/instructor-insights/drawing-from-research-and-experience/"
+      },
+      {
+        "title": "Co-Teaching: Offering Students Opposing Views",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/instructor-insights/co-teaching-offering-students-opposing-views/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/readings/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/lecture-slides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/assignments/"
+      },
+      {
+        "title": "Assignment 1",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/assignments/assignment-1/"
+      },
+      {
+        "title": "Assignment 2",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/assignments/assignment-2/"
+      },
+      {
+        "title": "Assignment 3",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/assignments/assignment-3/"
+      },
+      {
+        "title": "Assignment 4",
+        "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/assignments/assignment-4/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/instructor-insights/"
+    },
+    {
+      "title": "Out of the Classroom, Into the City",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/instructor-insights/out-of-the-classroom-into-the-city/"
+    },
+    {
+      "title": "Walking Tours",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/instructor-insights/walking-tours/"
+    },
+    {
+      "title": "Attending Public Meetings",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/instructor-insights/attending-public-meetings/"
+    },
+    {
+      "title": "Drawing from Research and Experience",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/instructor-insights/drawing-from-research-and-experience/"
+    },
+    {
+      "title": "Co-Teaching: Offering Students Opposing Views",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/instructor-insights/co-teaching-offering-students-opposing-views/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/readings/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/lecture-slides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/assignments/"
+    },
+    {
+      "title": "Assignment 1",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/assignments/assignment-1/"
+    },
+    {
+      "title": "Assignment 2",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/assignments/assignment-2/"
+    },
+    {
+      "title": "Assignment 3",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/assignments/assignment-3/"
+    },
+    {
+      "title": "Assignment 4",
+      "url": "https://ocw.mit.edu/courses/1-252j-urban-transportation-planning-fall-2016/pages/assignments/assignment-4/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Urban Transportation Planning",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

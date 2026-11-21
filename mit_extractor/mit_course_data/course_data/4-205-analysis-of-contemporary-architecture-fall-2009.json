@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-205-analysis-of-contemporary-architecture-fall-2009/",
+  "final_url": "https://ocw.mit.edu/courses/4-205-analysis-of-contemporary-architecture-fall-2009/",
+  "extracted_at": "2026-11-21T20:55:59.893988+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Analysis of Contemporary Architecture",
+    "course_number": "4.205",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "The goal of this course is to investigate with students backgrounds on some of the pivotal events that have shaped our understanding and approach to architecture. Emphasis of discussion will be primarily on buildings and works of individual architects. Canonical architects, buildings and movements that have exerted …Show more The goal of this course is to investigate with students backgrounds on some of the pivotal events that have shaped our understanding and approach to architecture. Emphasis of discussion will be primarily on buildings and works of individual architects. Canonical architects, buildings and movements that have exerted significant influences on the development of architecture will be studied in detail. We will visit some of these buildings for a first-hand look and to evaluate for ourselves their significance or lack thereof. As a final project, each student will analyze a building through drawings, text, bibliography and a physical model in a format ready for documentation and exhibition.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural History and Criticism"
+    ],
+    "learning_resource_types": [
+      "Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-205-analysis-of-contemporary-architecture-fall-2009/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-205-analysis-of-contemporary-architecture-fall-2009/pages/readings/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-205-analysis-of-contemporary-architecture-fall-2009/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-205-analysis-of-contemporary-architecture-fall-2009/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-205-analysis-of-contemporary-architecture-fall-2009/pages/readings/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-205-analysis-of-contemporary-architecture-fall-2009/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Analysis of Contemporary Architecture",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-693-principles-of-oceanographic-instrument-systems-sensors-and-measurements-13-998-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/2-693-principles-of-oceanographic-instrument-systems-sensors-and-measurements-13-998-spring-2004/",
+  "extracted_at": "2026-11-21T19:02:22.413670+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Principles of Oceanographic Instrument Systems -- Sensors and Measurements (13.998)",
+    "course_number": "2.693",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This course introduces theoretical and practical principles of design of oceanographic sensor systems. Topics include: transducer characteristics for acoustic, current, temperature, pressure, electric, magnetic, gravity, salinity, velocity, heat flow, and optical devices; limitations on these devices imposed by ocean …Show more This course introduces theoretical and practical principles of design of oceanographic sensor systems. Topics include: transducer characteristics for acoustic, current, temperature, pressure, electric, magnetic, gravity, salinity, velocity, heat flow, and optical devices; limitations on these devices imposed by ocean environments; signal conditioning and recording; noise, sensitivity, and sampling limitations; and standards. Lectures by experts cover the principles of state-of-the-art systems being used in physical oceanography, geophysics, submersibles, acoustics. For lab work, day cruises in local waters allow students to prepare, deploy and analyze observations from standard oceanographic instruments.Show less",
+    "instructors": [
+      "Dr. James D. Irish",
+      "Dr. Albert J. Williams"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Signal Processing",
+      "Ocean Engineering",
+      "Ocean Exploration",
+      "Science",
+      "Earth Science",
+      "Environmental Science",
+      "Oceanography"
+    ],
+    "learning_resource_types": [
+      "Image Gallery Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Labs | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-693-principles-of-oceanographic-instrument-systems-sensors-and-measurements-13-998-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-693-principles-of-oceanographic-instrument-systems-sensors-and-measurements-13-998-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/2-693-principles-of-oceanographic-instrument-systems-sensors-and-measurements-13-998-spring-2004/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-693-principles-of-oceanographic-instrument-systems-sensors-and-measurements-13-998-spring-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-693-principles-of-oceanographic-instrument-systems-sensors-and-measurements-13-998-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-693-principles-of-oceanographic-instrument-systems-sensors-and-measurements-13-998-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/2-693-principles-of-oceanographic-instrument-systems-sensors-and-measurements-13-998-spring-2004/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-693-principles-of-oceanographic-instrument-systems-sensors-and-measurements-13-998-spring-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Principles of Oceanographic Instrument Systems -- Sensors and Measurements (13.998)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

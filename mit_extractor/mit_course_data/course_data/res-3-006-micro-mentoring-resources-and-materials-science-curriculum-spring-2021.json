@@ -1,0 +1,131 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/",
+  "final_url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/",
+  "extracted_at": "2026-11-21T23:06:02.773842+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "MICRO Mentoring Resources and Materials Science Curriculum",
+    "course_number": "RES.3-006",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2021",
+    "level": "Undergraduate",
+    "description": "MICRO is the Materials Initiative for Comprehensive Research Opportunity created to provide a remote research and education experience to undergraduate students from underrepresented backgrounds. This site includes mentoring resources and online materials science curriculum provided for self-study in the program.",
+    "instructors": [
+      "Dr. Jessica G. Sandland",
+      "Cécile Chazot",
+      "Max L'Etoile"
+    ],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Materials Science and Engineering",
+      "Teaching and Education",
+      "Curriculum and Teaching",
+      "Higher Education"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Instructor Insights Podcasts Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "About MICRO | Instructor Insights | Mentoring Resources | Materials Science Curriculum"
+      }
+    ],
+    "links": [
+      {
+        "title": "About MICRO",
+        "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/micro-initiative/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/instructor-insights/"
+      },
+      {
+        "title": "Mentoring Resources",
+        "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/introduction-to-mentoring-an-undergraduate-student/"
+      },
+      {
+        "title": "Section 1: Defining a Research Project and Aligning Expectations",
+        "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/mentor-training-section-1-defining-a-research-project-and-aligning-expectations/"
+      },
+      {
+        "title": "Section 2: Planning and Managing Remote Research Tasks",
+        "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/section-2-planning-and-managing-remote-research-tasks/"
+      },
+      {
+        "title": "Section 3: Effective and Inclusive Communication in a Remote Setup",
+        "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/section-3-effective-and-inclusive-communication-in-a-remote-setup/"
+      },
+      {
+        "title": "Section 4: Fostering Independence",
+        "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/section-4-fostering-independence/"
+      },
+      {
+        "title": "Materials Science Curriculum",
+        "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/curriculum/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "About MICRO",
+      "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/micro-initiative/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/instructor-insights/"
+    },
+    {
+      "title": "Mentoring Resources",
+      "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/introduction-to-mentoring-an-undergraduate-student/"
+    },
+    {
+      "title": "Section 1: Defining a Research Project and Aligning Expectations",
+      "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/mentor-training-section-1-defining-a-research-project-and-aligning-expectations/"
+    },
+    {
+      "title": "Section 2: Planning and Managing Remote Research Tasks",
+      "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/section-2-planning-and-managing-remote-research-tasks/"
+    },
+    {
+      "title": "Section 3: Effective and Inclusive Communication in a Remote Setup",
+      "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/section-3-effective-and-inclusive-communication-in-a-remote-setup/"
+    },
+    {
+      "title": "Section 4: Fostering Independence",
+      "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/section-4-fostering-independence/"
+    },
+    {
+      "title": "Materials Science Curriculum",
+      "url": "https://ocw.mit.edu/courses/res-3-006-micro-mentoring-resources-and-materials-science-curriculum-spring-2021/pages/curriculum/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "MICRO Mentoring Resources and Materials Science Curriculum",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

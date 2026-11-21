@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-401-introduction-to-building-technology-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/4-401-introduction-to-building-technology-spring-2006/",
+  "extracted_at": "2026-11-21T20:57:50.938116+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Introduction to Building Technology",
+    "course_number": "4.401",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "The course aims at providing a fundamental understanding of the physics related to buildings and to propose an overview of the various issues that have to be adequately combined to offer the occupants a physical, functional and psychological well-being. Students will be guided through the different components, …Show more The course aims at providing a fundamental understanding of the physics related to buildings and to propose an overview of the various issues that have to be adequately combined to offer the occupants a physical, functional and psychological well-being. Students will be guided through the different components, constraints and systems of a work of architecture. These will be examined both independently and in the manner in which they interact and affect one another.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Energy",
+      "Buildings",
+      "Technology",
+      "Engineering",
+      "Civil Engineering",
+      "Structural Engineering",
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Environmental Design"
+    ],
+    "learning_resource_types": [
+      "Exams Image Gallery Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Exams | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-401-introduction-to-building-technology-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/4-401-introduction-to-building-technology-spring-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-401-introduction-to-building-technology-spring-2006/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/4-401-introduction-to-building-technology-spring-2006/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-401-introduction-to-building-technology-spring-2006/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-401-introduction-to-building-technology-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/4-401-introduction-to-building-technology-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-401-introduction-to-building-technology-spring-2006/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/4-401-introduction-to-building-technology-spring-2006/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-401-introduction-to-building-technology-spring-2006/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Building Technology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

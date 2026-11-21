@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-471-major-english-novels-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/21l-471-major-english-novels-spring-2009/",
+  "extracted_at": "2026-11-21T19:49:37.128210+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Major English Novels",
+    "course_number": "21L.471",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "In this class, you will read, think about, and (I hope) enjoy important examples of what has become one of the most popular literary genres today, if not the most popular: the novel. Some of the questions we will consider are: Why did so many novels appear in the eighteenth century? Why were they—and are they—called …Show more In this class, you will read, think about, and (I hope) enjoy important examples of what has become one of the most popular literary genres today, if not the most popular: the novel. Some of the questions we will consider are: Why did so many novels appear in the eighteenth century? Why were they—and are they—called novels? Who wrote them? Who read them? Who narrates them? What are they likely to be about? Do they have distinctive characteristics? What is their relationship to the time and place in which they appeared? How have they changed over the years? And, most of all, why do we like to read them so much?Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Criticism",
+      "Fiction"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-471-major-english-novels-spring-2009/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-471-major-english-novels-spring-2009/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-471-major-english-novels-spring-2009/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-471-major-english-novels-spring-2009/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-471-major-english-novels-spring-2009/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-471-major-english-novels-spring-2009/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Major English Novels",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

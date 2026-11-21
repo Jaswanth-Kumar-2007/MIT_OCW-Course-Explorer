@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-947-urbanization-and-development-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/11-947-urbanization-and-development-spring-2009/",
+  "extracted_at": "2026-11-21T17:52:02.272208+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Urbanization and Development",
+    "course_number": "11.947",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Graduate",
+    "description": "The course examines the causes and effects of rapid urbanization in developing countries. Using case studies from the world’s four major developing regions, including (among others) Mexico City, Buenos Aires, Managua, Singapore, Hong Kong, Guangzhou, Kabul, Beirut, Cairo, Kinshasa, Cape Town and Johannesburg, it …Show more The course examines the causes and effects of rapid urbanization in developing countries. Using case studies from the world’s four major developing regions, including (among others) Mexico City, Buenos Aires, Managua, Singapore, Hong Kong, Guangzhou, Kabul, Beirut, Cairo, Kinshasa, Cape Town and Johannesburg, it explores the economic and political dynamics that grease the wheels of contemporary patterns of growth. In addition to examining both local and transnational forces that drive contemporary urbanization, the course focuses on key issues that emerge in rapidly growing cities of the developing world, ranging from growing income inequality and socio-economic exclusion, environmental challenges, and rising violence. Class sessions are discussion-based and focus on a critical analysis of the arguments presented in the readings.Show less",
+    "instructors": [],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Humanities",
+      "Philosophy",
+      "Political Philosophy",
+      "Social Science",
+      "Public Administration",
+      "Sociology",
+      "Community Development",
+      "Urban Studies",
+      "Society",
+      "The Developing World"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Exam Solutions Exams"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Discussion Questions | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-947-urbanization-and-development-spring-2009/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-947-urbanization-and-development-spring-2009/pages/readings/"
+      },
+      {
+        "title": "Discussion Questions",
+        "url": "https://ocw.mit.edu/courses/11-947-urbanization-and-development-spring-2009/pages/discussion-questions/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/11-947-urbanization-and-development-spring-2009/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-947-urbanization-and-development-spring-2009/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-947-urbanization-and-development-spring-2009/pages/readings/"
+    },
+    {
+      "title": "Discussion Questions",
+      "url": "https://ocw.mit.edu/courses/11-947-urbanization-and-development-spring-2009/pages/discussion-questions/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/11-947-urbanization-and-development-spring-2009/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Urbanization and Development",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

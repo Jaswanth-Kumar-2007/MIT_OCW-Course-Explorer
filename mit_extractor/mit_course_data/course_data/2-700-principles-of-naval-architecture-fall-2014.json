@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014/",
+  "extracted_at": "2026-11-21T19:02:29.605232+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Principles of Naval Architecture",
+    "course_number": "2.700",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "This course presents principles of naval architecture, ship geometry, hydrostatics, calculation and drawing of curves of form, intact and damage stability, hull structure strength calculations and ship resistance. It introduces computer-aided naval ship design and analysis tools. Projects include analysis of ship lines …Show more This course presents principles of naval architecture, ship geometry, hydrostatics, calculation and drawing of curves of form, intact and damage stability, hull structure strength calculations and ship resistance. It introduces computer-aided naval ship design and analysis tools. Projects include analysis of ship lines drawings, calculation of ship hydrostatic characteristics, analysis of intact and damaged stability, ship model testing, and hull structure strength calculations.Show less",
+    "instructors": [
+      "Prof. Joel Harbour",
+      "Prof. Themistoklis Sapsis"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Fluid Mechanics",
+      "Mechanical Design",
+      "Ocean Engineering",
+      "Hydrodynamics",
+      "Ocean Structures"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014/pages/readings/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014/pages/readings/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/2-700-principles-of-naval-architecture-fall-2014/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Principles of Naval Architecture",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

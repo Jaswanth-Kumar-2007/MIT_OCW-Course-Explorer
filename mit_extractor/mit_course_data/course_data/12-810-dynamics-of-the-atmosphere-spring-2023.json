@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/",
+  "extracted_at": "2026-11-21T18:00:27.924330+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Dynamics of the Atmosphere",
+    "course_number": "12.810",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "Graduate",
+    "description": "This course discusses the dynamics of the atmosphere, with emphasis on the large scale. Topics include internal gravity waves in the atmosphere; potential vorticity conservation and Rossby waves; baroclinic instability and extratropical storms; the general circulation including the role of eddies, isentropic …Show more This course discusses the dynamics of the atmosphere, with emphasis on the large scale. Topics include internal gravity waves in the atmosphere; potential vorticity conservation and Rossby waves; baroclinic instability and extratropical storms; the general circulation including the role of eddies, isentropic coordinates and tracer transport. This class builds on a previous version of 12.810 taught by Professor Alan Plumb. Show less",
+    "instructors": [],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Atmospheric Science",
+      "Geophysics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Projects Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes and Slides | Readings | Problem Sets | Project"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes and Slides",
+        "url": "https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/pages/lecture-notes-and-slides/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/pages/readings/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/lists/problem-sets/"
+      },
+      {
+        "title": "Project",
+        "url": "https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/pages/project/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes and Slides",
+      "url": "https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/pages/lecture-notes-and-slides/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/pages/readings/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/lists/problem-sets/"
+    },
+    {
+      "title": "Project",
+      "url": "https://ocw.mit.edu/courses/12-810-dynamics-of-the-atmosphere-spring-2023/pages/project/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Dynamics of the Atmosphere",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

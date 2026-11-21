@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/",
+  "extracted_at": "2026-11-21T22:46:28.507307+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Engineering_System_and_Divison"
+  ],
+  "course_information": {
+    "title": "System Project Management",
+    "course_number": "ESD.36",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Graduate",
+    "description": "Subject focuses on management principles, methods, and tools to effectively plan and implement successful system and product development projects. Material is divided into four major sections: project preparation, planning, monitoring, and adaptation. Brief review of classical techniques such as CPM and PERT. Emphasis …Show more Subject focuses on management principles, methods, and tools to effectively plan and implement successful system and product development projects. Material is divided into four major sections: project preparation, planning, monitoring, and adaptation. Brief review of classical techniques such as CPM and PERT. Emphasis on new methodologies and tools such as Design Structure Matrix (DSM), probabilistic project simulation, as well as project system dynamics (SD). Topics are covered from strategic, tactical, and operational perspectives. Industrial case studies expose factors that are typical drivers of success and failure in complex projects with both hardware and software content. Term projects analyze and evaluate past and ongoing projects in student’s area of interest. Projects used to apply concepts discussed in class.Show less",
+    "instructors": [
+      "Prof. Olivier de Weck",
+      "Dr. James Lyneis",
+      "Prof. Dan Braha"
+    ],
+    "departments": [
+      "Engineering_System_and_Divison",
+      "Engineering Systems Division"
+    ],
+    "topics": [
+      "Business",
+      "Management",
+      "Project Management"
+    ],
+    "learning_resource_types": [
+      "Design Assignments Lecture Notes Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/pages/lecture-notes/"
+      },
+      {
+        "title": "Case Studies",
+        "url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/pages/lecture-notes/case-studies/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/pages/lecture-notes/"
+    },
+    {
+      "title": "Case Studies",
+      "url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/pages/lecture-notes/case-studies/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/esd-36-system-project-management-fall-2012/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "System Project Management",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

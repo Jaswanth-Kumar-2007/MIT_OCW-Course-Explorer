@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-603-principles-of-design-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/21m-603-principles-of-design-fall-2005/",
+  "extracted_at": "2026-11-21T20:05:38.189678+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Theater_Arts"
+  ],
+  "course_information": {
+    "title": "Principles of Design",
+    "course_number": "21T.120",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course deals with advanced design theories and textual analysis. Emphasis is placed on script analysis in general, as well as the investigation of design principles from a designer’s perspective. Students also refine technical skills in rendering and presentation, historical research, and analysis. Class …Show more This course deals with advanced design theories and textual analysis. Emphasis is placed on script analysis in general, as well as the investigation of design principles from a designer’s perspective. Students also refine technical skills in rendering and presentation, historical research, and analysis. Class sessions include interaction with student/faculty directors and other staff designers. The goal of this course is for students to approach text with a fresh vision and translate that vision into design for performance.Show less",
+    "instructors": [
+      "Karen Perlow",
+      "Leslie Cocuzzo Held",
+      "Michael Katz",
+      "William Fregosi"
+    ],
+    "departments": [
+      "Theater_Arts",
+      "Theater Arts"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Performance Arts",
+      "Theater",
+      "Theatrical Design"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Image Gallery"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Study Materials | Image Gallery"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-603-principles-of-design-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21m-603-principles-of-design-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-603-principles-of-design-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/21m-603-principles-of-design-fall-2005/pages/study-materials/"
+      },
+      {
+        "title": "Image Gallery",
+        "url": "https://ocw.mit.edu/courses/21m-603-principles-of-design-fall-2005/pages/image-gallery/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-603-principles-of-design-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21m-603-principles-of-design-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-603-principles-of-design-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/21m-603-principles-of-design-fall-2005/pages/study-materials/"
+    },
+    {
+      "title": "Image Gallery",
+      "url": "https://ocw.mit.edu/courses/21m-603-principles-of-design-fall-2005/pages/image-gallery/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Principles of Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-454-economic-crises-spring-2026/",
+  "final_url": "https://ocw.mit.edu/courses/14-454-economic-crises-spring-2026/",
+  "extracted_at": "2026-11-21T18:04:16.401053+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Economic Crises",
+    "course_number": "14.454",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2026",
+    "level": "Graduate",
+    "description": "This half-semester, 13-week course provides a fast-paced description of the canonical macroeconomic models of ﬁnancial frictions and crises. We will cover various topics, including (i) ﬁnancial ampliﬁcation mechanisms; (ii) ﬁnancial intermediation and credit crunches; (iii) coordination failures and bank runs; (iv) …Show more This half-semester, 13-week course provides a fast-paced description of the canonical macroeconomic models of ﬁnancial frictions and crises. We will cover various topics, including (i) ﬁnancial ampliﬁcation mechanisms; (ii) ﬁnancial intermediation and credit crunches; (iii) coordination failures and bank runs; (iv) speculative bubbles and credit booms; (v) liquidity traps and deleveraging; and (vi) sudden stops and ﬁnancial contagion.Show less",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Financial Economics",
+      "Macroeconomics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Set Solutions Problem Sets Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Problem Sets"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-454-economic-crises-spring-2026/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-454-economic-crises-spring-2026/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/14-454-economic-crises-spring-2026/lists/lecture-notes/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/14-454-economic-crises-spring-2026/lists/problem-sets/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-454-economic-crises-spring-2026/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-454-economic-crises-spring-2026/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/14-454-economic-crises-spring-2026/lists/lecture-notes/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/14-454-economic-crises-spring-2026/lists/problem-sets/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Economic Crises",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-031-system-functions-and-the-laplace-transform-spring-2019/",
+  "final_url": "https://ocw.mit.edu/courses/18-031-system-functions-and-the-laplace-transform-spring-2019/",
+  "extracted_at": "2026-11-21T18:40:02.715528+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "System Functions and the Laplace Transform",
+    "course_number": "18.031",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2019",
+    "level": "Undergraduate",
+    "description": "This half-semester course studies basic continuous control theory as well as representation of functions in the complex frequency domain. It covers generalized functions, unit impulse response, and convolution. Also covered are the Laplace transform, system (or transfer) functions, and the pole diagram. Examples from …Show more This half-semester course studies basic continuous control theory as well as representation of functions in the complex frequency domain. It covers generalized functions, unit impulse response, and convolution. Also covered are the Laplace transform, system (or transfer) functions, and the pole diagram. Examples from mechanical and electrical engineering are provided. Go to OCW’s Open Learning Library site for 18.031: System Functions and the Laplace Transform. The site is free to use, just like all OCW sites. You have the option to sign up and enroll in the course if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Applied Mathematics",
+      "Calculus"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Instructor Insights"
+      }
+    ],
+    "links": [
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/18-031-system-functions-and-the-laplace-transform-spring-2019/pages/instructor-insights/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/18-031-system-functions-and-the-laplace-transform-spring-2019/pages/instructor-insights/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "System Functions and the Laplace Transform",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

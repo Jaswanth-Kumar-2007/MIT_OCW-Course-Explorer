@@ -1,0 +1,82 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-s062-generative-artificial-intelligence-in-k12-education-fall-2023/",
+  "final_url": "https://ocw.mit.edu/courses/6-s062-generative-artificial-intelligence-in-k12-education-fall-2023/",
+  "extracted_at": "2026-11-21T21:57:03.921872+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Media_Arts_and_Sciences"
+  ],
+  "course_information": {
+    "title": "Generative Artificial Intelligence in K–12 Education",
+    "course_number": "6.S062",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2023",
+    "level": "Undergraduate",
+    "description": "The emergence of transformer architectures in 2017 triggered a breakthrough in machine learning that today lets anyone create computer-generated essays, stories, pictures, music, videos, and programs from high-level prompts in natural language, all without the need to code. That has stimulated fervent discussion among …Show more The emergence of transformer architectures in 2017 triggered a breakthrough in machine learning that today lets anyone create computer-generated essays, stories, pictures, music, videos, and programs from high-level prompts in natural language, all without the need to code. That has stimulated fervent discussion among educators about the implications of generative AI systems for curricula and teaching methods across a broad range of subjects. It has also raised questions of how to understand both these systems and the at times overstated claims made for them. This class will introduce the foundations of generative AI technology, and participants will explore new opportunities it enables for K–12 education. It will also describe and explore how an analytical frame of mind can help make clear the core issues underlying both the successes and failures of these systems. Much of the work will be project-based, involving implementing innovative teaching and learning tools and testing these with K–12 students and teachers.Show less",
+    "instructors": [
+      "Prof. Harold Abelson",
+      "Prof. Randall Davis",
+      "Prof. Cynthia Breazeal",
+      "Kate Moore",
+      "Safinah Ali",
+      "Prerna Ravi"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Media_Arts_and_Sciences",
+      "Electrical Engineering and Computer Science",
+      "Media Arts and Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Teaching and Education",
+      "Curriculum and Teaching",
+      "Educational Technology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Multiple Assignment Types Podcasts"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Instructor Insights"
+      }
+    ],
+    "links": [
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/6-s062-generative-artificial-intelligence-in-k12-education-fall-2023/pages/instructor-insights/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/6-s062-generative-artificial-intelligence-in-k12-education-fall-2023/pages/instructor-insights/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Generative Artificial Intelligence in K–12 Education",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

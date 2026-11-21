@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-493-legal-aspects-of-property-and-land-use-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/11-493-legal-aspects-of-property-and-land-use-fall-2005/",
+  "extracted_at": "2026-11-21T17:50:08.522053+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Legal Aspects of Property and Land Use",
+    "course_number": "11.493",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course is designed to offer an advanced introduction to key legal issues that arise in the area of property and land-use in American law, with a comparative focus on the laws of India and South Africa. The focus of the course is not on law itself, but on the policy implications of various rules, doctrines and …Show more This course is designed to offer an advanced introduction to key legal issues that arise in the area of property and land-use in American law, with a comparative focus on the laws of India and South Africa. The focus of the course is not on law itself, but on the policy implications of various rules, doctrines and practices which are covered in great detail. Legal rules regulating property are among the most fundamental to American, and most other, economies and societies. The main focus is on American property and land use law due to its prominence in international development policy and practice as a model, though substantial comparative legal materials are also introduced from selected non-western countries such as India and South Africa.Show less",
+    "instructors": [],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Business",
+      "Real Estate",
+      "Humanities",
+      "Philosophy",
+      "Political Philosophy",
+      "Social Science",
+      "Legal Studies",
+      "Political Science",
+      "Comparative Politics",
+      "Urban Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-493-legal-aspects-of-property-and-land-use-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-493-legal-aspects-of-property-and-land-use-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-493-legal-aspects-of-property-and-land-use-fall-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-493-legal-aspects-of-property-and-land-use-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-493-legal-aspects-of-property-and-land-use-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-493-legal-aspects-of-property-and-land-use-fall-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Legal Aspects of Property and Land Use",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-913-pattern-recognition-for-machine-vision-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/9-913-pattern-recognition-for-machine-vision-fall-2004/",
+  "extracted_at": "2026-11-21T22:25:46.366678+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Pattern Recognition for Machine Vision",
+    "course_number": "9.913",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "The applications of pattern recognition techniques to problems of machine vision is the main focus for this course. Topics covered include, an overview of problems of machine vision and pattern classification, image formation and processing, feature extraction from images, biological object recognition, bayesian …Show more The applications of pattern recognition techniques to problems of machine vision is the main focus for this course. Topics covered include, an overview of problems of machine vision and pattern classification, image formation and processing, feature extraction from images, biological object recognition, bayesian decision theory, and clustering.Show less",
+    "instructors": [
+      "Dr. Bernd Heisele",
+      "Dr. Yuri Ivanov"
+    ],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Electrical Engineering",
+      "Signal Processing",
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes Presentation Assignments Simulation Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Study Materials | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-913-pattern-recognition-for-machine-vision-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/9-913-pattern-recognition-for-machine-vision-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/9-913-pattern-recognition-for-machine-vision-fall-2004/pages/study-materials/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-913-pattern-recognition-for-machine-vision-fall-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-913-pattern-recognition-for-machine-vision-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/9-913-pattern-recognition-for-machine-vision-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/9-913-pattern-recognition-for-machine-vision-fall-2004/pages/study-materials/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-913-pattern-recognition-for-machine-vision-fall-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Pattern Recognition for Machine Vision",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

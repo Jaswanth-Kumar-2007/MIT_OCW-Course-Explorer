@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/",
+  "final_url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/",
+  "extracted_at": "2026-11-21T23:04:39.546837+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "A Vision of Linear Algebra",
+    "course_number": "RES.18-010",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2020",
+    "level": "Undergraduate",
+    "description": "This collection of videos presents Professor Strang’s updated vision of how linear algebra could be taught. It starts with six brief videos, recorded in 2020, containing many ideas and suggestions about the recommended order of topics in teaching and learning linear algebra. Topics include A New Way to Start Linear …Show more This collection of videos presents Professor Strang’s updated vision of how linear algebra could be taught. It starts with six brief videos, recorded in 2020, containing many ideas and suggestions about the recommended order of topics in teaching and learning linear algebra. Topics include A New Way to Start Linear Algebra, The Column Space of a Matrix, The Big Picture of Linear Algebra, Orthogonal Vectors, Eigenvalues and Eigenvectors, and Singular Values and Singular Vectors. An additional brief video, recorded in 2021, Finding the Nullspace: Solving Ax = 0 by Elimination, computes the nullspace of any matrix A. In 2023, Professor Strang recorded a new one-hour video, Five Factorizations of a Matrix, providing an overall look at linear algebra by highlighting five different ways that a matrix gets factored. Two more videos were added in 2024: The Four Fundamental Subspaces and Least Squares and Elimination and Factorization A = CR Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Linear Algebra"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "About the Videos | 2020 Videos | 2021 Video | 2023 Video | 2024 Videos | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "About the Videos",
+        "url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/pages/about-the-videos/"
+      },
+      {
+        "title": "2020 Videos",
+        "url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/video_galleries/videos/"
+      },
+      {
+        "title": "2021 Video",
+        "url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/pages/2021-video/"
+      },
+      {
+        "title": "2023 Video",
+        "url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/pages/2023-video/"
+      },
+      {
+        "title": "2024 Videos",
+        "url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/video_galleries/2024-videos/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/pages/relatedresources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "About the Videos",
+      "url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/pages/about-the-videos/"
+    },
+    {
+      "title": "2020 Videos",
+      "url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/video_galleries/videos/"
+    },
+    {
+      "title": "2021 Video",
+      "url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/pages/2021-video/"
+    },
+    {
+      "title": "2023 Video",
+      "url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/pages/2023-video/"
+    },
+    {
+      "title": "2024 Videos",
+      "url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/video_galleries/2024-videos/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020/pages/relatedresources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "A Vision of Linear Algebra",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

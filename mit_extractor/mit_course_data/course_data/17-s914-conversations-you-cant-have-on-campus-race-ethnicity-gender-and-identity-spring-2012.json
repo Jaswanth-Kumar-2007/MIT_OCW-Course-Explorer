@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-s914-conversations-you-cant-have-on-campus-race-ethnicity-gender-and-identity-spring-2012/",
+  "final_url": "https://ocw.mit.edu/courses/17-s914-conversations-you-cant-have-on-campus-race-ethnicity-gender-and-identity-spring-2012/",
+  "extracted_at": "2026-11-21T18:37:45.381824+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Conversations You Can't Have on Campus: Race, Ethnicity, Gender and Identity",
+    "course_number": "17.S914",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "What is race? What is ethnicity? How can communication and relationships between men and women be improved? What causes segregation in our society? How do stereotypes develop and why do they persist? How do an individual’s racial, ethnic, and sexual identities form and develop? This course explores these topics …Show more What is race? What is ethnicity? How can communication and relationships between men and women be improved? What causes segregation in our society? How do stereotypes develop and why do they persist? How do an individual’s racial, ethnic, and sexual identities form and develop? This course explores these topics and more.Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science",
+      "Anthropology",
+      "Ethnography",
+      "Social Anthropology",
+      "Political Science",
+      "Society",
+      "Gender Studies"
+    ],
+    "learning_resource_types": [
+      "Problem Sets Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-s914-conversations-you-cant-have-on-campus-race-ethnicity-gender-and-identity-spring-2012/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-s914-conversations-you-cant-have-on-campus-race-ethnicity-gender-and-identity-spring-2012/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-s914-conversations-you-cant-have-on-campus-race-ethnicity-gender-and-identity-spring-2012/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-s914-conversations-you-cant-have-on-campus-race-ethnicity-gender-and-identity-spring-2012/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-s914-conversations-you-cant-have-on-campus-race-ethnicity-gender-and-identity-spring-2012/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-s914-conversations-you-cant-have-on-campus-race-ethnicity-gender-and-identity-spring-2012/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Conversations You Can't Have on Campus: Race, Ethnicity, Gender and Identity",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

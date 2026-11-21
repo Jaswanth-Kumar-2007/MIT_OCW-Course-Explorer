@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-421-introduction-to-environmental-history-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/21h-421-introduction-to-environmental-history-spring-2011/",
+  "extracted_at": "2026-11-21T19:37:33.312155+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "Introduction to Environmental History",
+    "course_number": "21H.421",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "Focusing primarily on the period since 1500, explores the influence of climate, topography, plants, animals, and microorganisms on human history and the reciprocal influence of people on the environment. Topics include the European encounter with the Americas, the impact of modern technology, and the historical roots …Show more Focusing primarily on the period since 1500, explores the influence of climate, topography, plants, animals, and microorganisms on human history and the reciprocal influence of people on the environment. Topics include the European encounter with the Americas, the impact of modern technology, and the historical roots of the current environmental crisis.Show less",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "Modern History",
+      "Science",
+      "Biology",
+      "Ecology",
+      "Earth Science",
+      "Climate Studies",
+      "Environmental Science"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Lecture Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-421-introduction-to-environmental-history-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-421-introduction-to-environmental-history-spring-2011/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-421-introduction-to-environmental-history-spring-2011/pages/assignments/"
+      },
+      {
+        "title": "Lecture Materials",
+        "url": "https://ocw.mit.edu/courses/21h-421-introduction-to-environmental-history-spring-2011/pages/lecture-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-421-introduction-to-environmental-history-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-421-introduction-to-environmental-history-spring-2011/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-421-introduction-to-environmental-history-spring-2011/pages/assignments/"
+    },
+    {
+      "title": "Lecture Materials",
+      "url": "https://ocw.mit.edu/courses/21h-421-introduction-to-environmental-history-spring-2011/pages/lecture-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Environmental History",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

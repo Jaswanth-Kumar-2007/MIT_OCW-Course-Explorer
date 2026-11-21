@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/10-569-synthesis-of-polymers-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/10-569-synthesis-of-polymers-fall-2006/",
+  "extracted_at": "2026-11-21T17:41:26.370865+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "CHemical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Synthesis of Polymers",
+    "course_number": "10.569",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "Studies synthesis of polymeric materials, emphasizing interrelationships of chemical pathways, process conditions, and microarchitecture of molecules produced. Chemical pathways include traditional approaches such as anionic polymerization, radical condensation, and ring-opening polymerizations. Other techniques are …Show more Studies synthesis of polymeric materials, emphasizing interrelationships of chemical pathways, process conditions, and microarchitecture of molecules produced. Chemical pathways include traditional approaches such as anionic polymerization, radical condensation, and ring-opening polymerizations. Other techniques are discussed, including stable free radical polymerizations and atom transfer free radical polymerizations (ARTP), catalytic approaches to well-defined architectures, and polymer functionalization in bulk and at surfaces. Process conditions include bulk, solution, emulsion, suspension, gas phase, and batch vs. continuous fluidized bed. Microarchitecture includes tacticity, molecular-weight distribution, sequence distributions in copolymers, errors in chains such as branches, head-to-head addition, and peroxide incorporation. Acknowledgements The instructor would like to thank Karen Shu and Karen Daniel for their work in preparing material for this course site. Show less",
+    "instructors": [],
+    "departments": [
+      "CHemical_ENgineering",
+      "Chemical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Molecular Engineering",
+      "Polymers",
+      "Process Control Systems",
+      "Materials Science and Engineering",
+      "Polymeric Materials",
+      "Nanotechnology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/10-569-synthesis-of-polymers-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/10-569-synthesis-of-polymers-fall-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/10-569-synthesis-of-polymers-fall-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/10-569-synthesis-of-polymers-fall-2006/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/10-569-synthesis-of-polymers-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/10-569-synthesis-of-polymers-fall-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/10-569-synthesis-of-polymers-fall-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/10-569-synthesis-of-polymers-fall-2006/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Synthesis of Polymers",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

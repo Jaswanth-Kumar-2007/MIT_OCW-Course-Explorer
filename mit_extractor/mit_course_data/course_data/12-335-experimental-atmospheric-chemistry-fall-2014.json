@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-335-experimental-atmospheric-chemistry-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/12-335-experimental-atmospheric-chemistry-fall-2014/",
+  "extracted_at": "2026-11-21T17:56:22.881553+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Experimental Atmospheric Chemistry",
+    "course_number": "12.335",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Undergraduate, Graduate",
+    "description": "This course provides an introduction to the atmospheric chemistry involved in climate change, air pollution and biogeochemical cycles using a combination of hands-on laboratory, field studies, and simple computer models. Lectures will be accompanied by field trips to collect air samples for the analysis of gases, …Show more This course provides an introduction to the atmospheric chemistry involved in climate change, air pollution and biogeochemical cycles using a combination of hands-on laboratory, field studies, and simple computer models. Lectures will be accompanied by field trips to collect air samples for the analysis of gases, aerosols and clouds by the students.Show less",
+    "instructors": [
+      "Prof. Ronald G Prinn",
+      "Prof. Shuhei Ono",
+      "Dr. Karin Ardon Dryer"
+    ],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Chemistry",
+      "Earth Science",
+      "Atmospheric Science"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Labs"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-335-experimental-atmospheric-chemistry-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/12-335-experimental-atmospheric-chemistry-fall-2014/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/12-335-experimental-atmospheric-chemistry-fall-2014/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/12-335-experimental-atmospheric-chemistry-fall-2014/pages/labs/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-335-experimental-atmospheric-chemistry-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/12-335-experimental-atmospheric-chemistry-fall-2014/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/12-335-experimental-atmospheric-chemistry-fall-2014/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/12-335-experimental-atmospheric-chemistry-fall-2014/pages/labs/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Experimental Atmospheric Chemistry",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

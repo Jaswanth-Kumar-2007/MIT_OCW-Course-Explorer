@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-213-philosophy-of-film-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/24-213-philosophy-of-film-fall-2004/",
+  "extracted_at": "2026-11-21T20:26:39.269852+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "Philosophy of Film",
+    "course_number": "24.213",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This course is a seminar on the philosophical analysis of film art, with an emphasis on the ways in which it creates meaning through techniques that define a formal structure. There is a particular focus on aesthetic problems about appearance and reality, literary and visual effects, communication and alienation …Show more This course is a seminar on the philosophical analysis of film art, with an emphasis on the ways in which it creates meaning through techniques that define a formal structure. There is a particular focus on aesthetic problems about appearance and reality, literary and visual effects, communication and alienation through film technology.Show less",
+    "instructors": [],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Linguistics and Philosophy"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Visual Arts",
+      "Film and Video",
+      "Humanities",
+      "Philosophy"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Video Lectures | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-213-philosophy-of-film-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/24-213-philosophy-of-film-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/24-213-philosophy-of-film-fall-2004/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/24-213-philosophy-of-film-fall-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-213-philosophy-of-film-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/24-213-philosophy-of-film-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/24-213-philosophy-of-film-fall-2004/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/24-213-philosophy-of-film-fall-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Philosophy of Film",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

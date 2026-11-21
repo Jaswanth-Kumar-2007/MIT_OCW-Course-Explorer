@@ -1,0 +1,391 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/",
+  "extracted_at": "2026-11-21T21:15:38.049252+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Introduction to Electrical Engineering and Computer Science I",
+    "course_number": "6.01SC",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "This course provides an integrated introduction to electrical engineering and computer science, taught using substantial laboratory experiments with mobile robots. Our primary goal is for you to learn to appreciate and use the fundamental design principles of modularity and abstraction in a variety of contexts from …Show more This course provides an integrated introduction to electrical engineering and computer science, taught using substantial laboratory experiments with mobile robots. Our primary goal is for you to learn to appreciate and use the fundamental design principles of modularity and abstraction in a variety of contexts from electrical engineering and computer science. Our second goal is to show you that making mathematical models of real systems can help in the design and analysis of those systems. Finally, we have the more typical goals of teaching exciting and important basic material from electrical engineering and computer science, including modern software engineering, linear systems analysis, electronic circuits, and decision-making. Course Format This course has been designed for independent study. It includes all of the materials you will need to understand the concepts covered in this subject. The materials in this course include: Lecture videos from Spring 2011, taught by Prof. Dennis Freeman Recitation videos, developed for OCW Scholar by teaching assistant Kendra Pugh Course notes Software and design labs Homework assignments and additional exercises Nano-quizzes and exams with solutions Content Development Leslie Kaelbling Jacob White Harold Abelson Dennis Freeman Tomás Lozano-Pérez Isaac Chuang Show less",
+    "instructors": [
+      "Prof. Leslie Kaelbling",
+      "Prof. Jacob White",
+      "Prof. Harold Abelson",
+      "Prof. Dennis Freeman",
+      "Prof. Tomás Lozano-Pérez",
+      "Prof. Isaac Chuang"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Software Design and Engineering",
+      "Electrical Engineering",
+      "Robotics and Control Systems"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Instructor Insights Lecture Notes Lecture Videos Open Textbooks Problem Sets Problem-solving Videos Programming Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Software and Tools | Python Tutorial | Unit 1: Software Engineering | Unit 2: Signals and Systems | Midterm Exam 1 | Unit 3: Circuits | Midterm Exam 2 | Unit 4: Probability and Planning | Final Exam | Open Textbook | Resource Index"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/"
+      },
+      {
+        "title": "Shifting to a Practice-Theory-Practice Approach",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/shifting-to-a-practice-theory-practice-approach/"
+      },
+      {
+        "title": "Becoming More Cognizant of Students’ Learning",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/becoming-more-cognizant-of-students2019-learning/"
+      },
+      {
+        "title": "Flipping the Classroom to Facilitate Active Learning",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/flipping-the-classroom-to-facilitate-active-learning/"
+      },
+      {
+        "title": "Online Tutoring Environment",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/using-an-online-tutoring-environment-to-promote-student-self-assessment/"
+      },
+      {
+        "title": "Formative Assessment during Design Labs",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/formative-assessment-during-design-labs/"
+      },
+      {
+        "title": "Reflecting on Assessment",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/reflecting-on-assessment/"
+      },
+      {
+        "title": "Co-Teaching the Course",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/co-teaching-the-course/"
+      },
+      {
+        "title": "Software and Tools",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/software-and-tools/"
+      },
+      {
+        "title": "Python Tutorial",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/"
+      },
+      {
+        "title": "Types, Values, Expressions; Variables and Binding",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-i/"
+      },
+      {
+        "title": "Functions and Scope",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-2/"
+      },
+      {
+        "title": "Using if, else, and while",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-3/"
+      },
+      {
+        "title": "Quadratic Roots",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-4/"
+      },
+      {
+        "title": "Loops and List Comprehensions",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-5/"
+      },
+      {
+        "title": "Arrays as Lists of Lists",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-6/"
+      },
+      {
+        "title": "Association Lists",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-7/"
+      },
+      {
+        "title": "Unit 1: Software Engineering",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-1-software-engineering/"
+      },
+      {
+        "title": "Object-Oriented Programming",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-1-software-engineering/object-oriented-programming/"
+      },
+      {
+        "title": "State Machines",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-1-software-engineering/state-machines/"
+      },
+      {
+        "title": "Unit 2: Signals and Systems",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-2-signals-and-systems/"
+      },
+      {
+        "title": "Signals and Systems",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-2-signals-and-systems/signals-and-systems/"
+      },
+      {
+        "title": "LTI Signals and Systems",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-2-signals-and-systems/lti-signals-and-systems/"
+      },
+      {
+        "title": "Characterizing System Performance",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-2-signals-and-systems/characterizing-system-performance/"
+      },
+      {
+        "title": "Designing Control Systems",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-2-signals-and-systems/designing-control-systems/"
+      },
+      {
+        "title": "Midterm Exam 1",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/midterm-exam-1/"
+      },
+      {
+        "title": "Unit 3: Circuits",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-3-circuits/"
+      },
+      {
+        "title": "Circuits",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-3-circuits/circuits/"
+      },
+      {
+        "title": "Op-Amps",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-3-circuits/op-amps/"
+      },
+      {
+        "title": "Circuit Abstractions",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-3-circuits/circuit-abstractions/"
+      },
+      {
+        "title": "Midterm Exam 2",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/midterm-exam-2/"
+      },
+      {
+        "title": "Unit 4: Probability and Planning",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-4-probability-and-planning/"
+      },
+      {
+        "title": "Discrete Probability",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-4-probability-and-planning/discrete-probability/"
+      },
+      {
+        "title": "State Estimation",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-4-probability-and-planning/state-estimation/"
+      },
+      {
+        "title": "Search Algorithms",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-4-probability-and-planning/search-algorithms/"
+      },
+      {
+        "title": "Optimizing a Search",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-4-probability-and-planning/optimizing-a-search/"
+      },
+      {
+        "title": "Final Exam",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/final-exam/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/resources/mit6_01scs11_textbook_pdf/"
+      },
+      {
+        "title": "Resource Index",
+        "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/resource-index/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/"
+    },
+    {
+      "title": "Shifting to a Practice-Theory-Practice Approach",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/shifting-to-a-practice-theory-practice-approach/"
+    },
+    {
+      "title": "Becoming More Cognizant of Students’ Learning",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/becoming-more-cognizant-of-students2019-learning/"
+    },
+    {
+      "title": "Flipping the Classroom to Facilitate Active Learning",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/flipping-the-classroom-to-facilitate-active-learning/"
+    },
+    {
+      "title": "Online Tutoring Environment",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/using-an-online-tutoring-environment-to-promote-student-self-assessment/"
+    },
+    {
+      "title": "Formative Assessment during Design Labs",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/formative-assessment-during-design-labs/"
+    },
+    {
+      "title": "Reflecting on Assessment",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/reflecting-on-assessment/"
+    },
+    {
+      "title": "Co-Teaching the Course",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/instructor-insights/co-teaching-the-course/"
+    },
+    {
+      "title": "Software and Tools",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/software-and-tools/"
+    },
+    {
+      "title": "Python Tutorial",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/"
+    },
+    {
+      "title": "Types, Values, Expressions; Variables and Binding",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-i/"
+    },
+    {
+      "title": "Functions and Scope",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-2/"
+    },
+    {
+      "title": "Using if, else, and while",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-3/"
+    },
+    {
+      "title": "Quadratic Roots",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-4/"
+    },
+    {
+      "title": "Loops and List Comprehensions",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-5/"
+    },
+    {
+      "title": "Arrays as Lists of Lists",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-6/"
+    },
+    {
+      "title": "Association Lists",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/python-tutorial/part-7/"
+    },
+    {
+      "title": "Unit 1: Software Engineering",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-1-software-engineering/"
+    },
+    {
+      "title": "Object-Oriented Programming",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-1-software-engineering/object-oriented-programming/"
+    },
+    {
+      "title": "State Machines",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-1-software-engineering/state-machines/"
+    },
+    {
+      "title": "Unit 2: Signals and Systems",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-2-signals-and-systems/"
+    },
+    {
+      "title": "Signals and Systems",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-2-signals-and-systems/signals-and-systems/"
+    },
+    {
+      "title": "LTI Signals and Systems",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-2-signals-and-systems/lti-signals-and-systems/"
+    },
+    {
+      "title": "Characterizing System Performance",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-2-signals-and-systems/characterizing-system-performance/"
+    },
+    {
+      "title": "Designing Control Systems",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-2-signals-and-systems/designing-control-systems/"
+    },
+    {
+      "title": "Midterm Exam 1",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/midterm-exam-1/"
+    },
+    {
+      "title": "Unit 3: Circuits",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-3-circuits/"
+    },
+    {
+      "title": "Circuits",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-3-circuits/circuits/"
+    },
+    {
+      "title": "Op-Amps",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-3-circuits/op-amps/"
+    },
+    {
+      "title": "Circuit Abstractions",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-3-circuits/circuit-abstractions/"
+    },
+    {
+      "title": "Midterm Exam 2",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/midterm-exam-2/"
+    },
+    {
+      "title": "Unit 4: Probability and Planning",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-4-probability-and-planning/"
+    },
+    {
+      "title": "Discrete Probability",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-4-probability-and-planning/discrete-probability/"
+    },
+    {
+      "title": "State Estimation",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-4-probability-and-planning/state-estimation/"
+    },
+    {
+      "title": "Search Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-4-probability-and-planning/search-algorithms/"
+    },
+    {
+      "title": "Optimizing a Search",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/unit-4-probability-and-planning/optimizing-a-search/"
+    },
+    {
+      "title": "Final Exam",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/final-exam/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/resources/mit6_01scs11_textbook_pdf/"
+    },
+    {
+      "title": "Resource Index",
+      "url": "https://ocw.mit.edu/courses/6-01sc-introduction-to-electrical-engineering-and-computer-science-i-spring-2011/pages/resource-index/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Electrical Engineering and Computer Science I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

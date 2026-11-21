@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-004-modeling-dynamics-and-control-ii-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/2-004-modeling-dynamics-and-control-ii-spring-2003/",
+  "extracted_at": "2026-11-21T18:55:56.074545+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Modeling Dynamics and Control II",
+    "course_number": "2.004",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Undergraduate",
+    "description": "This course is the second subject of a two-term sequence on modeling, analysis and control of dynamic systems. Topics covered include: kinematics and dynamics of mechanical systems, including rigid bodies in plane motion linear and angular momentum principles impact and collision problems linearization about …Show more This course is the second subject of a two-term sequence on modeling, analysis and control of dynamic systems. Topics covered include: kinematics and dynamics of mechanical systems, including rigid bodies in plane motion linear and angular momentum principles impact and collision problems linearization about equilibrium free and forced vibrations sensors and actuators control of mechanical systems integral and derivative action, lead and lag compensators root-locus design methods frequency-domain design methods applications to case-studies of multi-domain systems Show less",
+    "instructors": [
+      "Prof. George Haller",
+      "Prof. Peter So",
+      "Prof. Triantaphyllos Akylas"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Dynamics and Control",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Mathematics",
+      "Applied Mathematics"
+    ],
+    "learning_resource_types": [
+      "Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Labs | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-004-modeling-dynamics-and-control-ii-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-004-modeling-dynamics-and-control-ii-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/2-004-modeling-dynamics-and-control-ii-spring-2003/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-004-modeling-dynamics-and-control-ii-spring-2003/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-004-modeling-dynamics-and-control-ii-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-004-modeling-dynamics-and-control-ii-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/2-004-modeling-dynamics-and-control-ii-spring-2003/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-004-modeling-dynamics-and-control-ii-spring-2003/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Modeling Dynamics and Control II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/",
+  "extracted_at": "2026-11-21T23:11:29.337334+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Womens_and_Gender_STudies"
+  ],
+  "course_information": {
+    "title": "Introduction to Women's and Gender Studies",
+    "course_number": "WGS.101",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "Undergraduate",
+    "description": "This course offers an introduction to women’s and gender studies, an interdisciplinary academic field that explores critical questions about the meaning of gender in society. The primary goal of this course is to familiarize students with key issues, questions, and debates in women’s and gender studies scholarship, …Show more This course offers an introduction to women’s and gender studies, an interdisciplinary academic field that explores critical questions about the meaning of gender in society. The primary goal of this course is to familiarize students with key issues, questions, and debates in women’s and gender studies scholarship, both historical and contemporary. Gender scholarship critically analyzes themes of gendered performance and power in a range of social spheres, such as law, culture, work, education, medicine, social policy, and the family, and explores the intersection of gender, race, class, and sexuality in individual lives and social institutions.Show less",
+    "instructors": [
+      "Dr. Andrea Walsh",
+      "Dr. Elizabeth M. Fox"
+    ],
+    "departments": [
+      "Womens_and_Gender_STudies",
+      "Women's and Gender Studies"
+    ],
+    "topics": [
+      "Society",
+      "Gender Studies",
+      "Women's Studies"
+    ],
+    "learning_resource_types": [
+      "Editable Files Lecture Notes Presentation Assignments Readings Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Assignments | Class 1 | Class 2 | Class 3 | Class 4 | Class 5 | Class 6 | Class 7 | Class 8 | Class 9 | Class 10 | Class 11 | Class 12 | Class 13 | Class 14 | Class 15 | Class 16 | Class 17 | Class 18 | Class 19 | Classes 20 & 21 | Class 22 | Classes 23 & 24 | Class 25 | Class 26"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/instructor-insights/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/assignments/"
+      },
+      {
+        "title": "Essay 1",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/essay-1/"
+      },
+      {
+        "title": "Oral Presentation",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/oral-presentation/"
+      },
+      {
+        "title": "Essay 2",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/essay-2/"
+      },
+      {
+        "title": "Essay 3",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/essay-3/"
+      },
+      {
+        "title": "Class 1",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-1/"
+      },
+      {
+        "title": "Class 2",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-2/"
+      },
+      {
+        "title": "Class 3",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-3/"
+      },
+      {
+        "title": "Class 4",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-4-historical-strategies-for-gender-change/"
+      },
+      {
+        "title": "Class 5",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-5-gender-race-class-and-suffrage/"
+      },
+      {
+        "title": "Class 6",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-6-gender-race-class-and-suffrage-cont/"
+      },
+      {
+        "title": "Class 7",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-7/"
+      },
+      {
+        "title": "Class 8",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-8/"
+      },
+      {
+        "title": "Class 9",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-9-gender-changes-in-1940s-america-a-seedbed-of-feminism/"
+      },
+      {
+        "title": "Class 10",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-10-beyond-suffrage-the-roots-of-the-second-wave-of-the-us-womens-right-movement-world-war-ii-and-the-postwar-era/"
+      },
+      {
+        "title": "Class 11",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-11-the-birth-of-the-second-wave-of-us-feminism-196066/"
+      },
+      {
+        "title": "Class 12",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-12-the-second-wave-of-womens-rights-activism-1963present/"
+      },
+      {
+        "title": "Class 13",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-13-the-second-wave-and-beyond-a-multivocal-intersectional-movement-cont/"
+      },
+      {
+        "title": "Class 14",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-14-introduction-to-socialization-and-gender-roles-culture-interprets-biological-differences/"
+      },
+      {
+        "title": "Class 15",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-15-socialization-race-ethnicity-nationality-and-gender-roles-implications-for-education-and-careers/"
+      },
+      {
+        "title": "Class 16",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-16-representation-of-gender-in-advertising-and-popular-visual-media/"
+      },
+      {
+        "title": "Class 17",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-17-representation-of-gender-in-popular-visual-mediatelevision/"
+      },
+      {
+        "title": "Class 18",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-18-sexualities-and-gender-the-right-to-same-sex-marriage/"
+      },
+      {
+        "title": "Class 19",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-19-crossing-gender-boundaries-transgender-and-gender-equality-movements/"
+      },
+      {
+        "title": "Classes 20 & 21",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/classes-20-21-sexual-self-determination-contraception-and-reproductive-choice-the-legacy-and-defeat-of-roe-v-wade/"
+      },
+      {
+        "title": "Class 22",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-22-gender-in-the-workplace-women-in-stem/"
+      },
+      {
+        "title": "Classes 23 & 24",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/classes-23-24-gender-equality-issues-in-the-workplace-gender-and-stem/"
+      },
+      {
+        "title": "Class 25",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-25-gender-work-and-familiesnational-and-global-dimensions/"
+      },
+      {
+        "title": "Class 26",
+        "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-26-global-issues-contemporary-feminism-course-wrap-up/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/instructor-insights/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/assignments/"
+    },
+    {
+      "title": "Essay 1",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/essay-1/"
+    },
+    {
+      "title": "Oral Presentation",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/oral-presentation/"
+    },
+    {
+      "title": "Essay 2",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/essay-2/"
+    },
+    {
+      "title": "Essay 3",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/essay-3/"
+    },
+    {
+      "title": "Class 1",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-1/"
+    },
+    {
+      "title": "Class 2",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-2/"
+    },
+    {
+      "title": "Class 3",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-3/"
+    },
+    {
+      "title": "Class 4",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-4-historical-strategies-for-gender-change/"
+    },
+    {
+      "title": "Class 5",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-5-gender-race-class-and-suffrage/"
+    },
+    {
+      "title": "Class 6",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-6-gender-race-class-and-suffrage-cont/"
+    },
+    {
+      "title": "Class 7",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-7/"
+    },
+    {
+      "title": "Class 8",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-8/"
+    },
+    {
+      "title": "Class 9",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-9-gender-changes-in-1940s-america-a-seedbed-of-feminism/"
+    },
+    {
+      "title": "Class 10",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-10-beyond-suffrage-the-roots-of-the-second-wave-of-the-us-womens-right-movement-world-war-ii-and-the-postwar-era/"
+    },
+    {
+      "title": "Class 11",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-11-the-birth-of-the-second-wave-of-us-feminism-196066/"
+    },
+    {
+      "title": "Class 12",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-12-the-second-wave-of-womens-rights-activism-1963present/"
+    },
+    {
+      "title": "Class 13",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-13-the-second-wave-and-beyond-a-multivocal-intersectional-movement-cont/"
+    },
+    {
+      "title": "Class 14",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-14-introduction-to-socialization-and-gender-roles-culture-interprets-biological-differences/"
+    },
+    {
+      "title": "Class 15",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-15-socialization-race-ethnicity-nationality-and-gender-roles-implications-for-education-and-careers/"
+    },
+    {
+      "title": "Class 16",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-16-representation-of-gender-in-advertising-and-popular-visual-media/"
+    },
+    {
+      "title": "Class 17",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-17-representation-of-gender-in-popular-visual-mediatelevision/"
+    },
+    {
+      "title": "Class 18",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-18-sexualities-and-gender-the-right-to-same-sex-marriage/"
+    },
+    {
+      "title": "Class 19",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-19-crossing-gender-boundaries-transgender-and-gender-equality-movements/"
+    },
+    {
+      "title": "Classes 20 & 21",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/classes-20-21-sexual-self-determination-contraception-and-reproductive-choice-the-legacy-and-defeat-of-roe-v-wade/"
+    },
+    {
+      "title": "Class 22",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-22-gender-in-the-workplace-women-in-stem/"
+    },
+    {
+      "title": "Classes 23 & 24",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/classes-23-24-gender-equality-issues-in-the-workplace-gender-and-stem/"
+    },
+    {
+      "title": "Class 25",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-25-gender-work-and-familiesnational-and-global-dimensions/"
+    },
+    {
+      "title": "Class 26",
+      "url": "https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/class-26-global-issues-contemporary-feminism-course-wrap-up/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Women's and Gender Studies",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

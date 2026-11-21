@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-317-u-s-social-policy-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/17-317-u-s-social-policy-spring-2006/",
+  "extracted_at": "2026-11-21T18:28:03.675710+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "U.S. Social Policy",
+    "course_number": "17.317",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This subject examines the historical development and contemporary politics of social policy in the United States. We will discuss the kinds of risks individuals face over a lifetime and why some are ameliorated by social policy while others are not (and how the U.S. is similar or different from other countries in this …Show more This subject examines the historical development and contemporary politics of social policy in the United States. We will discuss the kinds of risks individuals face over a lifetime and why some are ameliorated by social policy while others are not (and how the U.S. is similar or different from other countries in this regard). We will examine the policymaking process in the U.S., why some alternatives are implemented and others abandoned, why some interests are privileged over others, and how the designs of policies can feed back and shape politics in a given policy area. Along the way we will examine interactions among political institutions, policy elites, the media, and the mass public.Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science",
+      "Political Science",
+      "American Politics",
+      "Public Administration",
+      "Public Policy",
+      "Social Welfare"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-317-u-s-social-policy-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-317-u-s-social-policy-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-317-u-s-social-policy-spring-2006/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/17-317-u-s-social-policy-spring-2006/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-317-u-s-social-policy-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-317-u-s-social-policy-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-317-u-s-social-policy-spring-2006/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/17-317-u-s-social-policy-spring-2006/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "U.S. Social Policy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

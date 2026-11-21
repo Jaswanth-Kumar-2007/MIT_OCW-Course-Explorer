@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/",
+  "extracted_at": "2026-11-21T22:17:18.632423+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Introduction to Psychology",
+    "course_number": "9.00",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This course surveys questions about human behavior and mental life ranging from how you see to why you fall in love. The great controversies: nature and nurture, free will, consciousness, human differences, self and society. Students are exposed to the range of theoretical perspectives including biological, …Show more This course surveys questions about human behavior and mental life ranging from how you see to why you fall in love. The great controversies: nature and nurture, free will, consciousness, human differences, self and society. Students are exposed to the range of theoretical perspectives including biological, evolutionary, cognitive, and psychoanalytic. One of the best aspects of Psychology is that you are the subject matter. This makes it possible to do many demonstrations in lecture that allow you to experience the topic under study. Lectures work in tandem with the textbook. The course breaks into small recitations sections to allow discussion, oral presentations, and individual contact with instructors.Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Cognitive Science",
+      "Social Science",
+      "Psychology"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Audio Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Audio Lectures and Notes | Assignments | Exams | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Audio Lectures and Notes",
+        "url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/video_galleries/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Audio Lectures and Notes",
+      "url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/video_galleries/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Psychology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

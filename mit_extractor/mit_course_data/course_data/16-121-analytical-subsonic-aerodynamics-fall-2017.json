@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-121-analytical-subsonic-aerodynamics-fall-2017/",
+  "final_url": "https://ocw.mit.edu/courses/16-121-analytical-subsonic-aerodynamics-fall-2017/",
+  "extracted_at": "2026-11-21T18:20:22.149839+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "Analytical Subsonic Aerodynamics",
+    "course_number": "16.121",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2017",
+    "level": "Graduate",
+    "description": "This subject is designed to inform students on the analytical foundations of inviscid subsonic aerodynamics. A primary goal of this subject is to equip students with the scientific rigor, applied mathematical complexity, and physical understanding that form the foundation of classical subsonic aerodynamics. …Show more This subject is designed to inform students on the analytical foundations of inviscid subsonic aerodynamics. A primary goal of this subject is to equip students with the scientific rigor, applied mathematical complexity, and physical understanding that form the foundation of classical subsonic aerodynamics. Perturbation methods that both simplify mathematical complexity and expand physical understanding of critical phenomenon in fluid flow provides a framework for the subject. The subject offers lectures in classical subsonic aerodynamics at the graduate level on inviscid, subsonic, steady flow over slender aerodynamic bodies. Topics will be selected from: fundamentals of fluid mechanics [review]; singular-perturbation methods [introduction, JIT]; similitude; subsonic flows with axial symmetry; linearized subsonic flow; slender body theory; similarity rules for subsonic flows; two-dimensional flow past a wave-shaped wall; thin wing theory; Kaplan’s higher approximations.Show less",
+    "instructors": [],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Aerodynamics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-121-analytical-subsonic-aerodynamics-fall-2017/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-121-analytical-subsonic-aerodynamics-fall-2017/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/16-121-analytical-subsonic-aerodynamics-fall-2017/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-121-analytical-subsonic-aerodynamics-fall-2017/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-121-analytical-subsonic-aerodynamics-fall-2017/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/16-121-analytical-subsonic-aerodynamics-fall-2017/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Analytical Subsonic Aerodynamics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

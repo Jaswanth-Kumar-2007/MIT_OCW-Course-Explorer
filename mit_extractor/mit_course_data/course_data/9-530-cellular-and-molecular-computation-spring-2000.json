@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-530-cellular-and-molecular-computation-spring-2000/",
+  "final_url": "https://ocw.mit.edu/courses/9-530-cellular-and-molecular-computation-spring-2000/",
+  "extracted_at": "2026-11-21T22:22:45.966990+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Cellular and Molecular Computation",
+    "course_number": "9.530",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2000",
+    "level": "Graduate",
+    "description": "Life as an emergent property of networks of chemical reactions involving proteins and nucleic acids. Mathematical theories of metabolism, gene regulation, signal transduction, chemotaxis, excitability, motility, mitosis, development, and immunity. Applications to directed molecular evolution, DNA computing, and …Show more Life as an emergent property of networks of chemical reactions involving proteins and nucleic acids. Mathematical theories of metabolism, gene regulation, signal transduction, chemotaxis, excitability, motility, mitosis, development, and immunity. Applications to directed molecular evolution, DNA computing, and metabolic and genetic engineering.Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Computational Biology",
+      "Science",
+      "Biology",
+      "Cell Biology",
+      "Molecular Biology"
+    ],
+    "learning_resource_types": [
+      "Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-530-cellular-and-molecular-computation-spring-2000/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/9-530-cellular-and-molecular-computation-spring-2000/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-530-cellular-and-molecular-computation-spring-2000/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/9-530-cellular-and-molecular-computation-spring-2000/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-530-cellular-and-molecular-computation-spring-2000/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/9-530-cellular-and-molecular-computation-spring-2000/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-530-cellular-and-molecular-computation-spring-2000/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/9-530-cellular-and-molecular-computation-spring-2000/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Cellular and Molecular Computation",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

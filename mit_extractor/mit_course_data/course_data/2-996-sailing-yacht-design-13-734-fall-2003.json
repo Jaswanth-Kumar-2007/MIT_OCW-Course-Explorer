@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-996-sailing-yacht-design-13-734-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/2-996-sailing-yacht-design-13-734-fall-2003/",
+  "extracted_at": "2026-11-21T19:05:21.789012+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Sailing Yacht Design (13.734)",
+    "course_number": "2.996",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "This subject teaches students, having an initial interest in sailing design, how to design good yachts. Topics covered include hydrostatics, transverse stability, and the incorporation of the design spiral into one’s working methods. Computer aided design (CAD) is used to design the shapes of hulls, appendages …Show more This subject teaches students, having an initial interest in sailing design, how to design good yachts. Topics covered include hydrostatics, transverse stability, and the incorporation of the design spiral into one’s working methods. Computer aided design (CAD) is used to design the shapes of hulls, appendages and decks, and is an important part of this course. The capstone project in this course is the Final Design Project in which each student designs a sailing yacht, complete in all major respects. The central material for this subject is the content of the book Principals of Yacht Design by Larssson and Eliasson (see further description in the syllabus). All the class lectures are based on the material in this book. The figures in the book which are shown in class (but not reproduced on this site), contain the essential material and their meaning is explained in detail during the lecture sessions. Mastery of the material in the book and completing a design project provides the desired and needed education. This course was originally offered in Course 13 (Department of Ocean Engineering) as 13.734. In 2005, ocean engineering subjects became part of Course 2 (Department of Mechanical Engineering), and this course was renumbered 2.996. Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design",
+      "Ocean Engineering"
+    ],
+    "learning_resource_types": [
+      "Exams Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Exams | Projects | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-996-sailing-yacht-design-13-734-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-996-sailing-yacht-design-13-734-fall-2003/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/2-996-sailing-yacht-design-13-734-fall-2003/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/2-996-sailing-yacht-design-13-734-fall-2003/pages/projects/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/2-996-sailing-yacht-design-13-734-fall-2003/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-996-sailing-yacht-design-13-734-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-996-sailing-yacht-design-13-734-fall-2003/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/2-996-sailing-yacht-design-13-734-fall-2003/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/2-996-sailing-yacht-design-13-734-fall-2003/pages/projects/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/2-996-sailing-yacht-design-13-734-fall-2003/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Sailing Yacht Design (13.734)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

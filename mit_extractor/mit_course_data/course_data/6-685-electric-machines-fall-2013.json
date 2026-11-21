@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/",
+  "final_url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/",
+  "extracted_at": "2026-11-21T21:32:54.204151+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Electric Machines",
+    "course_number": "6.685",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2013",
+    "level": "Graduate",
+    "description": "This course teaches the principles and analysis of electromechanical systems. Students will develop analytical techniques for predicting device and system interaction characteristics as well as learn to design major classes of electric machines. Problems used in the course are intended to strengthen understanding of …Show more This course teaches the principles and analysis of electromechanical systems. Students will develop analytical techniques for predicting device and system interaction characteristics as well as learn to design major classes of electric machines. Problems used in the course are intended to strengthen understanding of the phenomena and interactions in electromechanics, and include examples from current research.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Energy",
+      "Electricity",
+      "Technology",
+      "Engineering",
+      "Electrical Engineering",
+      "Electronics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Instructor Insights Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Course Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/instructor-insights/"
+      },
+      {
+        "title": "Course Notes",
+        "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/course-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/instructor-insights/"
+    },
+    {
+      "title": "Course Notes",
+      "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/course-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Electric Machines",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

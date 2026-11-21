@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-361-executing-strategy-for-results-fall-2017/",
+  "final_url": "https://ocw.mit.edu/courses/15-361-executing-strategy-for-results-fall-2017/",
+  "extracted_at": "2026-11-21T18:12:34.465551+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Executing Strategy for Results",
+    "course_number": "15.361",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2017",
+    "level": "Graduate",
+    "description": "This course provides business students an alternative to the mechanistic view of strategy execution that reframes an organization as a complex network of teams continuously adjusting to market conditions and to other teams. The Flexible Execution Model is introduced consisting of seven elements that together shape how …Show more This course provides business students an alternative to the mechanistic view of strategy execution that reframes an organization as a complex network of teams continuously adjusting to market conditions and to other teams. The Flexible Execution Model is introduced consisting of seven elements that together shape how well an organization executes its strategy. Practical tools that help leaders achieve their organizations’ strategic priorities are discussed. The course also explores novel ways to use data including surveys, Glassdoor reviews, and other sources to measure strategy execution and identify what is and is not working.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Entrepreneurship",
+      "Leadership",
+      "Management"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-361-executing-strategy-for-results-fall-2017/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-361-executing-strategy-for-results-fall-2017/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-361-executing-strategy-for-results-fall-2017/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-361-executing-strategy-for-results-fall-2017/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-361-executing-strategy-for-results-fall-2017/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-361-executing-strategy-for-results-fall-2017/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Executing Strategy for Results",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

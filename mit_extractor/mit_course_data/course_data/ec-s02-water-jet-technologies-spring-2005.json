@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/",
+  "extracted_at": "2026-11-21T22:37:40.976835+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Edgerton_Center"
+  ],
+  "course_information": {
+    "title": "Water Jet Technologies",
+    "course_number": "EC.S02",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "In this Public Service Design Seminar (PSDS), we will design and build products with developmentally disabled students at the Protestant Guild Learning Center in Waltham, MA. The class will work closely with community clients to make sure that what is developed is helpful and functional. These products will be built …Show more In this Public Service Design Seminar (PSDS), we will design and build products with developmentally disabled students at the Protestant Guild Learning Center in Waltham, MA. The class will work closely with community clients to make sure that what is developed is helpful and functional. These products will be built using the Hobby Shop equipment, the water jet machine in particular. Over the course of the seminar, this class will teach students how to use the OMAX® Jet Machining Center commonly called the water jet and associated OMAX® software. The product development process will also be detailed in depth: determining customer needs, concept development, prototyping, design, and manufacturing.Show less",
+    "instructors": [
+      "Kenneth Stone",
+      "Alea Teeters"
+    ],
+    "departments": [
+      "Edgerton_Center",
+      "Edgerton Center"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design"
+    ],
+    "learning_resource_types": [
+      "Design Assignments with Examples Lecture Notes Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/ec-s02-water-jet-technologies-spring-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Water Jet Technologies",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

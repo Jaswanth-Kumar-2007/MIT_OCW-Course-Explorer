@@ -1,0 +1,68 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-18-012-algebra-ii-student-notes-spring-2022/",
+  "final_url": "https://ocw.mit.edu/courses/res-18-012-algebra-ii-student-notes-spring-2022/",
+  "extracted_at": "2026-11-21T23:04:46.183722+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Algebra II Student Notes",
+    "course_number": "RES.18-012",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2022",
+    "level": "Undergraduate",
+    "description": "Algebra II is the second semester of a year-long introduction to modern algebra. The course focuses on group representations, rings, ideals, fields, polynomial rings, modules, factorization, integers in quadratic number fields, field extensions, and Galois theory. These notes, which were created by students in a recent …Show more Algebra II is the second semester of a year-long introduction to modern algebra. The course focuses on group representations, rings, ideals, fields, polynomial rings, modules, factorization, integers in quadratic number fields, field extensions, and Galois theory. These notes, which were created by students in a recent on-campus 18.702 Algebra II class, are offered here to supplement the materials included in OCW’s version of 18.702. They have not been checked for accuracy by the instructors of that class or by other MIT faculty members. Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Algebra and Number Theory"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Student Notes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Student Notes",
+        "url": "https://ocw.mit.edu/courses/res-18-012-algebra-ii-student-notes-spring-2022/pages/student-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Student Notes",
+      "url": "https://ocw.mit.edu/courses/res-18-012-algebra-ii-student-notes-spring-2022/pages/student-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Algebra II Student Notes",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

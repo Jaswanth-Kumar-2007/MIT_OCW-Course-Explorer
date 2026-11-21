@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-261-philosophy-of-love-in-the-western-world-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/24-261-philosophy-of-love-in-the-western-world-fall-2004/",
+  "extracted_at": "2026-11-21T20:29:43.869248+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "Philosophy of Love in the Western World",
+    "course_number": "24.261",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This course is a seminar on the nature of love and sex, approached as topics both in philosophy and in literature. Readings from recent philosophy as well as classic myths of love that occur in works of literature and lend themselves to philosophical analysis.",
+    "instructors": [],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Linguistics and Philosophy"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Philosophy"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Video Lectures | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-261-philosophy-of-love-in-the-western-world-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/24-261-philosophy-of-love-in-the-western-world-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/24-261-philosophy-of-love-in-the-western-world-fall-2004/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/24-261-philosophy-of-love-in-the-western-world-fall-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-261-philosophy-of-love-in-the-western-world-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/24-261-philosophy-of-love-in-the-western-world-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/24-261-philosophy-of-love-in-the-western-world-fall-2004/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/24-261-philosophy-of-love-in-the-western-world-fall-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Philosophy of Love in the Western World",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/",
+  "final_url": "https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/",
+  "extracted_at": "2026-11-21T17:45:10.141305+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Architecture",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Introduction to Urban Design and Development",
+    "course_number": "11.301J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2016",
+    "level": "Graduate",
+    "description": "This course examines both the structure of cities and the ways they can be changed. It introduces graduate students to theories about how cities are formed, and the practice of urban design and development, using U.S. and international examples. The course is organized into two parts: Part 1 analyzes the forces which …Show more This course examines both the structure of cities and the ways they can be changed. It introduces graduate students to theories about how cities are formed, and the practice of urban design and development, using U.S. and international examples. The course is organized into two parts: Part 1 analyzes the forces which act to shape and to change cities; Part 2 surveys key models of physical form and social intervention that have been deployed to resolve competing forces acting on the city. This course includes models of urban analysis, contemporary theories of urban design, and implementation strategies. Lectures in this course are supplemented by discussion periods, student work, and field trips.Show less",
+    "instructors": [
+      "Prof. Dennis Frenchman",
+      "Colleen Xi Qiu"
+    ],
+    "departments": [
+      "Architecture",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Social Science",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/pages/assignments/"
+      },
+      {
+        "title": "Assignment 1: Urban Change",
+        "url": "https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/pages/assignments/assignment-1/"
+      },
+      {
+        "title": "Assignment 2: Urban Plans",
+        "url": "https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/pages/assignments/assignment-2-urban-plans/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/pages/assignments/"
+    },
+    {
+      "title": "Assignment 1: Urban Change",
+      "url": "https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/pages/assignments/assignment-1/"
+    },
+    {
+      "title": "Assignment 2: Urban Plans",
+      "url": "https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/pages/assignments/assignment-2-urban-plans/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Urban Design and Development",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

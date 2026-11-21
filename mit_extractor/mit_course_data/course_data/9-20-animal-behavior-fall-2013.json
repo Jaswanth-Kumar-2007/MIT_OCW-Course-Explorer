@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/",
+  "final_url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/",
+  "extracted_at": "2026-11-21T22:19:56.516423+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Animal Behavior",
+    "course_number": "9.20",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "The introductory topics will cover various approaches to the study of animals and their behavior. Key concepts in studies of animal behavior, emphasizing ethology, are covered in class and in the assigned readings from Scott (2005), supplemented by selections from other books, especially from classics in the field as …Show more The introductory topics will cover various approaches to the study of animals and their behavior. Key concepts in studies of animal behavior, emphasizing ethology, are covered in class and in the assigned readings from Scott (2005), supplemented by selections from other books, especially from classics in the field as well as selected videos. Next, key concepts in sociobiology are covered using readings from Alcock (2001), supplemented by selections from additional books and some video presentations.Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Ecology",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Lecture Audio Lecture Notes Presentation Assignments with Examples Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Viewings | Lecture Notes | Audio Lectures | Assignments | Final Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Viewings",
+        "url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/pages/readings-and-viewings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/pages/lecture-notes/"
+      },
+      {
+        "title": "Audio Lectures",
+        "url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/video_galleries/audio-lectures/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/pages/assignments/"
+      },
+      {
+        "title": "Final Projects",
+        "url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/pages/final-projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Viewings",
+      "url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/pages/readings-and-viewings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/pages/lecture-notes/"
+    },
+    {
+      "title": "Audio Lectures",
+      "url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/video_galleries/audio-lectures/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/pages/assignments/"
+    },
+    {
+      "title": "Final Projects",
+      "url": "https://ocw.mit.edu/courses/9-20-animal-behavior-fall-2013/pages/final-projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Animal Behavior",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

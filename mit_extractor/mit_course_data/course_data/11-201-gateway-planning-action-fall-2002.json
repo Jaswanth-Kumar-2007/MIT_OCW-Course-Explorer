@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2002/",
+  "extracted_at": "2026-11-21T17:43:47.383811+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Gateway: Planning Action",
+    "course_number": "11.201",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Graduate",
+    "description": "This class introduces first semester MCP students to the persistent themes and challenges facing planners. The goals of this class are: to excite students about their chosen profession; to offer a theoretical framework for thinking about the kinds of interventions that planners are expected to take; to introduce …Show more This class introduces first semester MCP students to the persistent themes and challenges facing planners. The goals of this class are: to excite students about their chosen profession; to offer a theoretical framework for thinking about the kinds of interventions that planners are expected to take; to introduce students to some of the most interesting and challenging theoretical debates in the planning field; and to press students to think about the best way of using their time to ensure their own personal professional development. Show less",
+    "instructors": [
+      "Prof. Diane Davis",
+      "Prof. Langley Keyes",
+      "Prof. Lawrence Susskind"
+    ],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Social Science",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Presentation Assignments Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2002/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2002/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2002/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2002/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2002/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2002/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2002/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2002/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Gateway: Planning Action",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

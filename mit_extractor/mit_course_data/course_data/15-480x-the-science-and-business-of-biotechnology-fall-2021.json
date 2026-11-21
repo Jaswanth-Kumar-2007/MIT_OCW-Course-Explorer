@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-480x-the-science-and-business-of-biotechnology-fall-2021/",
+  "final_url": "https://ocw.mit.edu/courses/15-480x-the-science-and-business-of-biotechnology-fall-2021/",
+  "extracted_at": "2026-11-21T18:13:49.465497+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "The Science and Business of Biotechnology",
+    "course_number": "15.480X",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2021",
+    "level": "Graduate",
+    "description": "This course focuses on early-stage biotechnology companies with particular emphasis on understanding the underlying science, technology, and disease targets—together with the application of novel business structures and financing methods—to facilitate drug discovery, clinical development, and greater patient access to …Show more This course focuses on early-stage biotechnology companies with particular emphasis on understanding the underlying science, technology, and disease targets—together with the application of novel business structures and financing methods—to facilitate drug discovery, clinical development, and greater patient access to new therapies. The course was created for MITx as a collaboration between the Whitehead Institute and the Sloan School of Management and is now archived on the Open Learning Library (OLL), which is free to use. You have the option to sign up and enroll in each module if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [
+      "Prof. Andrew Lo",
+      "Prof. Harvey F. Lodish",
+      "Zied Ben Chaouch"
+    ],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Entrepreneurship",
+      "Finance",
+      "Management",
+      "Health and Medicine",
+      "Biomedical Enterprise"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "The Science and Business of Biotechnology",
+        "url": "https://ocw.mit.edu/courses/15-480x-the-science-and-business-of-biotechnology-fall-2021/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "The Science and Business of Biotechnology",
+      "url": "https://ocw.mit.edu/courses/15-480x-the-science-and-business-of-biotechnology-fall-2021/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "The Science and Business of Biotechnology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

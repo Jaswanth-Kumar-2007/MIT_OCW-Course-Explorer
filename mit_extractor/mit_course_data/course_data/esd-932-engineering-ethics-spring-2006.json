@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/",
+  "extracted_at": "2026-11-21T22:48:22.833569+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Engineering_System_and_Divison"
+  ],
+  "course_information": {
+    "title": "Engineering Ethics",
+    "course_number": "ESD.932",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This course introduces the theory and the practice of engineering ethics using a multi-disciplinary and cross-cultural approach. Theory includes ethics and philosophy of engineering. Historical cases are taken primarily from the scholarly literatures on engineering ethics, and hypothetical cases are written by …Show more This course introduces the theory and the practice of engineering ethics using a multi-disciplinary and cross-cultural approach. Theory includes ethics and philosophy of engineering. Historical cases are taken primarily from the scholarly literatures on engineering ethics, and hypothetical cases are written by students. Each student will write a story by selecting an ancestor or mythic hero as a substitute for a character in a historical case. Students will compare these cases and recommend action.Show less",
+    "instructors": [],
+    "departments": [
+      "Engineering_System_and_Divison",
+      "Engineering Systems Division"
+    ],
+    "topics": [
+      "Business",
+      "Business Ethics",
+      "Engineering",
+      "Humanities",
+      "Philosophy",
+      "Ethics"
+    ],
+    "learning_resource_types": [
+      "Lecture Audio"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Audio Lectures"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/pages/assignments/"
+      },
+      {
+        "title": "Audio Lectures",
+        "url": "https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/video_galleries/audio-lectures/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/pages/assignments/"
+    },
+    {
+      "title": "Audio Lectures",
+      "url": "https://ocw.mit.edu/courses/esd-932-engineering-ethics-spring-2006/video_galleries/audio-lectures/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Engineering Ethics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

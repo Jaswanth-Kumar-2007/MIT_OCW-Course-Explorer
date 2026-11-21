@@ -1,0 +1,160 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/",
+  "final_url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/",
+  "extracted_at": "2026-11-21T21:57:27.112371+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Programming for the Puzzled",
+    "course_number": "6.S095",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2018",
+    "level": "Undergraduate",
+    "description": "This class builds a bridge between the recreational world of algorithmic puzzles (puzzles that can be solved by algorithms) and the pragmatic world of computer programming, teaching students to program while solving puzzles. Python syntax and semantics required to understand the code are explained as needed for each …Show more This class builds a bridge between the recreational world of algorithmic puzzles (puzzles that can be solved by algorithms) and the pragmatic world of computer programming, teaching students to program while solving puzzles. Python syntax and semantics required to understand the code are explained as needed for each puzzle.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures",
+      "Programming Languages"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Programming Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Puzzle 1: You Will All Conform | Puzzle 2: The Best Time to Party | Puzzle 3: You Can Read Minds | Puzzle 4: Please Do Break the Crystal | Puzzle 5: Keep Those Queens Apart | Puzzle 6: A Profusion of Queens | Puzzle 7: Tile That Courtyard Please | Puzzle 8: You Won't Want to Play Sudoku Again | Puzzle 9: The Disorganized Handyman | Puzzle 10: A Weekend to Remember | Puzzle 11: Memory Serves You Well"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/syllabus/"
+      },
+      {
+        "title": "Puzzle 1: You Will All Conform",
+        "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-1-you-will-all-conform/"
+      },
+      {
+        "title": "Puzzle 2: The Best Time to Party",
+        "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-2-the-best-time-to-party/"
+      },
+      {
+        "title": "Puzzle 3: You Can Read Minds",
+        "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-3-you-can-read-minds/"
+      },
+      {
+        "title": "Puzzle 4: Please Do Break the Crystal",
+        "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-4-please-do-break-the-crystal/"
+      },
+      {
+        "title": "Puzzle 5: Keep Those Queens Apart",
+        "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-5-keep-those-queens-apart/"
+      },
+      {
+        "title": "Puzzle 6: A Profusion of Queens",
+        "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-6-a-profusion-of-queens/"
+      },
+      {
+        "title": "Puzzle 7: Tile That Courtyard Please",
+        "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-7-tile-that-courtyard-please/"
+      },
+      {
+        "title": "Puzzle 8: You Won't Want to Play Sudoku Again",
+        "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-8-you-wont-want-to-play-sudoku-again/"
+      },
+      {
+        "title": "Puzzle 9: The Disorganized Handyman",
+        "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-9-the-disorganized-handyman/"
+      },
+      {
+        "title": "Puzzle 10: A Weekend to Remember",
+        "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-10-a-weekend-to-remember/"
+      },
+      {
+        "title": "Puzzle 11: Memory Serves You Well",
+        "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-11-memory-serves-you-well/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/syllabus/"
+    },
+    {
+      "title": "Puzzle 1: You Will All Conform",
+      "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-1-you-will-all-conform/"
+    },
+    {
+      "title": "Puzzle 2: The Best Time to Party",
+      "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-2-the-best-time-to-party/"
+    },
+    {
+      "title": "Puzzle 3: You Can Read Minds",
+      "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-3-you-can-read-minds/"
+    },
+    {
+      "title": "Puzzle 4: Please Do Break the Crystal",
+      "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-4-please-do-break-the-crystal/"
+    },
+    {
+      "title": "Puzzle 5: Keep Those Queens Apart",
+      "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-5-keep-those-queens-apart/"
+    },
+    {
+      "title": "Puzzle 6: A Profusion of Queens",
+      "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-6-a-profusion-of-queens/"
+    },
+    {
+      "title": "Puzzle 7: Tile That Courtyard Please",
+      "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-7-tile-that-courtyard-please/"
+    },
+    {
+      "title": "Puzzle 8: You Won't Want to Play Sudoku Again",
+      "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-8-you-wont-want-to-play-sudoku-again/"
+    },
+    {
+      "title": "Puzzle 9: The Disorganized Handyman",
+      "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-9-the-disorganized-handyman/"
+    },
+    {
+      "title": "Puzzle 10: A Weekend to Remember",
+      "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-10-a-weekend-to-remember/"
+    },
+    {
+      "title": "Puzzle 11: Memory Serves You Well",
+      "url": "https://ocw.mit.edu/courses/6-s095-programming-for-the-puzzled-january-iap-2018/pages/puzzle-11-memory-serves-you-well/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Programming for the Puzzled",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

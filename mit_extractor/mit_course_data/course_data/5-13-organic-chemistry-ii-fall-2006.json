@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/",
+  "extracted_at": "2026-11-21T21:06:35.030246+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "CHemistry"
+  ],
+  "course_information": {
+    "title": "Organic Chemistry II",
+    "course_number": "5.13",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This intermediate organic chemistry course focuses on the methods used to identify the structure of organic molecules, advanced principles of organic stereochemistry, organic reaction mechanisms, and methods used for the synthesis of organic compounds. Additional special topics include illustrating the role of organic …Show more This intermediate organic chemistry course focuses on the methods used to identify the structure of organic molecules, advanced principles of organic stereochemistry, organic reaction mechanisms, and methods used for the synthesis of organic compounds. Additional special topics include illustrating the role of organic chemistry in biology, medicine, and industry.Show less",
+    "instructors": [
+      "Dr. Kimberly Berkowski",
+      "Prof. Timothy F. Jamison"
+    ],
+    "departments": [
+      "CHemistry",
+      "Chemistry"
+    ],
+    "topics": [
+      "Science",
+      "Chemistry",
+      "Organic Chemistry"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Organic Chemistry II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

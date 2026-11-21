@@ -1,0 +1,195 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/",
+  "extracted_at": "2026-11-21T23:00:39.512391+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Media_Arts_and_Sciences"
+  ],
+  "course_information": {
+    "title": "Affective Computing",
+    "course_number": "MAS.630",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Graduate",
+    "description": "This course instructs students on how to develop technologies that help people measure and communicate emotion, that respectfully read and that intelligently respond to emotion, and have internal mechanisms inspired by the useful roles emotions play.",
+    "instructors": [],
+    "departments": [
+      "Media_Arts_and_Sciences",
+      "Media Arts and Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Science",
+      "Cognitive Science",
+      "Social Science",
+      "Psychology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Final Project"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/"
+      },
+      {
+        "title": "Assignment 1",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-1/"
+      },
+      {
+        "title": "Assignment 2",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-2/"
+      },
+      {
+        "title": "Assignment 3",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-3/"
+      },
+      {
+        "title": "Assignment 4",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-4/"
+      },
+      {
+        "title": "Assignment 5",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-5/"
+      },
+      {
+        "title": "Assignment 6",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-6/"
+      },
+      {
+        "title": "Assignment 7",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-7/"
+      },
+      {
+        "title": "Assignment 8",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-8/"
+      },
+      {
+        "title": "Final Project",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/final-project/"
+      },
+      {
+        "title": "Project Proposal",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/final-project/project-proposal/"
+      },
+      {
+        "title": "Presentations",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/final-project/presentations/"
+      },
+      {
+        "title": "Written Report",
+        "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/final-project/written-report/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/"
+    },
+    {
+      "title": "Assignment 1",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-1/"
+    },
+    {
+      "title": "Assignment 2",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-2/"
+    },
+    {
+      "title": "Assignment 3",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-3/"
+    },
+    {
+      "title": "Assignment 4",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-4/"
+    },
+    {
+      "title": "Assignment 5",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-5/"
+    },
+    {
+      "title": "Assignment 6",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-6/"
+    },
+    {
+      "title": "Assignment 7",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-7/"
+    },
+    {
+      "title": "Assignment 8",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/assignments/assignment-8/"
+    },
+    {
+      "title": "Final Project",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/final-project/"
+    },
+    {
+      "title": "Project Proposal",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/final-project/project-proposal/"
+    },
+    {
+      "title": "Presentations",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/final-project/presentations/"
+    },
+    {
+      "title": "Written Report",
+      "url": "https://ocw.mit.edu/courses/mas-630-affective-computing-fall-2015/pages/final-project/written-report/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Affective Computing",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

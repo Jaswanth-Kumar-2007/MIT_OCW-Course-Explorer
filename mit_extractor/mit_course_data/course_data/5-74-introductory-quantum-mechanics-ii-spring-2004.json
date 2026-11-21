@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/",
+  "extracted_at": "2026-11-21T21:12:24.091789+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "CHemistry"
+  ],
+  "course_information": {
+    "title": "Introductory Quantum Mechanics II",
+    "course_number": "5.74",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This course covers time-dependent quantum mechanics and spectroscopy. Topics include perturbation theory, two-level systems, light-matter interactions, relaxation in quantum systems, correlation functions and linear response theory, and nonlinear spectroscopy.",
+    "instructors": [
+      "Prof. Robert Field",
+      "Prof. Andrei Tokmakoff"
+    ],
+    "departments": [
+      "CHemistry",
+      "Chemistry"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Spectroscopy",
+      "Science",
+      "Physics",
+      "Quantum Mechanics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Video Lectures"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/pages/assignments/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/pages/video-lectures/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/pages/assignments/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/pages/video-lectures/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introductory Quantum Mechanics II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

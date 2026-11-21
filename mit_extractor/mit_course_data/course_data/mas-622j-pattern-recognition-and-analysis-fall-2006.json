@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/mas-622j-pattern-recognition-and-analysis-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/mas-622j-pattern-recognition-and-analysis-fall-2006/",
+  "extracted_at": "2026-11-21T23:00:36.323703+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering",
+    "Media_Arts_and_Sciences"
+  ],
+  "course_information": {
+    "title": "Pattern Recognition and Analysis",
+    "course_number": "MAS.622J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This class deals with the fundamentals of characterizing and recognizing patterns and features of interest in numerical data. We discuss the basic tools and theory for signal understanding problems with applications to user modeling, affect recognition, speech recognition and understanding, computer vision, …Show more This class deals with the fundamentals of characterizing and recognizing patterns and features of interest in numerical data. We discuss the basic tools and theory for signal understanding problems with applications to user modeling, affect recognition, speech recognition and understanding, computer vision, physiological analysis, and more. We also cover decision theory, statistical classification, maximum likelihood and Bayesian estimation, nonparametric methods, unsupervised learning and clustering. Additional topics on machine and human learning from active research are also talked about in the class.Show less",
+    "instructors": [
+      "Media Lab Faculty and Staff",
+      "Bo Morgan",
+      "Prof. Rosalind W. Picard",
+      "Andrea Thomaz"
+    ],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Media_Arts_and_Sciences",
+      "Media Arts and Sciences",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Signal Processing",
+      "Mathematics",
+      "Probability and Statistics",
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Problem Sets Programming Assignments Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/mas-622j-pattern-recognition-and-analysis-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/mas-622j-pattern-recognition-and-analysis-fall-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/mas-622j-pattern-recognition-and-analysis-fall-2006/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/mas-622j-pattern-recognition-and-analysis-fall-2006/pages/projects/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/mas-622j-pattern-recognition-and-analysis-fall-2006/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/mas-622j-pattern-recognition-and-analysis-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/mas-622j-pattern-recognition-and-analysis-fall-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/mas-622j-pattern-recognition-and-analysis-fall-2006/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/mas-622j-pattern-recognition-and-analysis-fall-2006/pages/projects/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/mas-622j-pattern-recognition-and-analysis-fall-2006/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Pattern Recognition and Analysis",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

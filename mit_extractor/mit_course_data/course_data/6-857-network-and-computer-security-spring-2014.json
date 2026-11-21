@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/",
+  "final_url": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/",
+  "extracted_at": "2026-11-21T21:42:55.439269+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Network and Computer Security",
+    "course_number": "6.857",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2014",
+    "level": "Graduate",
+    "description": "6.857 Network and Computer Security is an upper-level undergraduate, first-year graduate course on network and computer security. It fits within the Computer Systems and Architecture Engineering concentration.",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Computer Networks",
+      "Cryptography",
+      "Social Science",
+      "Public Administration",
+      "Security Studies"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Set Solutions Problem Sets Programming Assignments Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes and Readings | Assignments | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes and Readings",
+        "url": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/pages/lecture-notes-and-readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes and Readings",
+      "url": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/pages/lecture-notes-and-readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Network and Computer Security",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

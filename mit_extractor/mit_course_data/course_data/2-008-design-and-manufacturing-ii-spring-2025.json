@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/",
+  "final_url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/",
+  "extracted_at": "2026-11-21T18:56:05.707986+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Design and Manufacturing II",
+    "course_number": "2.008",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2025",
+    "level": "Undergraduate",
+    "description": "This course introduces you to modern manufacturing with four areas of emphasis: manufacturing processes, equipment/control, systems, and design for manufacturing. The course exposes you to integration of engineering disciplines for determining manufacturing rate, cost, quality, and flexibility. Topics include process …Show more This course introduces you to modern manufacturing with four areas of emphasis: manufacturing processes, equipment/control, systems, and design for manufacturing. The course exposes you to integration of engineering disciplines for determining manufacturing rate, cost, quality, and flexibility. Topics include process physics, equipment design and control, quality, design for manufacturing, and systems design and operation. Labs are integral parts of the course, and expose you to various manufacturing fundamentals and practices.Show less",
+    "instructors": [
+      "Prof. Jung-Hoon Chun",
+      "Dr. Josh Ramos"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Business",
+      "Operations Management",
+      "Engineering",
+      "Materials Science and Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design",
+      "Systems Engineering",
+      "Systems Design"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Homework | Quizzes | Yo-Yo Project"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/lists/lecture-notes/"
+      },
+      {
+        "title": "Homework",
+        "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/lists/homework/"
+      },
+      {
+        "title": "Quizzes",
+        "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/lists/quizzes/"
+      },
+      {
+        "title": "Yo-Yo Project",
+        "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/pages/yo-yo-project/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/lists/lecture-notes/"
+    },
+    {
+      "title": "Homework",
+      "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/lists/homework/"
+    },
+    {
+      "title": "Quizzes",
+      "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/lists/quizzes/"
+    },
+    {
+      "title": "Yo-Yo Project",
+      "url": "https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/pages/yo-yo-project/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Design and Manufacturing II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

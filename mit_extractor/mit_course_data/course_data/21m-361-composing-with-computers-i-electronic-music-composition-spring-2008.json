@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-361-composing-with-computers-i-electronic-music-composition-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/21m-361-composing-with-computers-i-electronic-music-composition-spring-2008/",
+  "extracted_at": "2026-11-21T20:02:32.618240+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Composing with Computers I (Electronic Music Composition)",
+    "course_number": "21M.361",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "This class explores sound and what can be done with it. Sources are recorded from students’ surroundings - sampled and electronically generated (both analog and digital). Assignments include composing with the sampled sounds, feedback, and noise, using digital signal processing (DSP), convolution, algorithms, and …Show more This class explores sound and what can be done with it. Sources are recorded from students’ surroundings - sampled and electronically generated (both analog and digital). Assignments include composing with the sampled sounds, feedback, and noise, using digital signal processing (DSP), convolution, algorithms, and simple mixing. The class focuses on sonic and compositional aspects rather than technology, math, or acoustics, though these are examined in varying detail. Students complete weekly composition and listening assignments; material for the latter is drawn from sound art, experimental electronica, conventional and non-conventional classical electronic works, popular music, and previous students’ compositions.Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Digital Media",
+      "Music",
+      "Music Theory"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments with Examples Music Audio"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Labs | Assignments | Listening"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-361-composing-with-computers-i-electronic-music-composition-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/21m-361-composing-with-computers-i-electronic-music-composition-spring-2008/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-361-composing-with-computers-i-electronic-music-composition-spring-2008/pages/assignments/"
+      },
+      {
+        "title": "Listening",
+        "url": "https://ocw.mit.edu/courses/21m-361-composing-with-computers-i-electronic-music-composition-spring-2008/pages/listening/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-361-composing-with-computers-i-electronic-music-composition-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/21m-361-composing-with-computers-i-electronic-music-composition-spring-2008/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-361-composing-with-computers-i-electronic-music-composition-spring-2008/pages/assignments/"
+    },
+    {
+      "title": "Listening",
+      "url": "https://ocw.mit.edu/courses/21m-361-composing-with-computers-i-electronic-music-composition-spring-2008/pages/listening/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Composing with Computers I (Electronic Music Composition)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

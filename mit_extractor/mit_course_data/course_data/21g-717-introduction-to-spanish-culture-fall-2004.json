@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-717-introduction-to-spanish-culture-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/21g-717-introduction-to-spanish-culture-fall-2004/",
+  "extracted_at": "2026-11-21T19:27:00.997989+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "Introduction to Spanish Culture",
+    "course_number": "21G.717",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This course has several purposes. The major concern will be the examination of Spanish culture including Spain’s history, architecture, art, literature and film, to determine if there is a uniquely Spanish manner of seeing and understanding the world - one which emerges as clearly distinct from our own and that …Show more This course has several purposes. The major concern will be the examination of Spanish culture including Spain’s history, architecture, art, literature and film, to determine if there is a uniquely Spanish manner of seeing and understanding the world - one which emerges as clearly distinct from our own and that of other Western European nations.Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Ethnography",
+      "Society",
+      "European and Russian Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-717-introduction-to-spanish-culture-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21g-717-introduction-to-spanish-culture-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-717-introduction-to-spanish-culture-fall-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-717-introduction-to-spanish-culture-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21g-717-introduction-to-spanish-culture-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-717-introduction-to-spanish-culture-fall-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Spanish Culture",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

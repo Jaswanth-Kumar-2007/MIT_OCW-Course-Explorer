@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21a-501j-art-craft-science-fall-2024/",
+  "final_url": "https://ocw.mit.edu/courses/21a-501j-art-craft-science-fall-2024/",
+  "extracted_at": "2026-11-21T19:14:32.988539+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology",
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Art, Craft, Science",
+    "course_number": "21A.501J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2024",
+    "level": "Undergraduate",
+    "description": "This course examines how people learn, practice, and evaluate traditional and contemporary craft techniques. Social science theories of design, embodiment, apprenticeship learning, skill, labor, expertise, and tacit knowledge are used to explore distinctions among art, craft, and science. It also discusses the …Show more This course examines how people learn, practice, and evaluate traditional and contemporary craft techniques. Social science theories of design, embodiment, apprenticeship learning, skill, labor, expertise, and tacit knowledge are used to explore distinctions among art, craft, and science. It also discusses the commoditization of craft into market goods, collectible art, and tourism industries. Ethnographic and historical case studies include textiles, Shaker furniture, glassblowing, quilting, cheesemaking, industrial design, home and professional cooking, factory and laboratory work, and CAD/CAM. Demonstrations, optional field trips, and/or hands-on craft projects may be included.Show less",
+    "instructors": [],
+    "departments": [
+      "Anthropology",
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Visual Arts",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments with Examples Readings Student Work Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21a-501j-art-craft-science-fall-2024/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21a-501j-art-craft-science-fall-2024/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21a-501j-art-craft-science-fall-2024/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21a-501j-art-craft-science-fall-2024/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21a-501j-art-craft-science-fall-2024/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21a-501j-art-craft-science-fall-2024/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Art, Craft, Science",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

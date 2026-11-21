@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/es-s60-the-art-and-science-of-happiness-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/es-s60-the-art-and-science-of-happiness-spring-2013/",
+  "extracted_at": "2026-11-21T22:41:33.529957+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Experimental_Study_Group"
+  ],
+  "course_information": {
+    "title": "The Art and Science of Happiness",
+    "course_number": "ES.S60",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "This seminar looks at current theories on happiness and positive psychology as well as practical implications of those theories for our own lives. It explores the concept of happiness, different cultural definitions of happiness, and the connection between happiness, optimism, and meaning. Also explored are practical …Show more This seminar looks at current theories on happiness and positive psychology as well as practical implications of those theories for our own lives. It explores the concept of happiness, different cultural definitions of happiness, and the connection between happiness, optimism, and meaning. Also explored are practical strategies for creating more opportunities for happiness in our lives and for learning how to deal more effectively with sources of unhappiness. This seminar is part of the Experimental Study Group at MIT. Show less",
+    "instructors": [],
+    "departments": [
+      "Experimental_Study_Group",
+      "Experimental Study Group"
+    ],
+    "topics": [
+      "Social Science",
+      "Psychology"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/es-s60-the-art-and-science-of-happiness-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/es-s60-the-art-and-science-of-happiness-spring-2013/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/es-s60-the-art-and-science-of-happiness-spring-2013/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/es-s60-the-art-and-science-of-happiness-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/es-s60-the-art-and-science-of-happiness-spring-2013/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/es-s60-the-art-and-science-of-happiness-spring-2013/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Art and Science of Happiness",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

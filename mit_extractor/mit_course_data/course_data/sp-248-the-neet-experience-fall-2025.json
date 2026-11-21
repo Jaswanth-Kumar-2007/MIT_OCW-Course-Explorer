@@ -1,0 +1,119 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/",
+  "final_url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/",
+  "extracted_at": "2026-11-21T23:09:16.601103+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "SPecial_Programs"
+  ],
+  "course_information": {
+    "title": "The NEET Experience",
+    "course_number": "SP.248",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2025",
+    "level": "Undergraduate",
+    "description": "SP.248 gives first-year students an opportunity to explore various interdisciplinary domains, or threads: autonomous machines, climate and sustainability systems, digital cities, and living machines, all of which are a part of the New Engineering Education Transformation (NEET) program. Students gain knowledge and …Show more SP.248 gives first-year students an opportunity to explore various interdisciplinary domains, or threads: autonomous machines, climate and sustainability systems, digital cities, and living machines, all of which are a part of the New Engineering Education Transformation (NEET) program. Students gain knowledge and skills in those domains through interactions with NEET faculty, instructors, and students, and exercise their algorithmic, creative, and systems thinking through team-based challenges taken from those domains.Show less",
+    "instructors": [
+      "Dr. Rea Lavi",
+      "Dr. Cong Cong",
+      "Dr. Greg Long",
+      "Dr. Nathan Melenbrink",
+      "Dr. Mehdi Salek"
+    ],
+    "departments": [
+      "SPecial_Programs",
+      "Special Programs"
+    ],
+    "topics": [
+      "Energy",
+      "Climate",
+      "Engineering",
+      "Biological Engineering",
+      "Civil Engineering",
+      "Electrical Engineering",
+      "Systems Engineering"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Editable Files Instructor Insights"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Instructor's Guide | Instructor Insights | Preparation Assignments | Application Assignments | Reflection Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Instructor's Guide",
+        "url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/pages/instructors-guide/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/pages/instructor-insights/"
+      },
+      {
+        "title": "Fall 2023 Interview",
+        "url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/pages/fall-2023-interview/"
+      },
+      {
+        "title": "Preparation Assignments",
+        "url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/pages/preparation-assignments/"
+      },
+      {
+        "title": "Application Assignments",
+        "url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/pages/application-assignments/"
+      },
+      {
+        "title": "Reflection Assignments",
+        "url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/pages/reflection-assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Instructor's Guide",
+      "url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/pages/instructors-guide/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/pages/instructor-insights/"
+    },
+    {
+      "title": "Fall 2023 Interview",
+      "url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/pages/fall-2023-interview/"
+    },
+    {
+      "title": "Preparation Assignments",
+      "url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/pages/preparation-assignments/"
+    },
+    {
+      "title": "Application Assignments",
+      "url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/pages/application-assignments/"
+    },
+    {
+      "title": "Reflection Assignments",
+      "url": "https://ocw.mit.edu/courses/sp-248-the-neet-experience-fall-2025/pages/reflection-assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The NEET Experience",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

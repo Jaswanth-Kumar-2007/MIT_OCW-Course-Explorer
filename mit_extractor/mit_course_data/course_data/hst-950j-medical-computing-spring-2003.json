@@ -1,0 +1,115 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-950j-medical-computing-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/hst-950j-medical-computing-spring-2003/",
+  "extracted_at": "2026-11-21T22:59:30.482598+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Medical Computing",
+    "course_number": "HST.950J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "The focus of the course is on medical science and practice in the age of automation and the genome, both present and future. It ncludes an analysis of the computational needs of clinical medicine, a review systems and approaches that have been used to support those needs, and an examination of new technologies.",
+    "instructors": [
+      "Prof. Isaac Kohane",
+      "Prof. Lucila Ohno-Machado",
+      "Prof. Peter Szolovits"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Health_Sciences_and_Technology",
+      "Health Sciences and Technology",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Business",
+      "Information Technology",
+      "Engineering",
+      "Biological Engineering",
+      "Computational Biology",
+      "Computer Science",
+      "Data Mining",
+      "Health and Medicine",
+      "Biomedical Instrumentation",
+      "Biomedicine"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/hst-950j-medical-computing-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/hst-950j-medical-computing-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/hst-950j-medical-computing-spring-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/hst-950j-medical-computing-spring-2003/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/hst-950j-medical-computing-spring-2003/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/hst-950j-medical-computing-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/hst-950j-medical-computing-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/hst-950j-medical-computing-spring-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/hst-950j-medical-computing-spring-2003/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/hst-950j-medical-computing-spring-2003/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Medical Computing",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

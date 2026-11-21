@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/",
+  "extracted_at": "2026-11-21T18:10:45.143083+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Managerial Psychology Laboratory",
+    "course_number": "15.301",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Undergraduate, Graduate",
+    "description": "We function in our personal and professional lives based on knowledge and intuitions. Our intuition that we know a lot is very powerful. But sometimes intuitions are accurate and sometimes they are not; without research, it is hard to tell. This course combines a few different goals: develop a critical eye for making …Show more We function in our personal and professional lives based on knowledge and intuitions. Our intuition that we know a lot is very powerful. But sometimes intuitions are accurate and sometimes they are not; without research, it is hard to tell. This course combines a few different goals: develop a critical eye for making inferences from data; be able to carry out simple data analysis; learn about managerial psychology; develop interesting new questions about managerial psychology and test these questions. Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Management",
+      "Organizational Behavior",
+      "Social Science",
+      "Psychology"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Recitations | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Managerial Psychology Laboratory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

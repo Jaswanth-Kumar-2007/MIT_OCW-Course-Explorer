@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-462-advanced-macroeconomics-ii-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/14-462-advanced-macroeconomics-ii-spring-2004/",
+  "extracted_at": "2026-11-21T18:04:23.032926+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Advanced Macroeconomics II",
+    "course_number": "14.462",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "14.462 is the second semester of the second-year Ph.D. macroeconomics sequence. The course is intended to introduce the students, not only to particular areas of current research, but also to some very useful analytical tools. It covers a selection of topics that varies from year to year. Recent topics include: Growth …Show more 14.462 is the second semester of the second-year Ph.D. macroeconomics sequence. The course is intended to introduce the students, not only to particular areas of current research, but also to some very useful analytical tools. It covers a selection of topics that varies from year to year. Recent topics include: Growth and Fluctuations Heterogeneity and Incomplete Markets Optimal Fiscal Policy Time Inconsistency Reputation Coordination Games and Macroeconomic Complementarities Information Show less",
+    "instructors": [
+      "Prof. George-Marios Angeletos",
+      "Prof. Gilles Saint-Paul"
+    ],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Industrial Organization",
+      "Macroeconomics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-462-advanced-macroeconomics-ii-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-462-advanced-macroeconomics-ii-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/14-462-advanced-macroeconomics-ii-spring-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-462-advanced-macroeconomics-ii-spring-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-462-advanced-macroeconomics-ii-spring-2004/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-462-advanced-macroeconomics-ii-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-462-advanced-macroeconomics-ii-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/14-462-advanced-macroeconomics-ii-spring-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-462-advanced-macroeconomics-ii-spring-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-462-advanced-macroeconomics-ii-spring-2004/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Advanced Macroeconomics II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

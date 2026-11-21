@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-01x-physics-i-classical-mechanics-with-an-experimental-focus-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/8-01x-physics-i-classical-mechanics-with-an-experimental-focus-fall-2002/",
+  "extracted_at": "2026-11-21T22:08:07.853432+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Experimental_Study_Group",
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Physics I: Classical Mechanics with an Experimental Focus",
+    "course_number": "8.01X",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Undergraduate",
+    "description": "Physics I is a first-year physics course which introduces students to classical mechanics. This course has a hands-on focus, and approaches mechanics through take-home experiments. Topics include: kinematics, Newton’s laws of motion, universal gravitation, statics, conservation laws, energy, work, momentum, and …Show more Physics I is a first-year physics course which introduces students to classical mechanics. This course has a hands-on focus, and approaches mechanics through take-home experiments. Topics include: kinematics, Newton’s laws of motion, universal gravitation, statics, conservation laws, energy, work, momentum, and special relativity.Show less",
+    "instructors": [
+      "Prof. Kate Scholberg",
+      "Dr. Peter Dourmashkin"
+    ],
+    "departments": [
+      "Experimental_Study_Group",
+      "Physics",
+      "Experimental Study Group"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Classical Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Labs | Assignments | Exams | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-01x-physics-i-classical-mechanics-with-an-experimental-focus-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/8-01x-physics-i-classical-mechanics-with-an-experimental-focus-fall-2002/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-01x-physics-i-classical-mechanics-with-an-experimental-focus-fall-2002/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/8-01x-physics-i-classical-mechanics-with-an-experimental-focus-fall-2002/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/8-01x-physics-i-classical-mechanics-with-an-experimental-focus-fall-2002/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-01x-physics-i-classical-mechanics-with-an-experimental-focus-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/8-01x-physics-i-classical-mechanics-with-an-experimental-focus-fall-2002/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-01x-physics-i-classical-mechanics-with-an-experimental-focus-fall-2002/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/8-01x-physics-i-classical-mechanics-with-an-experimental-focus-fall-2002/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/8-01x-physics-i-classical-mechanics-with-an-experimental-focus-fall-2002/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Physics I: Classical Mechanics with an Experimental Focus",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

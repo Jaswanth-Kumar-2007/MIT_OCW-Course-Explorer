@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-325-relativistic-quantum-field-theory-iii-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/8-325-relativistic-quantum-field-theory-iii-spring-2003/",
+  "extracted_at": "2026-11-21T22:12:50.444133+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Relativistic Quantum Field Theory III",
+    "course_number": "8.325",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "This is the third and last term of the quantum field theory sequence. The course is devoted to the standard model of particle physics, including both its conceptual foundations and its specific structure, and to some current research frontiers that grow immediately out of it.",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Particle Physics",
+      "Quantum Mechanics",
+      "Relativity",
+      "Theoretical Physics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-325-relativistic-quantum-field-theory-iii-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/8-325-relativistic-quantum-field-theory-iii-spring-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-325-relativistic-quantum-field-theory-iii-spring-2003/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/8-325-relativistic-quantum-field-theory-iii-spring-2003/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-325-relativistic-quantum-field-theory-iii-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/8-325-relativistic-quantum-field-theory-iii-spring-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-325-relativistic-quantum-field-theory-iii-spring-2003/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/8-325-relativistic-quantum-field-theory-iii-spring-2003/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Relativistic Quantum Field Theory III",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

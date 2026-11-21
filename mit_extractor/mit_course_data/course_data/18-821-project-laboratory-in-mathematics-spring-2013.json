@@ -1,0 +1,183 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/",
+  "extracted_at": "2026-11-21T18:52:32.895189+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Project Laboratory in Mathematics",
+    "course_number": "18.821",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "Project Laboratory in Mathematics is a course designed to give students a sense of what it’s like to do mathematical research. In teams, students explore puzzling and complex mathematical situations, search for regularities, and attempt to explain them mathematically. Students share their results through …Show more Project Laboratory in Mathematics is a course designed to give students a sense of what it’s like to do mathematical research. In teams, students explore puzzling and complex mathematical situations, search for regularities, and attempt to explain them mathematically. Students share their results through professional-style papers and presentations. This course site was created specifically for educators interested in offering students a taste of mathematical research. This site features extensive description and commentary from the instructors about why the course was created and how it operates. Show less",
+    "instructors": [
+      "Prof. Haynes Miller",
+      "Dr. Nat Stapleton",
+      "Saul Glasman",
+      "Susan Ruff"
+    ],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments with Examples Instructor Insights Lecture Videos Other Video Presentation Assignments with Examples Projects with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Introduction | Logistics | Instructor Insights | Staffing the Course | Mathematical Work | Teamwork | Writing | Presentations | Grading | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Introduction",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/introduction/"
+      },
+      {
+        "title": "Logistics",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/logistics/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/instructor-insights/"
+      },
+      {
+        "title": "Staffing the Course",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/staffing-the-course/"
+      },
+      {
+        "title": "Mathematical Work",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/mathematical-work/"
+      },
+      {
+        "title": "Teamwork",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/teamwork/"
+      },
+      {
+        "title": "Forming Teams",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/teamwork/forming-teams/"
+      },
+      {
+        "title": "Writing",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/writing/"
+      },
+      {
+        "title": "Revision and Feedback",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/writing/revision-and-feedback/"
+      },
+      {
+        "title": "Sample Student Papers",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/writing/sample-student-papers/"
+      },
+      {
+        "title": "Presentations",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/presentations/"
+      },
+      {
+        "title": "Practice and Feedback",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/presentations/practice-and-feedback/"
+      },
+      {
+        "title": "Sample Student Presentation",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/presentations/sample-student-presentation/"
+      },
+      {
+        "title": "Grading",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/grading/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Introduction",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/introduction/"
+    },
+    {
+      "title": "Logistics",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/logistics/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/instructor-insights/"
+    },
+    {
+      "title": "Staffing the Course",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/staffing-the-course/"
+    },
+    {
+      "title": "Mathematical Work",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/mathematical-work/"
+    },
+    {
+      "title": "Teamwork",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/teamwork/"
+    },
+    {
+      "title": "Forming Teams",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/teamwork/forming-teams/"
+    },
+    {
+      "title": "Writing",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/writing/"
+    },
+    {
+      "title": "Revision and Feedback",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/writing/revision-and-feedback/"
+    },
+    {
+      "title": "Sample Student Papers",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/writing/sample-student-papers/"
+    },
+    {
+      "title": "Presentations",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/presentations/"
+    },
+    {
+      "title": "Practice and Feedback",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/presentations/practice-and-feedback/"
+    },
+    {
+      "title": "Sample Student Presentation",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/presentations/sample-student-presentation/"
+    },
+    {
+      "title": "Grading",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/grading/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/18-821-project-laboratory-in-mathematics-spring-2013/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Project Laboratory in Mathematics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

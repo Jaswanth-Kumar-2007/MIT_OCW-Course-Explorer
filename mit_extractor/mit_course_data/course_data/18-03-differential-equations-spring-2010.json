@@ -1,0 +1,127 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/",
+  "final_url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/",
+  "extracted_at": "2026-11-21T18:39:57.263364+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Differential Equations",
+    "course_number": "18.03",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2010",
+    "level": "Undergraduate",
+    "description": "Differential Equations are the language in which the laws of nature are expressed. Understanding properties of solutions of differential equations is fundamental to much of contemporary science and engineering. Ordinary differential equations (ODE’s) deal with functions of one variable, which can often be thought …Show more Differential Equations are the language in which the laws of nature are expressed. Understanding properties of solutions of differential equations is fundamental to much of contemporary science and engineering. Ordinary differential equations (ODE’s) deal with functions of one variable, which can often be thought of as time.Show less",
+    "instructors": [
+      "Prof. Haynes Miller",
+      "Prof. Arthur Mattuck"
+    ],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Differential Equations",
+      "Linear Algebra"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Recitations | Assignments | Mathlets | Exams | Video Lectures"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/lecture-notes/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/assignments/"
+      },
+      {
+        "title": "Mathlets",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/mathlets/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/exams/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/video_galleries/video-lectures/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/lecture-notes/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/assignments/"
+    },
+    {
+      "title": "Mathlets",
+      "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/mathlets/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/exams/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/video_galleries/video-lectures/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Differential Equations",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

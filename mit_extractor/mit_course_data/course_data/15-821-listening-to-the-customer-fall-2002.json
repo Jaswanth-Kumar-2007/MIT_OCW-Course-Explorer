@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/",
+  "extracted_at": "2026-11-21T18:17:14.188448+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Listening to the Customer",
+    "course_number": "15.821",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Graduate",
+    "description": "The 15.821 and 15.822 Sequence Marketing research may be divided into methods that emphasize understanding “the customer” and methods that emphasize understanding “the market.” This course (15.821) deals with the customer and emphasizes qualitative methods (interviews, focus groups, Voice of the …Show more The 15.821 and 15.822 Sequence Marketing research may be divided into methods that emphasize understanding “the customer” and methods that emphasize understanding “the market.” This course (15.821) deals with the customer and emphasizes qualitative methods (interviews, focus groups, Voice of the Customer, composing questions for a survey). The companion course (15.822) deals with the market and emphasizes quantitative methods (sampling, survey execution, quantitative data interpretation, conjoint analysis, factor analysis). The methods covered in 15.821 are often used in the “front-end” of market research project, whose second-stage is a quantitative survey. The quality of information gathered in the second-stage is greatly enhanced in this way. 15.821 is designed for the nonspecialist, e.g., someone planning a career in general management, product or project management, R&D, advertising, or entrepreneurship. 15.822 teaches analytical techniques that are standard in consulting or marketing research, and is ideally suited for students planning careers in those fields. Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Marketing",
+      "Social Science"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-821-listening-to-the-customer-fall-2002/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Listening to the Customer",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

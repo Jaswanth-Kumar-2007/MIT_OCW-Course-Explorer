@@ -1,0 +1,73 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-mas-002-day-of-ai-spring-2022/",
+  "final_url": "https://ocw.mit.edu/courses/res-mas-002-day-of-ai-spring-2022/",
+  "extracted_at": "2026-11-21T23:09:07.200952+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Media_Arts_and_Sciences"
+  ],
+  "course_information": {
+    "title": "Day of AI",
+    "course_number": "RES.MAS-002",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2022",
+    "level": "NA",
+    "description": "This resource is to support teachers and educators to run Day of AI activities in their classrooms through curriculum packages and teacher training, all of which is available at no cost to participants. Developed by leading faculty and educators from MIT RAISE, the curriculum features up to four hours of hands-on …Show more This resource is to support teachers and educators to run Day of AI activities in their classrooms through curriculum packages and teacher training, all of which is available at no cost to participants. Developed by leading faculty and educators from MIT RAISE, the curriculum features up to four hours of hands-on activities that engage kids in creative discovery, discussion, and play as they learn the fundamentals of AI, investigate the societal impact of these technologies, and bring artificial intelligence to life through lessons and activities that are accessible to all, even those with no computer science or technical background. Show less",
+    "instructors": [],
+    "departments": [
+      "Media_Arts_and_Sciences",
+      "Media Arts and Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Teaching and Education",
+      "Curriculum and Teaching"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Podcasts"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Instructor Insights"
+      }
+    ],
+    "links": [
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-mas-002-day-of-ai-spring-2022/pages/instructor-insights/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-mas-002-day-of-ai-spring-2022/pages/instructor-insights/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Day of AI",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

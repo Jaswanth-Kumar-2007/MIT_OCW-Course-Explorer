@@ -1,0 +1,131 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/",
+  "final_url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/",
+  "extracted_at": "2026-11-21T23:09:31.579797+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Science, Technology, & World",
+    "course_number": "STS.004",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "This class is an introduction to studies in science, technology, and society (STS), through examining a series of issues, events, conflicts, and problems as illuminated by STS approaches. This iteration includes units on the Aaron Swartz case, photography, and utopia / dystopia. There are regular guest speakers, and …Show more This class is an introduction to studies in science, technology, and society (STS), through examining a series of issues, events, conflicts, and problems as illuminated by STS approaches. This iteration includes units on the Aaron Swartz case, photography, and utopia / dystopia. There are regular guest speakers, and several field trips to encourage hands on learning.Show less",
+    "instructors": [],
+    "departments": [
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Visual Arts",
+      "Photography",
+      "Social Science",
+      "Anthropology",
+      "Communication",
+      "Sociology"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/assignments/"
+      },
+      {
+        "title": "Photography Project",
+        "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/assignments/photography-project/"
+      },
+      {
+        "title": "Final Report",
+        "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/assignments/final-report/"
+      },
+      {
+        "title": "Keywords and Concepts",
+        "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/assignments/keywords-and-concepts/"
+      },
+      {
+        "title": "Quiz Review",
+        "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/assignments/quiz-review/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/assignments/"
+    },
+    {
+      "title": "Photography Project",
+      "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/assignments/photography-project/"
+    },
+    {
+      "title": "Final Report",
+      "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/assignments/final-report/"
+    },
+    {
+      "title": "Keywords and Concepts",
+      "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/assignments/keywords-and-concepts/"
+    },
+    {
+      "title": "Quiz Review",
+      "url": "https://ocw.mit.edu/courses/sts-004-science-technology-world-fall-2013/pages/assignments/quiz-review/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Science, Technology, & World",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

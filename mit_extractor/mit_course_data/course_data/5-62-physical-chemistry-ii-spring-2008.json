@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/",
+  "extracted_at": "2026-11-21T21:11:28.631647+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "CHemistry"
+  ],
+  "course_information": {
+    "title": "Physical Chemistry II",
+    "course_number": "5.62",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "This course covers elementary statistical mechanics, transport properties, kinetic theory, solid state, reaction rate theory, and chemical reaction dynamics. Acknowledgements The staff for this course would like to acknowledge that these course materials include contributions from past instructors, textbooks, and other …Show more This course covers elementary statistical mechanics, transport properties, kinetic theory, solid state, reaction rate theory, and chemical reaction dynamics. Acknowledgements The staff for this course would like to acknowledge that these course materials include contributions from past instructors, textbooks, and other members of the MIT Chemistry Department affiliated with course #5.62. Since the following works have evolved over a period of many years, no single source can be attributed. Show less",
+    "instructors": [
+      "Prof. Robert Field",
+      "Prof. Robert Guy Griffin"
+    ],
+    "departments": [
+      "CHemistry",
+      "Chemistry"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Transport Processes",
+      "Science",
+      "Chemistry",
+      "Physical Chemistry",
+      "Physics",
+      "Classical Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/pages/lecture-notes/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/pages/lecture-notes/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Physical Chemistry II",
+    "Course Description",
+    "Acknowledgements",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/",
+  "extracted_at": "2026-11-21T20:46:37.647641+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Mechanical Behavior of Plastics",
+    "course_number": "3.91",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "This course is aimed at presenting the concepts underlying the response of polymeric materials to applied loads. These will include both the molecular mechanisms involved and the mathematical description of the relevant continuum mechanics. It is dominantly an “engineering” subject, but with an atomistic …Show more This course is aimed at presenting the concepts underlying the response of polymeric materials to applied loads. These will include both the molecular mechanisms involved and the mathematical description of the relevant continuum mechanics. It is dominantly an “engineering” subject, but with an atomistic flavor. It covers the influence of processing and structure on mechanical properties of synthetic and natural polymers: Hookean and entropic elastic deformation, linear viscoelasticity, composite materials and laminates, yield and fracture.Show less",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Polymers",
+      "Materials Science and Engineering",
+      "Composite Materials",
+      "Polymeric Materials",
+      "Mechanical Engineering",
+      "Solid Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exams Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/3-91-mechanical-behavior-of-plastics-spring-2007/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Mechanical Behavior of Plastics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

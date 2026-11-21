@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-271-symphony-and-concerto-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/21m-271-symphony-and-concerto-spring-2007/",
+  "extracted_at": "2026-11-21T19:58:37.161386+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Symphony and Concerto",
+    "course_number": "21M.271",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "This course is a survey of significant orchestral masterworks composed during three centuries. Listening assignments include 34 symphonies and 24 concertos, composed from the 1720s to the 1990s. Class discussion and oral presentations focus on the works in 18 miniature scores; prior score-reading experience is helpful. …Show more This course is a survey of significant orchestral masterworks composed during three centuries. Listening assignments include 34 symphonies and 24 concertos, composed from the 1720s to the 1990s. Class discussion and oral presentations focus on the works in 18 miniature scores; prior score-reading experience is helpful. Each of the three written papers reviews a concert attended during the term. Since this is a participatory subject, each student will give oral presentations concerning composers and their symphonies and/or concertos.Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Music",
+      "Music History",
+      "Music Theory"
+    ],
+    "learning_resource_types": [
+      "Exams Presentation Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Exams | Listening and Scores"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-271-symphony-and-concerto-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21m-271-symphony-and-concerto-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/21m-271-symphony-and-concerto-spring-2007/pages/exams/"
+      },
+      {
+        "title": "Listening and Scores",
+        "url": "https://ocw.mit.edu/courses/21m-271-symphony-and-concerto-spring-2007/pages/listening-and-scores/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-271-symphony-and-concerto-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21m-271-symphony-and-concerto-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/21m-271-symphony-and-concerto-spring-2007/pages/exams/"
+    },
+    {
+      "title": "Listening and Scores",
+      "url": "https://ocw.mit.edu/courses/21m-271-symphony-and-concerto-spring-2007/pages/listening-and-scores/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Symphony and Concerto",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

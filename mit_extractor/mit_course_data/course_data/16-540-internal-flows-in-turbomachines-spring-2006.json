@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-540-internal-flows-in-turbomachines-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/16-540-internal-flows-in-turbomachines-spring-2006/",
+  "extracted_at": "2026-11-21T18:22:05.858656+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "Internal Flows in Turbomachines",
+    "course_number": "16.540",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "In 16.540 we address fluid dynamic phenomena of interest in internal flow situations. The emphasis tends to be on problems that arise in air breathing propulsion, but the application of the concepts covered is more general, and the course is wider in scope, than turbomachines (in spite of the title). Stated more …Show more In 16.540 we address fluid dynamic phenomena of interest in internal flow situations. The emphasis tends to be on problems that arise in air breathing propulsion, but the application of the concepts covered is more general, and the course is wider in scope, than turbomachines (in spite of the title). Stated more directly, the focus is on the fluid mechanic principles that determine the behavior of a broad class of industrial devices. The material can therefore be characterized, only partly tongue in cheek, as “industrial strength fluid mechanics done in a rigorous manner”.Show less",
+    "instructors": [
+      "Dr. Choon Tan",
+      "Prof. Edward Greitzer"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Propulsion Systems",
+      "Mechanical Engineering",
+      "Fluid Mechanics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-540-internal-flows-in-turbomachines-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/16-540-internal-flows-in-turbomachines-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-540-internal-flows-in-turbomachines-spring-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/16-540-internal-flows-in-turbomachines-spring-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-540-internal-flows-in-turbomachines-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/16-540-internal-flows-in-turbomachines-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-540-internal-flows-in-turbomachines-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/16-540-internal-flows-in-turbomachines-spring-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Internal Flows in Turbomachines",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

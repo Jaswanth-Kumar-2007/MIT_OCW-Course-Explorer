@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-04a-systems-and-controls-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/2-04a-systems-and-controls-spring-2013/",
+  "extracted_at": "2026-11-21T18:57:12.129837+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Systems and Controls",
+    "course_number": "2.04A",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "This course provides an introduction to linear systems, transfer functions, and Laplace transforms. It covers stability and feedback, and provides basic design tools for specifications of transient response. It also briefly covers frequency-domain techniques.",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Dynamics and Control"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lectures & Labs | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-04a-systems-and-controls-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Lectures & Labs",
+        "url": "https://ocw.mit.edu/courses/2-04a-systems-and-controls-spring-2013/pages/lecture-notes-labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-04a-systems-and-controls-spring-2013/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/2-04a-systems-and-controls-spring-2013/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-04a-systems-and-controls-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Lectures & Labs",
+      "url": "https://ocw.mit.edu/courses/2-04a-systems-and-controls-spring-2013/pages/lecture-notes-labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-04a-systems-and-controls-spring-2013/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/2-04a-systems-and-controls-spring-2013/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Systems and Controls",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

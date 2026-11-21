@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/",
+  "extracted_at": "2026-11-21T18:16:05.750561+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Introduction to Operations Management",
+    "course_number": "15.761",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Graduate",
+    "description": "This course provides students with concepts, techniques and tools to design, analyze, and improve core operational capabilities, and apply them to a broad range of application domains and industries. It emphasizes the effect of uncertainty in decision-making, as well as the interplay between high-level financial …Show more This course provides students with concepts, techniques and tools to design, analyze, and improve core operational capabilities, and apply them to a broad range of application domains and industries. It emphasizes the effect of uncertainty in decision-making, as well as the interplay between high-level financial objectives and operational capabilities. Topics covered include production control, risk pooling, quality management, process design, and revenue management. Also included are case studies, guest lectures, and simulation games which demonstrate central concepts.Show less",
+    "instructors": [
+      "Prof. Charles H. Fine",
+      "Prof. Tauhid Zaman"
+    ],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Mathematics",
+      "Social Science"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Cases and Readings | Assignments | Case Preparation Questions | Simulation Exercises"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Cases and Readings",
+        "url": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/pages/cases-and-readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/pages/assignments/"
+      },
+      {
+        "title": "Case Preparation Questions",
+        "url": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/pages/case-preparation-questions/"
+      },
+      {
+        "title": "Simulation Exercises",
+        "url": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/pages/simulation-exercises/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Cases and Readings",
+      "url": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/pages/cases-and-readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/pages/assignments/"
+    },
+    {
+      "title": "Case Preparation Questions",
+      "url": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/pages/case-preparation-questions/"
+    },
+    {
+      "title": "Simulation Exercises",
+      "url": "https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/pages/simulation-exercises/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Introduction to Operations Management",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

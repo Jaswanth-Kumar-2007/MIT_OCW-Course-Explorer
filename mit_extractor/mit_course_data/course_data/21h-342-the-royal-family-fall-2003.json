@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-342-the-royal-family-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/21h-342-the-royal-family-fall-2003/",
+  "extracted_at": "2026-11-21T19:33:26.428756+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "The Royal Family",
+    "course_number": "21H.342",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Undergraduate",
+    "description": "This course is an an exploration of British culture and politics, focusing on the changing role of the monarchy from the accession of the House of Hanover (later Windsor) in 1714 to the present. The dynasty has encountered a series of crises, in which the personal and the political have been inextricably combined: for …Show more This course is an an exploration of British culture and politics, focusing on the changing role of the monarchy from the accession of the House of Hanover (later Windsor) in 1714 to the present. The dynasty has encountered a series of crises, in which the personal and the political have been inextricably combined: for example, George III’s mental illness; the scandalous behavior of his son, George IV; Victoria’s withdrawal from public life after the death of Prince Albert; the abdication of Edward VIII; and the public antagonism sparked by sympathy for Diana, Princess of Wales.Show less",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "European History",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Political Science",
+      "Society",
+      "European and Russian Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Study Materials | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-342-the-royal-family-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-342-the-royal-family-fall-2003/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-342-the-royal-family-fall-2003/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/21h-342-the-royal-family-fall-2003/pages/study-materials/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21h-342-the-royal-family-fall-2003/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-342-the-royal-family-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-342-the-royal-family-fall-2003/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-342-the-royal-family-fall-2003/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/21h-342-the-royal-family-fall-2003/pages/study-materials/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21h-342-the-royal-family-fall-2003/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Royal Family",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

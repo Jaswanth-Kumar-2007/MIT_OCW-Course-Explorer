@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/",
+  "extracted_at": "2026-11-21T18:17:48.908721+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Strategic Management I",
+    "course_number": "15.902",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This course focuses on some of the important current issues in strategic management. It will concentrate on modern analytical approaches and on enduring successful strategic practices. It is consciously designed with a technological and global outlook since this orientation in many ways highlights the significant …Show more This course focuses on some of the important current issues in strategic management. It will concentrate on modern analytical approaches and on enduring successful strategic practices. It is consciously designed with a technological and global outlook since this orientation in many ways highlights the significant emerging trends in strategic management. The course is intended to provide the students with a pragmatic approach that will guide the formulation and implementation of corporate, business, and functional strategies.Show less",
+    "instructors": [
+      "Rohan Sahani",
+      "Prof. Arnoldo Hax"
+    ],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Leadership",
+      "Management"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Strategic Management I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

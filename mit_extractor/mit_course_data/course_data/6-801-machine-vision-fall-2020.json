@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/",
+  "extracted_at": "2026-11-21T21:37:58.969683+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Machine Vision",
+    "course_number": "6.801",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "Undergraduate",
+    "description": "This course is an introduction to the process of generating a symbolic description of the environment from an image. It covers the physics of image formation, image analysis, binary image processing, and filtering. Machine vision has applications in robotics and the intelligent interaction of machines with their …Show more This course is an introduction to the process of generating a symbolic description of the environment from an image. It covers the physics of image formation, image analysis, binary image processing, and filtering. Machine vision has applications in robotics and the intelligent interaction of machines with their environment. Students taking the graduate version complete additional assignments.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Graphics and Visualization"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Quizzes | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/pages/assignments/"
+      },
+      {
+        "title": "Quizzes",
+        "url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/pages/quizzes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/pages/assignments/"
+    },
+    {
+      "title": "Quizzes",
+      "url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/pages/quizzes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2020/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Machine Vision",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

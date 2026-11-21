@@ -1,0 +1,116 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-785j-cell-matrix-mechanics-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/2-785j-cell-matrix-mechanics-fall-2014/",
+  "extracted_at": "2026-11-21T19:03:34.995001+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biological_Engineering",
+    "Health_Sciences_and_Technology",
+    "Material_Science_and_Engineering",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Cell-Matrix Mechanics",
+    "course_number": "2.785J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Graduate",
+    "description": "Mechanical forces play a decisive role during development of tissues and organs, during remodeling following injury as well as in normal function. A stress field influences cell function primarily through deformation of the extracellular matrix to which cells are attached. Deformed cells express different biosynthetic …Show more Mechanical forces play a decisive role during development of tissues and organs, during remodeling following injury as well as in normal function. A stress field influences cell function primarily through deformation of the extracellular matrix to which cells are attached. Deformed cells express different biosynthetic activity relative to undeformed cells. The unit cell process paradigm combined with topics in connective tissue mechanics form the basis for discussions of several topics from cell biology, physiology, and medicine.Show less",
+    "instructors": [
+      "Prof. Myron Spector",
+      "Prof. Ioannis Yannas"
+    ],
+    "departments": [
+      "Biological_Engineering",
+      "Health_Sciences_and_Technology",
+      "Material_Science_and_Engineering",
+      "Mechanical_ENgineering",
+      "Mechanical Engineering",
+      "Materials Science and Engineering",
+      "Biological Engineering",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Biomaterials",
+      "Biomechanics",
+      "Cell and Tissue Engineering",
+      "Materials Science and Engineering",
+      "Mechanical Engineering",
+      "Health and Medicine",
+      "Anatomy and Physiology",
+      "Science",
+      "Biology",
+      "Biophysics",
+      "Cell Biology",
+      "Developmental Biology"
+    ],
+    "learning_resource_types": [
+      "Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Term Report"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-785j-cell-matrix-mechanics-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-785j-cell-matrix-mechanics-fall-2014/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-785j-cell-matrix-mechanics-fall-2014/pages/assignments/"
+      },
+      {
+        "title": "Term Report",
+        "url": "https://ocw.mit.edu/courses/2-785j-cell-matrix-mechanics-fall-2014/pages/term-report/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-785j-cell-matrix-mechanics-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-785j-cell-matrix-mechanics-fall-2014/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-785j-cell-matrix-mechanics-fall-2014/pages/assignments/"
+    },
+    {
+      "title": "Term Report",
+      "url": "https://ocw.mit.edu/courses/2-785j-cell-matrix-mechanics-fall-2014/pages/term-report/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Cell-Matrix Mechanics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

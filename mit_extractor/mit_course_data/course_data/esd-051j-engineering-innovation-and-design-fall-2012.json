@@ -1,0 +1,166 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/",
+  "extracted_at": "2026-11-21T22:41:54.959254+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Engineering_System_and_Divison"
+  ],
+  "course_information": {
+    "title": "Engineering Innovation and Design",
+    "course_number": "ESD.051J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "Learn to produce great designs, be a more effective engineer, and communicate with high emotional and intellectual impact. This project based course gives students the ability to understand, contextualize, and analyze engineering designs and systems. By learning and applying design thinking, students will more …Show more Learn to produce great designs, be a more effective engineer, and communicate with high emotional and intellectual impact. This project based course gives students the ability to understand, contextualize, and analyze engineering designs and systems. By learning and applying design thinking, students will more effectively solve problems in any domain. Lectures focus on teaching a tested, iterative design process as well as techniques to sharpen creative analysis. Guest lectures from all disciplines illustrate different approaches to design thinking. This course develops students’ skills to conceive, organize, lead, implement, and evaluate successful projects in any engineering discipline. Additionally, students learn how to give compelling in-person presentations. Open to all majors, all years.Show less",
+    "instructors": [
+      "Blade Kotelly",
+      "Prof. Joel E Schindall"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Engineering_System_and_Divison",
+      "Engineering Systems Division",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Business",
+      "Innovation",
+      "Project Management",
+      "Engineering",
+      "Systems Engineering",
+      "Systems Design"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Design Assignments Instructor Insights Lecture Videos Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lecture Notes and Videos | Homework | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/pages/instructor-insights/"
+      },
+      {
+        "title": "Origins of ESD.051 Engineering Innovation and Design",
+        "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/resources/origins-of-esd-051-engineering-innovation-and-design-1/"
+      },
+      {
+        "title": "Teaching Design Thinking",
+        "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/resources/teaching-design-thinking/"
+      },
+      {
+        "title": "What Happens in Class?",
+        "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/resources/what-happens-in-class-1/"
+      },
+      {
+        "title": "Interacting with Students Online",
+        "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/resources/interacting-with-students-online/"
+      },
+      {
+        "title": "Grading a Design Course",
+        "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/resources/grading-a-design-course/"
+      },
+      {
+        "title": "Lecture Notes and Videos",
+        "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/video_galleries/lecture-notes-and-videos/"
+      },
+      {
+        "title": "Homework",
+        "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/pages/homework/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/pages/projects/"
+      },
+      {
+        "title": "Individual Project",
+        "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/pages/projects/individual-project/"
+      },
+      {
+        "title": "Group Project",
+        "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/pages/projects/group-project/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/pages/instructor-insights/"
+    },
+    {
+      "title": "Origins of ESD.051 Engineering Innovation and Design",
+      "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/resources/origins-of-esd-051-engineering-innovation-and-design-1/"
+    },
+    {
+      "title": "Teaching Design Thinking",
+      "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/resources/teaching-design-thinking/"
+    },
+    {
+      "title": "What Happens in Class?",
+      "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/resources/what-happens-in-class-1/"
+    },
+    {
+      "title": "Interacting with Students Online",
+      "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/resources/interacting-with-students-online/"
+    },
+    {
+      "title": "Grading a Design Course",
+      "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/resources/grading-a-design-course/"
+    },
+    {
+      "title": "Lecture Notes and Videos",
+      "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/video_galleries/lecture-notes-and-videos/"
+    },
+    {
+      "title": "Homework",
+      "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/pages/homework/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/pages/projects/"
+    },
+    {
+      "title": "Individual Project",
+      "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/pages/projects/individual-project/"
+    },
+    {
+      "title": "Group Project",
+      "url": "https://ocw.mit.edu/courses/esd-051j-engineering-innovation-and-design-fall-2012/pages/projects/group-project/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Engineering Innovation and Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

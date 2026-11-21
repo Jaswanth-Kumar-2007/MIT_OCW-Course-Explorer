@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21a-429j-environmental-conflict-fall-2016/",
+  "final_url": "https://ocw.mit.edu/courses/21a-429j-environmental-conflict-fall-2016/",
+  "extracted_at": "2026-11-21T19:13:52.794094+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology",
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Environmental Conflict",
+    "course_number": "21A.429J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2016",
+    "level": "Graduate",
+    "description": "This course explores the complex interrelationships among humans and natural environments, focusing on non-western parts of the world in addition to Europe and the United States. It uses environmental conflict to draw attention to competing understandings and uses of “nature” as well as the local, national …Show more This course explores the complex interrelationships among humans and natural environments, focusing on non-western parts of the world in addition to Europe and the United States. It uses environmental conflict to draw attention to competing understandings and uses of “nature” as well as the local, national and transnational power relationships in which environmental interactions are embedded. In addition to utilizing a range of theoretical perspectives, this subject draws upon a series of ethnographic case studies of environmental conflicts in various parts of the world.Show less",
+    "instructors": [],
+    "departments": [
+      "Anthropology",
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Ecology",
+      "Earth Science",
+      "Environmental Science",
+      "Social Science",
+      "Anthropology",
+      "Ethnography",
+      "Sociology"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21a-429j-environmental-conflict-fall-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21a-429j-environmental-conflict-fall-2016/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21a-429j-environmental-conflict-fall-2016/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21a-429j-environmental-conflict-fall-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21a-429j-environmental-conflict-fall-2016/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21a-429j-environmental-conflict-fall-2016/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Environmental Conflict",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

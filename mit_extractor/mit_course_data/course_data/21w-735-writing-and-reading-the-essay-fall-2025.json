@@ -1,0 +1,361 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/",
+  "final_url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/",
+  "extracted_at": "2026-11-21T20:11:02.638101+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Writing and Reading the Essay",
+    "course_number": "21W.735",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2025",
+    "level": "Undergraduate",
+    "description": "This course explores formal and informal modes of writing nonfiction prose, with extensive practice in composition, revision, and editing. There will be readings in the literature of the essay from the Renaissance to the present, with an emphasis on modern writers. Classes alternate between discussion of published …Show more This course explores formal and informal modes of writing nonfiction prose, with extensive practice in composition, revision, and editing. There will be readings in the literature of the essay from the Renaissance to the present, with an emphasis on modern writers. Classes alternate between discussion of published readings and workshops on student work.Show less",
+    "instructors": [],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Academic Writing",
+      "Creative Writing",
+      "Fiction"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Readings Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/assignments/"
+      },
+      {
+        "title": "Exercise 1: Introductory Exercise: Personal Artifacts: Treasured Objects and the Self",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/exercise-1-introductory-exercise-personal-artifacts-treasured-objects-and-the-self/"
+      },
+      {
+        "title": "Exercise 1 Review Form",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/exercise-1-review-form/"
+      },
+      {
+        "title": "Oral Presentations On Essay Writing Issues",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/oral-presentations-on-essay-writing-issues/"
+      },
+      {
+        "title": "Essays",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essays/"
+      },
+      {
+        "title": "Essay 1",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-1/"
+      },
+      {
+        "title": "Essay 1 Version 1 Peer Review Letters",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-1-version-1-peer-review-letters/"
+      },
+      {
+        "title": "Essay 1 Version 2 Peer Review Letters",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-1-version-2-peer-review-letters/"
+      },
+      {
+        "title": "Essay 2",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-2/"
+      },
+      {
+        "title": "Essay 2 Version 1 Peer Review Letters",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-2-version-1-peer-review-letters/"
+      },
+      {
+        "title": "Essay 2 Version 2 Peer Review Letters",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-2-version-2-peer-review-letters/"
+      },
+      {
+        "title": "Essay 3",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-3/"
+      },
+      {
+        "title": "Essay 3 Version 1 Peer Review Letters",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-3-version-1-peer-review-letters/"
+      },
+      {
+        "title": "Essay 3 Version 2 Peer Review Letters",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-3-version-2-peer-review-letters/"
+      },
+      {
+        "title": "Essay 4",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-4/"
+      },
+      {
+        "title": "Essay 4 Version 1 In-Class Review",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-4-version-1-in-class-review/"
+      },
+      {
+        "title": "Final Submissions",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/final-submissions/"
+      },
+      {
+        "title": "Discussion Questions for In-Class Writings",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/discussion-questions-for-in-class-writings/"
+      },
+      {
+        "title": "Session 2 Discussion Questions for In-Class Writings",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-2-discussion-questions-for-in-class-writings/"
+      },
+      {
+        "title": "Session 4 Discussion Questions for In-Class Writings",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-4-discussion-questions-for-in-class-writings/"
+      },
+      {
+        "title": "Session 6 Discussion Questions for In-Class Writings",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-6-discussion-questions-for-in-class-writings/"
+      },
+      {
+        "title": "Session 9 Discussion Questions for In-Class Writings",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-9-discussion-questions-for-in-class-writings/"
+      },
+      {
+        "title": "Session 10 Discussion Questions for In-Class Writings",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-10-discussion-questions-for-in-class-writings/"
+      },
+      {
+        "title": "Session 14 Discussion Questions for In-Class Writings",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-14-discussion-questions-for-in-class-writings/"
+      },
+      {
+        "title": "Session 16 Discussion Questions for In-Class Writings",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-16-discussion-questions-for-in-class-writings/"
+      },
+      {
+        "title": "Session 24 Discussion Questions for In-Class Writings",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-24-discussion-questions-for-in-class-writings/"
+      },
+      {
+        "title": "Homework Questions",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/homework-questions/"
+      },
+      {
+        "title": "Session 3 Homework Questions",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-3-homework-questions/"
+      },
+      {
+        "title": "Session 7 Homework Questions",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-7-homework-questions/"
+      },
+      {
+        "title": "Session 8 Homework Questions",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-8-homework-questions/"
+      },
+      {
+        "title": "Session 13 Homework Questions",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-13-homework-questions/"
+      },
+      {
+        "title": "Session 18 Homework Questions",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-18-homework-questions/"
+      },
+      {
+        "title": "Session 19 Homework Questions",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-19-homework-questions/"
+      },
+      {
+        "title": "Session 20 Homework Questions",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-20-homework-questions/"
+      },
+      {
+        "title": "Session 23 Homework Questions",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-23-homework-questions/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/assignments/"
+    },
+    {
+      "title": "Exercise 1: Introductory Exercise: Personal Artifacts: Treasured Objects and the Self",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/exercise-1-introductory-exercise-personal-artifacts-treasured-objects-and-the-self/"
+    },
+    {
+      "title": "Exercise 1 Review Form",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/exercise-1-review-form/"
+    },
+    {
+      "title": "Oral Presentations On Essay Writing Issues",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/oral-presentations-on-essay-writing-issues/"
+    },
+    {
+      "title": "Essays",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essays/"
+    },
+    {
+      "title": "Essay 1",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-1/"
+    },
+    {
+      "title": "Essay 1 Version 1 Peer Review Letters",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-1-version-1-peer-review-letters/"
+    },
+    {
+      "title": "Essay 1 Version 2 Peer Review Letters",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-1-version-2-peer-review-letters/"
+    },
+    {
+      "title": "Essay 2",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-2/"
+    },
+    {
+      "title": "Essay 2 Version 1 Peer Review Letters",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-2-version-1-peer-review-letters/"
+    },
+    {
+      "title": "Essay 2 Version 2 Peer Review Letters",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-2-version-2-peer-review-letters/"
+    },
+    {
+      "title": "Essay 3",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-3/"
+    },
+    {
+      "title": "Essay 3 Version 1 Peer Review Letters",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-3-version-1-peer-review-letters/"
+    },
+    {
+      "title": "Essay 3 Version 2 Peer Review Letters",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-3-version-2-peer-review-letters/"
+    },
+    {
+      "title": "Essay 4",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-4/"
+    },
+    {
+      "title": "Essay 4 Version 1 In-Class Review",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/essay-4-version-1-in-class-review/"
+    },
+    {
+      "title": "Final Submissions",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/final-submissions/"
+    },
+    {
+      "title": "Discussion Questions for In-Class Writings",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/discussion-questions-for-in-class-writings/"
+    },
+    {
+      "title": "Session 2 Discussion Questions for In-Class Writings",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-2-discussion-questions-for-in-class-writings/"
+    },
+    {
+      "title": "Session 4 Discussion Questions for In-Class Writings",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-4-discussion-questions-for-in-class-writings/"
+    },
+    {
+      "title": "Session 6 Discussion Questions for In-Class Writings",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-6-discussion-questions-for-in-class-writings/"
+    },
+    {
+      "title": "Session 9 Discussion Questions for In-Class Writings",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-9-discussion-questions-for-in-class-writings/"
+    },
+    {
+      "title": "Session 10 Discussion Questions for In-Class Writings",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-10-discussion-questions-for-in-class-writings/"
+    },
+    {
+      "title": "Session 14 Discussion Questions for In-Class Writings",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-14-discussion-questions-for-in-class-writings/"
+    },
+    {
+      "title": "Session 16 Discussion Questions for In-Class Writings",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-16-discussion-questions-for-in-class-writings/"
+    },
+    {
+      "title": "Session 24 Discussion Questions for In-Class Writings",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-24-discussion-questions-for-in-class-writings/"
+    },
+    {
+      "title": "Homework Questions",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/homework-questions/"
+    },
+    {
+      "title": "Session 3 Homework Questions",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-3-homework-questions/"
+    },
+    {
+      "title": "Session 7 Homework Questions",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-7-homework-questions/"
+    },
+    {
+      "title": "Session 8 Homework Questions",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-8-homework-questions/"
+    },
+    {
+      "title": "Session 13 Homework Questions",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-13-homework-questions/"
+    },
+    {
+      "title": "Session 18 Homework Questions",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-18-homework-questions/"
+    },
+    {
+      "title": "Session 19 Homework Questions",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-19-homework-questions/"
+    },
+    {
+      "title": "Session 20 Homework Questions",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-20-homework-questions/"
+    },
+    {
+      "title": "Session 23 Homework Questions",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2025/pages/session-23-homework-questions/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Writing and Reading the Essay",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

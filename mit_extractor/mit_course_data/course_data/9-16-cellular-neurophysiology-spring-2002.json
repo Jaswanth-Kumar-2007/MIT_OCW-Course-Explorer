@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-16-cellular-neurophysiology-spring-2002/",
+  "final_url": "https://ocw.mit.edu/courses/9-16-cellular-neurophysiology-spring-2002/",
+  "extracted_at": "2026-11-21T22:19:47.087204+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Cellular Neurophysiology",
+    "course_number": "9.16",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2002",
+    "level": "Undergraduate",
+    "description": "This course includes: Surveying the molecular and cellular mechanisms of neuronal communication. Coversion channels in excitable membrane, synaptic transmission, and synaptic plasticity. Correlation of the properties of ion channels and synaptic transmission with their physiological function such as learning and …Show more This course includes: Surveying the molecular and cellular mechanisms of neuronal communication. Coversion channels in excitable membrane, synaptic transmission, and synaptic plasticity. Correlation of the properties of ion channels and synaptic transmission with their physiological function such as learning and memory. Discussion of the organizational principles for the formation of functional neural networks at synaptic and cellular levels. Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Anatomy and Physiology",
+      "Science",
+      "Biology",
+      "Cell Biology",
+      "Neurobiology",
+      "Neuroscience"
+    ],
+    "learning_resource_types": [
+      "Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-16-cellular-neurophysiology-spring-2002/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/9-16-cellular-neurophysiology-spring-2002/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-16-cellular-neurophysiology-spring-2002/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/9-16-cellular-neurophysiology-spring-2002/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-16-cellular-neurophysiology-spring-2002/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/9-16-cellular-neurophysiology-spring-2002/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-16-cellular-neurophysiology-spring-2002/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/9-16-cellular-neurophysiology-spring-2002/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Cellular Neurophysiology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

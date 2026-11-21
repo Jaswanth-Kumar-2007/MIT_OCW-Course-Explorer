@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/",
+  "final_url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/",
+  "extracted_at": "2026-11-21T23:07:46.408586+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Introduction to Statistical Physics",
+    "course_number": "RES.8-010",
+    "cross_listed_numbers": [],
+    "semester": "Summer",
+    "year": "2018",
+    "level": "NA",
+    "description": "Introduction to Statistical Physics introduces the concepts and formalism at the foundations of statistical physics. By the end of the course, students should understand qualitative and quantitative definitions of entropy, the implications of the laws of thermodynamics, and why the Boltzmann distribution is important …Show more Introduction to Statistical Physics introduces the concepts and formalism at the foundations of statistical physics. By the end of the course, students should understand qualitative and quantitative definitions of entropy, the implications of the laws of thermodynamics, and why the Boltzmann distribution is important in modeling systems at finite temperature. In terms of skills, students should have increased their familiarity with mathematical methods in the physical science, learned how to write short programs to simulate random events, and become more adept at articulating their understanding of physics. This course was offered as part of MITES Summer, a six-week, residential STEM experience for rising high school seniors. MIT Introduction to Technology, Engineering, and Science (MITES) provides transformative experiences that bolster confidence, create lifelong community, and build an exciting, challenging foundation in STEM for highly motivated 7th–12th grade students from diverse and underrepresented backgrounds. Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Probability and Statistics",
+      "Science",
+      "Physics",
+      "Classical Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Supplementary Notes | Mathematica Codes | Problem Sets | Final Exam"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/pages/lecture-notes/"
+      },
+      {
+        "title": "Supplementary Notes",
+        "url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/pages/supplementary-notes/"
+      },
+      {
+        "title": "Mathematica Codes",
+        "url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/pages/mathematica-codes/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/pages/problem-sets/"
+      },
+      {
+        "title": "Final Exam",
+        "url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/pages/lecture-notes/"
+    },
+    {
+      "title": "Supplementary Notes",
+      "url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/pages/supplementary-notes/"
+    },
+    {
+      "title": "Mathematica Codes",
+      "url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/pages/mathematica-codes/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/pages/problem-sets/"
+    },
+    {
+      "title": "Final Exam",
+      "url": "https://ocw.mit.edu/courses/res-8-010-introduction-to-statistical-physics-summer-2018/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Statistical Physics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

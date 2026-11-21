@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/es-113-ancient-greek-philosophy-and-mathematics-spring-2016/",
+  "final_url": "https://ocw.mit.edu/courses/es-113-ancient-greek-philosophy-and-mathematics-spring-2016/",
+  "extracted_at": "2026-11-21T22:38:17.007685+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Experimental_Study_Group"
+  ],
+  "course_information": {
+    "title": "Ancient Greek Philosophy and Mathematics",
+    "course_number": "ES.113",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "This course explores the relationship between ancient Greek philosophy and mathematics. We investigate how ideas of definition, reason, argument and proof, rationality / irrationality, number, quality and quantity, truth, and even the idea of an idea were shaped by the interplay of philosophic and mathematical inquiry. …Show more This course explores the relationship between ancient Greek philosophy and mathematics. We investigate how ideas of definition, reason, argument and proof, rationality / irrationality, number, quality and quantity, truth, and even the idea of an idea were shaped by the interplay of philosophic and mathematical inquiry. The course examines how discovery of the incommensurability of magnitudes challenged the Greek presumption that the cosmos is fully understandable. Students explore the influence of mathematics on ancient Greek ethical theories. We read such authors as: Euclid, Plato, Aristotle, Nicomachus, Theon of Smyrna, Bacon, Descartes, Dedekind, and Newton.Show less",
+    "instructors": [],
+    "departments": [
+      "Experimental_Study_Group",
+      "Experimental Study Group"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "Ancient History",
+      "History of Science and Technology",
+      "Literature",
+      "Classics",
+      "Philosophy",
+      "Mathematics",
+      "Mathematical Logic"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/es-113-ancient-greek-philosophy-and-mathematics-spring-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/es-113-ancient-greek-philosophy-and-mathematics-spring-2016/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/es-113-ancient-greek-philosophy-and-mathematics-spring-2016/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/es-113-ancient-greek-philosophy-and-mathematics-spring-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/es-113-ancient-greek-philosophy-and-mathematics-spring-2016/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/es-113-ancient-greek-philosophy-and-mathematics-spring-2016/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Ancient Greek Philosophy and Mathematics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

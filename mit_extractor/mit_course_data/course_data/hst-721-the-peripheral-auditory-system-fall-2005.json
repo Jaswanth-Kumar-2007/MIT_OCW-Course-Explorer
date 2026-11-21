@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-721-the-peripheral-auditory-system-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/hst-721-the-peripheral-auditory-system-fall-2005/",
+  "extracted_at": "2026-11-21T22:50:46.096088+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "The Peripheral Auditory System",
+    "course_number": "HST.721",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "In this course, experimental approaches to the study of hearing and deafness are presented through lectures, laboratory exercises and discussions of the primary literature on the auditory periphery. Topics include inner-ear development, functional anatomy of the inner ear, cochlear mechanics and micromechanics, …Show more In this course, experimental approaches to the study of hearing and deafness are presented through lectures, laboratory exercises and discussions of the primary literature on the auditory periphery. Topics include inner-ear development, functional anatomy of the inner ear, cochlear mechanics and micromechanics, mechano-electric transduction by hair cells, outer hair cells’ electromotility and the cochlear amplifier, otoacoustic emissions, synaptic transmission, stimulus coding in auditory nerve responses, efferent control of cochlear function, damage and repair of hair-cell organs, and sensorineural hearing loss.Show less",
+    "instructors": [
+      "Prof. Charlie Liberman",
+      "Prof. Joe C. Adams"
+    ],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Anatomy and Physiology",
+      "Sensory-Neural Systems",
+      "Science",
+      "Biology",
+      "Biophysics",
+      "Neuroscience"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/hst-721-the-peripheral-auditory-system-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/hst-721-the-peripheral-auditory-system-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/hst-721-the-peripheral-auditory-system-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/hst-721-the-peripheral-auditory-system-fall-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/hst-721-the-peripheral-auditory-system-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/hst-721-the-peripheral-auditory-system-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/hst-721-the-peripheral-auditory-system-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/hst-721-the-peripheral-auditory-system-fall-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "The Peripheral Auditory System",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

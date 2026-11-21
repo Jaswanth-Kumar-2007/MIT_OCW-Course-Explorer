@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/",
+  "extracted_at": "2026-11-21T19:03:56.655896+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Tribology",
+    "course_number": "2.800",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This course addresses the design of tribological systems: the interfaces between two or more bodies in relative motion. Fundamental topics include: geometric, chemical, and physical characterization of surfaces; friction and wear mechanisms for metals, polymers, and ceramics, including abrasive wear, delamination …Show more This course addresses the design of tribological systems: the interfaces between two or more bodies in relative motion. Fundamental topics include: geometric, chemical, and physical characterization of surfaces; friction and wear mechanisms for metals, polymers, and ceramics, including abrasive wear, delamination theory, tool wear, erosive wear, wear of polymers and composites; and boundary lubrication and solid-film lubrication. The course also considers the relationship between nano-tribology and macro-tribology, rolling contacts, tribological problems in magnetic recording and electrical contacts, and monitoring and diagnosis of friction and wear. Case studies are used to illustrate key points.Show less",
+    "instructors": [
+      "Prof. Nam Suh",
+      "Dr. Nannaji Saka"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Materials Science and Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design",
+      "Nanotechnology",
+      "Science",
+      "Physics",
+      "Classical Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/2-800-tribology-fall-2004/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Tribology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

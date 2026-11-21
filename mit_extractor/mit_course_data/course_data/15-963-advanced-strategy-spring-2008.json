@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-963-advanced-strategy-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/15-963-advanced-strategy-spring-2008/",
+  "extracted_at": "2026-11-21T18:18:01.793001+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Advanced Strategy",
+    "course_number": "15.963",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Graduate",
+    "description": "This course draws on a wide range of perspectives to explore the roots of long term competitive advantage in unusually successful firms. Using a combination of cases, simulations, readings and, most importantly, lively discussion, the course will explore the ways in which long term advantage is built from first mover …Show more This course draws on a wide range of perspectives to explore the roots of long term competitive advantage in unusually successful firms. Using a combination of cases, simulations, readings and, most importantly, lively discussion, the course will explore the ways in which long term advantage is built from first mover advantage, increasing returns, and unique organizational competencies. We will focus particularly on the ways in which the actions of senior management build competitive advantage over time, and on the strategic implications of understanding the roots of a firm’s success.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Entrepreneurship",
+      "Leadership",
+      "Operations Management",
+      "Organizational Behavior"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-963-advanced-strategy-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-963-advanced-strategy-spring-2008/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-963-advanced-strategy-spring-2008/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-963-advanced-strategy-spring-2008/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-963-advanced-strategy-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-963-advanced-strategy-spring-2008/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-963-advanced-strategy-spring-2008/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-963-advanced-strategy-spring-2008/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Advanced Strategy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

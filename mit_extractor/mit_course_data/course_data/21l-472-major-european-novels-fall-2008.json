@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-472-major-european-novels-fall-2008/",
+  "final_url": "https://ocw.mit.edu/courses/21l-472-major-european-novels-fall-2008/",
+  "extracted_at": "2026-11-21T19:49:41.318141+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Major European Novels",
+    "course_number": "21L.472",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "This subject traces the history of the European novel by studying texts that have been influential in connection with two interrelated ideas. (1) When serious fiction deals with matters of great consequence, it should not deal with the actions of persons of consequence—kings, princes, high elected officials and the …Show more This subject traces the history of the European novel by studying texts that have been influential in connection with two interrelated ideas. (1) When serious fiction deals with matters of great consequence, it should not deal with the actions of persons of consequence—kings, princes, high elected officials and the like—but rather with the lives of apparently ordinary people and the everyday details of their social ambitions and desires. To use a phrase of Balzac’s, serious fiction deals with “what happens everywhere”. (2) This idea sometimes goes with another: that the most significant representations of the human condition are those dealing with persons who try to compel society to accept them as its destined agent, despite their absence of high birth or inheritance.Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Criticism",
+      "Fiction",
+      "International Literature"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-472-major-european-novels-fall-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-472-major-european-novels-fall-2008/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-472-major-european-novels-fall-2008/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-472-major-european-novels-fall-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-472-major-european-novels-fall-2008/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-472-major-european-novels-fall-2008/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Major European Novels",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

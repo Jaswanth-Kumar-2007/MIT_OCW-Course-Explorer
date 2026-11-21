@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-380j-people-and-other-animals-fall-2013/",
+  "final_url": "https://ocw.mit.edu/courses/21h-380j-people-and-other-animals-fall-2013/",
+  "extracted_at": "2026-11-21T19:35:37.452292+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology",
+    "History"
+  ],
+  "course_information": {
+    "title": "People and Other Animals",
+    "course_number": "21H.380J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2013",
+    "level": "Undergraduate, Graduate",
+    "description": "This course is a historical exploration of the ways that people have interacted with their closest animal relatives, for example: hunting, domestication of livestock, exploitation of animal labor, scientific study of animals, display of exotic and performing animals, and pet-keeping. Themes include changing ideas about …Show more This course is a historical exploration of the ways that people have interacted with their closest animal relatives, for example: hunting, domestication of livestock, exploitation of animal labor, scientific study of animals, display of exotic and performing animals, and pet-keeping. Themes include changing ideas about animal agency and intelligence, our moral obligations to animals, and the limits imposed on the use of animals. Students taking the graduate version complete additional assignments.Show less",
+    "instructors": [],
+    "departments": [
+      "Anthropology",
+      "History"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "History of Science and Technology",
+      "Intellectual History",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Things to Think About | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-380j-people-and-other-animals-fall-2013/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-380j-people-and-other-animals-fall-2013/pages/readings/"
+      },
+      {
+        "title": "Things to Think About",
+        "url": "https://ocw.mit.edu/courses/21h-380j-people-and-other-animals-fall-2013/pages/things-to-think-about/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-380j-people-and-other-animals-fall-2013/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-380j-people-and-other-animals-fall-2013/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-380j-people-and-other-animals-fall-2013/pages/readings/"
+    },
+    {
+      "title": "Things to Think About",
+      "url": "https://ocw.mit.edu/courses/21h-380j-people-and-other-animals-fall-2013/pages/things-to-think-about/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-380j-people-and-other-animals-fall-2013/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "People and Other Animals",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

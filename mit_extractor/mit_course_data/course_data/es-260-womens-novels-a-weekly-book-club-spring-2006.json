@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/es-260-womens-novels-a-weekly-book-club-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/es-260-womens-novels-a-weekly-book-club-spring-2006/",
+  "extracted_at": "2026-11-21T22:39:43.963445+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Experimental_Study_Group"
+  ],
+  "course_information": {
+    "title": "Women's Novels: A Weekly Book Club",
+    "course_number": "ES.260",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This pass/fail seminar should be a fun setting where we can all enjoy a love of good books together. Students will read approximately one novel every two weeks, and the class will discuss each novel in a relaxed and interactive setting, with attention to whatever themes and issues interest them most about each book. We …Show more This pass/fail seminar should be a fun setting where we can all enjoy a love of good books together. Students will read approximately one novel every two weeks, and the class will discuss each novel in a relaxed and interactive setting, with attention to whatever themes and issues interest them most about each book. We will read a wide mixture of classic and contemporary novels written by women, including: Edith Wharton, The House of Mirth; Toni Morrison, Jazz; Virginia Woolf, Mrs. Dalloway; Alice Walker, The Color Purple; Charlotte Brontë, Jane Eyre; Sheri Reynolds, The Rapture of Canaan; Jane Austen, Pride and Prejudice; and Sylvia Plath, The Bell Jar. Recurrent issues likely to be discussed include: gender, race, and class; romance, love, and marriage; depression and suicide; and conception, childbirth, and parenthood.Show less",
+    "instructors": [
+      "Faye Kasemset",
+      "Dr. Holly Sweet",
+      "Jocelyn Rodal"
+    ],
+    "departments": [
+      "Experimental_Study_Group",
+      "Experimental Study Group"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Fiction",
+      "Society",
+      "Gender Studies",
+      "Women's Studies"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/es-260-womens-novels-a-weekly-book-club-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/es-260-womens-novels-a-weekly-book-club-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/es-260-womens-novels-a-weekly-book-club-spring-2006/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/es-260-womens-novels-a-weekly-book-club-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/es-260-womens-novels-a-weekly-book-club-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/es-260-womens-novels-a-weekly-book-club-spring-2006/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Women's Novels: A Weekly Book Club",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

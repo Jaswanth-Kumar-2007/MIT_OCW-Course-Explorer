@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-472-public-economics-ii-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/14-472-public-economics-ii-spring-2004/",
+  "extracted_at": "2026-11-21T18:04:39.094258+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Public Economics II",
+    "course_number": "14.472",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This course covers theory and evidence on government expenditure policy– topics include: The theory of public goods; Education; State and local public goods; Political economy; Redistribution and welfare policy; Social insurance programs such as social security and unemployment insurance; and Health care policy.",
+    "instructors": [
+      "Prof. Jonathan Gruber",
+      "Prof. Peter Diamond"
+    ],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Political Economy",
+      "Public Economics",
+      "Public Administration",
+      "Public Policy",
+      "Social Welfare"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-472-public-economics-ii-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-472-public-economics-ii-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/14-472-public-economics-ii-spring-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-472-public-economics-ii-spring-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-472-public-economics-ii-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-472-public-economics-ii-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/14-472-public-economics-ii-spring-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-472-public-economics-ii-spring-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Public Economics II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

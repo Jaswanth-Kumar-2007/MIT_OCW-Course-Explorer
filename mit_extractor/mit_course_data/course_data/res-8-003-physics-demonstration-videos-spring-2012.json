@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-8-003-physics-demonstration-videos-spring-2012/",
+  "final_url": "https://ocw.mit.edu/courses/res-8-003-physics-demonstration-videos-spring-2012/",
+  "extracted_at": "2026-11-21T23:07:27.672850+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Physics Demonstration Videos",
+    "course_number": "RES.8-003",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "The Technical Services Group at MIT’s Department of Physics provides technical and teaching support for undergraduate courses at MIT. These brief videos of physics demos display subtle physics concepts ranging from electromagnetism, to kinematics, to optics. Online Publication Show more The Technical Services Group at MIT’s Department of Physics provides technical and teaching support for undergraduate courses at MIT. These brief videos of physics demos display subtle physics concepts ranging from electromagnetism, to kinematics, to optics. Online Publication Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Physics Demonstration Videos",
+        "url": "https://ocw.mit.edu/courses/res-8-003-physics-demonstration-videos-spring-2012/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Physics Demonstration Videos",
+      "url": "https://ocw.mit.edu/courses/res-8-003-physics-demonstration-videos-spring-2012/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Physics Demonstration Videos",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

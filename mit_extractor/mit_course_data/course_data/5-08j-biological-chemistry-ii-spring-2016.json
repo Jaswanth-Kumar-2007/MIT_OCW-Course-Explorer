@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/",
+  "final_url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/",
+  "extracted_at": "2026-11-21T21:06:00.796278+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biology",
+    "CHemistry"
+  ],
+  "course_information": {
+    "title": "Biological Chemistry II",
+    "course_number": "5.08J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "This course is an advanced treatment of biochemical mechanisms that underlie biological processes. Topics include macromolecular machines such as the ribosome, the proteasome, fatty acid synthases as a paradigm for polyketide synthases and non-ribosomal polypeptide synthases, and polymerases. Emphasis will be given to …Show more This course is an advanced treatment of biochemical mechanisms that underlie biological processes. Topics include macromolecular machines such as the ribosome, the proteasome, fatty acid synthases as a paradigm for polyketide synthases and non-ribosomal polypeptide synthases, and polymerases. Emphasis will be given to the experimental methods used to unravel how these processes fit into the cellular context as well as the coordinated regulation of these processes.Show less",
+    "instructors": [
+      "Prof. Joanne Stubbe",
+      "Prof. Elizabeth Nolan"
+    ],
+    "departments": [
+      "Biology",
+      "CHemistry",
+      "Chemistry"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Biochemistry",
+      "Structural Biology",
+      "Chemistry"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Videos Problem Set Solutions Problem Sets Problem-solving Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture & Recitation Videos | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/pages/readings/"
+      },
+      {
+        "title": "Lecture & Recitation Videos",
+        "url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/pages/lecture-recitation-videos/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/pages/readings/"
+    },
+    {
+      "title": "Lecture & Recitation Videos",
+      "url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/pages/lecture-recitation-videos/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Biological Chemistry II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-584-civil-military-relations-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/17-584-civil-military-relations-spring-2003/",
+  "extracted_at": "2026-11-21T18:35:17.505498+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Civil-Military Relations",
+    "course_number": "17.584",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "This course centers on mechanisms of civilian control of the military. Relying on the influential texts of Lasswell, Huntington, and Finer, the first classes clarify the basic tensions between the military and civilians. A wide-ranging series of case studies follows. These cases are chosen to create a field of …Show more This course centers on mechanisms of civilian control of the military. Relying on the influential texts of Lasswell, Huntington, and Finer, the first classes clarify the basic tensions between the military and civilians. A wide-ranging series of case studies follows. These cases are chosen to create a field of variation that includes states with stable civilian rule, states with stable military influence, and states exhibiting fluctuations between military and civilian control. The final three weeks of the course are devoted to the broader relationship between military and society.Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Humanities",
+      "Philosophy",
+      "Political Philosophy",
+      "Social Science",
+      "Political Science",
+      "Comparative Politics",
+      "Public Administration",
+      "Military Studies",
+      "Security Studies"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Lecture Notes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-584-civil-military-relations-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-584-civil-military-relations-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-584-civil-military-relations-spring-2003/pages/assignments/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/17-584-civil-military-relations-spring-2003/pages/lecture-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-584-civil-military-relations-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-584-civil-military-relations-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-584-civil-military-relations-spring-2003/pages/assignments/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/17-584-civil-military-relations-spring-2003/pages/lecture-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Civil-Military Relations",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

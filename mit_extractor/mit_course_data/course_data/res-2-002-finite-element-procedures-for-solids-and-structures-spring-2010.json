@@ -1,0 +1,82 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/",
+  "final_url": "https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/",
+  "extracted_at": "2026-11-21T23:04:55.196955+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Finite Element Procedures for Solids and Structures",
+    "course_number": "RES.2-002",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2010",
+    "level": "Graduate",
+    "description": "Finite element analysis is now widely used for solving complex static and dynamic problems encountered in engineering and the sciences. In these two video courses, Professor K. J. Bathe, a researcher of world renown in the field of finite element analysis, teaches the basic principles used for effective finite element …Show more Finite element analysis is now widely used for solving complex static and dynamic problems encountered in engineering and the sciences. In these two video courses, Professor K. J. Bathe, a researcher of world renown in the field of finite element analysis, teaches the basic principles used for effective finite element analysis, describes the general assumptions, and discusses the implementation of finite element procedures for linear and nonlinear analyses. These videos were produced in 1982 and 1986 by the MIT Center for Advanced Engineering Study. Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Solid Mechanics",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Numerical Simulation"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Linear Analysis | Nonlinear Analysis"
+      }
+    ],
+    "links": [
+      {
+        "title": "Linear Analysis",
+        "url": "https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/video_galleries/linear/"
+      },
+      {
+        "title": "Nonlinear Analysis",
+        "url": "https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/video_galleries/nonlinear/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Linear Analysis",
+      "url": "https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/video_galleries/linear/"
+    },
+    {
+      "title": "Nonlinear Analysis",
+      "url": "https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/video_galleries/nonlinear/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Finite Element Procedures for Solids and Structures",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

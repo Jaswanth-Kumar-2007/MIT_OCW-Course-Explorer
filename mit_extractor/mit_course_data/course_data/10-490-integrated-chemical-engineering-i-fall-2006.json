@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/10-490-integrated-chemical-engineering-i-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/10-490-integrated-chemical-engineering-i-fall-2006/",
+  "extracted_at": "2026-11-21T17:40:55.844009+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "CHemical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Integrated Chemical Engineering I",
+    "course_number": "10.490",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This course uses reaction kinetics, batch reactor analysis, batch distillation, batch operations scheduling, safety analysis, and the ABACUSS process simulator to introduce process design and analysis techniques. Acknowledgements The materials for the Fall 2006 offering of this course were drawn extensively from the …Show more This course uses reaction kinetics, batch reactor analysis, batch distillation, batch operations scheduling, safety analysis, and the ABACUSS process simulator to introduce process design and analysis techniques. Acknowledgements The materials for the Fall 2006 offering of this course were drawn extensively from the materials that Professor Paul Barton used while teaching this course in past years. We are indebted to him for his long service to 10.490. Show less",
+    "instructors": [],
+    "departments": [
+      "CHemical_ENgineering",
+      "Chemical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Science",
+      "Chemistry",
+      "Analytical Chemistry"
+    ],
+    "learning_resource_types": [
+      "Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/10-490-integrated-chemical-engineering-i-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/10-490-integrated-chemical-engineering-i-fall-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/10-490-integrated-chemical-engineering-i-fall-2006/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/10-490-integrated-chemical-engineering-i-fall-2006/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/10-490-integrated-chemical-engineering-i-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/10-490-integrated-chemical-engineering-i-fall-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/10-490-integrated-chemical-engineering-i-fall-2006/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/10-490-integrated-chemical-engineering-i-fall-2006/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Integrated Chemical Engineering I",
+    "Course Description",
+    "Acknowledgements",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

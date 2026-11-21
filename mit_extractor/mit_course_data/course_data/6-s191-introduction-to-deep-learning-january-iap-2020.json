@@ -1,0 +1,71 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-s191-introduction-to-deep-learning-january-iap-2020/",
+  "final_url": "https://ocw.mit.edu/courses/6-s191-introduction-to-deep-learning-january-iap-2020/",
+  "extracted_at": "2026-11-21T21:58:26.329655+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Introduction to Deep Learning",
+    "course_number": "6.S191",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2026",
+    "level": "Undergraduate",
+    "description": "This is MIT’s introductory course on deep learning methods with applications to computer vision, natural language processing, biology, and more! Students will gain foundational knowledge of deep learning algorithms and get practical experience in building neural networks in TensorFlow. Course concludes with a …Show more This is MIT’s introductory course on deep learning methods with applications to computer vision, natural language processing, biology, and more! Students will gain foundational knowledge of deep learning algorithms and get practical experience in building neural networks in TensorFlow. Course concludes with a project proposal competition with feedback from staff and panel of industry sponsors. Prerequisites assume calculus (i.e. taking derivatives) and linear algebra (i.e. matrix multiplication), and we’ll try to explain everything else along the way! Experience in Python is helpful but not necessary.Show less",
+    "instructors": [
+      "Alexander Amini",
+      "Ava Soleimany"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Graphics and Visualization",
+      "Software Design and Engineering"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Introduction to Deep Learning",
+        "url": "https://ocw.mit.edu/courses/6-s191-introduction-to-deep-learning-january-iap-2020/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Introduction to Deep Learning",
+      "url": "https://ocw.mit.edu/courses/6-s191-introduction-to-deep-learning-january-iap-2020/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Deep Learning",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

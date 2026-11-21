@@ -1,0 +1,149 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/",
+  "extracted_at": "2026-11-21T17:26:33.940717+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering"
+  ],
+  "course_information": {
+    "title": "Project Evaluation",
+    "course_number": "1.011",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "1.011 Project Evaluation covers methodologies for evaluating civil engineering projects, which typically are large-scale and long-lived and involve many economic, financial, social and environmental factors. The course places an emphasis on dealing with uncertainty. Students learn basic techniques of engineering …Show more 1.011 Project Evaluation covers methodologies for evaluating civil engineering projects, which typically are large-scale and long-lived and involve many economic, financial, social and environmental factors. The course places an emphasis on dealing with uncertainty. Students learn basic techniques of engineering economics, including net present value analysis, life-cycle costing, benefit-cost analysis, and other approaches to project evaluation. Examples are drawn from both contemporary and historical projects in various fields, including transportation systems, urban development, energy and environmental projects, water resource management, telecommunications systems, and other elements of the public and private projects and programs.Show less",
+    "instructors": [
+      "Prof. Joseph Sussman",
+      "Carl D. Martland"
+    ],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Business",
+      "Project Management",
+      "Engineering",
+      "Civil Engineering",
+      "Construction Management",
+      "Social Science",
+      "Economics",
+      "Financial Economics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets Projects with Examples Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Textbook Resources | Lecture Notes | Assignments | Exams | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Subject Topics",
+        "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/syllabus/subject-topics/"
+      },
+      {
+        "title": "Keywords",
+        "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/syllabus/keywords/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/readings/"
+      },
+      {
+        "title": "Textbook Resources",
+        "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/textbook-resources/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/projects/"
+      },
+      {
+        "title": "Project Evaluation Checklist",
+        "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/projects/project-evaluation-checklist/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Subject Topics",
+      "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/syllabus/subject-topics/"
+    },
+    {
+      "title": "Keywords",
+      "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/syllabus/keywords/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/readings/"
+    },
+    {
+      "title": "Textbook Resources",
+      "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/textbook-resources/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/projects/"
+    },
+    {
+      "title": "Project Evaluation Checklist",
+      "url": "https://ocw.mit.edu/courses/1-011-project-evaluation-spring-2011/pages/projects/project-evaluation-checklist/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Project Evaluation",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/",
+  "final_url": "https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/",
+  "extracted_at": "2026-11-21T17:34:54.271527+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering"
+  ],
+  "course_information": {
+    "title": "Transport Processes in the Environment",
+    "course_number": "1.061",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "This class serves as an introduction to mass transport in environmental flows, with emphasis given to river and lake systems. The class will cover the derivation and solutions to the differential form of mass conservation equations. Class topics to be covered will include: molecular and turbulent diffusion, boundary …Show more This class serves as an introduction to mass transport in environmental flows, with emphasis given to river and lake systems. The class will cover the derivation and solutions to the differential form of mass conservation equations. Class topics to be covered will include: molecular and turbulent diffusion, boundary layers, dissolution, bed-water exchange, air-water exchange and particle transport.Show less",
+    "instructors": [],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Transport Processes",
+      "Environmental Engineering",
+      "Aquatic Sciences and Water Quality Control",
+      "Hydrology and Water Resource Systems"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Simulation Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Labs | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Transport Processes in the Environment",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

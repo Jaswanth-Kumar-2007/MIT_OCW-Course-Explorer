@@ -1,0 +1,149 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/",
+  "extracted_at": "2026-11-21T22:15:33.126551+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Biology",
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Systems Biology",
+    "course_number": "8.591J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Graduate, Undergraduate",
+    "description": "This course provides an introduction to cellular and population-level systems biology with an emphasis on synthetic biology, modeling of genetic networks, cell-cell interactions, and evolutionary dynamics. Cellular systems include genetic switches and oscillators, network motifs, genetic network evolution, and cellular …Show more This course provides an introduction to cellular and population-level systems biology with an emphasis on synthetic biology, modeling of genetic networks, cell-cell interactions, and evolutionary dynamics. Cellular systems include genetic switches and oscillators, network motifs, genetic network evolution, and cellular decision-making. Population-level systems include models of pattern formation, cell-cell communication, and evolutionary systems biology.Show less",
+    "instructors": [],
+    "departments": [
+      "Biology",
+      "Physics"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Synthetic Biology",
+      "Science",
+      "Biology",
+      "Cell Biology",
+      "Computation and Systems Biology",
+      "Physics"
+    ],
+    "learning_resource_types": [
+      "Exams Instructor Insights Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Pre-class Reading Questions | Lecture Videos | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/instructor-insights/"
+      },
+      {
+        "title": "Flipping the Classroom",
+        "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/instructor-insights/flipping-the-classroom/"
+      },
+      {
+        "title": "Clickers or Flashcards?",
+        "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/instructor-insights/clickers-or-flashcards/"
+      },
+      {
+        "title": "Perceived Barriers to Active Learning",
+        "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/instructor-insights/perceived-barriers-to-active-learning/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/readings/"
+      },
+      {
+        "title": "Pre-class Reading Questions",
+        "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/pre-class-reading-questions/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/instructor-insights/"
+    },
+    {
+      "title": "Flipping the Classroom",
+      "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/instructor-insights/flipping-the-classroom/"
+    },
+    {
+      "title": "Clickers or Flashcards?",
+      "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/instructor-insights/clickers-or-flashcards/"
+    },
+    {
+      "title": "Perceived Barriers to Active Learning",
+      "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/instructor-insights/perceived-barriers-to-active-learning/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/readings/"
+    },
+    {
+      "title": "Pre-class Reading Questions",
+      "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/pre-class-reading-questions/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Systems Biology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

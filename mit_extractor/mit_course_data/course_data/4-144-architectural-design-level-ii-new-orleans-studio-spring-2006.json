@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-144-architectural-design-level-ii-new-orleans-studio-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/4-144-architectural-design-level-ii-new-orleans-studio-spring-2006/",
+  "extracted_at": "2026-11-21T20:50:34.475259+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Architectural Design, Level II: New Orleans Studio",
+    "course_number": "4.144",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "The project for this studio is to design a demonstration project for a site near the French Quarter in New Orleans. The objectives of the project are the following: To design more intense housing, community, educational and commercial facilities in four to six story buildings. To explore the “space …Show more The project for this studio is to design a demonstration project for a site near the French Quarter in New Orleans. The objectives of the project are the following: To design more intense housing, community, educational and commercial facilities in four to six story buildings. To explore the “space between” buildings as a way of designing and shaping objects. To design at three scales - dwelling, cluster and overall. To design dwellings where the owners may be able to help build and gain a skill for employment. To provide/design facilities that can help the residents to gain education and skills. Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Environmental Design"
+    ],
+    "learning_resource_types": [
+      "Design Assignments Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-144-architectural-design-level-ii-new-orleans-studio-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-144-architectural-design-level-ii-new-orleans-studio-spring-2006/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-144-architectural-design-level-ii-new-orleans-studio-spring-2006/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-144-architectural-design-level-ii-new-orleans-studio-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-144-architectural-design-level-ii-new-orleans-studio-spring-2006/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-144-architectural-design-level-ii-new-orleans-studio-spring-2006/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Architectural Design, Level II: New Orleans Studio",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

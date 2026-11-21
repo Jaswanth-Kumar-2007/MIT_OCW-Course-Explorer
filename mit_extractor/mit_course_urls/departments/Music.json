@@ -1,0 +1,191 @@
+{
+  "department": "Music",
+  "source_html": "Music.html",
+  "total_courses": 46,
+  "courses": [
+    {
+      "title": "The Beatles",
+      "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/"
+    },
+    {
+      "title": "Islam/Media",
+      "url": "https://ocw.mit.edu/courses/21m-289-islam-media-spring-2015/"
+    },
+    {
+      "title": "Beethoven to Mahler",
+      "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/"
+    },
+    {
+      "title": "Chinese Popular Musics in Dialogue",
+      "url": "https://ocw.mit.edu/courses/21m-s53-chinese-popular-musics-in-dialogue-spring-2014/"
+    },
+    {
+      "title": "Fundamentals of Music",
+      "url": "https://ocw.mit.edu/courses/21m-051-fundamentals-of-music-spring-2007/"
+    },
+    {
+      "title": "Heavy Metal 101",
+      "url": "https://ocw.mit.edu/courses/res-21m-001-heavy-metal-101-january-iap-2025/"
+    },
+    {
+      "title": "Studies in Western Music History: Quantitative and Computational Approaches to Music History",
+      "url": "https://ocw.mit.edu/courses/21m-269-studies-in-western-music-history-quantitative-and-computational-approaches-to-music-history-spring-2012/"
+    },
+    {
+      "title": "Introduction to Anglo-American Folk Music",
+      "url": "https://ocw.mit.edu/courses/21l-423j-introduction-to-anglo-american-folk-music-fall-2005/"
+    },
+    {
+      "title": "Introduction to Western Music",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-spring-2006/"
+    },
+    {
+      "title": "Composing for Jazz Orchestra",
+      "url": "https://ocw.mit.edu/courses/21m-342-composing-for-jazz-orchestra-fall-2008/"
+    },
+    {
+      "title": "Early Music",
+      "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/"
+    },
+    {
+      "title": "Introduction to Musical Composition",
+      "url": "https://ocw.mit.edu/courses/21m-065-introduction-to-musical-composition-spring-2014/"
+    },
+    {
+      "title": "Musical Improvisation",
+      "url": "https://ocw.mit.edu/courses/21m-355-musical-improvisation-spring-2013/"
+    },
+    {
+      "title": "Introduction to World Music",
+      "url": "https://ocw.mit.edu/courses/21m-030-introduction-to-world-music-spring-2013/"
+    },
+    {
+      "title": "Music and Technology: Recording Techniques and Audio Production",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/"
+    },
+    {
+      "title": "Musical Analysis",
+      "url": "https://ocw.mit.edu/courses/21m-350-musical-analysis-spring-2008/"
+    },
+    {
+      "title": "Harmony and Counterpoint I",
+      "url": "https://ocw.mit.edu/courses/21m-301-harmony-and-counterpoint-i-spring-2005/"
+    },
+    {
+      "title": "Introduction to Western Music",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/"
+    },
+    {
+      "title": "Computational Music Theory and Analysis",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/"
+    },
+    {
+      "title": "Writing in Tonal Forms I",
+      "url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/"
+    },
+    {
+      "title": "Popular Musics of the World",
+      "url": "https://ocw.mit.edu/courses/21m-294-popular-musics-of-the-world-spring-2005/"
+    },
+    {
+      "title": "Music of India",
+      "url": "https://ocw.mit.edu/courses/21m-291-music-of-india-spring-2007/"
+    },
+    {
+      "title": "Music Since 1960",
+      "url": "https://ocw.mit.edu/courses/21m-263-music-since-1960-spring-2006/"
+    },
+    {
+      "title": "Developing Musical Structures",
+      "url": "https://ocw.mit.edu/courses/21m-113-developing-musical-structures-fall-2002/"
+    },
+    {
+      "title": "Vocal Repertoire and Performance: Women Composers",
+      "url": "https://ocw.mit.edu/courses/21m-410-vocal-repertoire-and-performance-women-composers-spring-2007/"
+    },
+    {
+      "title": "The Supernatural in Music, Literature and Culture",
+      "url": "https://ocw.mit.edu/courses/21m-013j-the-supernatural-in-music-literature-and-culture-fall-2013/"
+    },
+    {
+      "title": "Music and Technology: Live Electronics Performance Practices",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-live-electronics-performance-practices-spring-2011/"
+    },
+    {
+      "title": "Music and Technology (Contemporary History and Aesthetics)",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-contemporary-history-and-aesthetics-fall-2009/"
+    },
+    {
+      "title": "Introduction to World Music",
+      "url": "https://ocw.mit.edu/courses/21m-030-introduction-to-world-music-fall-2006/"
+    },
+    {
+      "title": "Music and Technology: Sound Design",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/"
+    },
+    {
+      "title": "Vocal Repertoire and Performance: African American Composers",
+      "url": "https://ocw.mit.edu/courses/21m-410-vocal-repertoire-and-performance-african-american-composers-spring-2005/"
+    },
+    {
+      "title": "Music and Technology: Algorithmic and Generative Music",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-algorithmic-and-generative-music-spring-2010/"
+    },
+    {
+      "title": "Music of Africa",
+      "url": "https://ocw.mit.edu/courses/21m-293-music-of-africa-fall-2005/"
+    },
+    {
+      "title": "Schubert to Debussy",
+      "url": "https://ocw.mit.edu/courses/21m-250-schubert-to-debussy-fall-2006/"
+    },
+    {
+      "title": "Interdisciplinary Approaches to Musical Time",
+      "url": "https://ocw.mit.edu/courses/21m-542-interdisciplinary-approaches-to-musical-time-january-iap-2010/"
+    },
+    {
+      "title": "Writing in Tonal Forms II",
+      "url": "https://ocw.mit.edu/courses/21m-304-writing-in-tonal-forms-ii-spring-2009/"
+    },
+    {
+      "title": "Monteverdi to Mozart: 1600-1800",
+      "url": "https://ocw.mit.edu/courses/21m-235-monteverdi-to-mozart-1600-1800-fall-2013/"
+    },
+    {
+      "title": "Music Composition",
+      "url": "https://ocw.mit.edu/courses/21m-351-music-composition-fall-2008/"
+    },
+    {
+      "title": "Topics in Culture and Globalization: Reggae as Transnational Culture",
+      "url": "https://ocw.mit.edu/courses/21g-035-topics-in-culture-and-globalization-reggae-as-transnational-culture-fall-2010/"
+    },
+    {
+      "title": "Stravinsky to the Present",
+      "url": "https://ocw.mit.edu/courses/21m-260-stravinsky-to-the-present-spring-2016/"
+    },
+    {
+      "title": "Modern Music: 1900-1960",
+      "url": "https://ocw.mit.edu/courses/21m-262-modern-music-1900-1960-fall-2006/"
+    },
+    {
+      "title": "American Popular Music",
+      "url": "https://ocw.mit.edu/courses/21m-295-american-popular-music-fall-2014/"
+    },
+    {
+      "title": "Harmony and Counterpoint II",
+      "url": "https://ocw.mit.edu/courses/21m-302-harmony-and-counterpoint-ii-spring-2005/"
+    },
+    {
+      "title": "Symphony and Concerto",
+      "url": "https://ocw.mit.edu/courses/21m-271-symphony-and-concerto-spring-2007/"
+    },
+    {
+      "title": "Composing with Computers I (Electronic Music Composition)",
+      "url": "https://ocw.mit.edu/courses/21m-361-composing-with-computers-i-electronic-music-composition-spring-2008/"
+    },
+    {
+      "title": "Interactive Music Systems",
+      "url": "https://ocw.mit.edu/courses/21m-385-interactive-music-systems-fall-2016/"
+    }
+  ]
+}

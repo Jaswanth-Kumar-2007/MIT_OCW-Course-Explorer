@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-931-seminar-in-historical-methods-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/21h-931-seminar-in-historical-methods-spring-2003/",
+  "extracted_at": "2026-11-21T19:40:59.956391+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "Seminar in Historical Methods",
+    "course_number": "21H.931",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Undergraduate",
+    "description": "This subject is designed to give 21H majors and minors an introduction to the methods that historians use to interpret the past. We will focus on two areas: archives and interpretation. In our work on archives, we will ask what constitutes an archive. We will visit one or two local archives, speak with archivists, and …Show more This subject is designed to give 21H majors and minors an introduction to the methods that historians use to interpret the past. We will focus on two areas: archives and interpretation. In our work on archives, we will ask what constitutes an archive. We will visit one or two local archives, speak with archivists, and assemble our own archive related to life at MIT in 2003. Once we have a better understanding of the possibilities and limitations of historical archives, we will turn to the task of interpreting archival findings. We will discuss a series of readings organized around the theme of history and national identity in various parts of the world since the end of the eighteenth century.Show less",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "Comparative History",
+      "Historical Methods",
+      "Historiography",
+      "Modern History"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-931-seminar-in-historical-methods-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-931-seminar-in-historical-methods-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-931-seminar-in-historical-methods-spring-2003/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/21h-931-seminar-in-historical-methods-spring-2003/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-931-seminar-in-historical-methods-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-931-seminar-in-historical-methods-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-931-seminar-in-historical-methods-spring-2003/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/21h-931-seminar-in-historical-methods-spring-2003/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Seminar in Historical Methods",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

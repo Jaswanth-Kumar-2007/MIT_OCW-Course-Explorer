@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/",
+  "extracted_at": "2026-11-21T19:04:55.415891+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Designing Paths to Peace",
+    "course_number": "2.993",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Undergraduate",
+    "description": "Teaches creative design based on the scientific method through the design, engineering, and manufacture of a detailed inlaid tile. This is an introductory lecture/studio course designed to teach students the basic principles of design and expose them to the design process. Throughout the course, students will be …Show more Teaches creative design based on the scientific method through the design, engineering, and manufacture of a detailed inlaid tile. This is an introductory lecture/studio course designed to teach students the basic principles of design and expose them to the design process. Throughout the course, students will be introduced to the terminology and concepts that underlie all forms of visual art; which–in many ways–forms the basis for the design of all physical objects. Along with learning mechanical skills, thinking both critically and visually, and working with different media, the students will consider how the arts grow out of and respond to particular cultural contexts and ideas; and how these thinking patterns can be applied to virtually all types of design. Presentations, lectures, demonstrations, discussions and various artistic works will be used to show students how other artists and designers have dealt with the same issues they will be facing in lab. Each class will begin with a critique of the students’ homework, followed by a discussion (and presentation when appropriate) of the pertinent issues of that week. All aspects of the course will aid the teams of students in designing and building a major inlaid tile whose elements are designed as digital solid models and manufactured on an abrasive waterjet machining center. The course will conclude with an exhibit of the completed tiles open to the MIT and the Greater-Boston public. Enrollment is limited to 16 students who will be divided into groups of 4 students each. Preference will be given to students who attend the first day of class in a pre-selected team of 4. Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design",
+      "Systems Engineering",
+      "Systems Design",
+      "Fine Arts",
+      "Visual Arts",
+      "Graphic Design"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Projects | Tools | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/pages/projects/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/pages/tools/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/pages/projects/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/pages/tools/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/2-993-designing-paths-to-peace-fall-2002/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Designing Paths to Peace",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

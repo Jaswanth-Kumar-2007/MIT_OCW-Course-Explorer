@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/mas-160-signals-systems-and-information-for-media-technology-fall-2007/",
+  "final_url": "https://ocw.mit.edu/courses/mas-160-signals-systems-and-information-for-media-technology-fall-2007/",
+  "extracted_at": "2026-11-21T23:00:27.428754+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Media_Arts_and_Sciences"
+  ],
+  "course_information": {
+    "title": "Signals, Systems and Information for Media Technology",
+    "course_number": "MAS.160",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "This class teaches the fundamentals of signals and information theory with emphasis on modeling audio/visual messages and physiologically derived signals, and the human source or recipient. Topics include linear systems, difference equations, Z-transforms, sampling and sampling rate conversion, convolution, filtering, …Show more This class teaches the fundamentals of signals and information theory with emphasis on modeling audio/visual messages and physiologically derived signals, and the human source or recipient. Topics include linear systems, difference equations, Z-transforms, sampling and sampling rate conversion, convolution, filtering, modulation, Fourier analysis, entropy, noise, and Shannon’s fundamental theorems. Additional topics may include data compression, filter design, and feature detection. The undergraduate subject MAS.160 meets with the two half-semester graduate subjects MAS.510 and MAS.511, but assignments differ.Show less",
+    "instructors": [
+      "Prof. Rosalind W. Picard",
+      "Dr. V. Michael Bove",
+      "Dr. Quinn Smithwick"
+    ],
+    "departments": [
+      "Media_Arts_and_Sciences",
+      "Media Arts and Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Signal Processing",
+      "Telecommunications",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Fine Arts",
+      "Media Studies"
+    ],
+    "learning_resource_types": [
+      "Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Recitations | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/mas-160-signals-systems-and-information-for-media-technology-fall-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/mas-160-signals-systems-and-information-for-media-technology-fall-2007/pages/readings/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/mas-160-signals-systems-and-information-for-media-technology-fall-2007/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/mas-160-signals-systems-and-information-for-media-technology-fall-2007/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/mas-160-signals-systems-and-information-for-media-technology-fall-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/mas-160-signals-systems-and-information-for-media-technology-fall-2007/pages/readings/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/mas-160-signals-systems-and-information-for-media-technology-fall-2007/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/mas-160-signals-systems-and-information-for-media-technology-fall-2007/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Signals, Systems and Information for Media Technology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

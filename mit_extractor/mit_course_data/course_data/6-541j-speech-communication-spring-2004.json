@@ -1,0 +1,121 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/",
+  "extracted_at": "2026-11-21T21:29:22.982040+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Health_Sciences_and_Technology",
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "Speech Communication",
+    "course_number": "6.541J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "6.541J surveys the structural properties of natural languages, with special emphasis on the sound pattern. Topics covered include: representation of the lexicon; physiology of speech production; articulatory phonetics; acoustical theory of speech production; acoustical and articulatory descriptions of phonetic features …Show more 6.541J surveys the structural properties of natural languages, with special emphasis on the sound pattern. Topics covered include: representation of the lexicon; physiology of speech production; articulatory phonetics; acoustical theory of speech production; acoustical and articulatory descriptions of phonetic features and of prosodic aspects of speech; perception of speech; models of lexical access and of speech production and planning; and applications to recognition and generation of speech by machine, and to the study of speech disorders.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Health_Sciences_and_Technology",
+      "Linguisitics_and_Philosophy",
+      "Electrical Engineering and Computer Science",
+      "Linguistics and Philosophy",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Signal Processing",
+      "Health and Medicine",
+      "Speech Pathology",
+      "Humanities",
+      "Linguistics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Labs | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Speech Communication",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

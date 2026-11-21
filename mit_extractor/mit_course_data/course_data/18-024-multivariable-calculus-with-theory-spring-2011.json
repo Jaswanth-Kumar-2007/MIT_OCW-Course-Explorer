@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/",
+  "extracted_at": "2026-11-21T18:39:39.836667+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Multivariable Calculus with Theory",
+    "course_number": "18.024",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "This course is a continuation of 18.014 Calculus with Theory. It covers the same material as 18.02 Multivariable Calculus, but at a deeper level, emphasizing careful reasoning and understanding of proofs. There is considerable emphasis on linear algebra and vector integral calculus.",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Calculus",
+      "Differential Equations",
+      "Linear Algebra"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Course Notes | Recitations | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/pages/readings/"
+      },
+      {
+        "title": "Course Notes",
+        "url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/pages/course-notes/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/pages/readings/"
+    },
+    {
+      "title": "Course Notes",
+      "url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/pages/course-notes/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/18-024-multivariable-calculus-with-theory-spring-2011/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Multivariable Calculus with Theory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

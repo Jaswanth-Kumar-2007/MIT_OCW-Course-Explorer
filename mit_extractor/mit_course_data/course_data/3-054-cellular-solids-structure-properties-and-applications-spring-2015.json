@@ -1,0 +1,169 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/",
+  "final_url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/",
+  "extracted_at": "2026-11-21T20:42:18.825706+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Cellular Solids: Structure, Properties and Applications",
+    "course_number": "3.054",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2015",
+    "level": "Undergraduate, Graduate",
+    "description": "This course reviews the processing and structure of cellular materials as they are created from polymers, metals, ceramics, glasses, and composites, develops models for the mechanical behavior of cellular solids, and shows how the unique properties of honeycombs and foams are exploited in applications such as …Show more This course reviews the processing and structure of cellular materials as they are created from polymers, metals, ceramics, glasses, and composites, develops models for the mechanical behavior of cellular solids, and shows how the unique properties of honeycombs and foams are exploited in applications such as lightweight structural panels, energy absorption devices and thermal insulation. The applications of cellular solids in medicine include increased fracture risk due to trabecular bone loss in patients with osteoporosis, the development of metal foam coatings for orthopaedic implants, and designing porous scaffolds for tissue engineering that mimic the extracellular matrix. Modelling of cellular materials applied to natural materials and biomimicking is explored. Students taking the graduate version of the class are required to complete additional assignments.Show less",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Cell and Tissue Engineering",
+      "Materials Science and Engineering",
+      "Mechanical Engineering"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Lecture Videos Other Video Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lecture Notes | Video Lectures | Projects | Woodpecker Videos | Other Related Videos"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/pages/instructor-insights/"
+      },
+      {
+        "title": "Faculty Introduction and Background",
+        "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/resources/faculty-introduction-and-background/"
+      },
+      {
+        "title": "Project Examples",
+        "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/resources/project-examples/"
+      },
+      {
+        "title": "Project Logistics and Support",
+        "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/resources/project-logistics-and-support/"
+      },
+      {
+        "title": "Lecture Preparation",
+        "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/resources/lecture-preparation/"
+      },
+      {
+        "title": "Role of Images in the Course",
+        "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/resources/role-of-images-in-the-course/"
+      },
+      {
+        "title": "Unique Aspects of the Course",
+        "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/resources/unique-aspects-of-the-course/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/pages/lecture-notes/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/pages/projects/"
+      },
+      {
+        "title": "Woodpecker Videos",
+        "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/pages/woodpecker-videos/"
+      },
+      {
+        "title": "Other Related Videos",
+        "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/pages/other-related-videos/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/pages/instructor-insights/"
+    },
+    {
+      "title": "Faculty Introduction and Background",
+      "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/resources/faculty-introduction-and-background/"
+    },
+    {
+      "title": "Project Examples",
+      "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/resources/project-examples/"
+    },
+    {
+      "title": "Project Logistics and Support",
+      "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/resources/project-logistics-and-support/"
+    },
+    {
+      "title": "Lecture Preparation",
+      "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/resources/lecture-preparation/"
+    },
+    {
+      "title": "Role of Images in the Course",
+      "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/resources/role-of-images-in-the-course/"
+    },
+    {
+      "title": "Unique Aspects of the Course",
+      "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/resources/unique-aspects-of-the-course/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/pages/lecture-notes/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/pages/projects/"
+    },
+    {
+      "title": "Woodpecker Videos",
+      "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/pages/woodpecker-videos/"
+    },
+    {
+      "title": "Other Related Videos",
+      "url": "https://ocw.mit.edu/courses/3-054-cellular-solids-structure-properties-and-applications-spring-2015/pages/other-related-videos/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Cellular Solids: Structure, Properties and Applications",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

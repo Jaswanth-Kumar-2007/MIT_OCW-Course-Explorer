@@ -1,0 +1,169 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/",
+  "final_url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/",
+  "extracted_at": "2026-11-21T19:00:17.420192+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Advanced Fluid Mechanics",
+    "course_number": "2.25",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2013",
+    "level": "Graduate",
+    "description": "This course is a survey of principal concepts and methods of fluid dynamics. Topics include mass conservation, momentum, and energy equations for continua; Navier-Stokes equation for viscous flows; similarity and dimensional analysis; lubrication theory; boundary layers and separation; circulation and vorticity …Show more This course is a survey of principal concepts and methods of fluid dynamics. Topics include mass conservation, momentum, and energy equations for continua; Navier-Stokes equation for viscous flows; similarity and dimensional analysis; lubrication theory; boundary layers and separation; circulation and vorticity theorems; potential flow; introduction to turbulence; lift and drag; surface tension and surface tension driven flows.Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Fluid Mechanics",
+      "Ocean Engineering",
+      "Hydrodynamics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | The Continuum Viewpoint and the Equations of Motion | Fluid Statics | Inviscid Flow and Bernoulli | Control Volume Theorems and Applications | Equations of Viscous Flow | Dimensional Analysis | More Complex Viscous-Dominated Flows | Potential Flow Theory | Vorticity and Circulation | Boundary Layers, Separation, and Drag | Surface Tension and Its Importance | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/syllabus/"
+      },
+      {
+        "title": "The Continuum Viewpoint and the Equations of Motion",
+        "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/the-continuum-viewpoint-and-the-equations-of-motion/"
+      },
+      {
+        "title": "Fluid Statics",
+        "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/fluid-statics/"
+      },
+      {
+        "title": "Inviscid Flow and Bernoulli",
+        "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/inviscid-flow-and-bernoulli/"
+      },
+      {
+        "title": "Control Volume Theorems and Applications",
+        "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/control-volume-theorems-and-applications/"
+      },
+      {
+        "title": "Equations of Viscous Flow",
+        "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/equations-of-viscous-flow/"
+      },
+      {
+        "title": "Dimensional Analysis",
+        "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/dimensional-analysis/"
+      },
+      {
+        "title": "More Complex Viscous-Dominated Flows",
+        "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/more-complex-viscous-dominated-flows/"
+      },
+      {
+        "title": "Potential Flow Theory",
+        "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/potential-flow-theory/"
+      },
+      {
+        "title": "Vorticity and Circulation",
+        "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/vorticity-and-circulation/"
+      },
+      {
+        "title": "Boundary Layers, Separation, and Drag",
+        "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/boundary-layers-separation-and-drag/"
+      },
+      {
+        "title": "Surface Tension and Its Importance",
+        "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/surface-tension-and-its-importance/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/syllabus/"
+    },
+    {
+      "title": "The Continuum Viewpoint and the Equations of Motion",
+      "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/the-continuum-viewpoint-and-the-equations-of-motion/"
+    },
+    {
+      "title": "Fluid Statics",
+      "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/fluid-statics/"
+    },
+    {
+      "title": "Inviscid Flow and Bernoulli",
+      "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/inviscid-flow-and-bernoulli/"
+    },
+    {
+      "title": "Control Volume Theorems and Applications",
+      "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/control-volume-theorems-and-applications/"
+    },
+    {
+      "title": "Equations of Viscous Flow",
+      "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/equations-of-viscous-flow/"
+    },
+    {
+      "title": "Dimensional Analysis",
+      "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/dimensional-analysis/"
+    },
+    {
+      "title": "More Complex Viscous-Dominated Flows",
+      "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/more-complex-viscous-dominated-flows/"
+    },
+    {
+      "title": "Potential Flow Theory",
+      "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/potential-flow-theory/"
+    },
+    {
+      "title": "Vorticity and Circulation",
+      "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/vorticity-and-circulation/"
+    },
+    {
+      "title": "Boundary Layers, Separation, and Drag",
+      "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/boundary-layers-separation-and-drag/"
+    },
+    {
+      "title": "Surface Tension and Its Importance",
+      "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/surface-tension-and-its-importance/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Advanced Fluid Mechanics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

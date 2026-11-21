@@ -1,0 +1,75 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-481x-adaptive-markets-financial-market-dynamics-and-human-behavior-fall-2022/",
+  "final_url": "https://ocw.mit.edu/courses/15-481x-adaptive-markets-financial-market-dynamics-and-human-behavior-fall-2022/",
+  "extracted_at": "2026-11-21T18:13:53.411150+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Adaptive Markets: Financial Market Dynamics and Human Behavior",
+    "course_number": "15.481X",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2022",
+    "level": "Graduate",
+    "description": "Economists can’t agree on whether investors and markets are rational and efficient, as modern financial theory assumes, or irrational and inefficient, as behavioral economists believe. Drawing on psychology, evolutionary biology, neuroscience, artificial intelligence, and other fields, Prof. Lo cuts through the debate …Show more",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Business Ethics",
+      "Finance",
+      "Marketing",
+      "Social Science",
+      "Economics",
+      "Financial Economics"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Problem Set Solutions Problem Sets Tutorial Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Instructor Insights"
+      }
+    ],
+    "links": [
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/15-481x-adaptive-markets-financial-market-dynamics-and-human-behavior-fall-2022/pages/instructor-insights/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/15-481x-adaptive-markets-financial-market-dynamics-and-human-behavior-fall-2022/pages/instructor-insights/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Adaptive Markets: Financial Market Dynamics and Human Behavior",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/es-258-goedel-escher-bach-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/es-258-goedel-escher-bach-spring-2007/",
+  "extracted_at": "2026-11-21T22:39:25.180187+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Experimental_Study_Group"
+  ],
+  "course_information": {
+    "title": "Gödel, Escher, Bach",
+    "course_number": "ES.258",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "How are math, art, music, and language intertwined? How does intelligent behavior arise from its component parts? Can computers think? Can brains compute? Douglas Hofstadter probes very cleverly at these questions and more in his Pulitzer Prize winning book, “Gödel, Escher, Bach”. In this seminar, we will …Show more How are math, art, music, and language intertwined? How does intelligent behavior arise from its component parts? Can computers think? Can brains compute? Douglas Hofstadter probes very cleverly at these questions and more in his Pulitzer Prize winning book, “Gödel, Escher, Bach”. In this seminar, we will read and discuss the book in depth, taking the time to solve its puzzles, appreciate the Bach pieces that inspired its dialogues, and discover its hidden tricks along the way.Show less",
+    "instructors": [],
+    "departments": [
+      "Experimental_Study_Group",
+      "Experimental Study Group"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Cryptography",
+      "Humanities",
+      "Literature",
+      "Creative Writing",
+      "Philosophy",
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/es-258-goedel-escher-bach-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/es-258-goedel-escher-bach-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/es-258-goedel-escher-bach-spring-2007/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/es-258-goedel-escher-bach-spring-2007/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/es-258-goedel-escher-bach-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/es-258-goedel-escher-bach-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/es-258-goedel-escher-bach-spring-2007/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/es-258-goedel-escher-bach-spring-2007/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Gödel, Escher, Bach",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

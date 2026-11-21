@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-225j-gender-and-the-law-in-u-s-history-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/21h-225j-gender-and-the-law-in-u-s-history-spring-2004/",
+  "extracted_at": "2026-11-21T19:31:10.879627+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History",
+    "Womens_and_Gender_STudies"
+  ],
+  "course_information": {
+    "title": "Gender and the Law in U.S. History",
+    "course_number": "21H.225J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This subject explores the legal history of the United States as a gendered system. It examines how women have shaped the meanings of American citizenship through pursuit of political rights such as suffrage, jury duty, and military service, how those political struggles have varied for across race, religion, and class, …Show more This subject explores the legal history of the United States as a gendered system. It examines how women have shaped the meanings of American citizenship through pursuit of political rights such as suffrage, jury duty, and military service, how those political struggles have varied for across race, religion, and class, as well as how the legal system has shaped gender relations for both women and men through regulation of such issues as marriage, divorce, work, reproduction, and the family. The course readings will draw from primary and secondary materials in American history, as well as some court cases. However, the focus of the class is on the broader relationship between law and society, and no technical legal knowledge is required or assumed.Show less",
+    "instructors": [],
+    "departments": [
+      "History",
+      "Womens_and_Gender_STudies",
+      "Women's and Gender Studies"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "American History",
+      "Philosophy",
+      "Political Philosophy",
+      "Social Science",
+      "Legal Studies",
+      "Society",
+      "Gender Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-225j-gender-and-the-law-in-u-s-history-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-225j-gender-and-the-law-in-u-s-history-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-225j-gender-and-the-law-in-u-s-history-spring-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-225j-gender-and-the-law-in-u-s-history-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-225j-gender-and-the-law-in-u-s-history-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-225j-gender-and-the-law-in-u-s-history-spring-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Gender and the Law in U.S. History",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

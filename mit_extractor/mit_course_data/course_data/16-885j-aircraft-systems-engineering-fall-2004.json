@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/",
+  "extracted_at": "2026-11-21T18:23:56.968138+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics",
+    "Engineering_System_and_Divison"
+  ],
+  "course_information": {
+    "title": "Aircraft Systems Engineering",
+    "course_number": "16.885J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "Aircraft are complex products comprised of many subsystems which must meet demanding customer and operational lifecycle value requirements. This course adopts a holistic view of the aircraft as a system, covering: basic systems engineering; cost and weight estimation; basic aircraft performance; safety and reliability; …Show more Aircraft are complex products comprised of many subsystems which must meet demanding customer and operational lifecycle value requirements. This course adopts a holistic view of the aircraft as a system, covering: basic systems engineering; cost and weight estimation; basic aircraft performance; safety and reliability; lifecycle topics; aircraft subsystems; risk analysis and management; and system realization. Small student teams “retrospectively analyze” an existing aircraft covering: key design drivers and decisions; aircraft attributes and subsystems; and operational experience. Finally, the student teams deliver oral and written versions of the case study.Show less",
+    "instructors": [
+      "Earll Murman",
+      "Prof. John Hansman",
+      "Prof. Robert Liebeck",
+      "Allen Haggerty"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Engineering_System_and_Divison",
+      "Aeronautics and Astronautics",
+      "Engineering Systems Division"
+    ],
+    "topics": [
+      "Business",
+      "Project Management",
+      "Engineering",
+      "Aerospace Engineering",
+      "Systems Engineering"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Projects | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/pages/projects/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/pages/projects/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Aircraft Systems Engineering",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

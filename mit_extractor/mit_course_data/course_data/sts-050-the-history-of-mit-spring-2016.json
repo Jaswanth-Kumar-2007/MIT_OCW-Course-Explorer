@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/",
+  "final_url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/",
+  "extracted_at": "2026-11-21T23:10:20.223071+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "The History of MIT",
+    "course_number": "STS.050",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "To study MIT is to study the modern world. In 2016, MIT celebrated the 100th anniversary of the move from Boston to Cambridge; therefore, this course examines the history of the Institute through the lens of the history of science and technology, and vice-versa. It is about discovery, exploration, adventure, learning, …Show more To study MIT is to study the modern world. In 2016, MIT celebrated the 100th anniversary of the move from Boston to Cambridge; therefore, this course examines the history of the Institute through the lens of the history of science and technology, and vice-versa. It is about discovery, exploration, adventure, learning, creative thinking, and the synthesis of big ideas. Additionally, this course is about the importance of the research university, what it has been in the past and what it will be in the future. The course includes guest lecturers and field trips to the Institute Archives and the MIT Museum. The most important prerequisite for this class is curiosity, a desire to think deeply about MIT, and a willingness to communicate your thoughts and ideas. The ultimate aim is to fascinate you as much as to help you improve your skills synthesizing information from diverse sources about science, technology, and culture. Show less",
+    "instructors": [],
+    "departments": [
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "American History",
+      "History of Science and Technology",
+      "Modern History"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/pages/assignments/"
+      },
+      {
+        "title": "Document Report",
+        "url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/pages/assignments/document-report/"
+      },
+      {
+        "title": "Artifact/Plan Report",
+        "url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/pages/assignments/artifact-plan-report/"
+      },
+      {
+        "title": "Final Project",
+        "url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/pages/assignments/final-project/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/pages/assignments/"
+    },
+    {
+      "title": "Document Report",
+      "url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/pages/assignments/document-report/"
+    },
+    {
+      "title": "Artifact/Plan Report",
+      "url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/pages/assignments/artifact-plan-report/"
+    },
+    {
+      "title": "Final Project",
+      "url": "https://ocw.mit.edu/courses/sts-050-the-history-of-mit-spring-2016/pages/assignments/final-project/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The History of MIT",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

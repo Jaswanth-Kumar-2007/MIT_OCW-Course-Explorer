@@ -1,0 +1,158 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/",
+  "final_url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/",
+  "extracted_at": "2026-11-21T22:14:02.316071+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Atomic and Optical Physics I",
+    "course_number": "8.421",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2014",
+    "level": "Graduate",
+    "description": "This is the first of a two-semester subject sequence that provides the foundations for contemporary research in selected areas of atomic and optical physics. Topics covered include the interaction of radiation with atoms: resonance; absorption, stimulated and spontaneous emission; methods of resonance, dressed atom …Show more This is the first of a two-semester subject sequence that provides the foundations for contemporary research in selected areas of atomic and optical physics. Topics covered include the interaction of radiation with atoms: resonance; absorption, stimulated and spontaneous emission; methods of resonance, dressed atom formalism, masers and lasers, cavity quantum electrodynamics; structure of simple atoms, behavior in very strong fields; fundamental tests: time reversal, parity violations, Bell’s inequalities; and experimental methods.Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Atomic, Molecular, Optical Physics"
+    ],
+    "learning_resource_types": [
+      "Exams Instructor Insights Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Video Lectures | Assignments | Exams | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/instructor-insights/"
+      },
+      {
+        "title": "Clicker Questions",
+        "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/instructor-insights/clicker-questions/"
+      },
+      {
+        "title": "Web-based Problem Sets",
+        "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/instructor-insights/web-based-problem-sets/"
+      },
+      {
+        "title": "Using a Tablet During Lectures",
+        "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/instructor-insights/using-a-tablet-in-the-same-way-as-a-blackboard/"
+      },
+      {
+        "title": "Assessing Students' Writing",
+        "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/instructor-insights/assessing-students-writing/"
+      },
+      {
+        "title": "Teaching Graduate Students",
+        "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/instructor-insights/teaching-graduate-students/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/readings/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/instructor-insights/"
+    },
+    {
+      "title": "Clicker Questions",
+      "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/instructor-insights/clicker-questions/"
+    },
+    {
+      "title": "Web-based Problem Sets",
+      "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/instructor-insights/web-based-problem-sets/"
+    },
+    {
+      "title": "Using a Tablet During Lectures",
+      "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/instructor-insights/using-a-tablet-in-the-same-way-as-a-blackboard/"
+    },
+    {
+      "title": "Assessing Students' Writing",
+      "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/instructor-insights/assessing-students-writing/"
+    },
+    {
+      "title": "Teaching Graduate Students",
+      "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/instructor-insights/teaching-graduate-students/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/readings/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Atomic and Optical Physics I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

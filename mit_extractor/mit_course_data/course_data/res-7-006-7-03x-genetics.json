@@ -1,0 +1,75 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-7-006-7-03x-genetics/",
+  "final_url": "https://ocw.mit.edu/courses/res-7-006-7-03x-genetics/",
+  "extracted_at": "2026-11-21T23:07:09.437366+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Biology"
+  ],
+  "course_information": {
+    "title": "7.03x Genetics",
+    "course_number": "RES.7-006",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "NA",
+    "description": "In this course, you will learn the principles of genetics with application to the study of biological function at the level of molecules, cells, and multicellular organisms, including humans. We will cover structure and function of genes, chromosomes, and genomes; biological variation resulting from recombination, …Show more In this course, you will learn the principles of genetics with application to the study of biological function at the level of molecules, cells, and multicellular organisms, including humans. We will cover structure and function of genes, chromosomes, and genomes; biological variation resulting from recombination, mutation, and selection; population genetics; and the use of genetic methods to modify genes and genomes and analyze protein function, gene regulation, and inherited disease. This course, based on the MIT course 7.03 Genetics taken by enrolled MIT students, was organized as a three-part series offered through the MITx program by MIT’s Department of Biology. It is self-paced and free as long as you enroll in the Audit Track option, which you can select after creating a free account on MITx Online. Show less",
+    "instructors": [
+      "Prof. Michael Hemann",
+      "Prof. Peter Reddien",
+      "Dr. Mary Ellen Wiltrout",
+      "Dr. Darcy G. Gordon",
+      "Dr. Caitlin Friend",
+      "Mingyu Yang, PhD Candidate",
+      "Prof. Mary Gehring",
+      "Prof. Olivia Corradin"
+    ],
+    "departments": [
+      "Biology"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Genetics",
+      "Molecular Biology"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "7.03x Genetics",
+        "url": "https://ocw.mit.edu/courses/res-7-006-7-03x-genetics/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "7.03x Genetics",
+      "url": "https://ocw.mit.edu/courses/res-7-006-7-03x-genetics/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "7.03x Genetics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

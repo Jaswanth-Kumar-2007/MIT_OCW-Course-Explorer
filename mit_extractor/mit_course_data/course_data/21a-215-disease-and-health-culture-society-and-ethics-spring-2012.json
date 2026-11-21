@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21a-215-disease-and-health-culture-society-and-ethics-spring-2012/",
+  "final_url": "https://ocw.mit.edu/courses/21a-215-disease-and-health-culture-society-and-ethics-spring-2012/",
+  "extracted_at": "2026-11-21T19:09:58.215115+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology"
+  ],
+  "course_information": {
+    "title": "Disease and Health: Culture, Society, and Ethics",
+    "course_number": "21A.215",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "This course examines how medicine is practiced cross-culturally, with particular emphasis on Western biomedicine. Students analyze medical practice as a cultural system, focusing on the human, as opposed to the biological, side of things. Also considered is how people in different cultures think of disease, health, …Show more This course examines how medicine is practiced cross-culturally, with particular emphasis on Western biomedicine. Students analyze medical practice as a cultural system, focusing on the human, as opposed to the biological, side of things. Also considered is how people in different cultures think of disease, health, body, and mind.Show less",
+    "instructors": [],
+    "departments": [
+      "Anthropology"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "History of Science and Technology",
+      "Philosophy",
+      "Ethics",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21a-215-disease-and-health-culture-society-and-ethics-spring-2012/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21a-215-disease-and-health-culture-society-and-ethics-spring-2012/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/21a-215-disease-and-health-culture-society-and-ethics-spring-2012/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21a-215-disease-and-health-culture-society-and-ethics-spring-2012/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21a-215-disease-and-health-culture-society-and-ethics-spring-2012/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21a-215-disease-and-health-culture-society-and-ethics-spring-2012/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/21a-215-disease-and-health-culture-society-and-ethics-spring-2012/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21a-215-disease-and-health-culture-society-and-ethics-spring-2012/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Disease and Health: Culture, Society, and Ethics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

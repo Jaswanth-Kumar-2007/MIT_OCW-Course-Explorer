@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/",
+  "final_url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/",
+  "extracted_at": "2026-11-21T22:42:43.022230+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Edgerton_Center",
+    "Engineering_System_and_Divison"
+  ],
+  "course_information": {
+    "title": "X PRIZE Workshop: Grand Challenges in Energy",
+    "course_number": "ESD.172J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2009",
+    "level": "Graduate",
+    "description": "In 2004, the Ansari X PRIZE for suborbital spaceflight captured the public’s imagination and revolutionized an industry, leveraging a $10M prize purse into over $100M in innovation. Building from that success, the X PRIZE Foundation is now developing new prizes to focus innovation around “Grand …Show more In 2004, the Ansari X PRIZE for suborbital spaceflight captured the public’s imagination and revolutionized an industry, leveraging a $10M prize purse into over $100M in innovation. Building from that success, the X PRIZE Foundation is now developing new prizes to focus innovation around “Grand Challenge” themes, including genomics, energy, healthcare, and education. This course will examine the intersection of incentives and innovation, drawing on economic models, historic examples, and recent experience of the X PRIZE Foundation to help develop a future prize in Energy Storage Technologies. Show less",
+    "instructors": [],
+    "departments": [
+      "Edgerton_Center",
+      "Engineering_System_and_Divison",
+      "Engineering Systems Division",
+      "Edgerton Center"
+    ],
+    "topics": [
+      "Business",
+      "Entrepreneurship",
+      "Innovation",
+      "Social Science",
+      "Economics",
+      "Industrial Organization"
+    ],
+    "learning_resource_types": [
+      "Design Assignments with Examples Lecture Notes Projects with Examples Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Video Lecture | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/pages/lecture-notes/"
+      },
+      {
+        "title": "Video Lecture",
+        "url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/pages/video-lecture/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/pages/lecture-notes/"
+    },
+    {
+      "title": "Video Lecture",
+      "url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/pages/video-lecture/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/esd-172j-x-prize-workshop-grand-challenges-in-energy-fall-2009/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "X PRIZE Workshop: Grand Challenges in Energy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-s890-topics-in-multiagent-learning-fall-2024/",
+  "final_url": "https://ocw.mit.edu/courses/6-s890-topics-in-multiagent-learning-fall-2024/",
+  "extracted_at": "2026-11-21T21:58:32.620316+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Topics in Multiagent Learning",
+    "course_number": "6.S890",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2024",
+    "level": "Graduate",
+    "description": "While machine learning techniques have had significant success in single-agent settings, an increasingly large body of literature has been studying settings involving several learning agents with different objectives. In these settings, standard training methods such as gradient descent are less successful and the …Show more While machine learning techniques have had significant success in single-agent settings, an increasingly large body of literature has been studying settings involving several learning agents with different objectives. In these settings, standard training methods such as gradient descent are less successful and the simultaneous learning of the agents commonly leads to non-stationary and even chaotic system dynamics. Motivated by these challenges, this course presents the foundations of multi-agent systems from a combined game-theoretic, optimization, and learning-theoretic perspective. We start with basic matrix games, such as rock-paper-scissors, and advance to more complex forms including imperfect information games and structured games like combinatorial games, polymatrix games, and stochastic games. Topics will cover various equilibrium concepts, aspects of equilibrium computation and learning, as well as the computational complexity of finding equilibria. Additionally, we will examine how these models and methods have driven recent breakthroughs in AI, producing human- and superhuman-level agents for well known games such as Go, poker, Diplomacy, and Stratego. Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Set Solutions Problem Sets Projects Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Problem Sets | Project"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-s890-topics-in-multiagent-learning-fall-2024/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-s890-topics-in-multiagent-learning-fall-2024/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-s890-topics-in-multiagent-learning-fall-2024/pages/lecture-notes/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/6-s890-topics-in-multiagent-learning-fall-2024/lists/problem-sets/"
+      },
+      {
+        "title": "Project",
+        "url": "https://ocw.mit.edu/courses/6-s890-topics-in-multiagent-learning-fall-2024/pages/project/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-s890-topics-in-multiagent-learning-fall-2024/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-s890-topics-in-multiagent-learning-fall-2024/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-s890-topics-in-multiagent-learning-fall-2024/pages/lecture-notes/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/6-s890-topics-in-multiagent-learning-fall-2024/lists/problem-sets/"
+    },
+    {
+      "title": "Project",
+      "url": "https://ocw.mit.edu/courses/6-s890-topics-in-multiagent-learning-fall-2024/pages/project/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Topics in Multiagent Learning",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

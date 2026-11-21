@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/wgs-s10-black-feminist-health-science-studies-spring-2021/",
+  "final_url": "https://ocw.mit.edu/courses/wgs-s10-black-feminist-health-science-studies-spring-2021/",
+  "extracted_at": "2026-11-21T23:12:25.660605+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Womens_and_Gender_STudies"
+  ],
+  "course_information": {
+    "title": "Black Feminist Health Science Studies",
+    "course_number": "WGS.S10",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2021",
+    "level": "Undergraduate",
+    "description": "Black feminist health science studies is a critical intervention into a number of intersecting arenas of scholarship and activism, including feminist health studies, contemporary medical curriculum reform conversations, and feminist technoscience studies. We argue towards a theory of Black feminist health science …Show more Black feminist health science studies is a critical intervention into a number of intersecting arenas of scholarship and activism, including feminist health studies, contemporary medical curriculum reform conversations, and feminist technoscience studies. We argue towards a theory of Black feminist health science studies that builds on social justice science, which has as its focus the health and well-being of marginalized groups. Students will engage feminist science theories such as the linguistic metaphors of the immune system, the medicalization of race, and critiques of the sexual binary. We will use contemporary as well as historical moments to investigate the evolution of “scientific truth” and its impact on the U.S. cultural landscape.Show less",
+    "instructors": [],
+    "departments": [
+      "Womens_and_Gender_STudies",
+      "Women's and Gender Studies"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Social Medicine",
+      "Social Science",
+      "Sociology",
+      "Social Justice",
+      "Society",
+      "Gender Studies",
+      "Women's Studies"
+    ],
+    "learning_resource_types": [
+      "Media Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/wgs-s10-black-feminist-health-science-studies-spring-2021/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/wgs-s10-black-feminist-health-science-studies-spring-2021/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/wgs-s10-black-feminist-health-science-studies-spring-2021/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/wgs-s10-black-feminist-health-science-studies-spring-2021/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/wgs-s10-black-feminist-health-science-studies-spring-2021/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/wgs-s10-black-feminist-health-science-studies-spring-2021/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Black Feminist Health Science Studies",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

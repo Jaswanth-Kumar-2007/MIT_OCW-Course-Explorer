@@ -1,0 +1,131 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/",
+  "final_url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/",
+  "extracted_at": "2026-11-21T17:42:19.010116+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "American Urban History",
+    "course_number": "11.013J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2025",
+    "level": "Undergraduate",
+    "description": "This is a seminar on the history of institutions and institutional change in American cities from roughly 1850 to the present. Among the institutions the course examines are political machines, police departments, courts, schools, prisons, public authorities, and universities. In keeping with the seminar structure, the …Show more This is a seminar on the history of institutions and institutional change in American cities from roughly 1850 to the present. Among the institutions the course examines are political machines, police departments, courts, schools, prisons, public authorities, and universities. In keeping with the seminar structure, the course focuses on readings and discussions.Show less",
+    "instructors": [],
+    "departments": [
+      "History",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "American History",
+      "Social Science",
+      "Urban Studies"
+    ],
+    "learning_resource_types": [
+      "Readings Student Work Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Schedule of Readings and Session Topics | Bibliography | Written Assignments | Midterm In-Class Exercise"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/syllabus/"
+      },
+      {
+        "title": "Schedule of Readings and Session Topics",
+        "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/schedule-of-readings-and-session-topics/"
+      },
+      {
+        "title": "Bibliography",
+        "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/bibliography/"
+      },
+      {
+        "title": "Written Assignments",
+        "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/written-assignments/"
+      },
+      {
+        "title": "Weekly Reflections",
+        "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/weekly-reflections/"
+      },
+      {
+        "title": "Pick-a-City Exercise",
+        "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/pick-a-city-exercise/"
+      },
+      {
+        "title": "Final Paper",
+        "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/final-paper/"
+      },
+      {
+        "title": "Midterm In-Class Exercise",
+        "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/midterm-in-class-exercise-machines-vs-reformers/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/syllabus/"
+    },
+    {
+      "title": "Schedule of Readings and Session Topics",
+      "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/schedule-of-readings-and-session-topics/"
+    },
+    {
+      "title": "Bibliography",
+      "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/bibliography/"
+    },
+    {
+      "title": "Written Assignments",
+      "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/written-assignments/"
+    },
+    {
+      "title": "Weekly Reflections",
+      "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/weekly-reflections/"
+    },
+    {
+      "title": "Pick-a-City Exercise",
+      "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/pick-a-city-exercise/"
+    },
+    {
+      "title": "Final Paper",
+      "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/final-paper/"
+    },
+    {
+      "title": "Midterm In-Class Exercise",
+      "url": "https://ocw.mit.edu/courses/11-013j-american-urban-history-spring-2025/pages/midterm-in-class-exercise-machines-vs-reformers/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "American Urban History",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/mas-966-digital-anthropology-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/mas-966-digital-anthropology-spring-2003/",
+  "extracted_at": "2026-11-21T23:02:12.108610+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Media_Arts_and_Sciences",
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Digital Anthropology",
+    "course_number": "MAS.966",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "Digital Anthropology is a Spring 2003 applied social science and media arts seminar, surveying the blossoming arena of digital-artifact enabled experimental sociology/anthropology. We will emphasize on both (a) Technology Testbeds – systematically deploying research lab prototypes and corporate pre-production products …Show more Digital Anthropology is a Spring 2003 applied social science and media arts seminar, surveying the blossoming arena of digital-artifact enabled experimental sociology/anthropology. We will emphasize on both (a) Technology Testbeds – systematically deploying research lab prototypes and corporate pre-production products in a sample human organizational population and carefully observing the social consequences, and (b) Sociometrics – using digital artifacts to better observe and measure the complex social reality of interesting human systems.Show less",
+    "instructors": [],
+    "departments": [
+      "Media_Arts_and_Sciences",
+      "SLoan_School_of_Management",
+      "Media Arts and Sciences",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Digital Media",
+      "Social Science",
+      "Anthropology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/mas-966-digital-anthropology-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/mas-966-digital-anthropology-spring-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/mas-966-digital-anthropology-spring-2003/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/mas-966-digital-anthropology-spring-2003/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/mas-966-digital-anthropology-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/mas-966-digital-anthropology-spring-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/mas-966-digital-anthropology-spring-2003/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/mas-966-digital-anthropology-spring-2003/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Digital Anthropology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

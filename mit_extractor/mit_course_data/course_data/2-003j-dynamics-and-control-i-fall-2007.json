@@ -1,0 +1,127 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/",
+  "final_url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/",
+  "extracted_at": "2026-11-21T18:55:34.305645+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Dynamics and Control I",
+    "course_number": "2.003J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "This class is an introduction to the dynamics and vibrations of lumped-parameter models of mechanical systems. Topics include kinematics; force-momentum formulation for systems of particles and rigid bodies in planar motion; work-energy concepts; virtual displacements and virtual work; Lagrange’s equations for …Show more This class is an introduction to the dynamics and vibrations of lumped-parameter models of mechanical systems. Topics include kinematics; force-momentum formulation for systems of particles and rigid bodies in planar motion; work-energy concepts; virtual displacements and virtual work; Lagrange’s equations for systems of particles and rigid bodies in planar motion; linearization of equations of motion; linear stability analysis of mechanical systems; free and forced vibration of linear multi-degree of freedom models of mechanical systems; and matrix eigenvalue problems. The class includes an introduction to numerical methods and using MATLAB® to solve dynamics and vibrations problems. This version of the class stresses kinematics and builds around a strict but powerful approach to kinematic formulation which is different from the approach presented in Spring 2007. Our notation was adapted from that of Professor Kane of Stanford University. Show less",
+    "instructors": [
+      "Prof. Nicholas Makris",
+      "Prof. Peter So",
+      "Prof. Sanjay Sarma",
+      "Dr. Yahya Modarres-Sadeghi"
+    ],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Mechanical_ENgineering",
+      "Mechanical Engineering",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Dynamics and Control",
+      "Mathematics",
+      "Applied Mathematics"
+    ],
+    "learning_resource_types": [
+      "Exams Instructor Insights Lecture Videos Podcasts Problem Sets Programming Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Video Lectures | Readings | Assignments | MATLAB Sessions | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/pages/instructor-insights/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/pages/assignments/"
+      },
+      {
+        "title": "MATLAB Sessions",
+        "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/pages/matlab-sessions/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/pages/instructor-insights/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/pages/assignments/"
+    },
+    {
+      "title": "MATLAB Sessions",
+      "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/pages/matlab-sessions/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-control-i-fall-2007/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Dynamics and Control I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

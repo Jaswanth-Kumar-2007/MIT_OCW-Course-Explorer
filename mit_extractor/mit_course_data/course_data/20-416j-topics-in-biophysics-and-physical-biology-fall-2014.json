@@ -1,0 +1,134 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/",
+  "extracted_at": "2026-11-21T19:07:20.012735+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biological_Engineering",
+    "Biology",
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Topics in Biophysics and Physical Biology",
+    "course_number": "20.416J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Graduate",
+    "description": "This course provides broad exposure to research in biophysics and physical biology, with emphasis on the critical evaluation of scientific literature. Weekly meetings include in-depth discussion of scientific literature led by various MIT faculty on active research topics. Each session also includes a brief discussion …Show more This course provides broad exposure to research in biophysics and physical biology, with emphasis on the critical evaluation of scientific literature. Weekly meetings include in-depth discussion of scientific literature led by various MIT faculty on active research topics. Each session also includes a brief discussion of non-research topics including effective presentation skills, writing papers and fellowship proposals, choosing scientific and technical research topics, time management, and scientific ethics.Show less",
+    "instructors": [
+      "Prof. Mark Bathe",
+      "Prof. Jeff Gore"
+    ],
+    "departments": [
+      "Biological_Engineering",
+      "Biology",
+      "Physics",
+      "Biological Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Science",
+      "Biology",
+      "Biophysics"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Calendar and Materials | Instructor Insights"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Calendar and Materials",
+        "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/calendar-and-materials/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/instructor-insights/"
+      },
+      {
+        "title": "Motivation for Developing the Course",
+        "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/instructor-insights/motivation-for-developing-the-course/"
+      },
+      {
+        "title": "Cultivating a Biophysics Community",
+        "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/instructor-insights/cultivating-a-biophysics-community/"
+      },
+      {
+        "title": "Teaching the “How-To” of Scholarship Outside of the Lab",
+        "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/instructor-insights/teaching-the-201chow-to201d-of-scholarship-outside-of-the-lab/"
+      },
+      {
+        "title": "Supporting Students Writing Research Proposals",
+        "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/instructor-insights/supporting-students-writing-research-proposals/"
+      },
+      {
+        "title": "Advice for Other Educators",
+        "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/instructor-insights/advice-for-other-educators/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Calendar and Materials",
+      "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/calendar-and-materials/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/instructor-insights/"
+    },
+    {
+      "title": "Motivation for Developing the Course",
+      "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/instructor-insights/motivation-for-developing-the-course/"
+    },
+    {
+      "title": "Cultivating a Biophysics Community",
+      "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/instructor-insights/cultivating-a-biophysics-community/"
+    },
+    {
+      "title": "Teaching the “How-To” of Scholarship Outside of the Lab",
+      "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/instructor-insights/teaching-the-201chow-to201d-of-scholarship-outside-of-the-lab/"
+    },
+    {
+      "title": "Supporting Students Writing Research Proposals",
+      "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/instructor-insights/supporting-students-writing-research-proposals/"
+    },
+    {
+      "title": "Advice for Other Educators",
+      "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/pages/instructor-insights/advice-for-other-educators/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Topics in Biophysics and Physical Biology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

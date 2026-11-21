@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-952-computing-for-biomedical-scientists-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/hst-952-computing-for-biomedical-scientists-fall-2002/",
+  "extracted_at": "2026-11-21T22:59:39.491923+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Computing for Biomedical Scientists",
+    "course_number": "HST.952",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Graduate",
+    "description": "This course introduces abstraction as an important mechanism for problem decomposition and solution formulation in the biomedical domain, and examines computer representation, storage, retrieval, and manipulation of biomedical data. As part of the course, we will briefly examine the effect of programming paradigm …Show more This course introduces abstraction as an important mechanism for problem decomposition and solution formulation in the biomedical domain, and examines computer representation, storage, retrieval, and manipulation of biomedical data. As part of the course, we will briefly examine the effect of programming paradigm choice on problem-solving approaches, and introduce data structures and algorithms. We will also examine knowledge representation schemes for capturing biomedical domain complexity and principles of data modeling for efficient storage and retrieval. The final project involves building a medical information system that encompasses the different concepts taught in the course. Computer science basics covered in the first part of the course are integral to understanding topics covered in the latter part, and for completing the assigned homework. Show less",
+    "instructors": [
+      "Dr. Omolola Ogunyemi",
+      "Dr. Qing Zeng",
+      "Dr. Aziz Boxwala"
+    ],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Computational Biology",
+      "Computer Science",
+      "Health and Medicine",
+      "Biomedical Instrumentation",
+      "Biomedicine"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/hst-952-computing-for-biomedical-scientists-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/hst-952-computing-for-biomedical-scientists-fall-2002/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/hst-952-computing-for-biomedical-scientists-fall-2002/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/hst-952-computing-for-biomedical-scientists-fall-2002/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/hst-952-computing-for-biomedical-scientists-fall-2002/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/hst-952-computing-for-biomedical-scientists-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/hst-952-computing-for-biomedical-scientists-fall-2002/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/hst-952-computing-for-biomedical-scientists-fall-2002/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/hst-952-computing-for-biomedical-scientists-fall-2002/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/hst-952-computing-for-biomedical-scientists-fall-2002/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Computing for Biomedical Scientists",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

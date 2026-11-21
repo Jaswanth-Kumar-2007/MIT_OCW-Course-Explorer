@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/20-453j-biomedical-information-technology-fall-2008/",
+  "final_url": "https://ocw.mit.edu/courses/20-453j-biomedical-information-technology-fall-2008/",
+  "extracted_at": "2026-11-21T19:07:50.414707+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biological_Engineering",
+    "Health_Sciences_and_Technology",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Biomedical Information Technology",
+    "course_number": "20.453J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2008",
+    "level": "Graduate",
+    "description": "This course teaches the design of contemporary information systems for biological and medical data. Examples are chosen from biology and medicine to illustrate complete life cycle information systems, beginning with data acquisition, following to data storage and finally to retrieval and analysis. Design of appropriate …Show more This course teaches the design of contemporary information systems for biological and medical data. Examples are chosen from biology and medicine to illustrate complete life cycle information systems, beginning with data acquisition, following to data storage and finally to retrieval and analysis. Design of appropriate databases, client-server strategies, data interchange protocols, and computational modeling architectures. Students are expected to have some familiarity with scientific application software and a basic understanding of at least one contemporary programming language (e.g. C, C++, Java, Lisp, Perl, Python). A major term project is required of all students. This subject is open to motivated seniors having a strong interest in biomedical engineering and information system design with the ability to carry out a significant independent project. This course was offered as part of the Singapore-MIT Alliance (SMA) program as course number SMA 5304. Show less",
+    "instructors": [
+      "Prof. C. Forbes Dewey",
+      "Prof. Hanry Yu",
+      "Prof. Sourav Saha Bhowmick"
+    ],
+    "departments": [
+      "Biological_Engineering",
+      "Health_Sciences_and_Technology",
+      "Mechanical_ENgineering",
+      "Biological Engineering",
+      "Mechanical Engineering",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Business",
+      "Information Technology",
+      "Engineering",
+      "Biological Engineering",
+      "Computational Biology",
+      "Computer Science",
+      "Data Mining",
+      "Health and Medicine",
+      "Biomedical Instrumentation",
+      "Biomedicine",
+      "Medical Imaging"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Presentation Assignments with Examples Programming Assignments Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/20-453j-biomedical-information-technology-fall-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/20-453j-biomedical-information-technology-fall-2008/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/20-453j-biomedical-information-technology-fall-2008/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/20-453j-biomedical-information-technology-fall-2008/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/20-453j-biomedical-information-technology-fall-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/20-453j-biomedical-information-technology-fall-2008/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/20-453j-biomedical-information-technology-fall-2008/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/20-453j-biomedical-information-technology-fall-2008/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Biomedical Information Technology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

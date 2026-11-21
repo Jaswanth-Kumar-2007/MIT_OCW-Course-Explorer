@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-493-natural-light-in-design-january-iap-2006/",
+  "final_url": "https://ocw.mit.edu/courses/4-493-natural-light-in-design-january-iap-2006/",
+  "extracted_at": "2026-11-21T20:59:36.253279+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Natural Light in Design",
+    "course_number": "4.493",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "Today, computer-based simulations are becoming increasingly popular, especially when daylighting and energy conservation are amongst the key goals for a project. This two-week workshop will expose participants to the current daylighting simulation models and beyond, by introducing realistic and dynamic assessment …Show more Today, computer-based simulations are becoming increasingly popular, especially when daylighting and energy conservation are amongst the key goals for a project. This two-week workshop will expose participants to the current daylighting simulation models and beyond, by introducing realistic and dynamic assessment methods through hands-on exercises and application to a design project. Open to students and practitioners. This course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month. Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Engineering",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Environmental Design"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-493-natural-light-in-design-january-iap-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-493-natural-light-in-design-january-iap-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/4-493-natural-light-in-design-january-iap-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-493-natural-light-in-design-january-iap-2006/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-493-natural-light-in-design-january-iap-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-493-natural-light-in-design-january-iap-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/4-493-natural-light-in-design-january-iap-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-493-natural-light-in-design-january-iap-2006/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Natural Light in Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-039j-gender-and-japanese-popular-culture-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/21g-039j-gender-and-japanese-popular-culture-fall-2015/",
+  "extracted_at": "2026-11-21T19:17:16.519364+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology",
+    "Gloabl_STudies_and_Languages",
+    "Womens_and_Gender_STudies"
+  ],
+  "course_information": {
+    "title": "Gender and Japanese Popular Culture",
+    "course_number": "21G.039J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "This course examines relationships between identity and participation in Japanese popular culture as a way of understanding the changing character of media, capitalism, fan communities, and culture. It emphasizes contemporary popular culture and theories of gender, sexuality, race, and the workings of power and value …Show more This course examines relationships between identity and participation in Japanese popular culture as a way of understanding the changing character of media, capitalism, fan communities, and culture. It emphasizes contemporary popular culture and theories of gender, sexuality, race, and the workings of power and value in global culture industries. Topics include manga (comic books), hip-hop and other popular music, anime and feature films, video games, contemporary literature, and online communication. Students present analyses and develop a final project based on a particular aspect of gender and popular culture.Show less",
+    "instructors": [],
+    "departments": [
+      "Anthropology",
+      "Gloabl_STudies_and_Languages",
+      "Womens_and_Gender_STudies",
+      "Global Studies and Languages",
+      "Women's and Gender Studies"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Humanities",
+      "Language",
+      "Japanese",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Society",
+      "Asian Studies",
+      "Gender Studies"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-039j-gender-and-japanese-popular-culture-fall-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21g-039j-gender-and-japanese-popular-culture-fall-2015/pages/readings/"
+      },
+      {
+        "title": "Additional Readings",
+        "url": "https://ocw.mit.edu/courses/21g-039j-gender-and-japanese-popular-culture-fall-2015/pages/readings/additional-readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-039j-gender-and-japanese-popular-culture-fall-2015/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-039j-gender-and-japanese-popular-culture-fall-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21g-039j-gender-and-japanese-popular-culture-fall-2015/pages/readings/"
+    },
+    {
+      "title": "Additional Readings",
+      "url": "https://ocw.mit.edu/courses/21g-039j-gender-and-japanese-popular-culture-fall-2015/pages/readings/additional-readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-039j-gender-and-japanese-popular-culture-fall-2015/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Gender and Japanese Popular Culture",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/mas-962-digital-typography-fall-1997/",
+  "final_url": "https://ocw.mit.edu/courses/mas-962-digital-typography-fall-1997/",
+  "extracted_at": "2026-11-21T23:01:35.319698+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Media_Arts_and_Sciences"
+  ],
+  "course_information": {
+    "title": "Digital Typography",
+    "course_number": "MAS.962",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "1997",
+    "level": "Graduate",
+    "description": "This class introduces studies in the algorithmic manipulation of type as word, symbol, and form. Problems covered will include semantic filtering, inherently unstable letterforms, and spoken letters. The history and traditions of typography, and their entry into the digital age, will be studied. Weekly assignments …Show more This class introduces studies in the algorithmic manipulation of type as word, symbol, and form. Problems covered will include semantic filtering, inherently unstable letterforms, and spoken letters. The history and traditions of typography, and their entry into the digital age, will be studied. Weekly assignments using Java® will explore new ways of looking at and manipulating type.Show less",
+    "instructors": [],
+    "departments": [
+      "Media_Arts_and_Sciences",
+      "Media Arts and Sciences"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Digital Media",
+      "Visual Arts",
+      "Graphic Design",
+      "Humanities",
+      "Linguistics",
+      "Semantics"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/mas-962-digital-typography-fall-1997/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/mas-962-digital-typography-fall-1997/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/mas-962-digital-typography-fall-1997/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/mas-962-digital-typography-fall-1997/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Digital Typography",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

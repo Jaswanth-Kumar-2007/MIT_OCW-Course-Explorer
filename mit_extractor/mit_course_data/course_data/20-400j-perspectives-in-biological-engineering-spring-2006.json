@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/20-400j-perspectives-in-biological-engineering-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/20-400j-perspectives-in-biological-engineering-spring-2006/",
+  "extracted_at": "2026-11-21T19:07:11.008098+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biological_Engineering",
+    "Biology"
+  ],
+  "course_information": {
+    "title": "Perspectives in Biological Engineering",
+    "course_number": "20.400J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This seminar-format course provides an in-depth presentation and discussion of how engineering and biological approaches can be combined to solve problems in science and technology, emphasizing integration of biological information and methodologies with engineering analysis, synthesis, and design. Emphasis is placed …Show more This seminar-format course provides an in-depth presentation and discussion of how engineering and biological approaches can be combined to solve problems in science and technology, emphasizing integration of biological information and methodologies with engineering analysis, synthesis, and design. Emphasis is placed on molecular mechanisms underlying cellular processes, including signal transduction, gene expression networks, and functional responses.Show less",
+    "instructors": [
+      "Prof. Douglas Lauffenburger",
+      "Prof. Peter Dedon"
+    ],
+    "departments": [
+      "Biological_Engineering",
+      "Biology",
+      "Biological Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Science",
+      "Biology",
+      "Computation and Systems Biology"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/20-400j-perspectives-in-biological-engineering-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/20-400j-perspectives-in-biological-engineering-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/20-400j-perspectives-in-biological-engineering-spring-2006/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/20-400j-perspectives-in-biological-engineering-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/20-400j-perspectives-in-biological-engineering-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/20-400j-perspectives-in-biological-engineering-spring-2006/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Perspectives in Biological Engineering",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

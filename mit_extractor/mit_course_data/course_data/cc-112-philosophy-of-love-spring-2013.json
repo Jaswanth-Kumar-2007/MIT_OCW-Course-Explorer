@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/cc-112-philosophy-of-love-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/cc-112-philosophy-of-love-spring-2013/",
+  "extracted_at": "2026-11-21T22:28:06.396709+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Concourse"
+  ],
+  "course_information": {
+    "title": "Philosophy of Love",
+    "course_number": "CC.112",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "This course explores the nature of love through works of philosophy, literature, film, poetry, and individual experience. It investigates the distinction among eros, philia, and agape. Students discuss ideas of love as a feeling, an action, a species of ‘knowing someone,’ or a way to give or take. Authors …Show more This course explores the nature of love through works of philosophy, literature, film, poetry, and individual experience. It investigates the distinction among eros, philia, and agape. Students discuss ideas of love as a feeling, an action, a species of ‘knowing someone,’ or a way to give or take. Authors studied include Plato, Kant, Buber, D. H. Lawrence, Rumi, and Aristotle. This course is part of the Concourse program at MIT. Show less",
+    "instructors": [],
+    "departments": [
+      "Concourse"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Classics",
+      "Philosophy",
+      "Ethics",
+      "Political Philosophy"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/cc-112-philosophy-of-love-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/cc-112-philosophy-of-love-spring-2013/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/cc-112-philosophy-of-love-spring-2013/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/cc-112-philosophy-of-love-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/cc-112-philosophy-of-love-spring-2013/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/cc-112-philosophy-of-love-spring-2013/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Philosophy of Love",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

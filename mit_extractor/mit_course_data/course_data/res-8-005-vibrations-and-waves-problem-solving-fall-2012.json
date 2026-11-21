@@ -1,0 +1,199 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/",
+  "extracted_at": "2026-11-21T23:07:33.803896+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Vibrations and Waves Problem Solving",
+    "course_number": "RES.8-005",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "8.03 Physics III: Vibrations and Waves is the third course in the core physics curriculum at MIT, following 8.01 Physics I: Classical Mechanics and 8.02 Physics II: Electricity and Magnetism. Topics include mechanical vibrations and waves, electromagnetic waves, and optics. These Problem Solving Help Videos provide …Show more 8.03 Physics III: Vibrations and Waves is the third course in the core physics curriculum at MIT, following 8.01 Physics I: Classical Mechanics and 8.02 Physics II: Electricity and Magnetism. Topics include mechanical vibrations and waves, electromagnetic waves, and optics. These Problem Solving Help Videos provide step-by-step solutions to sample problems. Also included is information about how Physics III is typically taught on the MIT campus. Instructor Insights are shared by Professor Wit Busza who has taught Physics III and its associated recitation sessions many times. Professor Busza’s insights focus on his approach to problem solving, strategies for supporting students as they solve problems, and common sources of confusion for students in the process of problem solving. Note: These videos were originally produced as part of a physics course that is no longer available on OCW. Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Classical Mechanics",
+      "Electromagnetism"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Instructor Insights | Problem Solving Videos"
+      }
+    ],
+    "links": [
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/instructor-insights/"
+      },
+      {
+        "title": "Explaining Why We Solve Problems",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/instructor-insights/explaining-why-we-solve-problems/"
+      },
+      {
+        "title": "Articulating the Two Parts of Physics Problems",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/instructor-insights/articulating-the-two-parts-of-physics-problems/"
+      },
+      {
+        "title": "Coming Full Circle in Problem Solving",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/instructor-insights/coming-full-circle-in-problem-solving/"
+      },
+      {
+        "title": "Helping Students Solve Problems",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/instructor-insights/helping-students-solve-problems/"
+      },
+      {
+        "title": "Common Sources of Confusion",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/instructor-insights/common-sources-of-confusion/"
+      },
+      {
+        "title": "Problem Solving Videos",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/"
+      },
+      {
+        "title": "Simple Harmonic Motion and Introduction to Problem Solving",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/simple-harmonic-motion-and-introduction-to-problem-solving-1/"
+      },
+      {
+        "title": "Harmonic Oscillators with Damping",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/harmonic-oscillators-with-damping-1/"
+      },
+      {
+        "title": "Driven Harmonic Oscillators",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/driven-harmonic-oscillators-1/"
+      },
+      {
+        "title": "Coupled Oscillators without Damping",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/coupled-oscillators-without-damping-1/"
+      },
+      {
+        "title": "Traveling Waves without Damping",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/traveling-waves-without-damping-1/"
+      },
+      {
+        "title": "Standing Waves Part I",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/standing-waves-part-i-1/"
+      },
+      {
+        "title": "Standing Waves Part II",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/standing-waves-part-ii-1/"
+      },
+      {
+        "title": "Electromagnetic Waves in a Vacuum",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/electromagnetic-waves-in-a-vacuum-1/"
+      },
+      {
+        "title": "Accelerated Charges Radiating Electromagnetic Waves",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/accelerated-charges-radiating-electromagnetic-waves-1/"
+      },
+      {
+        "title": "Interference of Electromagnetic Waves",
+        "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/interference-of-electromagnetic-waves-1/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/instructor-insights/"
+    },
+    {
+      "title": "Explaining Why We Solve Problems",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/instructor-insights/explaining-why-we-solve-problems/"
+    },
+    {
+      "title": "Articulating the Two Parts of Physics Problems",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/instructor-insights/articulating-the-two-parts-of-physics-problems/"
+    },
+    {
+      "title": "Coming Full Circle in Problem Solving",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/instructor-insights/coming-full-circle-in-problem-solving/"
+    },
+    {
+      "title": "Helping Students Solve Problems",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/instructor-insights/helping-students-solve-problems/"
+    },
+    {
+      "title": "Common Sources of Confusion",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/instructor-insights/common-sources-of-confusion/"
+    },
+    {
+      "title": "Problem Solving Videos",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/"
+    },
+    {
+      "title": "Simple Harmonic Motion and Introduction to Problem Solving",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/simple-harmonic-motion-and-introduction-to-problem-solving-1/"
+    },
+    {
+      "title": "Harmonic Oscillators with Damping",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/harmonic-oscillators-with-damping-1/"
+    },
+    {
+      "title": "Driven Harmonic Oscillators",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/driven-harmonic-oscillators-1/"
+    },
+    {
+      "title": "Coupled Oscillators without Damping",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/coupled-oscillators-without-damping-1/"
+    },
+    {
+      "title": "Traveling Waves without Damping",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/traveling-waves-without-damping-1/"
+    },
+    {
+      "title": "Standing Waves Part I",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/standing-waves-part-i-1/"
+    },
+    {
+      "title": "Standing Waves Part II",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/standing-waves-part-ii-1/"
+    },
+    {
+      "title": "Electromagnetic Waves in a Vacuum",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/electromagnetic-waves-in-a-vacuum-1/"
+    },
+    {
+      "title": "Accelerated Charges Radiating Electromagnetic Waves",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/accelerated-charges-radiating-electromagnetic-waves-1/"
+    },
+    {
+      "title": "Interference of Electromagnetic Waves",
+      "url": "https://ocw.mit.edu/courses/res-8-005-vibrations-and-waves-problem-solving-fall-2012/pages/problem-solving-videos/interference-of-electromagnetic-waves-1/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Vibrations and Waves Problem Solving",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/",
+  "final_url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/",
+  "extracted_at": "2026-11-21T20:25:37.359719+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "Minds and Machines",
+    "course_number": "24.09",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "This course is an introduction to many of the central issues in a branch of philosophy called philosophy of mind.",
+    "instructors": [],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Linguistics and Philosophy"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Humanities",
+      "Philosophy",
+      "Science",
+      "Cognitive Science",
+      "Social Science",
+      "Psychology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams | Study Materials | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/study-materials/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/study-materials/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Minds and Machines",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

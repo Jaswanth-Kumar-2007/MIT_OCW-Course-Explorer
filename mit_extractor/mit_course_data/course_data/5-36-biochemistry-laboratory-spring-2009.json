@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/5-36-biochemistry-laboratory-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/5-36-biochemistry-laboratory-spring-2009/",
+  "extracted_at": "2026-11-21T21:06:51.915754+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "CHemistry"
+  ],
+  "course_information": {
+    "title": "Biochemistry Laboratory",
+    "course_number": "5.36",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "The course, which spans two thirds of a semester, provides students with a research-inspired laboratory experience that introduces standard biochemical techniques in the context of investigating a current and exciting research topic, acquired resistance to the cancer drug Gleevec. Techniques include protein expression, …Show more The course, which spans two thirds of a semester, provides students with a research-inspired laboratory experience that introduces standard biochemical techniques in the context of investigating a current and exciting research topic, acquired resistance to the cancer drug Gleevec. Techniques include protein expression, purification, and gel analysis, PCR, site-directed mutagenesis, kinase activity assays, and protein structure viewing. This class is part of the new laboratory curriculum in the MIT Department of Chemistry. Undergraduate Research-Inspired Experimental Chemistry Alternatives (URIECA) introduces students to cutting edge research topics in a modular format. Acknowledgments Development of this course was funded through an HHMI Professors grant to Professor Catherine L. Drennan. Show less",
+    "instructors": [],
+    "departments": [
+      "CHemistry",
+      "Chemistry"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Biochemistry"
+    ],
+    "learning_resource_types": [
+      "Image Gallery Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Labs | Image Gallery"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/5-36-biochemistry-laboratory-spring-2009/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/5-36-biochemistry-laboratory-spring-2009/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/5-36-biochemistry-laboratory-spring-2009/pages/labs/"
+      },
+      {
+        "title": "Image Gallery",
+        "url": "https://ocw.mit.edu/courses/5-36-biochemistry-laboratory-spring-2009/pages/image-gallery/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/5-36-biochemistry-laboratory-spring-2009/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/5-36-biochemistry-laboratory-spring-2009/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/5-36-biochemistry-laboratory-spring-2009/pages/labs/"
+    },
+    {
+      "title": "Image Gallery",
+      "url": "https://ocw.mit.edu/courses/5-36-biochemistry-laboratory-spring-2009/pages/image-gallery/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Biochemistry Laboratory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

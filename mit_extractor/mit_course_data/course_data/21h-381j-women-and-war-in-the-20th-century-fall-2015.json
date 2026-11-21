@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-381j-women-and-war-in-the-20th-century-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/21h-381j-women-and-war-in-the-20th-century-fall-2015/",
+  "extracted_at": "2026-11-21T19:35:53.041855+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History",
+    "Womens_and_Gender_STudies"
+  ],
+  "course_information": {
+    "title": "Women and War in the 20th Century",
+    "course_number": "21H.381J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "This seminar examines women’s experiences during and after war, revolution, and genocide. The focus of the course is mostly on the 20th century and on North America, Europe and the Middle East.",
+    "instructors": [],
+    "departments": [
+      "History",
+      "Womens_and_Gender_STudies",
+      "Women's and Gender Studies"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "World History",
+      "Society",
+      "Gender Studies",
+      "Women's Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Films | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-381j-women-and-war-in-the-20th-century-fall-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Films",
+        "url": "https://ocw.mit.edu/courses/21h-381j-women-and-war-in-the-20th-century-fall-2015/pages/readings-and-films/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-381j-women-and-war-in-the-20th-century-fall-2015/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-381j-women-and-war-in-the-20th-century-fall-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Films",
+      "url": "https://ocw.mit.edu/courses/21h-381j-women-and-war-in-the-20th-century-fall-2015/pages/readings-and-films/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-381j-women-and-war-in-the-20th-century-fall-2015/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Women and War in the 20th Century",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

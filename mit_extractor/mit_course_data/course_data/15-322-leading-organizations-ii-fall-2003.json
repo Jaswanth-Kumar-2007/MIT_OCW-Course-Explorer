@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-322-leading-organizations-ii-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/15-322-leading-organizations-ii-fall-2003/",
+  "extracted_at": "2026-11-21T18:11:23.957461+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Leading Organizations II",
+    "course_number": "15.322",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "Through lectures, discussions, and class exercises, 15.322 analyzes the human processes underlying organizational behavior and change. The class makes students aware of the challenge of organizational change and equips them to better handle it. There are many psychological and sociological phenomena that regularly …Show more Through lectures, discussions, and class exercises, 15.322 analyzes the human processes underlying organizational behavior and change. The class makes students aware of the challenge of organizational change and equips them to better handle it. There are many psychological and sociological phenomena that regularly occur in organizations, though many of these forces are difficult to see. The aim is to increase the students’ understanding of these forces – in themselves and in others – so they become more visible and manageable. The prerequisite for this course is 15.321 Leading Organizations I.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Leadership",
+      "Management",
+      "Organizational Behavior",
+      "Social Science",
+      "Sociology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-322-leading-organizations-ii-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-322-leading-organizations-ii-fall-2003/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-322-leading-organizations-ii-fall-2003/pages/lecture-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-322-leading-organizations-ii-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-322-leading-organizations-ii-fall-2003/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-322-leading-organizations-ii-fall-2003/pages/lecture-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Leading Organizations II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

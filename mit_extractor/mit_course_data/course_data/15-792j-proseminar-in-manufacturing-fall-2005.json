@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-792j-proseminar-in-manufacturing-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/15-792j-proseminar-in-manufacturing-fall-2005/",
+  "extracted_at": "2026-11-21T18:16:49.142525+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics",
+    "CHemical_ENgineering",
+    "Material_Science_and_Engineering",
+    "Mechanical_ENgineering",
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Proseminar in Manufacturing",
+    "course_number": "15.792J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course provides an integrative forum for operations and manufacturing students and is the focus for projects in leadership, service, and improvement. It covers a set of integrative manufacturing topics or issues such as leadership and related topics, and includes presentations by guest speakers such as senior …Show more This course provides an integrative forum for operations and manufacturing students and is the focus for projects in leadership, service, and improvement. It covers a set of integrative manufacturing topics or issues such as leadership and related topics, and includes presentations by guest speakers such as senior level managers of manufacturing companies. The subject is largely managed by students. Primarily for LFM Fellows and Masters students interested in focusing in operations and manufacturing.Show less",
+    "instructors": [],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "CHemical_ENgineering",
+      "Material_Science_and_Engineering",
+      "Mechanical_ENgineering",
+      "SLoan_School_of_Management",
+      "Sloan School of Management",
+      "Mechanical Engineering",
+      "Materials Science and Engineering",
+      "Chemical Engineering",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Business",
+      "Innovation",
+      "Leadership",
+      "Operations Management"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-792j-proseminar-in-manufacturing-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/15-792j-proseminar-in-manufacturing-fall-2005/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-792j-proseminar-in-manufacturing-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/15-792j-proseminar-in-manufacturing-fall-2005/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Proseminar in Manufacturing",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

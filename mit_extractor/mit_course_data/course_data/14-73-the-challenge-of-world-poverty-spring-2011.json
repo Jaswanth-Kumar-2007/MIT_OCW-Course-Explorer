@@ -1,0 +1,133 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/",
+  "extracted_at": "2026-11-21T18:05:34.445962+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "The Challenge of World Poverty",
+    "course_number": "14.73",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "This is a course for those who are interested in the challenge posed by massive and persistent world poverty, and are hopeful that economists might have something useful to say about this challenge. The questions we will take up include: Is extreme poverty a thing of the past? What is economic life like when living …Show more This is a course for those who are interested in the challenge posed by massive and persistent world poverty, and are hopeful that economists might have something useful to say about this challenge. The questions we will take up include: Is extreme poverty a thing of the past? What is economic life like when living under a dollar per day? Why do some countries grow fast and others fall further behind? Does growth help the poor? Are famines unavoidable? How can we end child labor—or should we? How do we make schools work for poor citizens? How do we deal with the disease burden? Is micro finance invaluable or overrated? Without property rights, is life destined to be “nasty, brutish and short”? Has globalization been good to the poor? Should we leave economic development to the market? Should we leave economic development to non-governmental organizations (NGOs)? Does foreign aid help or hinder? Where is the best place to intervene? MITx Online Version This course is part of the Micromaster’s Program in Data, Economics, and Design of Policy through MITx Online. The course is entirely free to audit, though learners have the option to pay a fee, which is based on the learner’s ability to pay, to take the proctored exam, and earn a course certificate. To access the course, create an MITx Online account and enroll in the course 14.73x The Challenges of Global Poverty. Show less",
+    "instructors": [
+      "Prof. Esther Duflo",
+      "Prof. Abhijit Banerjee"
+    ],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Business",
+      "Globalization",
+      "Social Science",
+      "Economics",
+      "Developmental Economics",
+      "Public Administration",
+      "Social Welfare",
+      "Society",
+      "Global Poverty"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Instructor Insights Lecture Notes Lecture Videos Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Notes | Writing Advice | Video Lectures | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/lecture-notes/"
+      },
+      {
+        "title": "Writing Advice",
+        "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/writing-advice/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/lecture-notes/"
+    },
+    {
+      "title": "Writing Advice",
+      "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/writing-advice/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Challenge of World Poverty",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

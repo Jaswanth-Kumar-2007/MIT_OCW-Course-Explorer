@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/",
+  "final_url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/",
+  "extracted_at": "2026-11-21T18:04:48.969481+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "International Trade",
+    "course_number": "14.54",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "This course will analyze the causes and consequences of international trade and investment. We will investigate why nations trade, what they trade, and who gains (or not) from this trade. We will then analyze the motives for countries or organizations to restrict or regulate international trade and study the effects of …Show more This course will analyze the causes and consequences of international trade and investment. We will investigate why nations trade, what they trade, and who gains (or not) from this trade. We will then analyze the motives for countries or organizations to restrict or regulate international trade and study the effects of such policies on economic welfare. Topics covered will include the effects of trade on economic growth and wage inequality, multinationals and foreign direct investment, international trade agreements and current trade policy disputes.Show less",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Business",
+      "Globalization",
+      "Social Science",
+      "Economics",
+      "Financial Economics",
+      "International Economics",
+      "Macroeconomics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Slides | Recitations | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/pages/readings/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/pages/lecture-slides/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/pages/readings/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/pages/lecture-slides/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-54-international-trade-fall-2016/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "International Trade",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-177-universal-random-structures-in-2d-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/18-177-universal-random-structures-in-2d-fall-2015/",
+  "extracted_at": "2026-11-21T18:45:36.618776+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Universal Random Structures in 2D",
+    "course_number": "18.177",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Graduate",
+    "description": "This graduate-level course introduces students to some fundamental 2D random objects, explains how they are related to each other, and explores some open problems in the field.",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Mathematical Analysis",
+      "Probability and Statistics",
+      "Topology and Geometry"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-177-universal-random-structures-in-2d-fall-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/18-177-universal-random-structures-in-2d-fall-2015/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/18-177-universal-random-structures-in-2d-fall-2015/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-177-universal-random-structures-in-2d-fall-2015/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-177-universal-random-structures-in-2d-fall-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/18-177-universal-random-structures-in-2d-fall-2015/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-177-universal-random-structures-in-2d-fall-2015/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-177-universal-random-structures-in-2d-fall-2015/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Universal Random Structures in 2D",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

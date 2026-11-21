@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/",
+  "extracted_at": "2026-11-21T18:01:36.691056+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Intermediate Microeconomic Theory",
+    "course_number": "14.04",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "Undergraduate",
+    "description": "This course provides an introduction to theory and data designed to meet the needs of students interested in economic science. It provides an introduction to consumer choice, the theory of the firm, and general equilibrium models, with an overview of the main results and tools used in studying these topics, both …Show more This course provides an introduction to theory and data designed to meet the needs of students interested in economic science. It provides an introduction to consumer choice, the theory of the firm, and general equilibrium models, with an overview of the main results and tools used in studying these topics, both directly in economics and indirectly in various other fields.Show less",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Microeconomics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Videos Problem Sets Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Video Lectures | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/pages/readings/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/video_galleries/test-video-gallery/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/pages/readings/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/video_galleries/test-video-gallery/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Intermediate Microeconomic Theory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

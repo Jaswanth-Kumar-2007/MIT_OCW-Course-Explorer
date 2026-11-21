@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-085-seminar-in-environmental-science-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/12-085-seminar-in-environmental-science-spring-2008/",
+  "extracted_at": "2026-11-21T17:54:29.479221+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Seminar in Environmental Science",
+    "course_number": "12.085",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "Required for all Earth, Atmospheric, and Planetary Sciences majors in the Environmental Science track, this course is an introduction to current research in the field. Stresses integration of central scientific concepts in environmental policy making and the chemistry, biology, and geology environmental science tracks. …Show more Required for all Earth, Atmospheric, and Planetary Sciences majors in the Environmental Science track, this course is an introduction to current research in the field. Stresses integration of central scientific concepts in environmental policy making and the chemistry, biology, and geology environmental science tracks. Revisits selected core themes for students who have already acquired a basic understanding of environmental science concepts. The topic for this term is geoengineering.Show less",
+    "instructors": [],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Climate Studies",
+      "Environmental Science",
+      "Social Science",
+      "Public Administration",
+      "Environmental Policy"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Final Papers"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-085-seminar-in-environmental-science-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/12-085-seminar-in-environmental-science-spring-2008/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/12-085-seminar-in-environmental-science-spring-2008/pages/assignments/"
+      },
+      {
+        "title": "Final Papers",
+        "url": "https://ocw.mit.edu/courses/12-085-seminar-in-environmental-science-spring-2008/pages/final-papers/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-085-seminar-in-environmental-science-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/12-085-seminar-in-environmental-science-spring-2008/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/12-085-seminar-in-environmental-science-spring-2008/pages/assignments/"
+    },
+    {
+      "title": "Final Papers",
+      "url": "https://ocw.mit.edu/courses/12-085-seminar-in-environmental-science-spring-2008/pages/final-papers/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Seminar in Environmental Science",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

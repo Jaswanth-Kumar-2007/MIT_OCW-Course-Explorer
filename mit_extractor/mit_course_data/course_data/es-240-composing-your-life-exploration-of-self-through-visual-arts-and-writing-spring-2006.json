@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/es-240-composing-your-life-exploration-of-self-through-visual-arts-and-writing-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/es-240-composing-your-life-exploration-of-self-through-visual-arts-and-writing-spring-2006/",
+  "extracted_at": "2026-11-21T22:38:56.623775+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Experimental_Study_Group"
+  ],
+  "course_information": {
+    "title": "Composing Your Life: Exploration of Self through Visual Arts and Writing",
+    "course_number": "ES.240",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "In this interdisciplinary seminar, we explore a variety of visual and written tools for self exploration and self expression. Through discussion, written assignments, and directed exercises, students practice utilizing a variety of media to explore and express who they are.",
+    "instructors": [
+      "Graham Gordon Ramsay",
+      "Dr. Holly Sweet"
+    ],
+    "departments": [
+      "Experimental_Study_Group",
+      "Experimental Study Group"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Visual Arts",
+      "Humanities",
+      "Literature",
+      "Creative Writing"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments with Examples Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/es-240-composing-your-life-exploration-of-self-through-visual-arts-and-writing-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/es-240-composing-your-life-exploration-of-self-through-visual-arts-and-writing-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/es-240-composing-your-life-exploration-of-self-through-visual-arts-and-writing-spring-2006/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/es-240-composing-your-life-exploration-of-self-through-visual-arts-and-writing-spring-2006/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/es-240-composing-your-life-exploration-of-self-through-visual-arts-and-writing-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/es-240-composing-your-life-exploration-of-self-through-visual-arts-and-writing-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/es-240-composing-your-life-exploration-of-self-through-visual-arts-and-writing-spring-2006/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/es-240-composing-your-life-exploration-of-self-through-visual-arts-and-writing-spring-2006/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Composing Your Life: Exploration of Self through Visual Arts and Writing",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

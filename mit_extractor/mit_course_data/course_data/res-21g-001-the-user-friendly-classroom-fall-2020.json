@@ -1,0 +1,127 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/",
+  "extracted_at": "2026-11-21T23:05:06.868419+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "The User-friendly Classroom",
+    "course_number": "RES.21G-001",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "Graduate",
+    "description": "The User-friendly Classroom video training series was created specifically for teaching assistants for whom English is a second language and the USA a second culture by A.C. Kemp, a lecturer in MIT Global Languages. These videos focus on developing international teaching assistants’ strategies for successful, …Show more The User-friendly Classroom video training series was created specifically for teaching assistants for whom English is a second language and the USA a second culture by A.C. Kemp, a lecturer in MIT Global Languages. These videos focus on developing international teaching assistants’ strategies for successful, student-centered communication in the interactive American classroom. These videos demonstrate best practices through authentic examples of successful teaching scenarios, interviews with undergraduates and advice from international teaching assistants. These videos were created for use with the following courses: 21G.232 / 21G.233 Advanced Speaking and Critical Listening (ELS) 21G.217 / 21G.218 Workshop in Strategies for Effective Teaching (ELS) “Special thanks to my mentor, Jane Dunphy, for her support and advice with this project.” - A.C. Kemp Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Society",
+      "Teaching and Education",
+      "Curriculum and Teaching"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Videos Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Instructor Insights | Videos | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/instructor-insights/"
+      },
+      {
+        "title": "A Focus on International Teaching Assistants",
+        "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/instructor-insights/a-focus-on-international-teaching-assistants/"
+      },
+      {
+        "title": "User Experience as Applied to International TA Training",
+        "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/instructor-insights/user-experience-as-applied-to-international-ta-training/"
+      },
+      {
+        "title": "Developing the User-friendly Classroom Video Training Series",
+        "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/instructor-insights/developing-the-user-friendly-classroom-video-training-series/"
+      },
+      {
+        "title": "Promoting Self-Evaluation",
+        "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/instructor-insights/promoting-self-evaluation/"
+      },
+      {
+        "title": "Ways to Use the Videos and their Associated Teaching Materials",
+        "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/instructor-insights/ways-to-use-the-videos-and-their-associated-teaching-materials/"
+      },
+      {
+        "title": "Videos",
+        "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/video_galleries/videos/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/instructor-insights/"
+    },
+    {
+      "title": "A Focus on International Teaching Assistants",
+      "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/instructor-insights/a-focus-on-international-teaching-assistants/"
+    },
+    {
+      "title": "User Experience as Applied to International TA Training",
+      "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/instructor-insights/user-experience-as-applied-to-international-ta-training/"
+    },
+    {
+      "title": "Developing the User-friendly Classroom Video Training Series",
+      "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/instructor-insights/developing-the-user-friendly-classroom-video-training-series/"
+    },
+    {
+      "title": "Promoting Self-Evaluation",
+      "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/instructor-insights/promoting-self-evaluation/"
+    },
+    {
+      "title": "Ways to Use the Videos and their Associated Teaching Materials",
+      "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/instructor-insights/ways-to-use-the-videos-and-their-associated-teaching-materials/"
+    },
+    {
+      "title": "Videos",
+      "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/video_galleries/videos/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The User-friendly Classroom",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

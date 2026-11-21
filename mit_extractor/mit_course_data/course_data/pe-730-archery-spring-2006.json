@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/pe-730-archery-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/pe-730-archery-spring-2006/",
+  "extracted_at": "2026-11-21T23:02:42.290914+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Athletics_Physical_Education_and_Recreation"
+  ],
+  "course_information": {
+    "title": "Archery",
+    "course_number": "PE.730",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This 12 session course is designed for the beginning or novice archer and uses recurve indoor target bows and equipment. The purpose of the course is to introduce students to the basic techniques of indoor target archery emphasizing the care and use of equipment, range safety, stance and shooting techniques, scoring …Show more This 12 session course is designed for the beginning or novice archer and uses recurve indoor target bows and equipment. The purpose of the course is to introduce students to the basic techniques of indoor target archery emphasizing the care and use of equipment, range safety, stance and shooting techniques, scoring and competition.Show less",
+    "instructors": [
+      "Prof. Cheryl Silva",
+      "Prof. Jaroslav Koniusz"
+    ],
+    "departments": [
+      "Athletics_Physical_Education_and_Recreation",
+      "Athletics, Physical Education and Recreation"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Physical Education and Recreation"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Related Resources | Video"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/pe-730-archery-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/pe-730-archery-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/pe-730-archery-spring-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/pe-730-archery-spring-2006/pages/related-resources/"
+      },
+      {
+        "title": "Video",
+        "url": "https://ocw.mit.edu/courses/pe-730-archery-spring-2006/pages/video/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/pe-730-archery-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/pe-730-archery-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/pe-730-archery-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/pe-730-archery-spring-2006/pages/related-resources/"
+    },
+    {
+      "title": "Video",
+      "url": "https://ocw.mit.edu/courses/pe-730-archery-spring-2006/pages/video/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Archery",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

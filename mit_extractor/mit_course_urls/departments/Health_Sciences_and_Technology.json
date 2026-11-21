@@ -1,0 +1,283 @@
+{
+  "department": "Health_Sciences_and_Technology",
+  "source_html": "Health_Sciences_and_Technology.html",
+  "total_courses": 69,
+  "courses": [
+    {
+      "title": "Acoustics of Speech and Hearing",
+      "url": "https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/"
+    },
+    {
+      "title": "Information Technology in the Health Care System of the Future",
+      "url": "https://ocw.mit.edu/courses/hst-921-information-technology-in-the-health-care-system-of-the-future-spring-2009/"
+    },
+    {
+      "title": "Molecular Biology and Genetics in Modern Medicine",
+      "url": "https://ocw.mit.edu/courses/hst-161-molecular-biology-and-genetics-in-modern-medicine-fall-2007/"
+    },
+    {
+      "title": "Cellular and Molecular Immunology",
+      "url": "https://ocw.mit.edu/courses/hst-176-cellular-and-molecular-immunology-fall-2005/"
+    },
+    {
+      "title": "Design of Medical Devices and Implants",
+      "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2025/"
+    },
+    {
+      "title": "Biomaterials-Tissue Interactions",
+      "url": "https://ocw.mit.edu/courses/2-79j-biomaterials-tissue-interactions-fall-2022/"
+    },
+    {
+      "title": "Survival Skills for Researchers: The Responsible Conduct of Research",
+      "url": "https://ocw.mit.edu/courses/hst-502-survival-skills-for-researchers-the-responsible-conduct-of-research-spring-2003/"
+    },
+    {
+      "title": "Brain Mechanisms for Hearing and Speech",
+      "url": "https://ocw.mit.edu/courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/"
+    },
+    {
+      "title": "Introduction to Neuroscience",
+      "url": "https://ocw.mit.edu/courses/hst-131-introduction-to-neuroscience-fall-2005/"
+    },
+    {
+      "title": "Designing and Sustaining Technology Innovation for Global Health Practice",
+      "url": "https://ocw.mit.edu/courses/hst-939-designing-and-sustaining-technology-innovation-for-global-health-practice-spring-2008/"
+    },
+    {
+      "title": "Physiology of the Ear",
+      "url": "https://ocw.mit.edu/courses/hst-720-physiology-of-the-ear-fall-2004/"
+    },
+    {
+      "title": "Neural Coding and Perception of Sound",
+      "url": "https://ocw.mit.edu/courses/hst-723j-neural-coding-and-perception-of-sound-spring-2005/"
+    },
+    {
+      "title": "Health Information Systems to Improve Quality of Care in Resource-Poor Settings",
+      "url": "https://ocw.mit.edu/courses/hst-s14-health-information-systems-to-improve-quality-of-care-in-resource-poor-settings-spring-2012/"
+    },
+    {
+      "title": "Quantitative Physiology: Cells and Tissues",
+      "url": "https://ocw.mit.edu/courses/6-021j-quantitative-physiology-cells-and-tissues-fall-2004/"
+    },
+    {
+      "title": "Quantitative Genomics",
+      "url": "https://ocw.mit.edu/courses/hst-508-quantitative-genomics-fall-2005/"
+    },
+    {
+      "title": "Computational Evolutionary Biology",
+      "url": "https://ocw.mit.edu/courses/6-877j-computational-evolutionary-biology-fall-2005/"
+    },
+    {
+      "title": "Medical Artificial Intelligence",
+      "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/"
+    },
+    {
+      "title": "Principles and Practice of Drug Development",
+      "url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/"
+    },
+    {
+      "title": "Music Perception and Cognition",
+      "url": "https://ocw.mit.edu/courses/hst-725-music-perception-and-cognition-spring-2009/"
+    },
+    {
+      "title": "The Lexicon and Its Features",
+      "url": "https://ocw.mit.edu/courses/24-941j-the-lexicon-and-its-features-spring-2007/"
+    },
+    {
+      "title": "Biomedical Engineering Seminar Series: Developing Professional Skills",
+      "url": "https://ocw.mit.edu/courses/hst-590-biomedical-engineering-seminar-series-developing-professional-skills-fall-2006/"
+    },
+    {
+      "title": "Speech Communication",
+      "url": "https://ocw.mit.edu/courses/6-541j-speech-communication-spring-2004/"
+    },
+    {
+      "title": "Projects in Microscale Engineering for the Life Sciences",
+      "url": "https://ocw.mit.edu/courses/hst-410j-projects-in-microscale-engineering-for-the-life-sciences-spring-2007/"
+    },
+    {
+      "title": "The Peripheral Auditory System",
+      "url": "https://ocw.mit.edu/courses/hst-721-the-peripheral-auditory-system-fall-2005/"
+    },
+    {
+      "title": "Modeling Issues in Speech and Hearing",
+      "url": "https://ocw.mit.edu/courses/hst-750-modeling-issues-in-speech-and-hearing-spring-2006/"
+    },
+    {
+      "title": "Genomics and Computational Biology",
+      "url": "https://ocw.mit.edu/courses/hst-508-genomics-and-computational-biology-fall-2002/"
+    },
+    {
+      "title": "Design of Medical Devices and Implants",
+      "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2006/"
+    },
+    {
+      "title": "Computational Biology",
+      "url": "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/"
+    },
+    {
+      "title": "Molecular Biology for the Auditory System",
+      "url": "https://ocw.mit.edu/courses/hst-730-molecular-biology-for-the-auditory-system-fall-2002/"
+    },
+    {
+      "title": "Functional Magnetic Resonance Imaging: Data Acquisition and Analysis",
+      "url": "https://ocw.mit.edu/courses/hst-583-functional-magnetic-resonance-imaging-data-acquisition-and-analysis-fall-2008/"
+    },
+    {
+      "title": "Biomedical Signal and Image Processing",
+      "url": "https://ocw.mit.edu/courses/hst-582j-biomedical-signal-and-image-processing-spring-2007/"
+    },
+    {
+      "title": "Biomedical Engineering Seminar Series: Topics in Medical Ethics and Responsible Conduct in Research",
+      "url": "https://ocw.mit.edu/courses/hst-590-biomedical-engineering-seminar-series-topics-in-medical-ethics-and-responsible-conduct-in-research-fall-2005-spring-2006/"
+    },
+    {
+      "title": "Machine Learning for Healthcare",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/"
+    },
+    {
+      "title": "Medical Computing",
+      "url": "https://ocw.mit.edu/courses/hst-950j-medical-computing-spring-2003/"
+    },
+    {
+      "title": "Aerospace Biomedical and Life Support Engineering",
+      "url": "https://ocw.mit.edu/courses/16-423j-aerospace-biomedical-and-life-support-engineering-spring-2006/"
+    },
+    {
+      "title": "A Clinical Approach to the Human Brain",
+      "url": "https://ocw.mit.edu/courses/9-22j-a-clinical-approach-to-the-human-brain-fall-2006/"
+    },
+    {
+      "title": "Biomaterials-Tissue Interactions",
+      "url": "https://ocw.mit.edu/courses/20-441j-biomaterials-tissue-interactions-fall-2009/"
+    },
+    {
+      "title": "Quantitative Physiology: Organ Transport Systems",
+      "url": "https://ocw.mit.edu/courses/hst-542j-quantitative-physiology-organ-transport-systems-spring-2004/"
+    },
+    {
+      "title": "Musculoskeletal Pathophysiology",
+      "url": "https://ocw.mit.edu/courses/hst-021-musculoskeletal-pathophysiology-january-iap-2006/"
+    },
+    {
+      "title": "Principle and Practice of Human Pathology",
+      "url": "https://ocw.mit.edu/courses/hst-035-principle-and-practice-of-human-pathology-spring-2003/"
+    },
+    {
+      "title": "Biomedical Computing",
+      "url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/"
+    },
+    {
+      "title": "Gastroenterology",
+      "url": "https://ocw.mit.edu/courses/hst-121-gastroenterology-fall-2005/"
+    },
+    {
+      "title": "Seminar on Health Care Systems Innovation",
+      "url": "https://ocw.mit.edu/courses/esd-69-seminar-on-health-care-systems-innovation-fall-2010/"
+    },
+    {
+      "title": "Computing for Biomedical Scientists",
+      "url": "https://ocw.mit.edu/courses/hst-952-computing-for-biomedical-scientists-fall-2002/"
+    },
+    {
+      "title": "Principles and Practice of Tissue Engineering",
+      "url": "https://ocw.mit.edu/courses/hst-535-principles-and-practice-of-tissue-engineering-fall-2004/"
+    },
+    {
+      "title": "Tumor Pathophysiology and Transport Phenomena",
+      "url": "https://ocw.mit.edu/courses/hst-525j-tumor-pathophysiology-and-transport-phenomena-fall-2005/"
+    },
+    {
+      "title": "Genomic Medicine",
+      "url": "https://ocw.mit.edu/courses/hst-512-genomic-medicine-spring-2004/"
+    },
+    {
+      "title": "Magnetic Resonance Analytic, Biochemical, and Imaging Techniques",
+      "url": "https://ocw.mit.edu/courses/hst-584j-magnetic-resonance-analytic-biochemical-and-imaging-techniques-spring-2006/"
+    },
+    {
+      "title": "Sensory-Neural Systems: Spatial Orientation from End Organs to Behavior and Adaptation",
+      "url": "https://ocw.mit.edu/courses/16-430j-sensory-neural-systems-spatial-orientation-from-end-organs-to-behavior-and-adaptation-spring-2012/"
+    },
+    {
+      "title": "Medical Decision Support",
+      "url": "https://ocw.mit.edu/courses/hst-951j-medical-decision-support-spring-2003/"
+    },
+    {
+      "title": "Collaborative Data Science for Healthcare",
+      "url": "https://ocw.mit.edu/courses/hst-953-collaborative-data-science-for-healthcare-fall-2020/"
+    },
+    {
+      "title": "Global Health Informatics to Improve Quality of Care",
+      "url": "https://ocw.mit.edu/courses/hst-936x-global-health-informatics-to-improve-quality-of-care-spring-2020/"
+    },
+    {
+      "title": "Introduction to Global Medicine: Bioscience, Technologies, Disparities, Strategies",
+      "url": "https://ocw.mit.edu/courses/hst-934j-introduction-to-global-medicine-bioscience-technologies-disparities-strategies-spring-2010/"
+    },
+    {
+      "title": "Narrative Ethics: Literary Texts and Moral Issues in Medicine",
+      "url": "https://ocw.mit.edu/courses/hst-935-narrative-ethics-literary-texts-and-moral-issues-in-medicine-january-iap-2007/"
+    },
+    {
+      "title": "Genomics, Computing, Economics, and Society",
+      "url": "https://ocw.mit.edu/courses/hst-510-genomics-computing-economics-and-society-fall-2005/"
+    },
+    {
+      "title": "Foundations of Computational and Systems Biology",
+      "url": "https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/"
+    },
+    {
+      "title": "Principles of Pharmacology",
+      "url": "https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/"
+    },
+    {
+      "title": "Cell-Matrix Mechanics",
+      "url": "https://ocw.mit.edu/courses/2-785j-cell-matrix-mechanics-fall-2014/"
+    },
+    {
+      "title": "Statistical Physics in Biology",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/"
+    },
+    {
+      "title": "Principles of Radiation Interactions",
+      "url": "https://ocw.mit.edu/courses/22-55j-principles-of-radiation-interactions-fall-2004/"
+    },
+    {
+      "title": "Social Studies of Bioscience and Biotech",
+      "url": "https://ocw.mit.edu/courses/hst-930j-social-studies-of-bioscience-and-biotech-fall-2005/"
+    },
+    {
+      "title": "Human Reproductive Biology",
+      "url": "https://ocw.mit.edu/courses/hst-071-human-reproductive-biology-fall-2005/"
+    },
+    {
+      "title": "Biomedical Information Technology",
+      "url": "https://ocw.mit.edu/courses/20-453j-biomedical-information-technology-fall-2008/"
+    },
+    {
+      "title": "Noninvasive Imaging in Biology and Medicine",
+      "url": "https://ocw.mit.edu/courses/22-56j-noninvasive-imaging-in-biology-and-medicine-fall-2005/"
+    },
+    {
+      "title": "Clinical Data Learning, Visualization, and Deployments",
+      "url": "https://ocw.mit.edu/courses/hst-953-clinical-data-learning-visualization-and-deployments-fall-2024/"
+    },
+    {
+      "title": "Tissue Engineering and Organ Regeneration",
+      "url": "https://ocw.mit.edu/courses/2-787j-tissue-engineering-and-organ-regeneration-fall-2024/"
+    },
+    {
+      "title": "Cell-Matrix Mechanics",
+      "url": "https://ocw.mit.edu/courses/2-785j-cell-matrix-mechanics-fall-2016/"
+    },
+    {
+      "title": "Laboratory on the Physiology, Acoustics, and Perception of Speech",
+      "url": "https://ocw.mit.edu/courses/6-542j-laboratory-on-the-physiology-acoustics-and-perception-of-speech-fall-2005/"
+    },
+    {
+      "title": "Medical Decision Support",
+      "url": "https://ocw.mit.edu/courses/hst-951j-medical-decision-support-fall-2005/"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-434j-advanced-topics-in-real-estate-finance-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/11-434j-advanced-topics-in-real-estate-finance-spring-2007/",
+  "extracted_at": "2026-11-21T17:48:36.728807+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Advanced Topics in Real Estate Finance",
+    "course_number": "11.434J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "This half-semester course introduces and surveys a selection of cutting-edge topics in the field of real estate finance and investments. The course follows an informal “seminar” format to the maximum degree possible, with students expected to take considerable initiative. Lectures and discussions led by the …Show more This half-semester course introduces and surveys a selection of cutting-edge topics in the field of real estate finance and investments. The course follows an informal “seminar” format to the maximum degree possible, with students expected to take considerable initiative. Lectures and discussions led by the instructors will be supplemented by several guest speakers from the real estate investment industry, who will present perspectives on current trends and important developments in the industry.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Finance",
+      "Real Estate"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-434j-advanced-topics-in-real-estate-finance-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-434j-advanced-topics-in-real-estate-finance-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-434j-advanced-topics-in-real-estate-finance-spring-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/11-434j-advanced-topics-in-real-estate-finance-spring-2007/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-434j-advanced-topics-in-real-estate-finance-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-434j-advanced-topics-in-real-estate-finance-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-434j-advanced-topics-in-real-estate-finance-spring-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/11-434j-advanced-topics-in-real-estate-finance-spring-2007/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Advanced Topics in Real Estate Finance",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

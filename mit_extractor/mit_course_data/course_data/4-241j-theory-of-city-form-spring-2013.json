@@ -1,0 +1,373 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/",
+  "extracted_at": "2026-11-21T20:56:21.416411+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Theory of City Form",
+    "course_number": "4.241J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Graduate",
+    "description": "This course covers theories about the form that settlements should take and attempts a distinction between descriptive and normative theory by examining examples of various theories of city form over time. Case studies will highlight the origins of the modern city and theories about its emerging form, including the …Show more This course covers theories about the form that settlements should take and attempts a distinction between descriptive and normative theory by examining examples of various theories of city form over time. Case studies will highlight the origins of the modern city and theories about its emerging form, including the transformation of the nineteenth-century city and its organization. Through examples and historical context, current issues of city form in relation to city-making, social structure, and physical design will also be discussed and analyzed.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Social Science",
+      "Sociology",
+      "Community Development",
+      "Urban Studies"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Lecture Videos Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Notes | Video Lectures | Term Paper"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/instructor-insights/"
+      },
+      {
+        "title": "Adoption and Adaptation",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/instructor-insights/adoption-and-adaptation/"
+      },
+      {
+        "title": "The \"Theory\" in Theory of City Form",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/instructor-insights/the-theory-in-theory-of-city-form/"
+      },
+      {
+        "title": "Key Aspects of the Course",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/instructor-insights/key-aspects-of-the-course/"
+      },
+      {
+        "title": "The Influence of the Present",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/instructor-insights/the-influence-of-the-present/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/"
+      },
+      {
+        "title": "Lec 2: The City as Supernatural",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-2-normative-theory-i-the-city-as-supernatural/"
+      },
+      {
+        "title": "Lec 3: The City as Machine",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-3-normative-theory-ii-the-city-as-machine/"
+      },
+      {
+        "title": "Lec 4: The City as Organism",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-4-normative-theory-iii-the-city-as-organism/"
+      },
+      {
+        "title": "Lec 5: Descriptive and Functional Theory",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-5-descriptive-and-functional-theory/"
+      },
+      {
+        "title": "Lec 6: Dimensions, Patterns, Agreements, Structure, and Syntax",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-6-dimensions-patterns-agreements-structure-and-syntax/"
+      },
+      {
+        "title": "Lec 7: The Early Cities of Capitalism",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-7-the-early-cities-of-capitalism/"
+      },
+      {
+        "title": "Lec 8: London",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-8-transformations-i-london/"
+      },
+      {
+        "title": "Lec 9: Paris",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-9-transformations-ii-paris/"
+      },
+      {
+        "title": "Lec 10: Vienna and Barcelona",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-10-transformations-iii-vienna-and-barcelona/"
+      },
+      {
+        "title": "Lec 11: Chicago",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-11-transformations-iv-chicago/"
+      },
+      {
+        "title": "Lec 12: Panopticism, St. Petersburg and Berlin",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-12-transformations-v-panopticism-st--petersburg-and-berlin/"
+      },
+      {
+        "title": "Lec 13: Utopianism as Social Reform and Built Form",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-13-utopianism-as-social-reform-and-built-form/"
+      },
+      {
+        "title": "Lec 14: Russian and Great Britain",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-14-20th-century-realizations-russian-and-great-britain/"
+      },
+      {
+        "title": "Lec 15: City Form and Process",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-15-city-form-and-process/"
+      },
+      {
+        "title": "Lec 16: Theory for Spatial & Social Structure",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-16-spatial-social-structure-i-theory/"
+      },
+      {
+        "title": "Lec 17: Bipolarity",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-17-spatial-social-structure-ii-bipolarity/"
+      },
+      {
+        "title": "Lec 18: Colony and Post-colony",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-18-spatial-social-structure-iii-colony-post-colony/"
+      },
+      {
+        "title": "Lec 19: Modern and Post-modern Urbanism",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-19-form-models-i-modern-and-post-modern-urbanism/"
+      },
+      {
+        "title": "Lec 20: Open-endedness and Prophecy",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-20-form-models-ii-open-endedness-and-prophecy/"
+      },
+      {
+        "title": "Lec 21: Rationality and Memory",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-21-form-models-iii-and-iv-rationality-and-memory/"
+      },
+      {
+        "title": "Lec 22: Public and Private Domains",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-22-cases-i-public-and-private-domains/"
+      },
+      {
+        "title": "Lec 23: Suburbs and Periphery",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-23-cases-ii-suburbs-and-periphery/"
+      },
+      {
+        "title": "Lec 24: Post-urbanism and Resource Conservation",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-24-cases-iii-post-urbanism-and-resource-conservation/"
+      },
+      {
+        "title": "Lec 25: Hyper and Mega-urbanism",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-25-cases-iv-hyper-and-mega-urbanism/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Term Paper",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/term-paper/"
+      },
+      {
+        "title": "Case Studies of Cities",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/term-paper/case-studies-of-cities/"
+      },
+      {
+        "title": "More Deeply Researched Aspects of a Topic",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/term-paper/more-deeply-researched-aspects-of-a-topic/"
+      },
+      {
+        "title": "Form Issues of Today",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/term-paper/form-issues-of-today/"
+      },
+      {
+        "title": "How Institutions Affect the Form of the City, or Vice Versa",
+        "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/term-paper/how-institutions-affect-the-form-of-the-city-or-vice-versa/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/instructor-insights/"
+    },
+    {
+      "title": "Adoption and Adaptation",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/instructor-insights/adoption-and-adaptation/"
+    },
+    {
+      "title": "The \"Theory\" in Theory of City Form",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/instructor-insights/the-theory-in-theory-of-city-form/"
+    },
+    {
+      "title": "Key Aspects of the Course",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/instructor-insights/key-aspects-of-the-course/"
+    },
+    {
+      "title": "The Influence of the Present",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/instructor-insights/the-influence-of-the-present/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/"
+    },
+    {
+      "title": "Lec 2: The City as Supernatural",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-2-normative-theory-i-the-city-as-supernatural/"
+    },
+    {
+      "title": "Lec 3: The City as Machine",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-3-normative-theory-ii-the-city-as-machine/"
+    },
+    {
+      "title": "Lec 4: The City as Organism",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-4-normative-theory-iii-the-city-as-organism/"
+    },
+    {
+      "title": "Lec 5: Descriptive and Functional Theory",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-5-descriptive-and-functional-theory/"
+    },
+    {
+      "title": "Lec 6: Dimensions, Patterns, Agreements, Structure, and Syntax",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-6-dimensions-patterns-agreements-structure-and-syntax/"
+    },
+    {
+      "title": "Lec 7: The Early Cities of Capitalism",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-7-the-early-cities-of-capitalism/"
+    },
+    {
+      "title": "Lec 8: London",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-8-transformations-i-london/"
+    },
+    {
+      "title": "Lec 9: Paris",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-9-transformations-ii-paris/"
+    },
+    {
+      "title": "Lec 10: Vienna and Barcelona",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-10-transformations-iii-vienna-and-barcelona/"
+    },
+    {
+      "title": "Lec 11: Chicago",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-11-transformations-iv-chicago/"
+    },
+    {
+      "title": "Lec 12: Panopticism, St. Petersburg and Berlin",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-12-transformations-v-panopticism-st--petersburg-and-berlin/"
+    },
+    {
+      "title": "Lec 13: Utopianism as Social Reform and Built Form",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-13-utopianism-as-social-reform-and-built-form/"
+    },
+    {
+      "title": "Lec 14: Russian and Great Britain",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-14-20th-century-realizations-russian-and-great-britain/"
+    },
+    {
+      "title": "Lec 15: City Form and Process",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-15-city-form-and-process/"
+    },
+    {
+      "title": "Lec 16: Theory for Spatial & Social Structure",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-16-spatial-social-structure-i-theory/"
+    },
+    {
+      "title": "Lec 17: Bipolarity",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-17-spatial-social-structure-ii-bipolarity/"
+    },
+    {
+      "title": "Lec 18: Colony and Post-colony",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-18-spatial-social-structure-iii-colony-post-colony/"
+    },
+    {
+      "title": "Lec 19: Modern and Post-modern Urbanism",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-19-form-models-i-modern-and-post-modern-urbanism/"
+    },
+    {
+      "title": "Lec 20: Open-endedness and Prophecy",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-20-form-models-ii-open-endedness-and-prophecy/"
+    },
+    {
+      "title": "Lec 21: Rationality and Memory",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-21-form-models-iii-and-iv-rationality-and-memory/"
+    },
+    {
+      "title": "Lec 22: Public and Private Domains",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-22-cases-i-public-and-private-domains/"
+    },
+    {
+      "title": "Lec 23: Suburbs and Periphery",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-23-cases-ii-suburbs-and-periphery/"
+    },
+    {
+      "title": "Lec 24: Post-urbanism and Resource Conservation",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-24-cases-iii-post-urbanism-and-resource-conservation/"
+    },
+    {
+      "title": "Lec 25: Hyper and Mega-urbanism",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/lecture-notes/lec-25-cases-iv-hyper-and-mega-urbanism/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Term Paper",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/term-paper/"
+    },
+    {
+      "title": "Case Studies of Cities",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/term-paper/case-studies-of-cities/"
+    },
+    {
+      "title": "More Deeply Researched Aspects of a Topic",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/term-paper/more-deeply-researched-aspects-of-a-topic/"
+    },
+    {
+      "title": "Form Issues of Today",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/term-paper/form-issues-of-today/"
+    },
+    {
+      "title": "How Institutions Affect the Form of the City, or Vice Versa",
+      "url": "https://ocw.mit.edu/courses/4-241j-theory-of-city-form-spring-2013/pages/term-paper/how-institutions-affect-the-form-of-the-city-or-vice-versa/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Theory of City Form",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

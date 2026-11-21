@@ -1,0 +1,118 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/",
+  "final_url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/",
+  "extracted_at": "2026-11-21T18:03:00.422229+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Industrial Organization I",
+    "course_number": "14.271",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2022",
+    "level": "Graduate",
+    "description": "14.271 is a PhD-level course in industrial organization, introducing students to the basic building blocks of the field and exposing them to a variety of techniques. It is designed to start the process of preparing economics PhD students to conduct thesis research in the area. It is also intended to be of interest to …Show more 14.271 is a PhD-level course in industrial organization, introducing students to the basic building blocks of the field and exposing them to a variety of techniques. It is designed to start the process of preparing economics PhD students to conduct thesis research in the area. It is also intended to be of interest to doctoral students working in other areas of economics and related fields. The course integrates theoretical models and empirical studies.Show less",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Industrial Organization"
+    ],
+    "learning_resource_types": [
+      "Exams Instructor Insights Lecture Notes Lecture Videos Problem Set Solutions Problem Sets Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Videos | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/pages/readings/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/lists/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/pages/readings/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/lists/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Industrial Organization I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

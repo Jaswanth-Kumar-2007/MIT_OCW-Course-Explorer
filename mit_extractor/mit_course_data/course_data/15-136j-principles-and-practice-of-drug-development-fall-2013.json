@@ -1,0 +1,125 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/",
+  "final_url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/",
+  "extracted_at": "2026-11-21T18:09:04.497788+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biology",
+    "CHemical_ENgineering",
+    "Health_Sciences_and_Technology",
+    "Institute_for_Data_SYstems_and_SOciety",
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Principles and Practice of Drug Development",
+    "course_number": "15.136J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2013",
+    "level": "Graduate",
+    "description": "This course serves as a description and critical assessment of the major issues and stages of developing a pharmaceutical or biopharmaceutical. Topics covered include drug discovery, preclinical development, clinical investigation, manufacturing and regulatory issues considered for small and large molecules, and …Show more This course serves as a description and critical assessment of the major issues and stages of developing a pharmaceutical or biopharmaceutical. Topics covered include drug discovery, preclinical development, clinical investigation, manufacturing and regulatory issues considered for small and large molecules, and economic and financial considerations of the drug development process. A multidisciplinary perspective is provided by the faculty, who represent clinical, life, and management sciences. Various industry guests also participate.Show less",
+    "instructors": [
+      "Prof. Charles Cooney",
+      "Stan Finkelstein, MD",
+      "Dr. G. K. Raju",
+      "Prof. Anthony Sinskey"
+    ],
+    "departments": [
+      "Biology",
+      "CHemical_ENgineering",
+      "Health_Sciences_and_Technology",
+      "Institute_for_Data_SYstems_and_SOciety",
+      "SLoan_School_of_Management",
+      "Sloan School of Management",
+      "Chemical Engineering",
+      "Institute for Data, Systems, and Society",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Business",
+      "Health Care Management",
+      "Engineering",
+      "Chemical Engineering",
+      "Health and Medicine",
+      "Pharmacology and Toxicology",
+      "Science",
+      "Biology",
+      "Biochemistry",
+      "Cell Biology",
+      "Stem Cells"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Presentation Assignments Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects | News of the Week"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/pages/projects/"
+      },
+      {
+        "title": "News of the Week",
+        "url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/pages/news-of-the-week/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/pages/projects/"
+    },
+    {
+      "title": "News of the Week",
+      "url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/pages/news-of-the-week/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Principles and Practice of Drug Development",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

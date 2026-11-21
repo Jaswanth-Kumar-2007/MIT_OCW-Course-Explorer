@@ -1,0 +1,135 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/",
+  "final_url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/",
+  "extracted_at": "2026-11-21T18:05:15.227412+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Labor Economics I",
+    "course_number": "14.661",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2024",
+    "level": "Graduate",
+    "description": "This course provides a systematic development of the theory of labor supply, labor demand, and human capital. Topics include wage and employment determination, turnover, search, immigration, unemployment, equalizing differences, and institutions in the labor market. Particular emphasis is placed on the interaction …Show more This course provides a systematic development of the theory of labor supply, labor demand, and human capital. Topics include wage and employment determination, turnover, search, immigration, unemployment, equalizing differences, and institutions in the labor market. Particular emphasis is placed on the interaction between theoretical and empirical modeling.Show less",
+    "instructors": [
+      "Prof. Joshua Angrist",
+      "Prof. Daron Acemoglu"
+    ],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Labor Economics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Supplemental Exam Materials Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Schedule | Lecture Notes | Assignments | Practice Final Exam"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/readings2/"
+      },
+      {
+        "title": "Readings: Angrist",
+        "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/readings/"
+      },
+      {
+        "title": "Readings: Acemoglu",
+        "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/readings-acemoglu/"
+      },
+      {
+        "title": "Schedule",
+        "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/schedule/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/assignments/"
+      },
+      {
+        "title": "Empirical Project",
+        "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/empirical-project/"
+      },
+      {
+        "title": "Practice Final Exam",
+        "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/resources/mit14_661_f24_practice_final_pdf/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/readings2/"
+    },
+    {
+      "title": "Readings: Angrist",
+      "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/readings/"
+    },
+    {
+      "title": "Readings: Acemoglu",
+      "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/readings-acemoglu/"
+    },
+    {
+      "title": "Schedule",
+      "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/schedule/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/assignments/"
+    },
+    {
+      "title": "Empirical Project",
+      "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/pages/empirical-project/"
+    },
+    {
+      "title": "Practice Final Exam",
+      "url": "https://ocw.mit.edu/courses/14-661-labor-economics-i-fall-2024/resources/mit14_661_f24_practice_final_pdf/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Labor Economics I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "department": "Gloabl_STudies_and_Languages",
+  "source_html": "Gloabl_STudies_and_Languages.html",
+  "total_courses": 118,
+  "courses": [
+    {
+      "title": "Chinese I (Streamlined)",
+      "url": "https://ocw.mit.edu/courses/21g-107-chinese-i-streamlined-fall-2014/"
+    },
+    {
+      "title": "French Photography",
+      "url": "https://ocw.mit.edu/courses/21g-049-french-photography-spring-2017/"
+    },
+    {
+      "title": "Japanese IV",
+      "url": "https://ocw.mit.edu/courses/21g-504-japanese-iv-spring-2020/"
+    },
+    {
+      "title": "Inventing the Samurai",
+      "url": "https://ocw.mit.edu/courses/21h-154-inventing-the-samurai-fall-2022/"
+    },
+    {
+      "title": "Teaching La Princesse de Clèves",
+      "url": "https://ocw.mit.edu/courses/res-21g-3001-teaching-la-princesse-de-cleves-fall-2023/"
+    },
+    {
+      "title": "Japanese V",
+      "url": "https://ocw.mit.edu/courses/21g-s55-japanese-v-fall-2022/"
+    },
+    {
+      "title": "Japanese VI",
+      "url": "https://ocw.mit.edu/courses/21g-s56-japanese-vi-spring-2023/"
+    },
+    {
+      "title": "Out of Ground Zero: Catastrophe and Memory",
+      "url": "https://ocw.mit.edu/courses/21g-013-out-of-ground-zero-catastrophe-and-memory-fall-2005/"
+    },
+    {
+      "title": "Project-Based Language Learning for Chinese II (Streamlined)",
+      "url": "https://ocw.mit.edu/courses/res-21g-108-project-based-language-learning-for-chinese-streamlined-ii-spring-2024/"
+    },
+    {
+      "title": "Chinese Calligraphy",
+      "url": "https://ocw.mit.edu/courses/21g-111-chinese-calligraphy-spring-2024/"
+    },
+    {
+      "title": "Oral Communication in Spanish",
+      "url": "https://ocw.mit.edu/courses/21g-705-oral-communication-in-spanish-spring-2004/"
+    },
+    {
+      "title": "Introduction to Latin American Studies",
+      "url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/"
+    },
+    {
+      "title": "Cultural Performances of Asia",
+      "url": "https://ocw.mit.edu/courses/21g-067j-cultural-performances-of-asia-fall-2005/"
+    },
+    {
+      "title": "Learning Chinese: A Foundation Course in Mandarin (汉语基础教材)",
+      "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/"
+    },
+    {
+      "title": "Chinese VI (Regular): Discovering Chinese Cultures and Societies",
+      "url": "https://ocw.mit.edu/courses/21g-106-chinese-vi-regular-discovering-chinese-cultures-and-societies-spring-2003/"
+    },
+    {
+      "title": "Spanish Conversation and Composition",
+      "url": "https://ocw.mit.edu/courses/21g-712-spanish-conversation-and-composition-fall-2003/"
+    },
+    {
+      "title": "Portuguese Advanced Conversation and Composition",
+      "url": "https://ocw.mit.edu/courses/21g-820-portuguese-advanced-conversation-and-composition-fall-2014/"
+    },
+    {
+      "title": "Imperial and Revolutionary Russia: Culture and Politics, 1700-1917",
+      "url": "https://ocw.mit.edu/courses/21h-244j-imperial-and-revolutionary-russia-culture-and-politics-1700-1917-fall-2019/"
+    },
+    {
+      "title": "Kanji Learning Any Time, Any Place for Japanese VI",
+      "url": "https://ocw.mit.edu/courses/res-21g-506-kanji-learning-any-time-any-place-for-japanese-vi-spring-2021/"
+    },
+    {
+      "title": "The Beat of Brazil: Brazilian Society Through Its Music",
+      "url": "https://ocw.mit.edu/courses/21g-820-the-beat-of-brazil-brazilian-society-through-its-music-fall-2016/"
+    },
+    {
+      "title": "Listening, Speaking, and Pronunciation",
+      "url": "https://ocw.mit.edu/courses/21g-223-listening-speaking-and-pronunciation-fall-2004/"
+    },
+    {
+      "title": "Chinese II (Streamlined)",
+      "url": "https://ocw.mit.edu/courses/21g-108-chinese-ii-streamlined-spring-2015/"
+    },
+    {
+      "title": "Japanese I",
+      "url": "https://ocw.mit.edu/courses/21g-501-japanese-i-fall-2019/"
+    },
+    {
+      "title": "Soviet and Post-Soviet Politics and Society, 1917 to the Present",
+      "url": "https://ocw.mit.edu/courses/21h-245j-soviet-and-post-soviet-politics-and-society-1917-to-the-present-spring-2016/"
+    },
+    {
+      "title": "Accelerated Introductory Portuguese for Spanish Speakers",
+      "url": "https://ocw.mit.edu/courses/21g-880-accelerated-introductory-portuguese-for-spanish-speakers-fall-2013/"
+    },
+    {
+      "title": "Topics in Indian Popular Culture: Spectacle, Masala, and Genre",
+      "url": "https://ocw.mit.edu/courses/21g-011-topics-in-indian-popular-culture-spectacle-masala-and-genre-fall-2006/"
+    },
+    {
+      "title": "Portuguese I",
+      "url": "https://ocw.mit.edu/courses/21g-801-portuguese-i-fall-2011/"
+    },
+    {
+      "title": "Contemporary French Film and Social Issues",
+      "url": "https://ocw.mit.edu/courses/21g-341-contemporary-french-film-and-social-issues-spring-2014/"
+    },
+    {
+      "title": "Chinese II (Regular)",
+      "url": "https://ocw.mit.edu/courses/21g-102-chinese-ii-regular-spring-2015/"
+    },
+    {
+      "title": "German II",
+      "url": "https://ocw.mit.edu/courses/21g-402-german-ii-spring-2005/"
+    },
+    {
+      "title": "Japanese Literature and Cinema",
+      "url": "https://ocw.mit.edu/courses/21g-065-japanese-literature-and-cinema-fall-2013/"
+    },
+    {
+      "title": "Expository Writing for Bilingual Students",
+      "url": "https://ocw.mit.edu/courses/21g-222-expository-writing-for-bilingual-students-fall-2002/"
+    },
+    {
+      "title": "The New Spain:1977-Present",
+      "url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/"
+    },
+    {
+      "title": "Germany Today: Intensive Study of German Language and Culture",
+      "url": "https://ocw.mit.edu/courses/21g-405-germany-today-intensive-study-of-german-language-and-culture-january-iap-2011/"
+    },
+    {
+      "title": "Chinese V (Regular): Chinese Cultures & Society",
+      "url": "https://ocw.mit.edu/courses/21g-105-chinese-v-regular-chinese-cultures-society-fall-2003/"
+    },
+    {
+      "title": "Advanced Workshop in Writing for Social Sciences and Architecture (ELS)",
+      "url": "https://ocw.mit.edu/courses/21g-228-advanced-workshop-in-writing-for-social-sciences-and-architecture-els-spring-2007/"
+    },
+    {
+      "title": "Hispanic America: One Hundred Years of Literature and Film",
+      "url": "https://ocw.mit.edu/courses/21g-730-hispanic-america-one-hundred-years-of-literature-and-film-spring-2014/"
+    },
+    {
+      "title": "Contemporary Short French Fiction: Social and Literary Trends since 1990",
+      "url": "https://ocw.mit.edu/courses/21g-347-contemporary-short-french-fiction-social-and-literary-trends-since-1990-fall-2013/"
+    },
+    {
+      "title": "Advanced Spanish Conversation and Composition",
+      "url": "https://ocw.mit.edu/courses/21g-711-advanced-spanish-conversation-and-composition-spring-2014/"
+    },
+    {
+      "title": "After Columbus",
+      "url": "https://ocw.mit.edu/courses/21l-007j-after-columbus-fall-2003/"
+    },
+    {
+      "title": "Chinese IV (Streamlined)",
+      "url": "https://ocw.mit.edu/courses/21g-110-chinese-iv-streamlined-spring-2004/"
+    },
+    {
+      "title": "Japanese III",
+      "url": "https://ocw.mit.edu/courses/21g-503-japanese-iii-fall-2019/"
+    },
+    {
+      "title": "Spanish II",
+      "url": "https://ocw.mit.edu/courses/21g-702-spanish-ii-spring-2004/"
+    },
+    {
+      "title": "East Asian Culture: From Zen to K-Pop",
+      "url": "https://ocw.mit.edu/courses/21g-030-east-asian-culture-from-zen-to-k-pop-spring-2015/"
+    },
+    {
+      "title": "Advanced Speaking and Critical Listening Skills (ELS)",
+      "url": "https://ocw.mit.edu/courses/21g-232-advanced-speaking-and-critical-listening-skills-els-spring-2007/"
+    },
+    {
+      "title": "French II",
+      "url": "https://ocw.mit.edu/courses/21g-302-french-ii-fall-2004/"
+    },
+    {
+      "title": "Childhood and Youth in French and Francophone Cultures",
+      "url": "https://ocw.mit.edu/courses/21g-321-childhood-and-youth-in-french-and-francophone-cultures-spring-2024/"
+    },
+    {
+      "title": "Introduction to French Literature",
+      "url": "https://ocw.mit.edu/courses/21g-320-introduction-to-french-literature-spring-2023/"
+    },
+    {
+      "title": "Spanish III",
+      "url": "https://ocw.mit.edu/courses/21g-703-spanish-iii-spring-2006/"
+    },
+    {
+      "title": "Introduction to Latin American Studies",
+      "url": "https://ocw.mit.edu/courses/21g-084j-introduction-to-latin-american-studies-fall-2005/"
+    },
+    {
+      "title": "French Film Classics",
+      "url": "https://ocw.mit.edu/courses/21g-052-french-film-classics-spring-2015/"
+    },
+    {
+      "title": "Chinese III (Regular)",
+      "url": "https://ocw.mit.edu/courses/21g-103-chinese-iii-regular-fall-2018/"
+    },
+    {
+      "title": "German III",
+      "url": "https://ocw.mit.edu/courses/21g-403-german-iii-spring-2004/"
+    },
+    {
+      "title": "German IV",
+      "url": "https://ocw.mit.edu/courses/21g-404-german-iv-spring-2005/"
+    },
+    {
+      "title": "Advanced German: Professional Communication",
+      "url": "https://ocw.mit.edu/courses/21g-410-advanced-german-professional-communication-spring-2017/"
+    },
+    {
+      "title": "International Women's Voices",
+      "url": "https://ocw.mit.edu/courses/21g-022j-international-womens-voices-spring-2004/"
+    },
+    {
+      "title": "Chinese I (Regular)",
+      "url": "https://ocw.mit.edu/courses/21g-101-chinese-i-regular-fall-2014/"
+    },
+    {
+      "title": "Working in a Global Economy",
+      "url": "https://ocw.mit.edu/courses/17-199j-working-in-a-global-economy-fall-2005/"
+    },
+    {
+      "title": "Spanish IV",
+      "url": "https://ocw.mit.edu/courses/21g-704-spanish-iv-spring-2005/"
+    },
+    {
+      "title": "Gender and Japanese Popular Culture",
+      "url": "https://ocw.mit.edu/courses/21g-039j-gender-and-japanese-popular-culture-fall-2015/"
+    },
+    {
+      "title": "Asia in the Modern World: Images & Representations",
+      "url": "https://ocw.mit.edu/courses/21g-027-asia-in-the-modern-world-images-representations-fall-2016/"
+    },
+    {
+      "title": "Chinese IV (Regular)",
+      "url": "https://ocw.mit.edu/courses/21g-104-chinese-iv-regular-spring-2018/"
+    },
+    {
+      "title": "Linguistic Studies of Bilingualism",
+      "url": "https://ocw.mit.edu/courses/24-906j-linguistic-studies-of-bilingualism-fall-2012/"
+    },
+    {
+      "title": "Basic Themes in French Literature and Culture",
+      "url": "https://ocw.mit.edu/courses/21g-312-basic-themes-in-french-literature-and-culture-spring-2011/"
+    },
+    {
+      "title": "Frenchness in an Era of Globalization",
+      "url": "https://ocw.mit.edu/courses/21g-322j-frenchness-in-an-era-of-globalization-fall-2016/"
+    },
+    {
+      "title": "The User-friendly Classroom",
+      "url": "https://ocw.mit.edu/courses/res-21g-001-the-user-friendly-classroom-fall-2020/"
+    },
+    {
+      "title": "Introduction to Spanish Culture",
+      "url": "https://ocw.mit.edu/courses/21g-717-introduction-to-spanish-culture-fall-2004/"
+    },
+    {
+      "title": "A Passage to India: Introduction to Modern Indian Culture and Society",
+      "url": "https://ocw.mit.edu/courses/21g-040-a-passage-to-india-introduction-to-modern-indian-culture-and-society-spring-2012/"
+    },
+    {
+      "title": "Marguerite de Navarre Society Website",
+      "url": "https://ocw.mit.edu/courses/res-21g-3004-marguerite-de-navarre-society-website-fall-2023/"
+    },
+    {
+      "title": "Kanji Learning Any Time, Any Place for Japanese V",
+      "url": "https://ocw.mit.edu/courses/res-21g-505-kanji-learning-any-time-any-place-for-japanese-v-spring-2022/"
+    },
+    {
+      "title": "Introduction to Contemporary Hispanic Literature",
+      "url": "https://ocw.mit.edu/courses/21g-716-introduction-to-contemporary-hispanic-literature-spring-2005/"
+    },
+    {
+      "title": "Texts, Topics, and Times in German Literature",
+      "url": "https://ocw.mit.edu/courses/21g-412-texts-topics-and-times-in-german-literature-fall-2009/"
+    },
+    {
+      "title": "French I",
+      "url": "https://ocw.mit.edu/courses/21g-301-french-i-fall-2004/"
+    },
+    {
+      "title": "Introduction to French Culture",
+      "url": "https://ocw.mit.edu/courses/21g-311-introduction-to-french-culture-spring-2014/"
+    },
+    {
+      "title": "New Culture of Gender: Queer France",
+      "url": "https://ocw.mit.edu/courses/21g-325j-new-culture-of-gender-queer-france-fall-2011/"
+    },
+    {
+      "title": "Communicating Across Cultures",
+      "url": "https://ocw.mit.edu/courses/21g-019-communicating-across-cultures-spring-2005/"
+    },
+    {
+      "title": "Advanced Topics in Hispanic Literature and Film: The Films of Luis Buñuel",
+      "url": "https://ocw.mit.edu/courses/21g-735-advanced-topics-in-hispanic-literature-and-film-the-films-of-luis-bunuel-fall-2013/"
+    },
+    {
+      "title": "Africa and the Politics of Knowledge",
+      "url": "https://ocw.mit.edu/courses/21g-025-africa-and-the-politics-of-knowledge-spring-2019/"
+    },
+    {
+      "title": "Spanish I",
+      "url": "https://ocw.mit.edu/courses/21g-701-spanish-i-fall-2003/"
+    },
+    {
+      "title": "Media Education and the Marketplace",
+      "url": "https://ocw.mit.edu/courses/21g-034-media-education-and-the-marketplace-fall-2005/"
+    },
+    {
+      "title": "Understanding Contemporary French Politics",
+      "url": "https://ocw.mit.edu/courses/21g-053-understanding-contemporary-french-politics-spring-2014/"
+    },
+    {
+      "title": "High-Intermediate Academic Communication",
+      "url": "https://ocw.mit.edu/courses/21g-213-high-intermediate-academic-communication-spring-2004/"
+    },
+    {
+      "title": "Chinese VI (Streamlined)",
+      "url": "https://ocw.mit.edu/courses/21g-114-chinese-vi-streamlined-spring-2005/"
+    },
+    {
+      "title": "Globalization: The Good, the Bad and the In-Between",
+      "url": "https://ocw.mit.edu/courses/21l-020j-globalization-the-good-the-bad-and-the-in-between-fall-2016/"
+    },
+    {
+      "title": "Portuguese II",
+      "url": "https://ocw.mit.edu/courses/21g-802-portuguese-ii-spring-2012/"
+    },
+    {
+      "title": "Race and Gender in Asian America",
+      "url": "https://ocw.mit.edu/courses/21h-153j-race-and-gender-in-asian-america-spring-2006/"
+    },
+    {
+      "title": "Topics in Culture and Globalization: Reggae as Transnational Culture",
+      "url": "https://ocw.mit.edu/courses/21g-035-topics-in-culture-and-globalization-reggae-as-transnational-culture-fall-2010/"
+    },
+    {
+      "title": "Japanese II",
+      "url": "https://ocw.mit.edu/courses/21g-502-japanese-ii-spring-2020/"
+    },
+    {
+      "title": "Topics in South Asian Literature and Culture",
+      "url": "https://ocw.mit.edu/courses/21g-041-topics-in-south-asian-literature-and-culture-fall-2004/"
+    },
+    {
+      "title": "Advanced German Literature & Culture: Madness, Murder, Mysteries",
+      "url": "https://ocw.mit.edu/courses/21g-412-advanced-german-literature-culture-madness-murder-mysteries-fall-2014/"
+    },
+    {
+      "title": "Introduction to European and Latin American Fiction",
+      "url": "https://ocw.mit.edu/courses/21g-010-introduction-to-european-and-latin-american-fiction-fall-2006/"
+    },
+    {
+      "title": "Spanish for Bilingual Students",
+      "url": "https://ocw.mit.edu/courses/21g-714-spanish-for-bilingual-students-spring-2003/"
+    },
+    {
+      "title": "European Thought and Culture",
+      "url": "https://ocw.mit.edu/courses/21g-059-european-thought-and-culture-spring-2008/"
+    },
+    {
+      "title": "Introduction to Asian American Studies: Literature, Culture, and Historical Experience",
+      "url": "https://ocw.mit.edu/courses/21g-043j-introduction-to-asian-american-studies-literature-culture-and-historical-experience-fall-2013/"
+    },
+    {
+      "title": "Intro to Japanese Culture",
+      "url": "https://ocw.mit.edu/courses/21g-064-intro-to-japanese-culture-spring-2012/"
+    },
+    {
+      "title": "Chinese III (Streamlined)",
+      "url": "https://ocw.mit.edu/courses/21g-109-chinese-iii-streamlined-fall-2005/"
+    },
+    {
+      "title": "Topics in Culture and Globalization",
+      "url": "https://ocw.mit.edu/courses/21g-035-topics-in-culture-and-globalization-fall-2003/"
+    },
+    {
+      "title": "Modern Mexico: Representations of Mexico City's Urban Life",
+      "url": "https://ocw.mit.edu/courses/21g-s01-modern-mexico-representations-of-mexico-citys-urban-life-spring-2015/"
+    },
+    {
+      "title": "Visual Histories: German Cinema 1945 to Present",
+      "url": "https://ocw.mit.edu/courses/21g-056-visual-histories-german-cinema-1945-to-present-fall-2003/"
+    },
+    {
+      "title": "German Culture, Media, and Society",
+      "url": "https://ocw.mit.edu/courses/21g-414-german-culture-media-and-society-fall-2006/"
+    },
+    {
+      "title": "Topics in Modern French Literature and Culture: Global Paris",
+      "url": "https://ocw.mit.edu/courses/21g-346-topics-in-modern-french-literature-and-culture-global-paris-fall-2014/"
+    },
+    {
+      "title": "Marguerite de Roberval: A Web-Based Approach to Teaching a Renaissance Heroine",
+      "url": "https://ocw.mit.edu/courses/res-21g-3003-marguerite-de-roberval-a-web-based-approach-to-teaching-a-renaissance-heroine-fall-2023/"
+    },
+    {
+      "title": "Teaching Marguerite de Navarre's Heptaméron",
+      "url": "https://ocw.mit.edu/courses/res-21g-3002-teaching-marguerite-de-navarres-heptameron-fall-2023/"
+    },
+    {
+      "title": "Kana",
+      "url": "https://ocw.mit.edu/courses/res-21g-01-kana-spring-2010/"
+    },
+    {
+      "title": "Topics in the Avant-Garde in Literature and Cinema",
+      "url": "https://ocw.mit.edu/courses/21g-031j-topics-in-the-avant-garde-in-literature-and-cinema-spring-2003/"
+    },
+    {
+      "title": "Classics of Chinese Literature",
+      "url": "https://ocw.mit.edu/courses/21g-044-classics-of-chinese-literature-fall-2011/"
+    },
+    {
+      "title": "German I",
+      "url": "https://ocw.mit.edu/courses/21g-401-german-i-fall-2008/"
+    },
+    {
+      "title": "North America through French Eyes",
+      "url": "https://ocw.mit.edu/courses/21g-346-north-america-through-french-eyes-fall-2023/"
+    },
+    {
+      "title": "Advanced Workshop in Writing for Science and Engineering (ELS)",
+      "url": "https://ocw.mit.edu/courses/21g-225-advanced-workshop-in-writing-for-science-and-engineering-els-spring-2016/"
+    },
+    {
+      "title": "Advanced Topics: Plotting Terror in European Culture",
+      "url": "https://ocw.mit.edu/courses/21g-061-advanced-topics-plotting-terror-in-european-culture-spring-2004/"
+    },
+    {
+      "title": "Global Africa: Creative Cultures",
+      "url": "https://ocw.mit.edu/courses/21g-026-global-africa-creative-cultures-spring-2018/"
+    },
+    {
+      "title": "Introduction to Contemporary Hispanic Literature",
+      "url": "https://ocw.mit.edu/courses/21g-716-introduction-to-contemporary-hispanic-literature-fall-2007/"
+    },
+    {
+      "title": "Communicating in American Culture(s)",
+      "url": "https://ocw.mit.edu/courses/21g-221-communicating-in-american-culture-s-spring-2019/"
+    },
+    {
+      "title": "The Invention of French Theory: A History of Transatlantic Intellectual Life since 1945",
+      "url": "https://ocw.mit.edu/courses/21g-068j-the-invention-of-french-theory-a-history-of-transatlantic-intellectual-life-since-1945-spring-2012/"
+    },
+    {
+      "title": "Cross-Cultural Perspectives on Contemporary French Society",
+      "url": "https://ocw.mit.edu/courses/21g-315-cross-cultural-perspectives-on-contemporary-french-society-fall-2011/"
+    },
+    {
+      "title": "Germany and its European Context",
+      "url": "https://ocw.mit.edu/courses/21g-017-germany-and-its-european-context-fall-2002/"
+    },
+    {
+      "title": "Smashing the Iron Rice Bowl: Chinese East Asia",
+      "url": "https://ocw.mit.edu/courses/21h-560-smashing-the-iron-rice-bowl-chinese-east-asia-fall-2004/"
+    },
+    {
+      "title": "Телемосты (Telebridges) Russian Conversation Exchange Site",
+      "url": "https://ocw.mit.edu/courses/res-21g-601-telebridges-russian-conversation-exchange-site-fall-2021/"
+    }
+  ]
+}

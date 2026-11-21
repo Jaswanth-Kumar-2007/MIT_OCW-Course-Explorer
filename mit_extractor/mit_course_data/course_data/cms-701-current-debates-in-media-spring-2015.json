@@ -1,0 +1,127 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/",
+  "final_url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/",
+  "extracted_at": "2026-11-21T22:31:59.239779+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Current Debates in Media",
+    "course_number": "CMS.701",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "This class addresses important, current debates in media with in-depth discussion of popular perceptions and policy implications. Students will engage in the critical study of the economic, political, social, and cultural significance of media, and learn to identify, analyze, and understand the complex relations among …Show more This class addresses important, current debates in media with in-depth discussion of popular perceptions and policy implications. Students will engage in the critical study of the economic, political, social, and cultural significance of media, and learn to identify, analyze, and understand the complex relations among media texts, policies, institutions, industries, and infrastructures. This class offers the opportunity to discuss, in stimulating and challenging ways, topics such as ideology, propaganda, net neutrality, big data, digital hacktivism, digital rebellion, media violence, gamification, collective intelligence, participatory culture, intellectual property, artificial intelligence, etc., from historical, transcultural, and multiple methodological perspectives.Show less",
+    "instructors": [],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Humanities",
+      "Philosophy",
+      "Social Science",
+      "Communication",
+      "Political Science",
+      "Public Administration",
+      "Public Policy",
+      "Society",
+      "Gender Studies"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Audio Lecture Notes Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Notes | Audio Lectures | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/pages/lecture-notes/"
+      },
+      {
+        "title": "Audio Lectures",
+        "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/video_galleries/audio-lectures/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/pages/lecture-notes/"
+    },
+    {
+      "title": "Audio Lectures",
+      "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/video_galleries/audio-lectures/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/cms-701-current-debates-in-media-spring-2015/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Current Debates in Media",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

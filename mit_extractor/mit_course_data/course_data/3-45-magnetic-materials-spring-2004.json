@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-45-magnetic-materials-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/3-45-magnetic-materials-spring-2004/",
+  "extracted_at": "2026-11-21T20:46:01.318573+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Magnetic Materials",
+    "course_number": "3.45",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This course will cover the following topics: Magnetostatics Origin of magnetism in materials Magnetic domains and domain walls Magnetic anisotropy Reversible and irreversible magnetization processes Hard and soft magnetic materials Magnetic recording Special topics include magnetism of thin films, …Show more This course will cover the following topics: Magnetostatics Origin of magnetism in materials Magnetic domains and domain walls Magnetic anisotropy Reversible and irreversible magnetization processes Hard and soft magnetic materials Magnetic recording Special topics include magnetism of thin films, surfaces and fine particles; transport in ferromagnets, magnetoresistive sensors, and amorphous magnetic materials. Show less",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Materials Science and Engineering",
+      "Science",
+      "Physics",
+      "Electromagnetism"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Exams | Projects | Readings"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-45-magnetic-materials-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/3-45-magnetic-materials-spring-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/3-45-magnetic-materials-spring-2004/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/3-45-magnetic-materials-spring-2004/pages/projects/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/3-45-magnetic-materials-spring-2004/pages/readings/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-45-magnetic-materials-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/3-45-magnetic-materials-spring-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/3-45-magnetic-materials-spring-2004/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/3-45-magnetic-materials-spring-2004/pages/projects/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/3-45-magnetic-materials-spring-2004/pages/readings/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Magnetic Materials",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

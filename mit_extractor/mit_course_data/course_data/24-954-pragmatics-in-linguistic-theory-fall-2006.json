@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-954-pragmatics-in-linguistic-theory-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/24-954-pragmatics-in-linguistic-theory-fall-2006/",
+  "extracted_at": "2026-11-21T20:34:21.278319+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "Pragmatics in Linguistic Theory",
+    "course_number": "24.954",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "The course introduces formal theories of context-dependency, presupposition, implicature, context-change, focus and topic. Special emphasis is on the division of labor between semantics and pragmatics. It also covers applications to the analysis of quantification, definiteness, presupposition projection, conditionals …Show more The course introduces formal theories of context-dependency, presupposition, implicature, context-change, focus and topic. Special emphasis is on the division of labor between semantics and pragmatics. It also covers applications to the analysis of quantification, definiteness, presupposition projection, conditionals and modality, anaphora, questions and answers.Show less",
+    "instructors": [
+      "Prof. Daniel Fox",
+      "Prof. Paula Menéndez-Benito"
+    ],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Linguistics and Philosophy"
+    ],
+    "topics": [
+      "Humanities",
+      "Linguistics",
+      "Semantics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-954-pragmatics-in-linguistic-theory-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/24-954-pragmatics-in-linguistic-theory-fall-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/24-954-pragmatics-in-linguistic-theory-fall-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/24-954-pragmatics-in-linguistic-theory-fall-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-954-pragmatics-in-linguistic-theory-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/24-954-pragmatics-in-linguistic-theory-fall-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/24-954-pragmatics-in-linguistic-theory-fall-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/24-954-pragmatics-in-linguistic-theory-fall-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Pragmatics in Linguistic Theory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-522-space-propulsion-spring-2015/",
+  "final_url": "https://ocw.mit.edu/courses/16-522-space-propulsion-spring-2015/",
+  "extracted_at": "2026-11-21T18:22:01.668522+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "Space Propulsion",
+    "course_number": "16.522",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2015",
+    "level": "Graduate",
+    "description": "This course covers the fundamentals of rocket propulsion and discusses advanced concepts in space propulsion ranging from chemical to electrical engines. Topics include advanced mission analysis, physics and engineering of microthrusters, solid propellant rockets, electrothermal, electrostatic, and electromagnetic …Show more This course covers the fundamentals of rocket propulsion and discusses advanced concepts in space propulsion ranging from chemical to electrical engines. Topics include advanced mission analysis, physics and engineering of microthrusters, solid propellant rockets, electrothermal, electrostatic, and electromagnetic schemes for accelerating propellants. Additionally, satellite power systems and their relation to propulsion systems are discussed. The course includes laboratory work emphasizing the design and characterization of electric propulsion engines.Show less",
+    "instructors": [
+      "Prof. Manuel Martinez-Sanchez",
+      "Prof. Paulo Lozano"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Propulsion Systems"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-522-space-propulsion-spring-2015/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-522-space-propulsion-spring-2015/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/16-522-space-propulsion-spring-2015/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-522-space-propulsion-spring-2015/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-522-space-propulsion-spring-2015/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/16-522-space-propulsion-spring-2015/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Space Propulsion",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

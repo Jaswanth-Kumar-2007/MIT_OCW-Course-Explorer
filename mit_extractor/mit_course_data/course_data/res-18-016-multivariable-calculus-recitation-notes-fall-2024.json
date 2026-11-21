@@ -1,0 +1,65 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-18-016-multivariable-calculus-recitation-notes-fall-2024/",
+  "final_url": "https://ocw.mit.edu/courses/res-18-016-multivariable-calculus-recitation-notes-fall-2024/",
+  "extracted_at": "2026-11-21T23:04:52.125741+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Multivariable Calculus Recitation Notes",
+    "course_number": "RES.18-016",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2024",
+    "level": "Undergraduate",
+    "description": "These lecture notes and exercises (with solutions) cover MIT’s multivariable calculus sequence as taught in Fall 2024. The course 18.02 Multivariable Calculus is a General Institute Requirement (GIR); every MIT student must pass this class in order to graduate. The first third of the course is dedicated to …Show more These lecture notes and exercises (with solutions) cover MIT’s multivariable calculus sequence as taught in Fall 2024. The course 18.02 Multivariable Calculus is a General Institute Requirement (GIR); every MIT student must pass this class in order to graduate. The first third of the course is dedicated to briefly covering some basic linear algebra. The rest of the course covers the traditional multivariable calculus topics including vectors and matrices, partial derivatives, double and triple integrals, and vector calculus in 2D and 3D space. These notes were created by Evan Chen, a recitation instructor in the Fall 2024 instance of 18.02 Multivariable Calculus. They have not been checked for accuracy by the instructor of that class or by other MIT faculty members. The notes will be updated as needed. Comments, suggestions, and corrections are welcomed. Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Calculus"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Set Solutions Problem Sets Problem-solving Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Multivariable Calculus Recitation Notes",
+        "url": "https://ocw.mit.edu/courses/res-18-016-multivariable-calculus-recitation-notes-fall-2024/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Multivariable Calculus Recitation Notes",
+      "url": "https://ocw.mit.edu/courses/res-18-016-multivariable-calculus-recitation-notes-fall-2024/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Multivariable Calculus Recitation Notes",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/",
+  "extracted_at": "2026-11-21T20:00:08.702743+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Writing in Tonal Forms I",
+    "course_number": "21M.303",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "Written and analytic exercises based on 18th- and 19th-century small forms and harmonic practice found in music such as the chorale preludes of Bach; minuets and trios of Haydn, Mozart, and Beethoven; and the songs and character pieces of Schubert and Schumann. Musicianship laboratory is required.",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Music",
+      "Music History",
+      "Music Performance",
+      "Music Theory"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments with Examples Demonstration Audio Music Audio Workshop Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Listening and Scores | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/pages/syllabus/"
+      },
+      {
+        "title": "Listening and Scores",
+        "url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/pages/listening-and-scores/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/video_galleries/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/pages/syllabus/"
+    },
+    {
+      "title": "Listening and Scores",
+      "url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/pages/listening-and-scores/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/video_galleries/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Writing in Tonal Forms I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

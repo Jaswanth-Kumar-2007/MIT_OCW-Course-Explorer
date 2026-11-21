@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/",
+  "extracted_at": "2026-11-21T18:49:03.807514+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Mathematical Methods in Nanophotonics",
+    "course_number": "18.369",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Graduate",
+    "description": "Find out what solid-state physics has brought to Electromagnetism in the last 20 years. This course surveys the physics and mathematics of nanophotonics—electromagnetic waves in media structured on the scale of the wavelength. Topics include computational methods combined with high-level algebraic techniques borrowed …Show more Find out what solid-state physics has brought to Electromagnetism in the last 20 years. This course surveys the physics and mathematics of nanophotonics—electromagnetic waves in media structured on the scale of the wavelength. Topics include computational methods combined with high-level algebraic techniques borrowed from solid-state quantum mechanics: linear algebra and eigensystems, group theory, Bloch’s theorem and conservation laws, perturbation methods, and coupled-mode theories, to understand surprising optical phenomena from band gaps to slow light to nonlinear filters. Note: An earlier version of this course was published on OCW as 18.325 Topics in Applied Mathematics: Mathematical Methods in Nanophotonics, Fall 2005. Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Engineering",
+      "Nanotechnology",
+      "Mathematics",
+      "Applied Mathematics",
+      "Linear Algebra",
+      "Science",
+      "Physics",
+      "Atomic, Molecular, Optical Physics",
+      "Quantum Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exams Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Summaries | Readings | Assignments | Exams | Projects | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Summaries",
+        "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/lecture-summaries/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/projects/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Summaries",
+      "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/lecture-summaries/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/projects/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Mathematical Methods in Nanophotonics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

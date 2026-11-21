@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-535-business-analysis-using-financial-statements-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/15-535-business-analysis-using-financial-statements-spring-2003/",
+  "extracted_at": "2026-11-21T18:14:24.873589+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Business Analysis Using Financial Statements",
+    "course_number": "15.535",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "The purpose of this class is to advance your understanding of how to use financial information to value and analyze firms. We will apply your economics/accounting/finance skills to problems from today’s business news to help us understand what is contained in financial reports, why firms report certain …Show more The purpose of this class is to advance your understanding of how to use financial information to value and analyze firms. We will apply your economics/accounting/finance skills to problems from today’s business news to help us understand what is contained in financial reports, why firms report certain information, and how to be a sophisticated user of this information.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Accounting",
+      "Finance",
+      "Social Science",
+      "Economics",
+      "Financial Economics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-535-business-analysis-using-financial-statements-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-535-business-analysis-using-financial-statements-spring-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-535-business-analysis-using-financial-statements-spring-2003/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/15-535-business-analysis-using-financial-statements-spring-2003/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-535-business-analysis-using-financial-statements-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-535-business-analysis-using-financial-statements-spring-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-535-business-analysis-using-financial-statements-spring-2003/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/15-535-business-analysis-using-financial-statements-spring-2003/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Business Analysis Using Financial Statements",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

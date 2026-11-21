@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/",
+  "final_url": "https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/",
+  "extracted_at": "2026-11-21T20:31:08.721344+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "Language Acquisition",
+    "course_number": "24.904",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2022",
+    "level": "Undergraduate",
+    "description": "This course is an introduction to language acquisition, a subfield of linguistics whose goal is to understand how humans acquire the ability to speak and understand a language—a highly complex task that is routinely and seemingly effortlessly accomplished by competent (native) speakers of the language in the first few …Show more This course is an introduction to language acquisition, a subfield of linguistics whose goal is to understand how humans acquire the ability to speak and understand a language—a highly complex task that is routinely and seemingly effortlessly accomplished by competent (native) speakers of the language in the first few years of life and without explicit instruction. By contrast, acquiring a second language after the critical period takes a long time, is effortful, usually requires explicit instruction and correction, and often fails to reach a level of competency that native speakers of the language have. Focusing on first language acquisition—the process by which native speakers of a language acquire the ability to speak and understand that language—this course covers selected topics in core areas of linguistic knowledge, including the lexicon (words), sentence structure, meaning composition, and pragmatics, from a developmental perspective. Show less",
+    "instructors": [],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Linguistics and Philosophy"
+    ],
+    "topics": [
+      "Humanities",
+      "Linguistics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Reading List | Lecture Notes | Final Paper Assignment"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/pages/syllabus/"
+      },
+      {
+        "title": "Reading List",
+        "url": "https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/lists/lecture-notes/"
+      },
+      {
+        "title": "Final Paper Assignment",
+        "url": "https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/pages/sample-midterm-questions/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/pages/syllabus/"
+    },
+    {
+      "title": "Reading List",
+      "url": "https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/lists/lecture-notes/"
+    },
+    {
+      "title": "Final Paper Assignment",
+      "url": "https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/pages/sample-midterm-questions/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Language Acquisition",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

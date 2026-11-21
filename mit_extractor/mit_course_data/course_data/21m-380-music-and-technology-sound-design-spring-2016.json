@@ -1,0 +1,168 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/",
+  "final_url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/",
+  "extracted_at": "2026-11-21T20:04:17.044089+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Music and Technology: Sound Design",
+    "course_number": "21M.380",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "In this course, we will rebuild the everyday sounds of nature, machines, and animals from scratch and encapsulate them in dynamic sound objects which can be embedded into computer games, animations, movies, virtual environments, sound installations, and theatre productions. You will learn how to analyze and model …Show more In this course, we will rebuild the everyday sounds of nature, machines, and animals from scratch and encapsulate them in dynamic sound objects which can be embedded into computer games, animations, movies, virtual environments, sound installations, and theatre productions. You will learn how to analyze and model sounds and resynthesize them with the open-source graphical programming environment Pure Data (Pd). Our work will be guided by Andy Farnell’s book Designing Sound (MIT Press, 2010). No previous programming experience is required.Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Signal Processing",
+      "Fine Arts",
+      "Game Design",
+      "Music",
+      "Music History",
+      "Music Performance",
+      "Music Theory",
+      "Performance Arts",
+      "Theatrical Design",
+      "Visual Arts",
+      "Film and Video"
+    ],
+    "learning_resource_types": [
+      "Demonstration Audio Exam Solutions Exams Instructor Insights Lecture Notes Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lecture Notes | Readings and Assignments | Quizzes | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/"
+      },
+      {
+        "title": "Course Inspiration and Design",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/course-inspiration-and-design/"
+      },
+      {
+        "title": "Teaching with Technology (and Without)",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/teaching-with-technology-and-without/"
+      },
+      {
+        "title": "Learning Actively in Groups",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/learning-actively-in-groups/"
+      },
+      {
+        "title": "Using Surveys to Get to Know Students",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/using-surveys-to-get-to-know-students/"
+      },
+      {
+        "title": "Assessing Student Learning in Creative Contexts",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/assessing-student-learning-in-creative-contexts/"
+      },
+      {
+        "title": "Engaging Deeply in the Design Process",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/engaging-deeply-in-the-design-process/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/lecture-notes/"
+      },
+      {
+        "title": "Readings and Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/readings-and-assignments/"
+      },
+      {
+        "title": "Quizzes",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/quizzes/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/"
+    },
+    {
+      "title": "Course Inspiration and Design",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/course-inspiration-and-design/"
+    },
+    {
+      "title": "Teaching with Technology (and Without)",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/teaching-with-technology-and-without/"
+    },
+    {
+      "title": "Learning Actively in Groups",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/learning-actively-in-groups/"
+    },
+    {
+      "title": "Using Surveys to Get to Know Students",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/using-surveys-to-get-to-know-students/"
+    },
+    {
+      "title": "Assessing Student Learning in Creative Contexts",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/assessing-student-learning-in-creative-contexts/"
+    },
+    {
+      "title": "Engaging Deeply in the Design Process",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/instructor-insights/engaging-deeply-in-the-design-process/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/lecture-notes/"
+    },
+    {
+      "title": "Readings and Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/readings-and-assignments/"
+    },
+    {
+      "title": "Quizzes",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/quizzes/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-sound-design-spring-2016/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Music and Technology: Sound Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

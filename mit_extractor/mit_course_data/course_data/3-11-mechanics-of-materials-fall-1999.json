@@ -1,0 +1,123 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/",
+  "final_url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/",
+  "extracted_at": "2026-11-21T20:44:11.896802+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Mechanics of Materials",
+    "course_number": "3.11",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "1999",
+    "level": "Graduate",
+    "description": "Overview of mechanical properties of ceramics, metals, and polymers, emphasizing the role of processing and microstructure in controlling these properties. Basic topics in mechanics of materials including: continuum stress and strain, truss forces, torsion of a circular shaft and beam bending. Design of engineering …Show more Overview of mechanical properties of ceramics, metals, and polymers, emphasizing the role of processing and microstructure in controlling these properties. Basic topics in mechanics of materials including: continuum stress and strain, truss forces, torsion of a circular shaft and beam bending. Design of engineering structures from a materials point of view.Show less",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Materials Science and Engineering",
+      "Mechanical Engineering",
+      "Solid Mechanics",
+      "Science",
+      "Physics",
+      "Classical Mechanics"
+    ],
+    "learning_resource_types": [
+      "Open Textbooks Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Open Textbook | Assignments | Tools | Related Resources | Modules"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/readings/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/resources/3_11_f_99_coursetextbook_pdf/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/assignments/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/tools/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/related-resources/"
+      },
+      {
+        "title": "Modules",
+        "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/modules/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/readings/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/resources/3_11_f_99_coursetextbook_pdf/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/assignments/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/tools/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/related-resources/"
+    },
+    {
+      "title": "Modules",
+      "url": "https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/pages/modules/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Mechanics of Materials",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

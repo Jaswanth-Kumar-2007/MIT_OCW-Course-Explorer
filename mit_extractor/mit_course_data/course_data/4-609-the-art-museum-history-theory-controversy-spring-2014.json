@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-609-the-art-museum-history-theory-controversy-spring-2014/",
+  "final_url": "https://ocw.mit.edu/courses/4-609-the-art-museum-history-theory-controversy-spring-2014/",
+  "extracted_at": "2026-11-21T21:01:30.291648+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "The Art Museum: History, Theory, Controversy",
+    "course_number": "4.609",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "Art museums are powerful and contested institutions. They are also innovative sites of architectural and artistic practice. From the exhibitionary complex of the nineteenth century to the experiential complex of today, this course investigates the art museum from historical and contemporary perspectives, striking a …Show more Art museums are powerful and contested institutions. They are also innovative sites of architectural and artistic practice. From the exhibitionary complex of the nineteenth century to the experiential complex of today, this course investigates the art museum from historical and contemporary perspectives, striking a balance between theoretical investigation and case studies of recent exhibitions and museum buildings. Where and why did the concept of the public art museum emerge, and how have its functions changed over time? How do art museums continue to shape our definitions of what art is? How have they responded to recent critiques of the self-described ‘universal’ museum and to claims for the ethical display of ill-gotten artifacts or the restitution of such objects as Greek vases and bronzes looted from Benin? And why is the Euro-American art museum so compelling a model that it has spread around the globe? To address these and other questions, we will also go behind the scenes. Visits to local museums and discussions with curators are an essential component of the course. Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural History and Criticism",
+      "Art History"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-609-the-art-museum-history-theory-controversy-spring-2014/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-609-the-art-museum-history-theory-controversy-spring-2014/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-609-the-art-museum-history-theory-controversy-spring-2014/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-609-the-art-museum-history-theory-controversy-spring-2014/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-609-the-art-museum-history-theory-controversy-spring-2014/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-609-the-art-museum-history-theory-controversy-spring-2014/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Art Museum: History, Theory, Controversy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

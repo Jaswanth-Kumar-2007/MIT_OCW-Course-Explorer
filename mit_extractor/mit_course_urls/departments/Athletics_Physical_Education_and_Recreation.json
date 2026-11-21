@@ -1,0 +1,47 @@
+{
+  "department": "Athletics_Physical_Education_and_Recreation",
+  "source_html": "Athletics_Physical_Education_and_Recreation.html",
+  "total_courses": 10,
+  "courses": [
+    {
+      "title": "Tennis",
+      "url": "https://ocw.mit.edu/courses/pe-710-tennis-spring-2007/"
+    },
+    {
+      "title": "Weight Training",
+      "url": "https://ocw.mit.edu/courses/pe-720-weight-training-spring-2006/"
+    },
+    {
+      "title": "SCUBA",
+      "url": "https://ocw.mit.edu/courses/pe-210-scuba-spring-2007/"
+    },
+    {
+      "title": "Sailing",
+      "url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/"
+    },
+    {
+      "title": "PE for ME",
+      "url": "https://ocw.mit.edu/courses/pe-920-pe-for-me-spring-2005/"
+    },
+    {
+      "title": "Fencing",
+      "url": "https://ocw.mit.edu/courses/pe-740-fencing-spring-2007/"
+    },
+    {
+      "title": "Designing Your Life",
+      "url": "https://ocw.mit.edu/courses/pe-550-designing-your-life-spring-2009/"
+    },
+    {
+      "title": "Designing Your Life",
+      "url": "https://ocw.mit.edu/courses/pe-550-designing-your-life-january-iap-2007/"
+    },
+    {
+      "title": "Physical Intelligence",
+      "url": "https://ocw.mit.edu/courses/pe-910-physical-intelligence-january-iap-2002/"
+    },
+    {
+      "title": "Archery",
+      "url": "https://ocw.mit.edu/courses/pe-730-archery-spring-2006/"
+    }
+  ]
+}

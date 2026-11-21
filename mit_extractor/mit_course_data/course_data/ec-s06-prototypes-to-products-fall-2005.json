@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/ec-s06-prototypes-to-products-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/ec-s06-prototypes-to-products-fall-2005/",
+  "extracted_at": "2026-11-21T22:37:59.087596+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Edgerton_Center"
+  ],
+  "course_information": {
+    "title": "Prototypes to Products",
+    "course_number": "EC.S06",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "For students and teams who have started a sustainable-development project in D-Lab (EC.701J or EC.720J), Product Engineering Processes (2.009), or elsewhere, this class provides a setting to continue developing projects for field implementation. Topics covered include prototyping techniques, materials selection, …Show more For students and teams who have started a sustainable-development project in D-Lab (EC.701J or EC.720J), Product Engineering Processes (2.009), or elsewhere, this class provides a setting to continue developing projects for field implementation. Topics covered include prototyping techniques, materials selection, design-for-manufacturing, field-testing, and project management. All classwork will directly relate to the students’ projects, and the instructor will consult on the projects during weekly lab time. There are no exams. Teams are encouraged to enroll together.Show less",
+    "instructors": [],
+    "departments": [
+      "Edgerton_Center",
+      "Edgerton Center"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design",
+      "Systems Engineering",
+      "Systems Design",
+      "Science",
+      "Earth Science",
+      "Sustainability",
+      "Social Science",
+      "Economics",
+      "Developmental Economics",
+      "International Development",
+      "Sociology",
+      "Community Development"
+    ],
+    "learning_resource_types": [
+      "Design Assignments with Examples Lecture Notes Other Video Projects with Examples Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/ec-s06-prototypes-to-products-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/ec-s06-prototypes-to-products-fall-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/ec-s06-prototypes-to-products-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/ec-s06-prototypes-to-products-fall-2005/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/ec-s06-prototypes-to-products-fall-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/ec-s06-prototypes-to-products-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/ec-s06-prototypes-to-products-fall-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/ec-s06-prototypes-to-products-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/ec-s06-prototypes-to-products-fall-2005/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/ec-s06-prototypes-to-products-fall-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Prototypes to Products",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

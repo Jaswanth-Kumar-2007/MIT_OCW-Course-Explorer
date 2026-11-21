@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-381-statistical-method-in-economics-fall-2018/",
+  "final_url": "https://ocw.mit.edu/courses/14-381-statistical-method-in-economics-fall-2018/",
+  "extracted_at": "2026-11-21T18:03:29.438089+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Statistical Method in Economics",
+    "course_number": "14.381",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2018",
+    "level": "Graduate",
+    "description": "This course is divided into two sections, Part I and Part II. Part I, found here, provides an introduction to statistical theory. Topics include normal distribution, limit theorems, Bayesian concepts, and testing, among others.",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Probability and Statistics",
+      "Social Science",
+      "Economics",
+      "Econometrics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-381-statistical-method-in-economics-fall-2018/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-381-statistical-method-in-economics-fall-2018/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/14-381-statistical-method-in-economics-fall-2018/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-381-statistical-method-in-economics-fall-2018/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-381-statistical-method-in-economics-fall-2018/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-381-statistical-method-in-economics-fall-2018/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/14-381-statistical-method-in-economics-fall-2018/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-381-statistical-method-in-economics-fall-2018/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Statistical Method in Economics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

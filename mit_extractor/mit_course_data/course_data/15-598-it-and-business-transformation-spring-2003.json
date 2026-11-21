@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-598-it-and-business-transformation-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/15-598-it-and-business-transformation-spring-2003/",
+  "extracted_at": "2026-11-21T18:15:02.313754+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "IT and Business Transformation",
+    "course_number": "15.598",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "The purpose of this Proseminar in Information Technology and Business Transformation (ITBT) is to provide students with a view of IT-enabled transformation and the strategic issues in the management of IT. The seminar will bring in CIOs, CEOs, and experienced consultants and industry observers to provide their …Show more The purpose of this Proseminar in Information Technology and Business Transformation (ITBT) is to provide students with a view of IT-enabled transformation and the strategic issues in the management of IT. The seminar will bring in CIOs, CEOs, and experienced consultants and industry observers to provide their perspectives and tell their stories about the use and management of IT today. Their talks will deal with the new technology, the new applications, the issues of implementation, the changes in industries and companies, and the strategic management of IT. In addition, there will be several case discussions of issues to be decided by senior management, with students taking on the position of executives and consultants. There will also be frameworks presented and used to position all material and speakers. Finally, one session will consist of ITBT alumni discussing career opportunities and issues for students, particularly from MIT, with these interests. Students will gain a perspective of the strategic role of and issues in managing IT as manifested in e-business applications, as a driver and enabler of business transformation, and as an underlying infrastructure resource for all businesses.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Information Technology",
+      "Innovation",
+      "Management",
+      "Organizational Behavior"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-598-it-and-business-transformation-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-598-it-and-business-transformation-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-598-it-and-business-transformation-spring-2003/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-598-it-and-business-transformation-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-598-it-and-business-transformation-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-598-it-and-business-transformation-spring-2003/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "IT and Business Transformation",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

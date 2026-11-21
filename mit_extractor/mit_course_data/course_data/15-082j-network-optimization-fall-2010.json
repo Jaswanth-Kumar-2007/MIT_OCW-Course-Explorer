@@ -1,0 +1,125 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/",
+  "final_url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/",
+  "extracted_at": "2026-11-21T18:08:19.669767+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Engineering_System_and_Divison",
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Network Optimization",
+    "course_number": "15.082J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2010",
+    "level": "Graduate",
+    "description": "15.082J/6.855J/ESD.78J is a graduate subject in the theory and practice of network flows and its extensions. Network flow problems form a subclass of linear programming problems with applications to transportation, logistics, manufacturing, computer science, project management, and finance, as well as a number of other …Show more 15.082J/6.855J/ESD.78J is a graduate subject in the theory and practice of network flows and its extensions. Network flow problems form a subclass of linear programming problems with applications to transportation, logistics, manufacturing, computer science, project management, and finance, as well as a number of other domains. This subject will survey some of the applications of network flows and focus on key special cases of network flow problems including the following: the shortest path problem, the maximum flow problem, the minimum cost flow problem, and the multi-commodity flow problem. We will also consider other extensions of network flow problems.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Engineering_System_and_Divison",
+      "SLoan_School_of_Management",
+      "Sloan School of Management",
+      "Electrical Engineering and Computer Science",
+      "Engineering Systems Division"
+    ],
+    "topics": [
+      "Business",
+      "Information Technology",
+      "Project Management",
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures",
+      "Computer Networks",
+      "Systems Engineering",
+      "Systems Optimization",
+      "Mathematics",
+      "Applied Mathematics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Exams | Projects | Animations"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/pages/projects/"
+      },
+      {
+        "title": "Animations",
+        "url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/pages/animations/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/pages/projects/"
+    },
+    {
+      "title": "Animations",
+      "url": "https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/pages/animations/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Network Optimization",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

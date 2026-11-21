@@ -1,0 +1,131 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/",
+  "final_url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/",
+  "extracted_at": "2026-11-21T18:06:47.517578+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Macro and International Economics",
+    "course_number": "15.015",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2011",
+    "level": "Graduate",
+    "description": "15.015 Macro and International Economics focuses on the policy and economic environment of firms. This subject divided in three parts. The first part of the course is a study of the closed economy and how monetary and fiscal policy interacts with employment, GNP, inflation, and interest rates. Next, the course provides …Show more 15.015 Macro and International Economics focuses on the policy and economic environment of firms. This subject divided in three parts. The first part of the course is a study of the closed economy and how monetary and fiscal policy interacts with employment, GNP, inflation, and interest rates. Next, the course provides an examination of national economic strategies for development and growth and recent financial and currency crises in emerging markets. Finally, the course addresses the problems faced by transition economies and the role of institutions both as the engine of growth, and as the constraints for policy.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Finance",
+      "Social Science",
+      "Economics",
+      "Industrial Organization",
+      "International Economics",
+      "Macroeconomics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Projects Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/readings/"
+      },
+      {
+        "title": "Study Questions",
+        "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/readings/study-questions/"
+      },
+      {
+        "title": "Textbook Guide",
+        "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/readings/textbook-guide/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/readings/"
+    },
+    {
+      "title": "Study Questions",
+      "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/readings/study-questions/"
+    },
+    {
+      "title": "Textbook Guide",
+      "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/readings/textbook-guide/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/15-015-macro-and-international-economics-fall-2011/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Macro and International Economics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

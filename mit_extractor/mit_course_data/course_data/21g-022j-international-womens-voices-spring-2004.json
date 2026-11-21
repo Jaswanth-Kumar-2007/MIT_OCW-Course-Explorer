@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-022j-international-womens-voices-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/21g-022j-international-womens-voices-spring-2004/",
+  "extracted_at": "2026-11-21T19:16:15.142447+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages",
+    "Womens_and_Gender_STudies"
+  ],
+  "course_information": {
+    "title": "International Women's Voices",
+    "course_number": "21G.022J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "International Women’s Voices has several objectives. It introduces students to a variety of works by contemporary women writers from Asia, Africa, the Middle East, Latin America and North America. The emphasis is on non-western writers. The readings are chosen to encourage students to think about how each author’s work …Show more International Women’s Voices has several objectives. It introduces students to a variety of works by contemporary women writers from Asia, Africa, the Middle East, Latin America and North America. The emphasis is on non-western writers. The readings are chosen to encourage students to think about how each author’s work reflects a distinct cultural heritage and to what extent, if any, we can identify a female voice that transcends national cultures. In lectures and readings distributed in class, students learn about the history and culture of each of the countries these authors represent. The way in which colonialism, religion, nation formation and language influence each writer is a major concern of this course. In addition, students examine the patterns of socialization of women in patriarchal cultures, and how, in the imaginary world, authors resolve or understand the relationship of the characters to love, work, identity, sex roles, marriage, and politics.Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Womens_and_Gender_STudies",
+      "Global Studies and Languages",
+      "Women's and Gender Studies"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Comparative Literature",
+      "International Literature",
+      "Society",
+      "Women's Studies"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-022j-international-womens-voices-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21g-022j-international-womens-voices-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-022j-international-womens-voices-spring-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-022j-international-womens-voices-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21g-022j-international-womens-voices-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-022j-international-womens-voices-spring-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "International Women's Voices",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

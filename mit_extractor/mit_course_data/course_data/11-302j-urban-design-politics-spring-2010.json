@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-302j-urban-design-politics-spring-2010/",
+  "final_url": "https://ocw.mit.edu/courses/11-302j-urban-design-politics-spring-2010/",
+  "extracted_at": "2026-11-21T17:45:14.375723+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Urban Design Politics",
+    "course_number": "11.302J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2010",
+    "level": "Graduate",
+    "description": "This is a seminar about the ways that urban design contributes to the distribution of political power and resources in cities. “Design,” in this view, is not some value-neutral aesthetic applied to efforts at urban development but is, instead, an integral part of the motives driving that development. The …Show more This is a seminar about the ways that urban design contributes to the distribution of political power and resources in cities. “Design,” in this view, is not some value-neutral aesthetic applied to efforts at urban development but is, instead, an integral part of the motives driving that development. The class investigates the nature of the relations between built form and political purposes through close examination of a wide variety of situations where public and private sector design commissions and planning processes have been clearly motivated by political pressures, as well as situations where the political assumptions have remained more tacit. We will explore cases from both developed and developing countries.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Social Science",
+      "Political Science",
+      "Public Administration",
+      "Public Policy",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-302j-urban-design-politics-spring-2010/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-302j-urban-design-politics-spring-2010/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-302j-urban-design-politics-spring-2010/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-302j-urban-design-politics-spring-2010/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-302j-urban-design-politics-spring-2010/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-302j-urban-design-politics-spring-2010/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Urban Design Politics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

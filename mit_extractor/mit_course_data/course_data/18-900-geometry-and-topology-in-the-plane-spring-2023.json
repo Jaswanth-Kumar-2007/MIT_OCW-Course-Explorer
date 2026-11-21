@@ -1,0 +1,461 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/",
+  "extracted_at": "2026-11-21T18:52:37.024478+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Geometry and Topology in the Plane",
+    "course_number": "18.900",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "Undergraduate",
+    "description": "This course introduces students to selected aspects of geometry and topology, using concepts that can be visualized easily. We mix geometric topics (such as hyperbolic geometry or billiards) and more topological ones (such as loops in the plane). The course is suitable for students with no prior exposure to …Show more This course introduces students to selected aspects of geometry and topology, using concepts that can be visualized easily. We mix geometric topics (such as hyperbolic geometry or billiards) and more topological ones (such as loops in the plane). The course is suitable for students with no prior exposure to differential geometry or topology. Think of it as a moderate hike, overlooking various parts of the geometry and topology landscape. Bits are flat, bits are uphill, there are occasional rocky parts (may be different for everyone), but none that are designed to be cliff faces. The class moves from one topic to the next quickly, so it’s important to learn continuously.Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Topology and Geometry"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Chapter I. Polygons | Chapter II. Billiards | Chapter III. The Principal Frequency | Chapter IV. Loops | Chapter V. Immersed Loops | Chapter VI. Algebraic Curves | Chapter VII. Two-Dimensional Complexes | Chapter VIII. Hyperbolic Geometry | Chapter IX. Curved Geometries"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/syllabus/"
+      },
+      {
+        "title": "Chapter I. Polygons",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-i-polygons/"
+      },
+      {
+        "title": "Lecture 1: Cutting and Pasting Polygons",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-1-cutting-and-pasting-polygons/"
+      },
+      {
+        "title": "Lecture 2: Integer Polygons",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-2-integer-polygons/"
+      },
+      {
+        "title": "Lecture 3: The Shoelace Formula and the Winding Number",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-3-the-shoelace-formula-and-the-winding-number/"
+      },
+      {
+        "title": "Lecture 4: The Winding Number (continued)",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-4-the-winding-number-continued/"
+      },
+      {
+        "title": "Lecture 5: Loops Avoiding Two Points",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-5-loops-avoiding-two-points/"
+      },
+      {
+        "title": "Chapter II. Billiards",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-ii-billiards/"
+      },
+      {
+        "title": "Lecture 6: Introduction to Billiards",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-6-introduction-to-billiards/"
+      },
+      {
+        "title": "Lecture 7: Phase Space",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-7-phase-space/"
+      },
+      {
+        "title": "Lecture 8: Billiards in Curved Domains",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-8-billiards-in-curved-domains/"
+      },
+      {
+        "title": "Chapter III. The Principal Frequency",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-iii-the-principal-frequency/"
+      },
+      {
+        "title": "Lecture 9: First Computations",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-9-first-computations/"
+      },
+      {
+        "title": "Lecture 10: An Extremal Characterization",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-10-an-extremal-characterization/"
+      },
+      {
+        "title": "Lecture 11: Symmetrization",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-11-symmetrization/"
+      },
+      {
+        "title": "Chapter IV. Loops",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-iv-loops/"
+      },
+      {
+        "title": "Lecture 12: Smooth Loops",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-12-smooth-loops/"
+      },
+      {
+        "title": "Lecture 13: Equations in Two Variables",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-13-equations-in-two-variables/"
+      },
+      {
+        "title": "Lecture 14: Complex Polynomials",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-14-complex-polynomials/"
+      },
+      {
+        "title": "Lecture 15: The Linking Number",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-15-the-linking-number/"
+      },
+      {
+        "title": "Chapter V. Immersed Loops",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-v-immersed-loops/"
+      },
+      {
+        "title": "Lecture 16: Immersed Loops and the Rotation Number",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-16-immersed-loops-and-the-rotation-number/"
+      },
+      {
+        "title": "Lecture 17: Arnold Invariants",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-17-arnold-invariants/"
+      },
+      {
+        "title": "Lecture 18: Arnold Invariants (continued)",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-18-arnold-invariants-continued/"
+      },
+      {
+        "title": "Chapter VI. Algebraic Curves",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-vi-algebraic-curves/"
+      },
+      {
+        "title": "Lecture 19: Introduction to Algebraic Curves",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-19-introduction-to-algebraic-curves/"
+      },
+      {
+        "title": "Lecture 20: Mechanical Linkages and Polynomial Equations",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-20-mechanical-linkages-and-polynomial-equations/"
+      },
+      {
+        "title": "Lecture 21: Intersections of Algebraic Curves",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-21-intersections-of-algebraic-curves/"
+      },
+      {
+        "title": "Lecture 22: Nonsingular Curves",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-22-nonsingular-curves/"
+      },
+      {
+        "title": "Lecture 23: Singular Points",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-23-singular-points/"
+      },
+      {
+        "title": "Lecture 24: Patchworking",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-24-patchworking/"
+      },
+      {
+        "title": "Lecture 25: Tropical Geometry",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-25-tropical-geometry/"
+      },
+      {
+        "title": "Lecture 26: Projective Geometry",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-26-projective-geometry/"
+      },
+      {
+        "title": "Lecture 27: Algebraic Curves in the Projective Plane",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-27-algebraic-curves-in-the-projective-plane/"
+      },
+      {
+        "title": "Chapter VII. Two-Dimensional Complexes",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-vii-two-dimensional-complexes/"
+      },
+      {
+        "title": "Lecture 28: Delaunay Triangulations",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-28-delaunay-triangulations/"
+      },
+      {
+        "title": "Lecture 29: Betti Numbers",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-29-betti-numbers/"
+      },
+      {
+        "title": "Lecture 30: Betti Numbers (continued)",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-30-betti-numbers-continued/"
+      },
+      {
+        "title": "Lecture 31: Surfaces",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-31-surfaces/"
+      },
+      {
+        "title": "Lecture 32: Combinatorial Loops",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-32-combinatorial-loops/"
+      },
+      {
+        "title": "Lecture 33: Combinatorial Winding Numbers and the Boundary Operators",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-33-combinatorial-winding-numbers-and-the-boundary-operators/"
+      },
+      {
+        "title": "Chapter VIII. Hyperbolic Geometry",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-viii-hyperbolic-geometry/"
+      },
+      {
+        "title": "Lecture 34: The Hyperbolic Plane",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-34-the-hyperbolic-plane/"
+      },
+      {
+        "title": "Lecture 35: Arclengths and Areas",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-35-arclengths-and-areas/"
+      },
+      {
+        "title": "Lecture 36: Hyperbolic Isometries",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-36-hyperbolic-isometries/"
+      },
+      {
+        "title": "Chapter IX. Curved Geometries",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-ix-curved-geometries/"
+      },
+      {
+        "title": "Lecture 37: The Geodesic Equation",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-37-the-geodesic-equation/"
+      },
+      {
+        "title": "Lecture 38: Behavior(s) of Geodesics",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-38-behaviours-of-geodesics/"
+      },
+      {
+        "title": "Lecture 39: Curvature",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-39-curvature/"
+      },
+      {
+        "title": "Lecture 40: Geometry of Combinatorial Surfaces",
+        "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-40-geometry-of-combinatorial-surfaces/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/syllabus/"
+    },
+    {
+      "title": "Chapter I. Polygons",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-i-polygons/"
+    },
+    {
+      "title": "Lecture 1: Cutting and Pasting Polygons",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-1-cutting-and-pasting-polygons/"
+    },
+    {
+      "title": "Lecture 2: Integer Polygons",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-2-integer-polygons/"
+    },
+    {
+      "title": "Lecture 3: The Shoelace Formula and the Winding Number",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-3-the-shoelace-formula-and-the-winding-number/"
+    },
+    {
+      "title": "Lecture 4: The Winding Number (continued)",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-4-the-winding-number-continued/"
+    },
+    {
+      "title": "Lecture 5: Loops Avoiding Two Points",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-5-loops-avoiding-two-points/"
+    },
+    {
+      "title": "Chapter II. Billiards",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-ii-billiards/"
+    },
+    {
+      "title": "Lecture 6: Introduction to Billiards",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-6-introduction-to-billiards/"
+    },
+    {
+      "title": "Lecture 7: Phase Space",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-7-phase-space/"
+    },
+    {
+      "title": "Lecture 8: Billiards in Curved Domains",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-8-billiards-in-curved-domains/"
+    },
+    {
+      "title": "Chapter III. The Principal Frequency",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-iii-the-principal-frequency/"
+    },
+    {
+      "title": "Lecture 9: First Computations",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-9-first-computations/"
+    },
+    {
+      "title": "Lecture 10: An Extremal Characterization",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-10-an-extremal-characterization/"
+    },
+    {
+      "title": "Lecture 11: Symmetrization",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-11-symmetrization/"
+    },
+    {
+      "title": "Chapter IV. Loops",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-iv-loops/"
+    },
+    {
+      "title": "Lecture 12: Smooth Loops",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-12-smooth-loops/"
+    },
+    {
+      "title": "Lecture 13: Equations in Two Variables",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-13-equations-in-two-variables/"
+    },
+    {
+      "title": "Lecture 14: Complex Polynomials",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-14-complex-polynomials/"
+    },
+    {
+      "title": "Lecture 15: The Linking Number",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-15-the-linking-number/"
+    },
+    {
+      "title": "Chapter V. Immersed Loops",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-v-immersed-loops/"
+    },
+    {
+      "title": "Lecture 16: Immersed Loops and the Rotation Number",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-16-immersed-loops-and-the-rotation-number/"
+    },
+    {
+      "title": "Lecture 17: Arnold Invariants",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-17-arnold-invariants/"
+    },
+    {
+      "title": "Lecture 18: Arnold Invariants (continued)",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-18-arnold-invariants-continued/"
+    },
+    {
+      "title": "Chapter VI. Algebraic Curves",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-vi-algebraic-curves/"
+    },
+    {
+      "title": "Lecture 19: Introduction to Algebraic Curves",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-19-introduction-to-algebraic-curves/"
+    },
+    {
+      "title": "Lecture 20: Mechanical Linkages and Polynomial Equations",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-20-mechanical-linkages-and-polynomial-equations/"
+    },
+    {
+      "title": "Lecture 21: Intersections of Algebraic Curves",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-21-intersections-of-algebraic-curves/"
+    },
+    {
+      "title": "Lecture 22: Nonsingular Curves",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-22-nonsingular-curves/"
+    },
+    {
+      "title": "Lecture 23: Singular Points",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-23-singular-points/"
+    },
+    {
+      "title": "Lecture 24: Patchworking",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-24-patchworking/"
+    },
+    {
+      "title": "Lecture 25: Tropical Geometry",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-25-tropical-geometry/"
+    },
+    {
+      "title": "Lecture 26: Projective Geometry",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-26-projective-geometry/"
+    },
+    {
+      "title": "Lecture 27: Algebraic Curves in the Projective Plane",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-27-algebraic-curves-in-the-projective-plane/"
+    },
+    {
+      "title": "Chapter VII. Two-Dimensional Complexes",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-vii-two-dimensional-complexes/"
+    },
+    {
+      "title": "Lecture 28: Delaunay Triangulations",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-28-delaunay-triangulations/"
+    },
+    {
+      "title": "Lecture 29: Betti Numbers",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-29-betti-numbers/"
+    },
+    {
+      "title": "Lecture 30: Betti Numbers (continued)",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-30-betti-numbers-continued/"
+    },
+    {
+      "title": "Lecture 31: Surfaces",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-31-surfaces/"
+    },
+    {
+      "title": "Lecture 32: Combinatorial Loops",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-32-combinatorial-loops/"
+    },
+    {
+      "title": "Lecture 33: Combinatorial Winding Numbers and the Boundary Operators",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-33-combinatorial-winding-numbers-and-the-boundary-operators/"
+    },
+    {
+      "title": "Chapter VIII. Hyperbolic Geometry",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-viii-hyperbolic-geometry/"
+    },
+    {
+      "title": "Lecture 34: The Hyperbolic Plane",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-34-the-hyperbolic-plane/"
+    },
+    {
+      "title": "Lecture 35: Arclengths and Areas",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-35-arclengths-and-areas/"
+    },
+    {
+      "title": "Lecture 36: Hyperbolic Isometries",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-36-hyperbolic-isometries/"
+    },
+    {
+      "title": "Chapter IX. Curved Geometries",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/chapter-ix-curved-geometries/"
+    },
+    {
+      "title": "Lecture 37: The Geodesic Equation",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-37-the-geodesic-equation/"
+    },
+    {
+      "title": "Lecture 38: Behavior(s) of Geodesics",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-38-behaviours-of-geodesics/"
+    },
+    {
+      "title": "Lecture 39: Curvature",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-39-curvature/"
+    },
+    {
+      "title": "Lecture 40: Geometry of Combinatorial Surfaces",
+      "url": "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/pages/lecture-40-geometry-of-combinatorial-surfaces/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Geometry and Topology in the Plane",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

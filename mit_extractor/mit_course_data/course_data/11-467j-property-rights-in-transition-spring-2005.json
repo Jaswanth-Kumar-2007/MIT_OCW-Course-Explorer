@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-467j-property-rights-in-transition-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/11-467j-property-rights-in-transition-spring-2005/",
+  "extracted_at": "2026-11-21T17:48:57.797247+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture",
+    "Political_Science",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Property Rights in Transition",
+    "course_number": "11.467J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course examines the theories and policy debates over who can own real property, how to communicate and enforce property rights, and the range of liberties that they confer. It explores alternative economic, political, and sociological perspectives of property rights and their policy and planning implications.",
+    "instructors": [],
+    "departments": [
+      "Architecture",
+      "Political_Science",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning",
+      "Political Science"
+    ],
+    "topics": [
+      "Business",
+      "Real Estate",
+      "Humanities",
+      "Philosophy",
+      "Political Philosophy",
+      "Social Science",
+      "Legal Studies",
+      "Public Administration",
+      "Public Policy",
+      "Sociology",
+      "Social Justice",
+      "Urban Studies"
+    ],
+    "learning_resource_types": [
+      "Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-467j-property-rights-in-transition-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-467j-property-rights-in-transition-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-467j-property-rights-in-transition-spring-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/11-467j-property-rights-in-transition-spring-2005/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-467j-property-rights-in-transition-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-467j-property-rights-in-transition-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-467j-property-rights-in-transition-spring-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/11-467j-property-rights-in-transition-spring-2005/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Property Rights in Transition",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

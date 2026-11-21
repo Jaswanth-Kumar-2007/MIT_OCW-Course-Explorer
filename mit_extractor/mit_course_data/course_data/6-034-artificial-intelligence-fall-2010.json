@@ -1,0 +1,177 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/",
+  "final_url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/",
+  "extracted_at": "2026-11-21T21:16:08.444089+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Artificial Intelligence",
+    "course_number": "6.034",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2010",
+    "level": "Undergraduate",
+    "description": "This course introduces students to the basic knowledge representation, problem solving, and learning methods of artificial intelligence. Upon completion of 6.034, students should be able to develop intelligent systems by assembling solutions to concrete computational problems; understand the role of knowledge …Show more This course introduces students to the basic knowledge representation, problem solving, and learning methods of artificial intelligence. Upon completion of 6.034, students should be able to develop intelligent systems by assembling solutions to concrete computational problems; understand the role of knowledge representation, problem solving, and learning in intelligent-system engineering; and appreciate the role of problem solving, vision, and language in understanding human intelligence from a computational perspective.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures",
+      "Artificial Intelligence",
+      "Theory of Computation"
+    ],
+    "learning_resource_types": [
+      "Exams Instructor Insights Lecture Videos Problem-solving Videos Programming Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Videos | Mega-Recitation Videos | Tutorials | Assignments | Exams | Demonstrations"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/instructor-insights/"
+      },
+      {
+        "title": "Teaching Heuristics",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/instructor-insights/teaching-heuristics/"
+      },
+      {
+        "title": "Experiencing the Large Lecture as Theater",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/instructor-insights/experiencing-the-large-lecture-as-theatre/"
+      },
+      {
+        "title": "Assessment Informed by a Student-Centered Ethic",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/instructor-insights/assessment-informed-by-a-student-centered-ethic/"
+      },
+      {
+        "title": "Managing an Online Forum",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/instructor-insights/managing-an-online-forum/"
+      },
+      {
+        "title": "Challenges Teaching Assistants Face",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/instructor-insights/challenges-teaching-assistants-face/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/readings/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Mega-Recitation Videos",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/video_galleries/mega-recitation-videos/"
+      },
+      {
+        "title": "Tutorials",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/tutorials/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/exams/"
+      },
+      {
+        "title": "Demonstrations",
+        "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/demonstrations/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/instructor-insights/"
+    },
+    {
+      "title": "Teaching Heuristics",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/instructor-insights/teaching-heuristics/"
+    },
+    {
+      "title": "Experiencing the Large Lecture as Theater",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/instructor-insights/experiencing-the-large-lecture-as-theatre/"
+    },
+    {
+      "title": "Assessment Informed by a Student-Centered Ethic",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/instructor-insights/assessment-informed-by-a-student-centered-ethic/"
+    },
+    {
+      "title": "Managing an Online Forum",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/instructor-insights/managing-an-online-forum/"
+    },
+    {
+      "title": "Challenges Teaching Assistants Face",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/instructor-insights/challenges-teaching-assistants-face/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/readings/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Mega-Recitation Videos",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/video_galleries/mega-recitation-videos/"
+    },
+    {
+      "title": "Tutorials",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/tutorials/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/exams/"
+    },
+    {
+      "title": "Demonstrations",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/demonstrations/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Artificial Intelligence",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

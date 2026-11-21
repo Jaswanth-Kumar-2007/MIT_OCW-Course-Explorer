@@ -1,0 +1,82 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-tht-thesis-research-design-seminar-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/17-tht-thesis-research-design-seminar-fall-2004/",
+  "extracted_at": "2026-11-21T18:38:18.210256+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Thesis Research Design Seminar",
+    "course_number": "17.THT",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This seminar is for students who plan to write a senior thesis in Political Science, and is required of all MIT Political Science majors. Seminar participants will develop their research topics, review relevant research and scholarship, frame their research questions and arguments, choose an appropriate methodology for …Show more This seminar is for students who plan to write a senior thesis in Political Science, and is required of all MIT Political Science majors. Seminar participants will develop their research topics, review relevant research and scholarship, frame their research questions and arguments, choose an appropriate methodology for analysis, draft the introductory and methodology sections of their theses, and write a complete prospectus of the project.Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-tht-thesis-research-design-seminar-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-tht-thesis-research-design-seminar-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-tht-thesis-research-design-seminar-fall-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-tht-thesis-research-design-seminar-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-tht-thesis-research-design-seminar-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-tht-thesis-research-design-seminar-fall-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Thesis Research Design Seminar",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

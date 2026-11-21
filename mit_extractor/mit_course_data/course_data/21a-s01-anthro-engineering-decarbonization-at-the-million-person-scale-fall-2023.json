@@ -1,0 +1,194 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/",
+  "final_url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/",
+  "extracted_at": "2026-11-21T19:15:31.847263+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Anthropology"
+  ],
+  "course_information": {
+    "title": "Anthro-Engineering: Decarbonization at the Million-Person Scale",
+    "course_number": "21A.S01",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2023",
+    "level": "Undergraduate",
+    "description": "This course examines and experiments with pathways to decarbonization at the million-person scale. Our field site is Ulaanbaatar, Mongolia—the coldest capital on Earth and one of the world’s most polluted cities, largely as a result of coal combustion. We will explore the design and implementation of a molten salt heat …Show more This course examines and experiments with pathways to decarbonization at the million-person scale. Our field site is Ulaanbaatar, Mongolia—the coldest capital on Earth and one of the world’s most polluted cities, largely as a result of coal combustion. We will explore the design and implementation of a molten salt heat bank to be used as an alternative to coal for household heating. Our approach is holistic and interdisciplinary: to prototype a locally specific, culturally acceptable, and socio-economically viable reusable energy source, we combine anthropology and engineering to understand and address the complex social, environmental, material, economic, and political conditions that shape energy and sustainability dilemmas in Ulaanbaatar. In doing so, we will move back and forth between prototyping the heat bank and considering practical constraints specific to the place and people.Show less",
+    "instructors": [
+      "Prof. Michael Short",
+      "Dr. Lauren Bonilla"
+    ],
+    "departments": [
+      "Anthropology"
+    ],
+    "topics": [
+      "Engineering",
+      "Environmental Engineering",
+      "Humanities",
+      "Social Science",
+      "Anthropology",
+      "Urban Studies"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Design Assignments Presentation Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Week 1: Introduction: What is Anthro-Engineering? Why Ulaanbaatar? What the Heck is a Molten Salt Thermal Brick? | Week 2: Bridging Anthropology and Engineering | Week 3: Illuminating What’s in the Dark: Anthropological Concerns and Approaches | Week 4: Mongolian “Culture” and Everyday Life in the Ger Districts | Week 5: Choking on Smoke and Ulaanbaatar’s Polycrises | Week 6: Anthropology of Energy—Culture, Agency, Values | Week 7: Molten Salt Heat Brick Prototypes and Thinking with and against the Brick | Ger Districts Interventions | Week 8: Anthropology of Energy—Markets and Infrastructures | Week 9: Technology and Power: Designing What, by Whom, for Whom, and with Whom? | Week 10: Engineering for Development: Equity, Justice, and the Pluriverse | Week 11: Sustainability, Interdisciplinarity, and Collaboration: Promises and Pitfalls | Week 12: Evaluating Success and Failure | Week 13: Energy Ethnographies | Technology “Users” and Holistic Design | Week 14: Ulaanbaatar Trip Planning and Prototyping Anthro-Engineering | Week 15: Wrap-Up"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/syllabus/"
+      },
+      {
+        "title": "Week 1: Introduction: What is Anthro-Engineering? Why Ulaanbaatar? What the Heck is a Molten Salt Thermal Brick?",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-1-introduction-what-is-anthro-engineering-why-ulaanbaatar-what-the-heck-is-a-molten-salt-thermal-brick/"
+      },
+      {
+        "title": "Week 2: Bridging Anthropology and Engineering",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-2-bridging-anthropology-and-engineering/"
+      },
+      {
+        "title": "Week 3: Illuminating What’s in the Dark: Anthropological Concerns and Approaches",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-3-illuminating-whats-in-the-dark-anthropological-concerns-and-approaches/"
+      },
+      {
+        "title": "Week 4: Mongolian “Culture” and Everyday Life in the Ger Districts",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-4-mongolian-culture-and-everyday-life-in-the-ger-districts/"
+      },
+      {
+        "title": "Week 5: Choking on Smoke and Ulaanbaatar’s Polycrises",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-5-choking-on-smoke-and-ulaanbaatars-polycrises/"
+      },
+      {
+        "title": "Week 6: Anthropology of Energy—Culture, Agency, Values",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-6-anthropology-of-energy-culture-agency-values/"
+      },
+      {
+        "title": "Week 7: Molten Salt Heat Brick Prototypes and Thinking with and against the Brick | Ger Districts Interventions",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-7-molten-salt-heat-brick-prototypes-and-thinking-with-against-the-brick-ger-districts-interventions/"
+      },
+      {
+        "title": "Week 8: Anthropology of Energy—Markets and Infrastructures",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-8-anthropology-of-energy-markets-and-infrastructures/"
+      },
+      {
+        "title": "Week 9: Technology and Power: Designing What, by Whom, for Whom, and with Whom?",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-9-technology-and-power-designing-what-by-whom-for-whom-and-with-whom/"
+      },
+      {
+        "title": "Week 10: Engineering for Development: Equity, Justice, and the Pluriverse",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-10-engineering-for-development-equity-justice-and-the-pluriverse/"
+      },
+      {
+        "title": "Week 11: Sustainability, Interdisciplinarity, and Collaboration: Promises and Pitfalls",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-11-sustainability-interdisciplinarity-and-collaboration-promises-and-pitfalls/"
+      },
+      {
+        "title": "Week 12: Evaluating Success and Failure",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-12-evaluating-success-failure/"
+      },
+      {
+        "title": "Week 13: Energy Ethnographies | Technology “Users” and Holistic Design",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-13-energy-ethnographies-technology-users-and-holistic-design/"
+      },
+      {
+        "title": "Week 14: Ulaanbaatar Trip Planning and Prototyping Anthro-Engineering",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-14-ulaanbaatar-trip-planning-prototyping-anthro-engineering/"
+      },
+      {
+        "title": "Week 15: Wrap-Up",
+        "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-15-wrap-up/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/syllabus/"
+    },
+    {
+      "title": "Week 1: Introduction: What is Anthro-Engineering? Why Ulaanbaatar? What the Heck is a Molten Salt Thermal Brick?",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-1-introduction-what-is-anthro-engineering-why-ulaanbaatar-what-the-heck-is-a-molten-salt-thermal-brick/"
+    },
+    {
+      "title": "Week 2: Bridging Anthropology and Engineering",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-2-bridging-anthropology-and-engineering/"
+    },
+    {
+      "title": "Week 3: Illuminating What’s in the Dark: Anthropological Concerns and Approaches",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-3-illuminating-whats-in-the-dark-anthropological-concerns-and-approaches/"
+    },
+    {
+      "title": "Week 4: Mongolian “Culture” and Everyday Life in the Ger Districts",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-4-mongolian-culture-and-everyday-life-in-the-ger-districts/"
+    },
+    {
+      "title": "Week 5: Choking on Smoke and Ulaanbaatar’s Polycrises",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-5-choking-on-smoke-and-ulaanbaatars-polycrises/"
+    },
+    {
+      "title": "Week 6: Anthropology of Energy—Culture, Agency, Values",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-6-anthropology-of-energy-culture-agency-values/"
+    },
+    {
+      "title": "Week 7: Molten Salt Heat Brick Prototypes and Thinking with and against the Brick | Ger Districts Interventions",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-7-molten-salt-heat-brick-prototypes-and-thinking-with-against-the-brick-ger-districts-interventions/"
+    },
+    {
+      "title": "Week 8: Anthropology of Energy—Markets and Infrastructures",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-8-anthropology-of-energy-markets-and-infrastructures/"
+    },
+    {
+      "title": "Week 9: Technology and Power: Designing What, by Whom, for Whom, and with Whom?",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-9-technology-and-power-designing-what-by-whom-for-whom-and-with-whom/"
+    },
+    {
+      "title": "Week 10: Engineering for Development: Equity, Justice, and the Pluriverse",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-10-engineering-for-development-equity-justice-and-the-pluriverse/"
+    },
+    {
+      "title": "Week 11: Sustainability, Interdisciplinarity, and Collaboration: Promises and Pitfalls",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-11-sustainability-interdisciplinarity-and-collaboration-promises-and-pitfalls/"
+    },
+    {
+      "title": "Week 12: Evaluating Success and Failure",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-12-evaluating-success-failure/"
+    },
+    {
+      "title": "Week 13: Energy Ethnographies | Technology “Users” and Holistic Design",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-13-energy-ethnographies-technology-users-and-holistic-design/"
+    },
+    {
+      "title": "Week 14: Ulaanbaatar Trip Planning and Prototyping Anthro-Engineering",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-14-ulaanbaatar-trip-planning-prototyping-anthro-engineering/"
+    },
+    {
+      "title": "Week 15: Wrap-Up",
+      "url": "https://ocw.mit.edu/courses/21a-s01-anthro-engineering-decarbonization-at-the-million-person-scale-fall-2023/pages/week-15-wrap-up/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Anthro-Engineering: Decarbonization at the Million-Person Scale",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

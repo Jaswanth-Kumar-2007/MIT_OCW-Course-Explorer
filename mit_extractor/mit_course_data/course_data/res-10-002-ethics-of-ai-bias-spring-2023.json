@@ -1,0 +1,83 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-10-002-ethics-of-ai-bias-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/res-10-002-ethics-of-ai-bias-spring-2023/",
+  "extracted_at": "2026-11-21T23:03:03.791210+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "CHemical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Ethics of AI Bias",
+    "course_number": "RES.10-002",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "NA",
+    "description": "This video aims to delve into the human problems brought out by issues in artificial intelligence, specifically with respect to bias. It is suitable for classroom use or as a standalone video for those who wish to understand the issue more deeply than is conventionally covered. For classroom use, we recommend watching …Show more This video aims to delve into the human problems brought out by issues in artificial intelligence, specifically with respect to bias. It is suitable for classroom use or as a standalone video for those who wish to understand the issue more deeply than is conventionally covered. For classroom use, we recommend watching the chapterized version of the video and working through the teaching materials provided for each chapter.Show less",
+    "instructors": [
+      "Prof. Bernhardt Trout",
+      "Prof. Svetozar Minkov"
+    ],
+    "departments": [
+      "CHemical_ENgineering",
+      "Chemical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Humanities",
+      "Philosophy",
+      "Ethics"
+    ],
+    "learning_resource_types": [
+      "Other Video"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Full Video | Chapterized Video and Study Guide"
+      }
+    ],
+    "links": [
+      {
+        "title": "Full Video",
+        "url": "https://ocw.mit.edu/courses/res-10-002-ethics-of-ai-bias-spring-2023/pages/video/"
+      },
+      {
+        "title": "Chapterized Video and Study Guide",
+        "url": "https://ocw.mit.edu/courses/res-10-002-ethics-of-ai-bias-spring-2023/pages/chapterized-video/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Full Video",
+      "url": "https://ocw.mit.edu/courses/res-10-002-ethics-of-ai-bias-spring-2023/pages/video/"
+    },
+    {
+      "title": "Chapterized Video and Study Guide",
+      "url": "https://ocw.mit.edu/courses/res-10-002-ethics-of-ai-bias-spring-2023/pages/chapterized-video/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Ethics of AI Bias",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

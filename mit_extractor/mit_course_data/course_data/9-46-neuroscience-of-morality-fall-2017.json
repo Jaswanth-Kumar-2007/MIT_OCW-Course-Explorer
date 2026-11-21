@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/",
+  "final_url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/",
+  "extracted_at": "2026-11-21T22:21:27.314590+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Neuroscience of Morality",
+    "course_number": "9.46",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2017",
+    "level": "Undergraduate",
+    "description": "How do we decide whether an action is morally wrong? How do we choose to do what is right? When and why do we punish wrong-doers? Moral behavior and moral evaluation are functions of the human brain. It is just becoming possible to use neuroscientific methods to understand how they work. This course will consider the …Show more How do we decide whether an action is morally wrong? How do we choose to do what is right? When and why do we punish wrong-doers? Moral behavior and moral evaluation are functions of the human brain. It is just becoming possible to use neuroscientific methods to understand how they work. This course will consider the mechanisms of morality as a question for neuroscientists.Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Cognitive Science",
+      "Social Science",
+      "Psychology"
+    ],
+    "learning_resource_types": [
+      "Exams Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Weekly Exercises | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/pages/assignments/"
+      },
+      {
+        "title": "Weekly Exercises",
+        "url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/pages/weekly-exercises/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/pages/assignments/"
+    },
+    {
+      "title": "Weekly Exercises",
+      "url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/pages/weekly-exercises/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/9-46-neuroscience-of-morality-fall-2017/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Neuroscience of Morality",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

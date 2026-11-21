@@ -1,0 +1,85 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-963-organizations-as-enacted-systems-learning-knowing-and-change-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/15-963-organizations-as-enacted-systems-learning-knowing-and-change-fall-2002/",
+  "extracted_at": "2026-11-21T18:18:08.629810+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Organizations as Enacted Systems: Learning, Knowing and Change",
+    "course_number": "15.963",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Graduate",
+    "description": "The course is structured around a core of fundamental concepts concerning how we view organizations, and the application of these concepts to basic domains of action crucial for contemporary businesses: sensemaking, learning, knowing, and change. We view organizations as enacted systems, wherein humans are continually …Show more The course is structured around a core of fundamental concepts concerning how we view organizations, and the application of these concepts to basic domains of action crucial for contemporary businesses: sensemaking, learning, knowing, and change. We view organizations as enacted systems, wherein humans are continually shaping the structures that influence their action in turn. In other words, we create the systems that then create us.Show less",
+    "instructors": [
+      "Dr. Peter Senge",
+      "Prof. Wanda Orlikowski"
+    ],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Innovation",
+      "Organizational Behavior"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Readings"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-963-organizations-as-enacted-systems-learning-knowing-and-change-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-963-organizations-as-enacted-systems-learning-knowing-and-change-fall-2002/pages/assignments/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-963-organizations-as-enacted-systems-learning-knowing-and-change-fall-2002/pages/readings/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-963-organizations-as-enacted-systems-learning-knowing-and-change-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-963-organizations-as-enacted-systems-learning-knowing-and-change-fall-2002/pages/assignments/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-963-organizations-as-enacted-systems-learning-knowing-and-change-fall-2002/pages/readings/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Organizations as Enacted Systems: Learning, Knowing and Change",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

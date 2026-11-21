@@ -1,0 +1,128 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/",
+  "extracted_at": "2026-11-21T22:01:33.742811+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biology"
+  ],
+  "course_information": {
+    "title": "Introductory Biology",
+    "course_number": "7.014",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "The MIT Biology Department core courses, 7.012, 7.013, and 7.014, all cover the same core material, which includes the fundamental principles of biochemistry, genetics, molecular biology, and cell biology. Biological function at the molecular level is particularly emphasized and covers the structure and regulation of …Show more The MIT Biology Department core courses, 7.012, 7.013, and 7.014, all cover the same core material, which includes the fundamental principles of biochemistry, genetics, molecular biology, and cell biology. Biological function at the molecular level is particularly emphasized and covers the structure and regulation of genes, as well as, the structure and synthesis of proteins, how these molecules are integrated into cells, and how these cells are integrated into multicellular systems and organisms. In addition, each version of the subject has its own distinctive material. 7.014 focuses on the application of these fundamental principles, toward an understanding of microorganisms as geochemical agents responsible for the evolution and renewal of the biosphere and of their role in human health and disease. Acknowledgements The study materials, problem sets, and quiz materials used during Spring 2005 for 7.014 include contributions from past instructors, teaching assistants, and other members of the MIT Biology Department affiliated with course 7.014. Since the following works have evolved over a period of many years, no single source can be attributed. Show less",
+    "instructors": [
+      "Prof. Graham Walker",
+      "Dr. Julia Khodor",
+      "Dr. Michelle Mischke",
+      "Prof. Penny Chisholm"
+    ],
+    "departments": [
+      "Biology"
+    ],
+    "topics": [
+      "Science",
+      "Biology"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Lecture Videos Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Recitations | Assignments | Exams | Study Materials | Video Lectures | Unit Questions"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/study-materials/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Unit Questions",
+        "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/unit-questions/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/study-materials/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Unit Questions",
+      "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/pages/unit-questions/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introductory Biology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

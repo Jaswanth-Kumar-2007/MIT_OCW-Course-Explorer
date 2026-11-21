@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/",
+  "extracted_at": "2026-11-21T20:22:50.324763+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Plasma Transport Theory",
+    "course_number": "22.616",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "This course describes the processes by which mass, momentum, and energy are transported in plasmas, with special reference to magnetic confinement fusion applications. The Fokker-Planck collision operator and its limiting forms, as well as collisional relaxation and equilibrium, are considered in detail. Special …Show more This course describes the processes by which mass, momentum, and energy are transported in plasmas, with special reference to magnetic confinement fusion applications. The Fokker-Planck collision operator and its limiting forms, as well as collisional relaxation and equilibrium, are considered in detail. Special applications include a Lorentz gas, Brownian motion, alpha particles, and runaway electrons. The Braginskii formulation of classical collisional transport in general geometry based on the Fokker-Planck equation is presented. Neoclassical transport in tokamaks, which is sensitive to the details of the magnetic geometry, is considered in the high (Pfirsch-Schluter), low (banana) and intermediate (plateau) regimes of collisionality. Show less",
+    "instructors": [],
+    "departments": [
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Transport Processes",
+      "Science",
+      "Chemistry",
+      "Physical Chemistry",
+      "Physics",
+      "High Energy Physics",
+      "Nuclear Physics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/pages/exams/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/pages/exams/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/22-616-plasma-transport-theory-fall-2003/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Plasma Transport Theory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

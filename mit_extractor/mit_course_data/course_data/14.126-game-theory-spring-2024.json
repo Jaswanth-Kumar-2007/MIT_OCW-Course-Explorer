@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/",
+  "final_url": "https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/",
+  "extracted_at": "2026-11-21T18:06:07.426948+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Game Theory",
+    "course_number": "14.126",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2024",
+    "level": "Graduate",
+    "description": "This course investigates equilibrium and non-equilibrium solution concepts and their foundations as the result of learning or evolution. Among the topics covered are the equilibria of supermodular games, global games, repeated games, signaling games, and models of bargaining, cheap talk, and reputation.",
+    "instructors": [
+      "Prof. Muhamet Yildiz",
+      "Prof. Alexander Wolitzky"
+    ],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Game Theory"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/pages/lecture-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/pages/lecture-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Game Theory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

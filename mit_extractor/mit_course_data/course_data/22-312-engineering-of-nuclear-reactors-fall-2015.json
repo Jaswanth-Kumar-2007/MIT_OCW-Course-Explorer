@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-312-engineering-of-nuclear-reactors-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/22-312-engineering-of-nuclear-reactors-fall-2015/",
+  "extracted_at": "2026-11-21T20:19:38.324377+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Engineering of Nuclear Reactors",
+    "course_number": "22.312",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Graduate",
+    "description": "Engineering principles of nuclear reactors, emphasizing power reactors. Topics include power plant thermodynamics, reactor heat generation and removal (single-phase as well as two-phase coolant flow and heat transfer), structural mechanics, and engineering considerations in reactor design.",
+    "instructors": [],
+    "departments": [
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Fluid Mechanics",
+      "Solid Mechanics",
+      "Nuclear Engineering",
+      "Science",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Assignments | Exams | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-312-engineering-of-nuclear-reactors-fall-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Assignments",
+        "url": "https://ocw.mit.edu/courses/22-312-engineering-of-nuclear-reactors-fall-2015/pages/readings-and-assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/22-312-engineering-of-nuclear-reactors-fall-2015/pages/exams/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/22-312-engineering-of-nuclear-reactors-fall-2015/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-312-engineering-of-nuclear-reactors-fall-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Assignments",
+      "url": "https://ocw.mit.edu/courses/22-312-engineering-of-nuclear-reactors-fall-2015/pages/readings-and-assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/22-312-engineering-of-nuclear-reactors-fall-2015/pages/exams/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/22-312-engineering-of-nuclear-reactors-fall-2015/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Engineering of Nuclear Reactors",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-158-molecular-biogeochemistry-fall-2011/",
+  "final_url": "https://ocw.mit.edu/courses/12-158-molecular-biogeochemistry-fall-2011/",
+  "extracted_at": "2026-11-21T17:55:53.266831+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Molecular Biogeochemistry",
+    "course_number": "12.158",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2011",
+    "level": "Undergraduate, Graduate",
+    "description": "This course covers all aspects of molecular biosignatures, such as their pathways of lipid biosynthesis, the distribution patterns of lipid biosynthetic pathways with regard to phylogeny and physiology, isotopic contents, occurrence in modern organisms and environments, diagenetic pathways, analytical techniques and …Show more This course covers all aspects of molecular biosignatures, such as their pathways of lipid biosynthesis, the distribution patterns of lipid biosynthetic pathways with regard to phylogeny and physiology, isotopic contents, occurrence in modern organisms and environments, diagenetic pathways, analytical techniques and the occurrence of molecular fossils through the geological record. Students analyze in depth the recent literature on chemical fossils. Lectures provide background on the subject matter. Basic knowledge of organic chemistry required. Students taking graduate version complete additional assignments.Show less",
+    "instructors": [
+      "Prof. Roger Summons",
+      "Dr. Florence Schubotz",
+      "Dr. Julio Sepulveda",
+      "Dr. Paula Welander"
+    ],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Ecology",
+      "Molecular Biology",
+      "Earth Science",
+      "Geobiology",
+      "Geochemistry"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Presentation Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-158-molecular-biogeochemistry-fall-2011/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/12-158-molecular-biogeochemistry-fall-2011/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/12-158-molecular-biogeochemistry-fall-2011/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/12-158-molecular-biogeochemistry-fall-2011/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-158-molecular-biogeochemistry-fall-2011/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/12-158-molecular-biogeochemistry-fall-2011/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/12-158-molecular-biogeochemistry-fall-2011/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/12-158-molecular-biogeochemistry-fall-2011/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Molecular Biogeochemistry",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

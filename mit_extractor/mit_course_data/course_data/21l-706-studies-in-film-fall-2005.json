@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-706-studies-in-film-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/21l-706-studies-in-film-fall-2005/",
+  "extracted_at": "2026-11-21T19:54:11.278452+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Studies in Film",
+    "course_number": "21L.706",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course investigates relationships between two media, film and literature, studying works linked across the two media by genre, topic, and style. It aims to sharpen appreciation of major works of cinema and of literary narrative. The course explores how artworks challenge and cross cultural, political and aesthetic …Show more This course investigates relationships between two media, film and literature, studying works linked across the two media by genre, topic, and style. It aims to sharpen appreciation of major works of cinema and of literary narrative. The course explores how artworks challenge and cross cultural, political and aesthetic boundaries. It includes some attention to theory of narrative. Films to be studied include works by Akira Kurosawa, John Ford, Francis Ford Coppolla, Clint Eastwood, Orson Welles, Billy Wilder, and Federico Fellini, among others. Literary works include texts by Aeschylus, Sophocles, Shakespeare, Cervantes, Honoré de Balzac, Henry James and F. Scott Fitzgerald.Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Visual Arts",
+      "Film and Video",
+      "Humanities",
+      "Literature",
+      "Comparative Literature",
+      "Criticism"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-706-studies-in-film-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-706-studies-in-film-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-706-studies-in-film-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/21l-706-studies-in-film-fall-2005/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-706-studies-in-film-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-706-studies-in-film-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-706-studies-in-film-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/21l-706-studies-in-film-fall-2005/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Studies in Film",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

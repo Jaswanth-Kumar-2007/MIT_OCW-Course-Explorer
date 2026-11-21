@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/",
+  "extracted_at": "2026-11-21T22:37:53.373023+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Edgerton_Center"
+  ],
+  "course_information": {
+    "title": "Practical Electronics",
+    "course_number": "EC.S06",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "You can build a wide range of practical electronic devices if you understand a few basic electronics concepts and follow some simple rules. These devices include light-activated and sound-activated toys and appliances, remote controls, timers and clocks, and motorized devices. The subject begins with an overview of the …Show more You can build a wide range of practical electronic devices if you understand a few basic electronics concepts and follow some simple rules. These devices include light-activated and sound-activated toys and appliances, remote controls, timers and clocks, and motorized devices. The subject begins with an overview of the fundamental concepts, followed by a series of laboratory exercises that demonstrate the basic rules, and a final project. Show less",
+    "instructors": [],
+    "departments": [
+      "Edgerton_Center",
+      "Edgerton Center"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Electronics"
+    ],
+    "learning_resource_types": [
+      "Image Gallery Lecture Notes Problem Set Solutions Problem Sets Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Labs | Assignments | Image Gallery | Project Video"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Image Gallery",
+        "url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/pages/image-gallery/"
+      },
+      {
+        "title": "Project Video",
+        "url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/pages/project-video/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Image Gallery",
+      "url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/pages/image-gallery/"
+    },
+    {
+      "title": "Project Video",
+      "url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/pages/project-video/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Practical Electronics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

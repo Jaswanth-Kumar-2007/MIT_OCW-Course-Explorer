@@ -1,0 +1,217 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/",
+  "final_url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/",
+  "extracted_at": "2026-11-21T21:59:33.563164+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biology"
+  ],
+  "course_information": {
+    "title": "Fundamentals of Experimental Molecular Biology",
+    "course_number": "7.002",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2025",
+    "level": "Undergraduate",
+    "description": "7.002 is a laboratory course that teaches fundamental skills for performing biological research. Through experiments with an E. coli bacterial ATPase called ClpX, you will learn essential molecular biology techniques commonly used in modern research labs. These techniques include site-directed mutagenesis, DNA …Show more 7.002 is a laboratory course that teaches fundamental skills for performing biological research. Through experiments with an E. coli bacterial ATPase called ClpX, you will learn essential molecular biology techniques commonly used in modern research labs. These techniques include site-directed mutagenesis, DNA isolation, molecular cloning, bacteria transformations, recombinant protein expression and purification, gel electrophoresis, and western blotting. Learning these techniques will give you a taste of life in a molecular biochemistry lab and prepare you for future research work. Our focus is on helping you integrate factual knowledge with an understanding of experimental design and data analysis.Show less",
+    "instructors": [
+      "Dr. Eric Chu",
+      "Dr. Vanessa Cheung"
+    ],
+    "departments": [
+      "Biology"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Cell Biology",
+      "Genetics",
+      "Molecular Biology"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Instructor Insights Laboratory Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lab Manual | Lab Objective 1: Reagent Preparation | Lab Objective 2: Mutagenesis of the ClpX Gene | Lab Objective 3: Expression and Purification of Mutant ClpX | Lab Objective 4: Analysis of ClpX Protein Purification | Lab Objective 5: Analysis of mutant ClpX ATPase activity"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/instructor-insights/"
+      },
+      {
+        "title": "Lab Manual",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-manual/"
+      },
+      {
+        "title": "Lab Objective 1: Reagent Preparation",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-objective-1-reagent-preparation/"
+      },
+      {
+        "title": "Lab Day 1",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-1/"
+      },
+      {
+        "title": "Lab Objective 2: Mutagenesis of the ClpX Gene",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-objective-2-mutagenesis-of-the-clpx-gene/"
+      },
+      {
+        "title": "Lab Day 2",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-2/"
+      },
+      {
+        "title": "Lab Day 3",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-3/"
+      },
+      {
+        "title": "Lab Day 4",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-4/"
+      },
+      {
+        "title": "Lab Day 5",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-5/"
+      },
+      {
+        "title": "Lab Objective 3: Expression and Purification of Mutant ClpX",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-objective-3-expression-and-purification-of-mutant-clpx/"
+      },
+      {
+        "title": "Lab Day 6",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-6/"
+      },
+      {
+        "title": "Lab Day 6.5",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-65/"
+      },
+      {
+        "title": "Lab Day 7",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-7/"
+      },
+      {
+        "title": "Lab Objective 4: Analysis of ClpX Protein Purification",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-objective-4-analysis-of-clpx-protein-purification/"
+      },
+      {
+        "title": "Lab Day 8",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-8/"
+      },
+      {
+        "title": "Lab Day 9",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-9/"
+      },
+      {
+        "title": "Lab Objective 5: Analysis of mutant ClpX ATPase activity",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-objective-5-analysis-of-mutant-clpx-atpase-activity/"
+      },
+      {
+        "title": "Lab Day 10",
+        "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-10/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/instructor-insights/"
+    },
+    {
+      "title": "Lab Manual",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-manual/"
+    },
+    {
+      "title": "Lab Objective 1: Reagent Preparation",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-objective-1-reagent-preparation/"
+    },
+    {
+      "title": "Lab Day 1",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-1/"
+    },
+    {
+      "title": "Lab Objective 2: Mutagenesis of the ClpX Gene",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-objective-2-mutagenesis-of-the-clpx-gene/"
+    },
+    {
+      "title": "Lab Day 2",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-2/"
+    },
+    {
+      "title": "Lab Day 3",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-3/"
+    },
+    {
+      "title": "Lab Day 4",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-4/"
+    },
+    {
+      "title": "Lab Day 5",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-5/"
+    },
+    {
+      "title": "Lab Objective 3: Expression and Purification of Mutant ClpX",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-objective-3-expression-and-purification-of-mutant-clpx/"
+    },
+    {
+      "title": "Lab Day 6",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-6/"
+    },
+    {
+      "title": "Lab Day 6.5",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-65/"
+    },
+    {
+      "title": "Lab Day 7",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-7/"
+    },
+    {
+      "title": "Lab Objective 4: Analysis of ClpX Protein Purification",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-objective-4-analysis-of-clpx-protein-purification/"
+    },
+    {
+      "title": "Lab Day 8",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-8/"
+    },
+    {
+      "title": "Lab Day 9",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-9/"
+    },
+    {
+      "title": "Lab Objective 5: Analysis of mutant ClpX ATPase activity",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-objective-5-analysis-of-mutant-clpx-atpase-activity/"
+    },
+    {
+      "title": "Lab Day 10",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/lab-day-10/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Fundamentals of Experimental Molecular Biology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

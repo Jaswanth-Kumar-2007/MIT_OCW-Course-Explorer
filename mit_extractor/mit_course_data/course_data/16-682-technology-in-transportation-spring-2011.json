@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-682-technology-in-transportation-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/16-682-technology-in-transportation-spring-2011/",
+  "extracted_at": "2026-11-21T18:22:35.565472+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "Technology in Transportation",
+    "course_number": "16.682",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "This course provides an introduction to the transportation industry’s major technical challenges and considerations. For upper level undergraduates interested in learning about the transportation field in a broad but quantitative manner. Topics include road vehicle engineering, internal combustion engines, …Show more This course provides an introduction to the transportation industry’s major technical challenges and considerations. For upper level undergraduates interested in learning about the transportation field in a broad but quantitative manner. Topics include road vehicle engineering, internal combustion engines, batteries and motors, electric and hybrid powertrains, urban and high speed rail transportation, water vessels, aircraft types and aerodynamics, radar, navigation, GPS, GIS. Students will complete a project on a subject of their choosing.Show less",
+    "instructors": [],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Guidance and Control Systems",
+      "Propulsion Systems",
+      "Mechanical Engineering"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Outlines | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-682-technology-in-transportation-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Outlines",
+        "url": "https://ocw.mit.edu/courses/16-682-technology-in-transportation-spring-2011/pages/lecture-outlines/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/16-682-technology-in-transportation-spring-2011/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/16-682-technology-in-transportation-spring-2011/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-682-technology-in-transportation-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Outlines",
+      "url": "https://ocw.mit.edu/courses/16-682-technology-in-transportation-spring-2011/pages/lecture-outlines/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/16-682-technology-in-transportation-spring-2011/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/16-682-technology-in-transportation-spring-2011/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Technology in Transportation",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

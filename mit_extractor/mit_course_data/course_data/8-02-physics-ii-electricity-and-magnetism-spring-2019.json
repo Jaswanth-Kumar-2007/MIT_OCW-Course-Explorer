@@ -1,0 +1,71 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/",
+  "final_url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/",
+  "extracted_at": "2026-11-21T22:08:25.617079+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Physics II: Electricity and Magnetism",
+    "course_number": "8.02",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2019",
+    "level": "Undergraduate",
+    "description": "Electricity and magnetism dominate much of the world around us – from the most fundamental processes in nature to cutting-edge electronic devices. Electric and magnetic fields arise from charged particles. Charged particles also feel forces in electric and magnetic fields. Maxwell’s equations, in addition to describing …Show more Electricity and magnetism dominate much of the world around us – from the most fundamental processes in nature to cutting-edge electronic devices. Electric and magnetic fields arise from charged particles. Charged particles also feel forces in electric and magnetic fields. Maxwell’s equations, in addition to describing this behavior, also describe electromagnetic radiation. The three-course series comprises: 8.02.1x: Electrostatics 8.02.2x: Magnetic Fields and Forces 8.02.3x: Maxwell’s Equations This course was organized as a three-part series on MITx by MIT’s Department of Physics and is now archived on the Open Learning Library, which is free to use. You have the option to sign up and enroll in each module if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [
+      "Dr. Peter Dourmashkin",
+      "Dr. Michelle Tomasik",
+      "Prof. Krishna Rajagopal",
+      "Analia Barrantes",
+      "Prof. Robert Redwine"
+    ],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Electromagnetism"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Physics II: Electricity and Magnetism",
+        "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Physics II: Electricity and Magnetism",
+      "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Physics II: Electricity and Magnetism",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

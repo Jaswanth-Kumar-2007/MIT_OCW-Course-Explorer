@@ -1,0 +1,190 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/",
+  "extracted_at": "2026-11-21T18:47:00.007197+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Combinatorial Analysis",
+    "course_number": "18.314",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "This course analyzes combinatorial problems and methods for their solution. Topics include: enumeration, generating functions, recurrence relations, construction of bijections, introduction to graph theory, network algorithms, and extremal combinatorics.",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Applied Mathematics",
+      "Discrete Mathematics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/"
+      },
+      {
+        "title": "Problem Set 1",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-1/"
+      },
+      {
+        "title": "Problem Set 2",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-2/"
+      },
+      {
+        "title": "Problem Set 3",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-3/"
+      },
+      {
+        "title": "Problem Set 4",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-4/"
+      },
+      {
+        "title": "Problem Set 5",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-5/"
+      },
+      {
+        "title": "Problem Set 6",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-6/"
+      },
+      {
+        "title": "Problem Set 7",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-7/"
+      },
+      {
+        "title": "Problem Set 8",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-8/"
+      },
+      {
+        "title": "Problem Set 9",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-9/"
+      },
+      {
+        "title": "Problem Set 10",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-10/"
+      },
+      {
+        "title": "Problem Set 11",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-11/"
+      },
+      {
+        "title": "Problem Set 12",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-12/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/"
+    },
+    {
+      "title": "Problem Set 1",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-1/"
+    },
+    {
+      "title": "Problem Set 2",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-2/"
+    },
+    {
+      "title": "Problem Set 3",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-3/"
+    },
+    {
+      "title": "Problem Set 4",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-4/"
+    },
+    {
+      "title": "Problem Set 5",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-5/"
+    },
+    {
+      "title": "Problem Set 6",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-6/"
+    },
+    {
+      "title": "Problem Set 7",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-7/"
+    },
+    {
+      "title": "Problem Set 8",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-8/"
+    },
+    {
+      "title": "Problem Set 9",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-9/"
+    },
+    {
+      "title": "Problem Set 10",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-10/"
+    },
+    {
+      "title": "Problem Set 11",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-11/"
+    },
+    {
+      "title": "Problem Set 12",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/assignments/problem-set-12/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Combinatorial Analysis",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

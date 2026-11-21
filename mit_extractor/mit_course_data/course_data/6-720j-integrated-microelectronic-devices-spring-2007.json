@@ -1,0 +1,129 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/",
+  "extracted_at": "2026-11-21T21:33:04.871133+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Integrated Microelectronic Devices",
+    "course_number": "6.720J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "6.720 examines the physics of microelectronic semiconductor devices for silicon integrated circuit applications. Topics covered include: semiconductor fundamentals, p-n junction, metal-oxide semiconductor structure, metal-semiconductor junction, MOS field-effect transistor, and bipolar junction transistor. The course …Show more 6.720 examines the physics of microelectronic semiconductor devices for silicon integrated circuit applications. Topics covered include: semiconductor fundamentals, p-n junction, metal-oxide semiconductor structure, metal-semiconductor junction, MOS field-effect transistor, and bipolar junction transistor. The course emphasizes physical understanding of device operation through energy band diagrams and short-channel MOSFET device design. Issues in modern device scaling are also outlined. The course is worth 2 Engineering Design Points. Acknowledgments Prof. Jesús del Alamo would like to thank Prof. Harry Tuller for his support of and help in teaching the course. Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Material_Science_and_Engineering",
+      "Electrical Engineering and Computer Science",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Electronics",
+      "Mechanical Engineering",
+      "Microtechnology",
+      "Nanotechnology",
+      "Science",
+      "Physics",
+      "Electromagnetism"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams | Projects | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/projects/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/projects/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/6-720j-integrated-microelectronic-devices-spring-2007/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Integrated Microelectronic Devices",
+    "Course Description",
+    "Acknowledgments",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/pe-910-physical-intelligence-january-iap-2002/",
+  "final_url": "https://ocw.mit.edu/courses/pe-910-physical-intelligence-january-iap-2002/",
+  "extracted_at": "2026-11-21T23:02:51.810157+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Athletics_Physical_Education_and_Recreation"
+  ],
+  "course_information": {
+    "title": "Physical Intelligence",
+    "course_number": "PE.910",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2002",
+    "level": "Undergraduate",
+    "description": "For all of the bodies attached to the many great minds that walk the Institute’s halls, in the work that goes on at MIT the body is present as an object of study, but is all but unrecognized as an important dimension of our intelligence and experience. Yet the body is the basis of our experience in the world; it …Show more For all of the bodies attached to the many great minds that walk the Institute’s halls, in the work that goes on at MIT the body is present as an object of study, but is all but unrecognized as an important dimension of our intelligence and experience. Yet the body is the basis of our experience in the world; it is the very foundation on which cognitive intelligence is built. Using the MIT gymnastics gym as our laboratory, the Physical Intelligence activity will take an innovative, hands-on approach to explore the kinesthetic intelligence of the body as applicable to a wide range of disciplines. Via exercises, activities, readings and discussions designed to excavate our physical experience, we will not only develop balance, agility, flexibility and strength, but a deep appreciation for the inherent unity of mind and body that suggests physical intelligence as a powerful complement to cognitive intelligence.Show less",
+    "instructors": [],
+    "departments": [
+      "Athletics_Physical_Education_and_Recreation",
+      "Athletics, Physical Education and Recreation"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Physical Education and Recreation",
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Lecture Summaries"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/pe-910-physical-intelligence-january-iap-2002/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/pe-910-physical-intelligence-january-iap-2002/pages/assignments/"
+      },
+      {
+        "title": "Lecture Summaries",
+        "url": "https://ocw.mit.edu/courses/pe-910-physical-intelligence-january-iap-2002/pages/lecture-summaries/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/pe-910-physical-intelligence-january-iap-2002/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/pe-910-physical-intelligence-january-iap-2002/pages/assignments/"
+    },
+    {
+      "title": "Lecture Summaries",
+      "url": "https://ocw.mit.edu/courses/pe-910-physical-intelligence-january-iap-2002/pages/lecture-summaries/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Physical Intelligence",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

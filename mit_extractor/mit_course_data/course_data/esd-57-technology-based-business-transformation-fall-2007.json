@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/esd-57-technology-based-business-transformation-fall-2007/",
+  "final_url": "https://ocw.mit.edu/courses/esd-57-technology-based-business-transformation-fall-2007/",
+  "extracted_at": "2026-11-21T22:46:40.742739+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Engineering_System_and_Divison"
+  ],
+  "course_information": {
+    "title": "Technology-based Business Transformation",
+    "course_number": "ESD.57",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "This course covers how to leverage major technology advances to significantly transform a business in the marketplace. There is a focus on major issues a business must deal with to transform its technical and market strategies successfully, including the organizational and cultural aspects that often cause such …Show more This course covers how to leverage major technology advances to significantly transform a business in the marketplace. There is a focus on major issues a business must deal with to transform its technical and market strategies successfully, including the organizational and cultural aspects that often cause such business transformations to fail. Class material draws from concrete experiences of IBM’s major transformation in the late 1990s, when it aggressively embraced the Internet and came up with its e-business strategy.Show less",
+    "instructors": [],
+    "departments": [
+      "Engineering_System_and_Divison",
+      "Engineering Systems Division"
+    ],
+    "topics": [
+      "Business",
+      "Information Technology",
+      "Innovation",
+      "Marketing",
+      "Engineering",
+      "Systems Engineering"
+    ],
+    "learning_resource_types": [
+      "Lecture Audio Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Selected Audio Lectures | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/esd-57-technology-based-business-transformation-fall-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/esd-57-technology-based-business-transformation-fall-2007/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/esd-57-technology-based-business-transformation-fall-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Selected Audio Lectures",
+        "url": "https://ocw.mit.edu/courses/esd-57-technology-based-business-transformation-fall-2007/video_galleries/selected-audio-lectures/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/esd-57-technology-based-business-transformation-fall-2007/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/esd-57-technology-based-business-transformation-fall-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/esd-57-technology-based-business-transformation-fall-2007/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/esd-57-technology-based-business-transformation-fall-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Selected Audio Lectures",
+      "url": "https://ocw.mit.edu/courses/esd-57-technology-based-business-transformation-fall-2007/video_galleries/selected-audio-lectures/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/esd-57-technology-based-business-transformation-fall-2007/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Technology-based Business Transformation",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

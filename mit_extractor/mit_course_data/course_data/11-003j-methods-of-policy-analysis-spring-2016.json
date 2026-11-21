@@ -1,0 +1,148 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/",
+  "final_url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/",
+  "extracted_at": "2026-11-21T17:41:56.886252+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Methods of Policy Analysis",
+    "course_number": "11.003J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "This course provides an introduction to public policy analysis. It is designed for students who may be planning a career in public or non-profit sectors. The primary goal is to help students understand the implications of public policy for different pursuits. The class examines various approaches to policy analysis by …Show more This course provides an introduction to public policy analysis. It is designed for students who may be planning a career in public or non-profit sectors. The primary goal is to help students understand the implications of public policy for different pursuits. The class examines various approaches to policy analysis by considering the concepts, tools, and methods used in economics, political science, and other disciplines. Students apply and critique these approaches through case studies of current public policy problems.Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning",
+      "Political Science"
+    ],
+    "topics": [
+      "Business",
+      "Globalization",
+      "Health Care Management",
+      "Health and Medicine",
+      "Public Health",
+      "Social Science",
+      "Political Science",
+      "Public Administration",
+      "Environmental Policy",
+      "Public Policy",
+      "Regional Politics",
+      "Science and Technology Policy",
+      "Social Welfare"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/readings/"
+      },
+      {
+        "title": "Supplemental Readings",
+        "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/readings/supplemental-readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/assignments/"
+      },
+      {
+        "title": "Assignment 1",
+        "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/assignments/assignment-1-2013-hometown-analysis/"
+      },
+      {
+        "title": "Assignment 2",
+        "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/assignments/assignment-2-2013-epa-open-docket-on-pesticides/"
+      },
+      {
+        "title": "Assignment 3",
+        "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/assignments/assignment-3-2013-observe-a-public-meeting/"
+      },
+      {
+        "title": "Assignment 4",
+        "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/assignments/assignment-4-2013-open-ended/"
+      },
+      {
+        "title": "Final Assignment",
+        "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/assignments/final-assignment/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/readings/"
+    },
+    {
+      "title": "Supplemental Readings",
+      "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/readings/supplemental-readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/assignments/"
+    },
+    {
+      "title": "Assignment 1",
+      "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/assignments/assignment-1-2013-hometown-analysis/"
+    },
+    {
+      "title": "Assignment 2",
+      "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/assignments/assignment-2-2013-epa-open-docket-on-pesticides/"
+    },
+    {
+      "title": "Assignment 3",
+      "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/assignments/assignment-3-2013-observe-a-public-meeting/"
+    },
+    {
+      "title": "Assignment 4",
+      "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/assignments/assignment-4-2013-open-ended/"
+    },
+    {
+      "title": "Final Assignment",
+      "url": "https://ocw.mit.edu/courses/11-003j-methods-of-policy-analysis-spring-2016/pages/assignments/final-assignment/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Methods of Policy Analysis",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

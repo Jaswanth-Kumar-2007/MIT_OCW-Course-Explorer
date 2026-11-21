@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-18-005-highlights-of-calculus-spring-2010/",
+  "final_url": "https://ocw.mit.edu/courses/res-18-005-highlights-of-calculus-spring-2010/",
+  "extracted_at": "2026-11-21T23:04:24.899828+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Highlights of Calculus",
+    "course_number": "RES.18-005",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2010",
+    "level": "Undergraduate",
+    "description": "Highlights of Calculus is a series of short videos that introduces the basics of calculus—how it works and why it is important. The intended audience is high school students, college students, or anyone who might need help understanding the subject. The series is divided into three sections: Introduction Why Professor …Show more Highlights of Calculus is a series of short videos that introduces the basics of calculus—how it works and why it is important. The intended audience is high school students, college students, or anyone who might need help understanding the subject. The series is divided into three sections: Introduction Why Professor Strang created these videos How to use the materials Highlights of Calculus Five videos reviewing the key topics and ideas of calculus Applications to real-life situations and problems Additional summary slides and practice problems Derivatives Twelve videos focused on differential calculus More applications to real-life situations and problems Additional summary slides and practice problems About the Instructor Professor Gilbert Strang is a renowned mathematics professor who has taught at MIT since 1962. Read more about Prof. Strang. Acknowledgements Special thanks to Professor J.C. Nave for his help and advice on the development and recording of this program. The video editing was funded by the Lord Foundation of Massachusetts. Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Calculus",
+      "Differential Equations"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Highlights of Calculus (5 videos) | Derivatives (12 videos) | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Highlights of Calculus (5 videos)",
+        "url": "https://ocw.mit.edu/courses/res-18-005-highlights-of-calculus-spring-2010/video_galleries/highlights_of_calculus/"
+      },
+      {
+        "title": "Derivatives (12 videos)",
+        "url": "https://ocw.mit.edu/courses/res-18-005-highlights-of-calculus-spring-2010/video_galleries/derivatives/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/res-18-005-highlights-of-calculus-spring-2010/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Highlights of Calculus (5 videos)",
+      "url": "https://ocw.mit.edu/courses/res-18-005-highlights-of-calculus-spring-2010/video_galleries/highlights_of_calculus/"
+    },
+    {
+      "title": "Derivatives (12 videos)",
+      "url": "https://ocw.mit.edu/courses/res-18-005-highlights-of-calculus-spring-2010/video_galleries/derivatives/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/res-18-005-highlights-of-calculus-spring-2010/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Highlights of Calculus",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

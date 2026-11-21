@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/10-805j-technology-law-and-the-working-environment-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/10-805j-technology-law-and-the-working-environment-spring-2006/",
+  "extracted_at": "2026-11-21T17:41:45.112779+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "CHemical_ENgineering",
+    "Institute_for_Data_SYstems_and_SOciety"
+  ],
+  "course_information": {
+    "title": "Technology, Law, and the Working Environment",
+    "course_number": "10.805J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This course addresses the relationship between technology-related problems and the law applicable to work environment. The National Labor Relations Act, the Occupational Safety and Health Act, the Toxic Substances Control Act, state worker’s compensation, and suits by workers in the courts are discussed in the …Show more This course addresses the relationship between technology-related problems and the law applicable to work environment. The National Labor Relations Act, the Occupational Safety and Health Act, the Toxic Substances Control Act, state worker’s compensation, and suits by workers in the courts are discussed in the course. Problems related to occupational health and safety, collective bargaining as a mechanism for altering technology in the workplace, job alienation, productivity, and the organization of work are also addressed. Prior courses or experience in environmental, public health, or law-related areas will be useful.Show less",
+    "instructors": [
+      "Prof. Charles Caldart",
+      "Prof. Nicholas Ashford"
+    ],
+    "departments": [
+      "CHemical_ENgineering",
+      "Institute_for_Data_SYstems_and_SOciety",
+      "Chemical Engineering",
+      "Institute for Data, Systems, and Society"
+    ],
+    "topics": [
+      "Business",
+      "Industrial Relations and Human Resource Management",
+      "Engineering",
+      "Environmental Engineering",
+      "Environmental Management",
+      "Health and Medicine",
+      "Public Health",
+      "Social Science",
+      "Legal Studies",
+      "Public Administration",
+      "Science and Technology Policy"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/10-805j-technology-law-and-the-working-environment-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/10-805j-technology-law-and-the-working-environment-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/10-805j-technology-law-and-the-working-environment-spring-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/10-805j-technology-law-and-the-working-environment-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/10-805j-technology-law-and-the-working-environment-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/10-805j-technology-law-and-the-working-environment-spring-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Technology, Law, and the Working Environment",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

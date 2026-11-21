@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-059-european-thought-and-culture-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/21g-059-european-thought-and-culture-spring-2008/",
+  "extracted_at": "2026-11-21T19:19:03.728796+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "European Thought and Culture",
+    "course_number": "21G.059",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "This subject surveys main currents of European cultural and intellectual history in the modern period. Such a foundation course is central to the humanities in Europe. The curriculum introduces a set of ideas and arguments that have played a formative role in European cultural history, and acquaints them with some …Show more This subject surveys main currents of European cultural and intellectual history in the modern period. Such a foundation course is central to the humanities in Europe. The curriculum introduces a set of ideas and arguments that have played a formative role in European cultural history, and acquaints them with some exemplars of critical thought. Among the topics to be considered: the critique of religion, the promise of independence, the advance of capitalism, the temptations of Marxism, the origins of totalitarianism, and the dialects of enlightenment. In addition to texts, we will also discuss pieces of art, incl. paintings and film.Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "European History",
+      "Philosophy",
+      "Political Philosophy",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Society",
+      "European and Russian Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-059-european-thought-and-culture-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21g-059-european-thought-and-culture-spring-2008/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-059-european-thought-and-culture-spring-2008/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21g-059-european-thought-and-culture-spring-2008/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-059-european-thought-and-culture-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21g-059-european-thought-and-culture-spring-2008/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-059-european-thought-and-culture-spring-2008/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21g-059-european-thought-and-culture-spring-2008/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "European Thought and Culture",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

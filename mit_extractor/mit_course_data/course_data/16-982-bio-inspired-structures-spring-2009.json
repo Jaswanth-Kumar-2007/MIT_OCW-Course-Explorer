@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-982-bio-inspired-structures-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/16-982-bio-inspired-structures-spring-2009/",
+  "extracted_at": "2026-11-21T18:24:47.847289+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "Bio-Inspired Structures",
+    "course_number": "16.982",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Graduate",
+    "description": "This course is offered for graduate students who are interested in the interdisciplinary study of bio-inspired structures. The intent is to introduce students to newly inspired modern advanced structures and their applications. It aims to link traditional advanced composites to bio-inspired structures and to discuss …Show more This course is offered for graduate students who are interested in the interdisciplinary study of bio-inspired structures. The intent is to introduce students to newly inspired modern advanced structures and their applications. It aims to link traditional advanced composites to bio-inspired structures and to discuss their generic properties. A link between materials design, strength and structural behavior at different levels (material, element, structural and system levels) is made. For each level, various concepts will be introduced. The importance of structural, dynamic, thermodynamic and kinetic theories related to such processing is highlighted. The pedagogy is based on active learning and a balance of guest lectures and hands-on activities.Show less",
+    "instructors": [],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Materials Selection",
+      "Structural Mechanics",
+      "Nanotechnology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-982-bio-inspired-structures-spring-2009/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/16-982-bio-inspired-structures-spring-2009/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-982-bio-inspired-structures-spring-2009/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/16-982-bio-inspired-structures-spring-2009/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-982-bio-inspired-structures-spring-2009/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/16-982-bio-inspired-structures-spring-2009/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-982-bio-inspired-structures-spring-2009/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/16-982-bio-inspired-structures-spring-2009/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Bio-Inspired Structures",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-863j-system-safety-spring-2016/",
+  "final_url": "https://ocw.mit.edu/courses/16-863j-system-safety-spring-2016/",
+  "extracted_at": "2026-11-21T18:23:47.973114+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics",
+    "Institute_for_Data_SYstems_and_SOciety"
+  ],
+  "course_information": {
+    "title": "System Safety",
+    "course_number": "16.863J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2016",
+    "level": "Graduate",
+    "description": "This course covers important concepts and techniques in designing and operating safety-critical systems. Topics include the nature of risk, formal accident and human error models, causes of accidents, fundamental concepts of system safety engineering, system and software hazard analysis, designing for safety, fault …Show more This course covers important concepts and techniques in designing and operating safety-critical systems. Topics include the nature of risk, formal accident and human error models, causes of accidents, fundamental concepts of system safety engineering, system and software hazard analysis, designing for safety, fault tolerance, safety issues in the design of human-machine interaction, verification of safety, creating a safety culture, and management of safety-critical projects. Includes a class project involving the high-level system design and analysis of a safety-critical system.Show less",
+    "instructors": [],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Institute_for_Data_SYstems_and_SOciety",
+      "Aeronautics and Astronautics",
+      "Institute for Data, Systems, and Society"
+    ],
+    "topics": [
+      "Business",
+      "Operations Management",
+      "Engineering",
+      "Aerospace Engineering",
+      "Systems Engineering"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments and Class Project"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-863j-system-safety-spring-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/16-863j-system-safety-spring-2016/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-863j-system-safety-spring-2016/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments and Class Project",
+        "url": "https://ocw.mit.edu/courses/16-863j-system-safety-spring-2016/pages/assignments-and-class-project/"
+      },
+      {
+        "title": "Assignment 2: How Safe is Safe Enough?",
+        "url": "https://ocw.mit.edu/courses/16-863j-system-safety-spring-2016/pages/assignments-and-class-project/assignment-2-how-safe-is-safe-enough/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-863j-system-safety-spring-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/16-863j-system-safety-spring-2016/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-863j-system-safety-spring-2016/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments and Class Project",
+      "url": "https://ocw.mit.edu/courses/16-863j-system-safety-spring-2016/pages/assignments-and-class-project/"
+    },
+    {
+      "title": "Assignment 2: How Safe is Safe Enough?",
+      "url": "https://ocw.mit.edu/courses/16-863j-system-safety-spring-2016/pages/assignments-and-class-project/assignment-2-how-safe-is-safe-enough/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "System Safety",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

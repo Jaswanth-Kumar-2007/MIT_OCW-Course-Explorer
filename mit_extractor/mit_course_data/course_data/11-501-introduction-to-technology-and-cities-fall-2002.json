@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-501-introduction-to-technology-and-cities-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/11-501-introduction-to-technology-and-cities-fall-2002/",
+  "extracted_at": "2026-11-21T17:50:12.689506+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Introduction to Technology and Cities",
+    "course_number": "11.501",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Graduate",
+    "description": "This seminar is an introduction to the usage and impacts of information and communication technologies (ICTs) on urban planning, the urban environment and communities. Students will explore how social relationships, our sense of community, the urban infrastructure, and planning practice have been affected by …Show more This seminar is an introduction to the usage and impacts of information and communication technologies (ICTs) on urban planning, the urban environment and communities. Students will explore how social relationships, our sense of community, the urban infrastructure, and planning practice have been affected by technological change. Literature reviews, guest speakers, and web surfing will provide examples and issues that are debated in class and homework exercises. We will examine metropolitan information infrastructures, urban modeling and visualization, e-government, collaborative planning, and cyber communities. Students will attend a regular Tuesday seminar and occasional seminars of invited speakers during lunchtime on Fridays or Mondays. During the past two decades, ICTs have become so pervasive and disruptive that their impact on urban planning and social relationships has begun to reach far beyond their immediate use as efficient bookkeeping and automation tools. This seminar will examine ICT impacts on our sense of community, urban planning practice, the meaning of ‘place’, and the nature of metropolitan governance. In each of the four areas, we will utilize readings, class discussion, guest lectures, and homework exercises to identify and critique key trends, relevant theories, and promising directions for research and professional practice. Show less",
+    "instructors": [],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Business",
+      "Information Technology",
+      "Engineering",
+      "Computer Science",
+      "Graphics and Visualization",
+      "Social Science",
+      "Public Administration",
+      "Science and Technology Policy",
+      "Sociology",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-501-introduction-to-technology-and-cities-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-501-introduction-to-technology-and-cities-fall-2002/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-501-introduction-to-technology-and-cities-fall-2002/pages/lecture-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-501-introduction-to-technology-and-cities-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-501-introduction-to-technology-and-cities-fall-2002/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-501-introduction-to-technology-and-cities-fall-2002/pages/lecture-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Technology and Cities",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

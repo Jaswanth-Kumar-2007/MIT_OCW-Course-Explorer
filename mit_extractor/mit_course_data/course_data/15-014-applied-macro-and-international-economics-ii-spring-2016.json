@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-014-applied-macro-and-international-economics-ii-spring-2016/",
+  "final_url": "https://ocw.mit.edu/courses/15-014-applied-macro-and-international-economics-ii-spring-2016/",
+  "extracted_at": "2026-11-21T18:06:33.409515+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Applied Macro- and International Economics II",
+    "course_number": "15.014",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2016",
+    "level": "Graduate",
+    "description": "This course seeks to establish understanding of the development processes of societies and economies by studying several dimensions of sustainability (environmental, social, political, institutional, economy, organizational, relational, and personal) and the balance among them. It explores the basics of governmental …Show more This course seeks to establish understanding of the development processes of societies and economies by studying several dimensions of sustainability (environmental, social, political, institutional, economy, organizational, relational, and personal) and the balance among them. It explores the basics of governmental intervention, focusing on areas such as the judicial system, environment, social security, and health, and builds skills to determine what type of policy is most appropriate. We also consider implications of new technologies on the financial sector: Internationalization of currencies, mobile payment systems, and cryptocurrencies, and discuss the institutional framework to ensure choices are sustainable across all dimensions and applications.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Globalization",
+      "Social Science",
+      "Economics",
+      "Industrial Organization",
+      "International Economics",
+      "Macroeconomics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Open Textbooks Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Open Textbook | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-014-applied-macro-and-international-economics-ii-spring-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-014-applied-macro-and-international-economics-ii-spring-2016/pages/readings/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/15-014-applied-macro-and-international-economics-ii-spring-2016/resources/mit15_014_s16_coursetextbook_pdf/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-014-applied-macro-and-international-economics-ii-spring-2016/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-014-applied-macro-and-international-economics-ii-spring-2016/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-014-applied-macro-and-international-economics-ii-spring-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-014-applied-macro-and-international-economics-ii-spring-2016/pages/readings/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/15-014-applied-macro-and-international-economics-ii-spring-2016/resources/mit15_014_s16_coursetextbook_pdf/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-014-applied-macro-and-international-economics-ii-spring-2016/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-014-applied-macro-and-international-economics-ii-spring-2016/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Applied Macro- and International Economics II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

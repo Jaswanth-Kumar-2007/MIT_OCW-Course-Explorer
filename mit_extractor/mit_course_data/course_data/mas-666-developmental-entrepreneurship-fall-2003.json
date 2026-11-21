@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/mas-666-developmental-entrepreneurship-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/mas-666-developmental-entrepreneurship-fall-2003/",
+  "extracted_at": "2026-11-21T23:00:45.957568+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Media_Arts_and_Sciences",
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Developmental Entrepreneurship",
+    "course_number": "MAS.666",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "This class surveys developmental entrepreneurship via case examples of both successful and failed businesses and generally grapples with deploying and diffusing products and services through entrepreneurial action. By drawing on live and historical cases, especially from South Asia, Africa, Latin America as well as …Show more This class surveys developmental entrepreneurship via case examples of both successful and failed businesses and generally grapples with deploying and diffusing products and services through entrepreneurial action. By drawing on live and historical cases, especially from South Asia, Africa, Latin America as well as Eastern Europe, China, and other developing regions, we seek to cover the broad spectrum of challenges and opportunities facing developmental entrepreneurs. Finally, we explore a range of established and emerging business models as well as new business opportunities enabled by developmental technologies developed in MIT labs and beyond.Show less",
+    "instructors": [],
+    "departments": [
+      "Media_Arts_and_Sciences",
+      "SLoan_School_of_Management",
+      "Media Arts and Sciences",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Entrepreneurship",
+      "Social Science",
+      "Economics",
+      "International Development"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/mas-666-developmental-entrepreneurship-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/mas-666-developmental-entrepreneurship-fall-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/mas-666-developmental-entrepreneurship-fall-2003/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/mas-666-developmental-entrepreneurship-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/mas-666-developmental-entrepreneurship-fall-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/mas-666-developmental-entrepreneurship-fall-2003/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Developmental Entrepreneurship",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

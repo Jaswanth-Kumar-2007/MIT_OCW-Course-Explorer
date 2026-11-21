@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-701-spanish-i-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/21g-701-spanish-i-fall-2003/",
+  "extracted_at": "2026-11-21T19:26:15.168305+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "Spanish I",
+    "course_number": "21G.701",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Undergraduate, Graduate",
+    "description": "Spanish I is very different from other classes at MIT. The central component of the text and workbook is a series of 26 half-hour video episodes. The videos allow students to learn authentic Spanish and experience its cultural diversity while following a good story full of surprises and human emotions. Students also …Show more Spanish I is very different from other classes at MIT. The central component of the text and workbook is a series of 26 half-hour video episodes. The videos allow students to learn authentic Spanish and experience its cultural diversity while following a good story full of surprises and human emotions. Students also listen to an audio-only program integrated with the text and workbook. In the classroom, students do a variety of activities and exercises, which include talking in Spanish about the video program, practicing pronunciation and grammar, and interacting in Spanish with classmates in pairs and small groups. The class is conducted in Spanish as much as possible, but English is used where necessary for clarity and efficiency. This course deals with all basic language skills: aural comprehension, speaking, reading, and writing. This class assumes no previous knowledge of Spanish. Show less",
+    "instructors": [
+      "Margarita Ribas Groeger",
+      "Solivia Márquez"
+    ],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "Spanish"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Related Resources | In-class Activities"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-701-spanish-i-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-701-spanish-i-fall-2003/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21g-701-spanish-i-fall-2003/pages/related-resources/"
+      },
+      {
+        "title": "In-class Activities",
+        "url": "https://ocw.mit.edu/courses/21g-701-spanish-i-fall-2003/pages/in-class-activities/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-701-spanish-i-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-701-spanish-i-fall-2003/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21g-701-spanish-i-fall-2003/pages/related-resources/"
+    },
+    {
+      "title": "In-class Activities",
+      "url": "https://ocw.mit.edu/courses/21g-701-spanish-i-fall-2003/pages/in-class-activities/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Spanish I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

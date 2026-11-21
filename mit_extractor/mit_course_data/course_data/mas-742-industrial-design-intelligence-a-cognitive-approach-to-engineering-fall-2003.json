@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/mas-742-industrial-design-intelligence-a-cognitive-approach-to-engineering-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/mas-742-industrial-design-intelligence-a-cognitive-approach-to-engineering-fall-2003/",
+  "extracted_at": "2026-11-21T23:00:55.484361+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Media_Arts_and_Sciences"
+  ],
+  "course_information": {
+    "title": "Industrial Design Intelligence: A Cognitive Approach to Engineering",
+    "course_number": "MAS.742",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "This class investigates cognitive science and technology as it is applied to the industrial design process. The class introduces prototyping techniques and approaches for objective evaluation as part of the design process. Students practice evaluating products with mechanical and electronic aspects. Evaluation …Show more This class investigates cognitive science and technology as it is applied to the industrial design process. The class introduces prototyping techniques and approaches for objective evaluation as part of the design process. Students practice evaluating products with mechanical and electronic aspects. Evaluation processes are applied to creating functioning smart product prototypes. This is a project oriented subject that draws upon engineering, aesthetic, and creative skills. It is geared toward students interested in creating physical products which encompass electronics and computers, aimed at including them in smart scenarios. Students in the class will present readings, learn prototyping skills, create a product prototype, and complete a publication style paper.Show less",
+    "instructors": [],
+    "departments": [
+      "Media_Arts_and_Sciences",
+      "Media Arts and Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Electronics",
+      "Mechanical Engineering",
+      "Mechanical Design",
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/mas-742-industrial-design-intelligence-a-cognitive-approach-to-engineering-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/mas-742-industrial-design-intelligence-a-cognitive-approach-to-engineering-fall-2003/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/mas-742-industrial-design-intelligence-a-cognitive-approach-to-engineering-fall-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/mas-742-industrial-design-intelligence-a-cognitive-approach-to-engineering-fall-2003/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/mas-742-industrial-design-intelligence-a-cognitive-approach-to-engineering-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/mas-742-industrial-design-intelligence-a-cognitive-approach-to-engineering-fall-2003/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/mas-742-industrial-design-intelligence-a-cognitive-approach-to-engineering-fall-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/mas-742-industrial-design-intelligence-a-cognitive-approach-to-engineering-fall-2003/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Industrial Design Intelligence: A Cognitive Approach to Engineering",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

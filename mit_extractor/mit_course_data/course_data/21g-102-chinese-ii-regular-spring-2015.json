@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-102-chinese-ii-regular-spring-2015/",
+  "final_url": "https://ocw.mit.edu/courses/21g-102-chinese-ii-regular-spring-2015/",
+  "extracted_at": "2026-11-21T19:22:05.086445+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "Chinese II (Regular)",
+    "course_number": "21G.102",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "This subject is the second semester of four that forms an introduction to modern standard Chinese, commonly called Mandarin. The emphasis is on further developing students’ abilities to participate in simple, practical conversations on everyday topics as well as enhancing their abilities on reading and writing. …Show more This subject is the second semester of four that forms an introduction to modern standard Chinese, commonly called Mandarin. The emphasis is on further developing students’ abilities to participate in simple, practical conversations on everyday topics as well as enhancing their abilities on reading and writing. The relationship between Chinese language and culture and the sociolinguistically appropriate use of language will be stressed throughout. A typical class includes performance of memorized basic conversations, drills, questions and discussion, and various types of communicative exercises. At the end of this course, students are expected to develop an understanding of the language learning process so that they will be able to continue studying effectively on their own.Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "Chinese"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Oral Reports and Interview Guidelines | Review Test Format | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-102-chinese-ii-regular-spring-2015/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-102-chinese-ii-regular-spring-2015/pages/assignments/"
+      },
+      {
+        "title": "Oral Reports and Interview Guidelines",
+        "url": "https://ocw.mit.edu/courses/21g-102-chinese-ii-regular-spring-2015/pages/oral-reports-and-interview-guidelines/"
+      },
+      {
+        "title": "Review Test Format",
+        "url": "https://ocw.mit.edu/courses/21g-102-chinese-ii-regular-spring-2015/pages/review-test-format/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21g-102-chinese-ii-regular-spring-2015/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-102-chinese-ii-regular-spring-2015/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-102-chinese-ii-regular-spring-2015/pages/assignments/"
+    },
+    {
+      "title": "Oral Reports and Interview Guidelines",
+      "url": "https://ocw.mit.edu/courses/21g-102-chinese-ii-regular-spring-2015/pages/oral-reports-and-interview-guidelines/"
+    },
+    {
+      "title": "Review Test Format",
+      "url": "https://ocw.mit.edu/courses/21g-102-chinese-ii-regular-spring-2015/pages/review-test-format/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21g-102-chinese-ii-regular-spring-2015/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Chinese II (Regular)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

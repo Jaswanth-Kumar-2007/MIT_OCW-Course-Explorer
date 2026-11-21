@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/cms-362-civic-media-codesign-studio-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/cms-362-civic-media-codesign-studio-fall-2020/",
+  "extracted_at": "2026-11-21T22:29:01.049309+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Civic Media Codesign Studio",
+    "course_number": "CMS.362",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "Undergraduate",
+    "description": "The Civic Media Codesign Studio is a project-based studio course in collaborative design of civic media. Students work with a range of organizations to create civic media projects grounded in real-world community needs. It covers theory and practice of codesign, including methods for community participation in …Show more The Civic Media Codesign Studio is a project-based studio course in collaborative design of civic media. Students work with a range of organizations to create civic media projects grounded in real-world community needs. It covers theory and practice of codesign, including methods for community participation in iterative stages of project ideation, design, prototyping, testing, launch, and stewardship. This semester, the course will focus on building systems of collaboration between municipal government and local care networks to facilitate effective cocreation of policy.Show less",
+    "instructors": [],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Social Science",
+      "Communication",
+      "Public Administration",
+      "Public Policy",
+      "Social Welfare"
+    ],
+    "learning_resource_types": [
+      "Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/cms-362-civic-media-codesign-studio-fall-2020/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/cms-362-civic-media-codesign-studio-fall-2020/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/cms-362-civic-media-codesign-studio-fall-2020/pages/assignments/"
+      },
+      {
+        "title": "Project",
+        "url": "https://ocw.mit.edu/courses/cms-362-civic-media-codesign-studio-fall-2020/pages/assignments/project/"
+      },
+      {
+        "title": "Journal",
+        "url": "https://ocw.mit.edu/courses/cms-362-civic-media-codesign-studio-fall-2020/pages/assignments/journal/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/cms-362-civic-media-codesign-studio-fall-2020/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/cms-362-civic-media-codesign-studio-fall-2020/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/cms-362-civic-media-codesign-studio-fall-2020/pages/assignments/"
+    },
+    {
+      "title": "Project",
+      "url": "https://ocw.mit.edu/courses/cms-362-civic-media-codesign-studio-fall-2020/pages/assignments/project/"
+    },
+    {
+      "title": "Journal",
+      "url": "https://ocw.mit.edu/courses/cms-362-civic-media-codesign-studio-fall-2020/pages/assignments/journal/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Civic Media Codesign Studio",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

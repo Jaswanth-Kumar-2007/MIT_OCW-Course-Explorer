@@ -1,0 +1,281 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/",
+  "final_url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/",
+  "extracted_at": "2026-11-21T21:38:06.962057+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "The Human Intelligence Enterprise",
+    "course_number": "6.803",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2019",
+    "level": "Undergraduate",
+    "description": "This course analyzes seminal work directed at the development of a computational understanding of human intelligence, such as work on learning, language, vision, event representation, commonsense reasoning, self reflection, story understanding, and analogy. It reviews visionary ideas of Turing, Minsky, and other …Show more This course analyzes seminal work directed at the development of a computational understanding of human intelligence, such as work on learning, language, vision, event representation, commonsense reasoning, self reflection, story understanding, and analogy. It reviews visionary ideas of Turing, Minsky, and other influential thinkers and examines the implications of work on brain scanning, developmental psychology, and cognitive psychology. There is an emphasis on discussion and analysis of original papers; students taking the graduate version complete additional exercises and a substantial term project.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Schedule of Activities | Course Readings | Supplementary Readings | Final Project | Style Guide | Grading Marks"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/syllabus/"
+      },
+      {
+        "title": "Schedule of Activities",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/"
+      },
+      {
+        "title": "Turing",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/turing-suggests-test-for-success/"
+      },
+      {
+        "title": "Minsky",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/minsky-provides-a-problem-set/"
+      },
+      {
+        "title": "Davis, Brooks",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/davis-and-friends-affirm-value-of-representations-brooks-denies-value-of-representations/"
+      },
+      {
+        "title": "Marr",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/marr-speaks-to-what-constitutes-good-work/"
+      },
+      {
+        "title": "Tenenbaum, Glymour",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/tenenbaum-and-friends-salute-the-reverend-bayes-glymour-salutes-kepler/"
+      },
+      {
+        "title": "Hinton",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/hinton-launches-third-wave/"
+      },
+      {
+        "title": "Borchardt",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/borchardt-focuses-on-transitions/"
+      },
+      {
+        "title": "Jackendoff",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/jackendoff-grounds-out-in-trajectories/"
+      },
+      {
+        "title": "Ullman",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/ullman-explains-visual-routines/"
+      },
+      {
+        "title": "Larson",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/larson-grounds-symbols-in-perception/"
+      },
+      {
+        "title": "Spelke, Fedorenko",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/spelke-explains-how-to-turn-mit-students-into-rats-fedorenko-explains-we-dont-need-language-to-think/"
+      },
+      {
+        "title": "Berwick & Chomsky",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/berwick-chomsky-explain-how-we-are-different/"
+      },
+      {
+        "title": "Tattersall, Lettvin",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/tattersall-finds-symbolic-species-lettvin-finds-bug-detector/"
+      },
+      {
+        "title": "Minsky (II)",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/minsky-predicts-important-role-for-perception/"
+      },
+      {
+        "title": "McIntyre",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/mcintyre-builds-contortionist/"
+      },
+      {
+        "title": "Gergely",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/gergely-learns-from-an-infant/"
+      },
+      {
+        "title": "Minsky (III)",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/minsky-gets-emotional/"
+      },
+      {
+        "title": "Winston & Holmes",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/winston-holmes-tell-a-story/"
+      },
+      {
+        "title": "Ajemian",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/ajemian-detangles-neural-nets/"
+      },
+      {
+        "title": "Presentations",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/presentations/"
+      },
+      {
+        "title": "Course Readings",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/course-readings/"
+      },
+      {
+        "title": "Supplementary Readings",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/supplementary-readings/"
+      },
+      {
+        "title": "Final Project",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/final-project/"
+      },
+      {
+        "title": "Style Guide",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/style-guide/"
+      },
+      {
+        "title": "Grading Marks",
+        "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/grading-marks/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/syllabus/"
+    },
+    {
+      "title": "Schedule of Activities",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/"
+    },
+    {
+      "title": "Turing",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/turing-suggests-test-for-success/"
+    },
+    {
+      "title": "Minsky",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/minsky-provides-a-problem-set/"
+    },
+    {
+      "title": "Davis, Brooks",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/davis-and-friends-affirm-value-of-representations-brooks-denies-value-of-representations/"
+    },
+    {
+      "title": "Marr",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/marr-speaks-to-what-constitutes-good-work/"
+    },
+    {
+      "title": "Tenenbaum, Glymour",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/tenenbaum-and-friends-salute-the-reverend-bayes-glymour-salutes-kepler/"
+    },
+    {
+      "title": "Hinton",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/hinton-launches-third-wave/"
+    },
+    {
+      "title": "Borchardt",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/borchardt-focuses-on-transitions/"
+    },
+    {
+      "title": "Jackendoff",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/jackendoff-grounds-out-in-trajectories/"
+    },
+    {
+      "title": "Ullman",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/ullman-explains-visual-routines/"
+    },
+    {
+      "title": "Larson",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/larson-grounds-symbols-in-perception/"
+    },
+    {
+      "title": "Spelke, Fedorenko",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/spelke-explains-how-to-turn-mit-students-into-rats-fedorenko-explains-we-dont-need-language-to-think/"
+    },
+    {
+      "title": "Berwick & Chomsky",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/berwick-chomsky-explain-how-we-are-different/"
+    },
+    {
+      "title": "Tattersall, Lettvin",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/tattersall-finds-symbolic-species-lettvin-finds-bug-detector/"
+    },
+    {
+      "title": "Minsky (II)",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/minsky-predicts-important-role-for-perception/"
+    },
+    {
+      "title": "McIntyre",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/mcintyre-builds-contortionist/"
+    },
+    {
+      "title": "Gergely",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/gergely-learns-from-an-infant/"
+    },
+    {
+      "title": "Minsky (III)",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/minsky-gets-emotional/"
+    },
+    {
+      "title": "Winston & Holmes",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/winston-holmes-tell-a-story/"
+    },
+    {
+      "title": "Ajemian",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/ajemian-detangles-neural-nets/"
+    },
+    {
+      "title": "Presentations",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/schedule-of-activities/presentations/"
+    },
+    {
+      "title": "Course Readings",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/course-readings/"
+    },
+    {
+      "title": "Supplementary Readings",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/supplementary-readings/"
+    },
+    {
+      "title": "Final Project",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/final-project/"
+    },
+    {
+      "title": "Style Guide",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/style-guide/"
+    },
+    {
+      "title": "Grading Marks",
+      "url": "https://ocw.mit.edu/courses/6-803-the-human-intelligence-enterprise-spring-2019/pages/grading-marks/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Human Intelligence Enterprise",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

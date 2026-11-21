@@ -1,0 +1,118 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/",
+  "final_url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/",
+  "extracted_at": "2026-11-21T20:25:20.346122+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy",
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Justice",
+    "course_number": "24.04J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "This course explores the ideal of social justice. What makes a society just? We will approach this question by studying three opposing theories of justice—utilitarianism, libertarianism, and egalitarian liberalism—each foundational to contemporary political thought and discourse.",
+    "instructors": [],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Political_Science",
+      "Linguistics and Philosophy",
+      "Political Science"
+    ],
+    "topics": [
+      "Humanities",
+      "Philosophy",
+      "Ethics",
+      "Social Science",
+      "Political Science",
+      "Sociology",
+      "Social Justice"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Reading Questions | Lecture Notes | Recitations | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/readings/"
+      },
+      {
+        "title": "Reading Questions",
+        "url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/reading-questions/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/lecture-notes/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/readings/"
+    },
+    {
+      "title": "Reading Questions",
+      "url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/reading-questions/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/lecture-notes/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Justice",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/",
+  "final_url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/",
+  "extracted_at": "2026-11-21T22:52:47.697529+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Biomedical Computing",
+    "course_number": "HST.950J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2010",
+    "level": "Graduate",
+    "description": "Analyzes computational needs of clinical medicine reviews systems and approaches that have been used to support those needs, and the relationship between clinical data and gene and protein measurements. Topics: the nature of clinical data; architecture and design of healthcare information systems; privacy and security …Show more Analyzes computational needs of clinical medicine reviews systems and approaches that have been used to support those needs, and the relationship between clinical data and gene and protein measurements. Topics: the nature of clinical data; architecture and design of healthcare information systems; privacy and security issues; medical expertsystems; introduction to bioinformatics. Case studies and guest lectures describe contemporary systems and research projects. Term project using large clinical and genomic data sets integrates classroom topics.Show less",
+    "instructors": [
+      "Prof. Peter Szolovits",
+      "Prof. Gil Alterovitz"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Health_Sciences_and_Technology",
+      "Health Sciences and Technology",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Business",
+      "Information Technology",
+      "Engineering",
+      "Biological Engineering",
+      "Computational Biology",
+      "Health and Medicine",
+      "Biomedical Instrumentation",
+      "Biomedicine"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Presentation Assignments Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lectures and Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/pages/syllabus/"
+      },
+      {
+        "title": "Lectures and Readings",
+        "url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/pages/lectures-and-readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/pages/assignments/"
+      },
+      {
+        "title": "Clinical Databases",
+        "url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/pages/assignments/assn1/"
+      },
+      {
+        "title": "Extracting Meaning from Text",
+        "url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/pages/assignments/assn2/"
+      },
+      {
+        "title": "Gene Expression and Mathematical Foundations",
+        "url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/pages/assignments/assn3/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/pages/syllabus/"
+    },
+    {
+      "title": "Lectures and Readings",
+      "url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/pages/lectures-and-readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/pages/assignments/"
+    },
+    {
+      "title": "Clinical Databases",
+      "url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/pages/assignments/assn1/"
+    },
+    {
+      "title": "Extracting Meaning from Text",
+      "url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/pages/assignments/assn2/"
+    },
+    {
+      "title": "Gene Expression and Mathematical Foundations",
+      "url": "https://ocw.mit.edu/courses/hst-950j-biomedical-computing-fall-2010/pages/assignments/assn3/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Biomedical Computing",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/",
+  "final_url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/",
+  "extracted_at": "2026-11-21T17:48:33.207211+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Real Estate Economics",
+    "course_number": "11.433J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2008",
+    "level": "Graduate",
+    "description": "This course, offered by the MIT Center for Real Estate, focuses on developing an understanding of the macroeconomic factors that shape and influence markets for real property. We will develop the theory of land markets and locational choice. The material covered includes studies of changing economic activities, …Show more This course, offered by the MIT Center for Real Estate, focuses on developing an understanding of the macroeconomic factors that shape and influence markets for real property. We will develop the theory of land markets and locational choice. The material covered includes studies of changing economic activities, demographic trends, transportation and local government behavior as they affect real estate.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Real Estate",
+      "Social Science",
+      "Economics",
+      "Macroeconomics",
+      "Public Administration",
+      "Urban Studies"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Recitations | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/pages/lecture-notes/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/pages/lecture-notes/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/11-433j-real-estate-economics-fall-2008/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Real Estate Economics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

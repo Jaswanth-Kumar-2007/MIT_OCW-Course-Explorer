@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-812-the-aerospace-industry-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/16-812-the-aerospace-industry-spring-2004/",
+  "extracted_at": "2026-11-21T18:22:58.998993+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "The Aerospace Industry",
+    "course_number": "16.812",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This course meets weekly to discuss recent aerospace history and current events, in order to understand how they are responsible for the state of the aerospace industry. With invited subject matter experts participating in nearly every session, students have an opportunity to hone their insight through truly informed …Show more This course meets weekly to discuss recent aerospace history and current events, in order to understand how they are responsible for the state of the aerospace industry. With invited subject matter experts participating in nearly every session, students have an opportunity to hone their insight through truly informed discussion. The aim of the course is to prepare junior and senior level students for their first industry experiences.Show less",
+    "instructors": [
+      "Earll Murman",
+      "Prof. Jennifer L. Craig",
+      "Barbara Lechner"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Business",
+      "Operations Management",
+      "Organizational Behavior",
+      "Humanities",
+      "History",
+      "Modern History",
+      "Social Science",
+      "Economics",
+      "Industrial Organization"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects | Course Pedagogy"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-812-the-aerospace-industry-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/16-812-the-aerospace-industry-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-812-the-aerospace-industry-spring-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/16-812-the-aerospace-industry-spring-2004/pages/projects/"
+      },
+      {
+        "title": "Course Pedagogy",
+        "url": "https://ocw.mit.edu/courses/16-812-the-aerospace-industry-spring-2004/pages/course-pedagogy/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-812-the-aerospace-industry-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/16-812-the-aerospace-industry-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-812-the-aerospace-industry-spring-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/16-812-the-aerospace-industry-spring-2004/pages/projects/"
+    },
+    {
+      "title": "Course Pedagogy",
+      "url": "https://ocw.mit.edu/courses/16-812-the-aerospace-industry-spring-2004/pages/course-pedagogy/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Aerospace Industry",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/",
+  "extracted_at": "2026-11-21T22:50:50.454401+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science",
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Brain Mechanisms for Hearing and Speech",
+    "course_number": "HST.722J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "An advanced course covering anatomical, physiological, behavioral, and computational studies of the central nervous system relevant to speech and hearing. Students learn primarily by discussions of scientific papers on topics of current interest. Recent topics include cell types and neural circuits in the auditory …Show more An advanced course covering anatomical, physiological, behavioral, and computational studies of the central nervous system relevant to speech and hearing. Students learn primarily by discussions of scientific papers on topics of current interest. Recent topics include cell types and neural circuits in the auditory brainstem, organization and processing in the auditory cortex, auditory reflexes and descending systems, functional imaging of the human auditory system, quantitative methods for relating neural responses to behavior, speech motor control, cortical representation of language, and auditory learning in songbirds.Show less",
+    "instructors": [
+      "Dr. Bertrand Delgutte",
+      "Prof. David N. Caplan",
+      "Prof. Frank H. Guenther",
+      "Prof. Jennifer R. Melcher",
+      "Prof. Joe C. Adams",
+      "Dr. Joseph S. Perkell",
+      "Dr. Kenneth E. Hancock",
+      "Prof. M. Christian Brown"
+    ],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Health_Sciences_and_Technology",
+      "Health Sciences and Technology",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Anatomy and Physiology",
+      "Sensory-Neural Systems",
+      "Science",
+      "Biology",
+      "Neurobiology",
+      "Neuroscience"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Brain Mechanisms for Hearing and Speech",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

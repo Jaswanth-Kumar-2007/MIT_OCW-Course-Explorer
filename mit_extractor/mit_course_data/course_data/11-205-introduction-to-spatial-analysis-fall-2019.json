@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/",
+  "final_url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/",
+  "extracted_at": "2026-11-21T17:44:22.715675+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Introduction to Spatial Analysis",
+    "course_number": "11.205",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2019",
+    "level": "Graduate",
+    "description": "Geographic Information System (GIS) software manages data that represent the location of features (geographic coordinate data) and what they are like (attribute data); it also provides the ability to query, manipulate, and analyze those data. Because GIS allows one to represent social and environmental data on maps, it …Show more Geographic Information System (GIS) software manages data that represent the location of features (geographic coordinate data) and what they are like (attribute data); it also provides the ability to query, manipulate, and analyze those data. Because GIS allows one to represent social and environmental data on maps, it is a powerful tool for analysis and planning in various fields. This course is meant to introduce students to the basic capabilities of GIS.Show less",
+    "instructors": [
+      "Prof. Sarah Williams",
+      "Eric Robsky Huntley"
+    ],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Graphics and Visualization",
+      "Social Science",
+      "Geography"
+    ],
+    "learning_resource_types": [
+      "Tutorial Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Instructional Videos | Assignments | Additional Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/pages/readings/"
+      },
+      {
+        "title": "Bibliography",
+        "url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/pages/readings/bibliography/"
+      },
+      {
+        "title": "Instructional Videos",
+        "url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/pages/instructional-videos/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/pages/assignments/"
+      },
+      {
+        "title": "Additional Resources",
+        "url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/pages/additional-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/pages/readings/"
+    },
+    {
+      "title": "Bibliography",
+      "url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/pages/readings/bibliography/"
+    },
+    {
+      "title": "Instructional Videos",
+      "url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/pages/instructional-videos/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/pages/assignments/"
+    },
+    {
+      "title": "Additional Resources",
+      "url": "https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/pages/additional-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Spatial Analysis",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

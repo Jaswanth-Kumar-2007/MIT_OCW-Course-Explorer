@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21w-794-graduate-technical-writing-workshop-january-iap-2019/",
+  "final_url": "https://ocw.mit.edu/courses/21w-794-graduate-technical-writing-workshop-january-iap-2019/",
+  "extracted_at": "2026-11-21T20:15:50.186238+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Graduate Technical Writing Workshop",
+    "course_number": "21W.794",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2019",
+    "level": "Graduate",
+    "description": "This course is designed to improve the student’s ability to communicate technical information. It covers the basics of working with sources, including summarizing and paraphrasing, synthesizing source materials, citing, quoting, and avoiding plagiarism. It also covers how to write an abstract and a literature …Show more This course is designed to improve the student’s ability to communicate technical information. It covers the basics of working with sources, including summarizing and paraphrasing, synthesizing source materials, citing, quoting, and avoiding plagiarism. It also covers how to write an abstract and a literature review. In addition, we will cover communication concepts, tools, and strategies that can help you understand how engineering texts work, and how you can make your texts work more effectively. This course is limited to MIT graduate engineering students based on results of the Graduate Writing Exam. Show less",
+    "instructors": [
+      "Caroline Beimford",
+      "Dr. Andreas Karatsolis",
+      "Dr. Suzanne T. Lane",
+      "Dr. Leslie Ann Roldan",
+      "Dr. Jessie Stickgold-Sarah"
+    ],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Academic Writing",
+      "Technical Writing"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus and Calendar | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus and Calendar",
+        "url": "https://ocw.mit.edu/courses/21w-794-graduate-technical-writing-workshop-january-iap-2019/pages/syllabus-and-calendar/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21w-794-graduate-technical-writing-workshop-january-iap-2019/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/21w-794-graduate-technical-writing-workshop-january-iap-2019/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21w-794-graduate-technical-writing-workshop-january-iap-2019/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus and Calendar",
+      "url": "https://ocw.mit.edu/courses/21w-794-graduate-technical-writing-workshop-january-iap-2019/pages/syllabus-and-calendar/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21w-794-graduate-technical-writing-workshop-january-iap-2019/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/21w-794-graduate-technical-writing-workshop-january-iap-2019/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21w-794-graduate-technical-writing-workshop-january-iap-2019/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Graduate Technical Writing Workshop",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

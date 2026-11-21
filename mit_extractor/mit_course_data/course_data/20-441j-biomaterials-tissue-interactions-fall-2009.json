@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/20-441j-biomaterials-tissue-interactions-fall-2009/",
+  "final_url": "https://ocw.mit.edu/courses/20-441j-biomaterials-tissue-interactions-fall-2009/",
+  "extracted_at": "2026-11-21T19:07:37.765087+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biological_Engineering",
+    "Health_Sciences_and_Technology",
+    "Material_Science_and_Engineering",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Biomaterials-Tissue Interactions",
+    "course_number": "20.441J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2009",
+    "level": "Graduate",
+    "description": "This course covers the principles of materials science and cell biology underlying the design of medical implants, artificial organs, and matrices for tissue engineering. Methods for biomaterials surface characterization and analysis of protein adsorption on biomaterials. Molecular and cellular interactions with …Show more This course covers the principles of materials science and cell biology underlying the design of medical implants, artificial organs, and matrices for tissue engineering. Methods for biomaterials surface characterization and analysis of protein adsorption on biomaterials. Molecular and cellular interactions with biomaterials are analyzed in terms of unit cell processes, such as matrix synthesis, degradation, and contraction. Mechanisms underlying wound healing and tissue remodeling following implantation in various organs. Tissue and organ regeneration. Design of implants and prostheses based on control of biomaterials-tissue interactions. Comparative analysis of intact, biodegradable, and bioreplaceable implants by reference to case studies. Criteria for restoration of physiological function for tissues and organs.Show less",
+    "instructors": [
+      "Prof. Ioannis Yannas",
+      "Prof. Myron Spector"
+    ],
+    "departments": [
+      "Biological_Engineering",
+      "Health_Sciences_and_Technology",
+      "Material_Science_and_Engineering",
+      "Mechanical_ENgineering",
+      "Biological Engineering",
+      "Mechanical Engineering",
+      "Materials Science and Engineering",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Biomaterials",
+      "Cell and Tissue Engineering",
+      "Science",
+      "Biology",
+      "Cell Biology"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/20-441j-biomaterials-tissue-interactions-fall-2009/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/20-441j-biomaterials-tissue-interactions-fall-2009/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/20-441j-biomaterials-tissue-interactions-fall-2009/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/20-441j-biomaterials-tissue-interactions-fall-2009/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/20-441j-biomaterials-tissue-interactions-fall-2009/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/20-441j-biomaterials-tissue-interactions-fall-2009/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/20-441j-biomaterials-tissue-interactions-fall-2009/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/20-441j-biomaterials-tissue-interactions-fall-2009/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/20-441j-biomaterials-tissue-interactions-fall-2009/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/20-441j-biomaterials-tissue-interactions-fall-2009/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Biomaterials-Tissue Interactions",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

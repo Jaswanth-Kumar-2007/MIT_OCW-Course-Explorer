@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-238-geometry-and-quantum-field-theory-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/18-238-geometry-and-quantum-field-theory-spring-2023/",
+  "extracted_at": "2026-11-21T18:46:08.452299+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Geometry and Quantum Field Theory",
+    "course_number": "18.238",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "Graduate",
+    "description": "The main goal of this course is to present the basic ideas of quantum field theory (QFT) in a completely rigorous and mathematical way. Topics of the course include generalities on classical and quantum mechanics and field theory, 0-dimensional QFT, 1-dimensional QFT, d-dimensional QFT, supergeometry and field theories …Show more The main goal of this course is to present the basic ideas of quantum field theory (QFT) in a completely rigorous and mathematical way. Topics of the course include generalities on classical and quantum mechanics and field theory, 0-dimensional QFT, 1-dimensional QFT, d-dimensional QFT, supergeometry and field theories with fermions, and an introduction to 2-dimensional conformal field theory.Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Algebra and Number Theory",
+      "Applied Mathematics",
+      "Topology and Geometry",
+      "Science",
+      "Physics",
+      "Quantum Mechanics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Open Textbooks Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Open Textbook | Lecture Notes | Homework"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-238-geometry-and-quantum-field-theory-spring-2023/pages/syllabus/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/18-238-geometry-and-quantum-field-theory-spring-2023/resources/mit18_238_s23_lec_full_pdf/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/18-238-geometry-and-quantum-field-theory-spring-2023/lists/lecture-notes/"
+      },
+      {
+        "title": "Homework",
+        "url": "https://ocw.mit.edu/courses/18-238-geometry-and-quantum-field-theory-spring-2023/pages/problem-sets/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-238-geometry-and-quantum-field-theory-spring-2023/pages/syllabus/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/18-238-geometry-and-quantum-field-theory-spring-2023/resources/mit18_238_s23_lec_full_pdf/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-238-geometry-and-quantum-field-theory-spring-2023/lists/lecture-notes/"
+    },
+    {
+      "title": "Homework",
+      "url": "https://ocw.mit.edu/courses/18-238-geometry-and-quantum-field-theory-spring-2023/pages/problem-sets/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Geometry and Quantum Field Theory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-812-general-circulation-of-the-earths-atmosphere-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/12-812-general-circulation-of-the-earths-atmosphere-fall-2005/",
+  "extracted_at": "2026-11-21T18:00:34.596453+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "General Circulation of the Earth's Atmosphere",
+    "course_number": "12.812",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course examines diagnostic studies of the Earth’s atmosphere and discusses their implications for the theory of the structure and general circulation of the Earth’s atmosphere. It includes some discussion of the validation and use of general circulation models as atmospheric analogs.",
+    "instructors": [],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Environmental Engineering",
+      "Hydrology and Water Resource Systems",
+      "Ocean Engineering",
+      "Hydrodynamics",
+      "Science",
+      "Earth Science",
+      "Atmospheric Science",
+      "Geophysics",
+      "Oceanography"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Exams | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-812-general-circulation-of-the-earths-atmosphere-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/12-812-general-circulation-of-the-earths-atmosphere-fall-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/12-812-general-circulation-of-the-earths-atmosphere-fall-2005/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/12-812-general-circulation-of-the-earths-atmosphere-fall-2005/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-812-general-circulation-of-the-earths-atmosphere-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/12-812-general-circulation-of-the-earths-atmosphere-fall-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/12-812-general-circulation-of-the-earths-atmosphere-fall-2005/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/12-812-general-circulation-of-the-earths-atmosphere-fall-2005/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "General Circulation of the Earth's Atmosphere",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

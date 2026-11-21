@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/10-01-ethics-for-engineers-artificial-intelligence-spring-2020/",
+  "final_url": "https://ocw.mit.edu/courses/10-01-ethics-for-engineers-artificial-intelligence-spring-2020/",
+  "extracted_at": "2026-11-21T17:40:05.666496+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics",
+    "CHemical_ENgineering",
+    "Civil_and_Environmental_ENgineering",
+    "Electrical_Engineering_and_Computer_Science",
+    "Mechanical_ENgineering",
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Ethics for Engineers: Artificial Intelligence",
+    "course_number": "10.01",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2020",
+    "level": "Undergraduate",
+    "description": "Artificial Intelligence (AI), and the algorithmic judgment at its core, is developing at breakneck speed. This version of the popular Ethics for Engineers course focuses on the ethics issues involved in the latest developments of computer science.",
+    "instructors": [
+      "Prof. Bernhardt Trout",
+      "Daniel Doneson"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "CHemical_ENgineering",
+      "Civil_and_Environmental_ENgineering",
+      "Electrical_Engineering_and_Computer_Science",
+      "Mechanical_ENgineering",
+      "Nuclear_Science_and_ENgineering",
+      "Chemical Engineering",
+      "Civil and Environmental Engineering",
+      "Mechanical Engineering",
+      "Nuclear Science and Engineering",
+      "Electrical Engineering and Computer Science",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Humanities",
+      "Philosophy",
+      "Ethics"
+    ],
+    "learning_resource_types": [
+      "Projects Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Viewings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/10-01-ethics-for-engineers-artificial-intelligence-spring-2020/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Viewings",
+        "url": "https://ocw.mit.edu/courses/10-01-ethics-for-engineers-artificial-intelligence-spring-2020/pages/readings-and-viewings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/10-01-ethics-for-engineers-artificial-intelligence-spring-2020/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/10-01-ethics-for-engineers-artificial-intelligence-spring-2020/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Viewings",
+      "url": "https://ocw.mit.edu/courses/10-01-ethics-for-engineers-artificial-intelligence-spring-2020/pages/readings-and-viewings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/10-01-ethics-for-engineers-artificial-intelligence-spring-2020/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Ethics for Engineers: Artificial Intelligence",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

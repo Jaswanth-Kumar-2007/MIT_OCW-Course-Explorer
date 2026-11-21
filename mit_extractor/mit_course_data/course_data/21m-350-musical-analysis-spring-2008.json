@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-350-musical-analysis-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/21m-350-musical-analysis-spring-2008/",
+  "extracted_at": "2026-11-21T20:00:38.472362+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Musical Analysis",
+    "course_number": "21M.350",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "This class is an introduction to the analysis of tonal music. Students develop analytical techniques based upon concepts learned in 21M.301-21M.302. Students study rhythm and form, harmony, line and motivic relationships at local and large scale levels of musical structure. Three papers (totaling 20 pages, one to be …Show more This class is an introduction to the analysis of tonal music. Students develop analytical techniques based upon concepts learned in 21M.301-21M.302. Students study rhythm and form, harmony, line and motivic relationships at local and large scale levels of musical structure. Three papers (totaling 20 pages, one to be revised) and one oral presentation are required.Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Music",
+      "Music Theory"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Music | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-350-musical-analysis-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Music",
+        "url": "https://ocw.mit.edu/courses/21m-350-musical-analysis-spring-2008/pages/readings-and-music/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-350-musical-analysis-spring-2008/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/21m-350-musical-analysis-spring-2008/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-350-musical-analysis-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Music",
+      "url": "https://ocw.mit.edu/courses/21m-350-musical-analysis-spring-2008/pages/readings-and-music/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-350-musical-analysis-spring-2008/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/21m-350-musical-analysis-spring-2008/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Musical Analysis",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

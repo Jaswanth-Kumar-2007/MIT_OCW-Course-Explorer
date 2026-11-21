@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/",
+  "extracted_at": "2026-11-21T20:25:55.221778+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "Ethics of Technology",
+    "course_number": "24.131",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "Undergraduate",
+    "description": "This course introduces the tools of philosophical ethics through application to contemporary issues concerning technology. It takes up current debates on topics such as privacy and surveillance, algorithmic bias, the promise and peril of artificial intelligence, automation and the future of work, and threats to …Show more This course introduces the tools of philosophical ethics through application to contemporary issues concerning technology. It takes up current debates on topics such as privacy and surveillance, algorithmic bias, the promise and peril of artificial intelligence, automation and the future of work, and threats to democracy in the digital age from the perspective of users, practitioners, and regulatory/governing bodies.Show less",
+    "instructors": [],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Linguistics and Philosophy"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Human-Computer Interfaces",
+      "Humanities",
+      "Philosophy",
+      "Ethics",
+      "Social Science",
+      "Legal Studies",
+      "Public Administration",
+      "Science and Technology Policy"
+    ],
+    "learning_resource_types": [
+      "Readings Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/assignments/"
+      },
+      {
+        "title": "Short Writing Assignment 1",
+        "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/short-writing-assignment-1/"
+      },
+      {
+        "title": "Short Writing Assignment 2",
+        "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/short-writing-assignment-2/"
+      },
+      {
+        "title": "Short Writing Assignment 3",
+        "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/short-writing-assignment-3/"
+      },
+      {
+        "title": "Final Essay",
+        "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/final-essay/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/assignments/"
+    },
+    {
+      "title": "Short Writing Assignment 1",
+      "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/short-writing-assignment-1/"
+    },
+    {
+      "title": "Short Writing Assignment 2",
+      "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/short-writing-assignment-2/"
+    },
+    {
+      "title": "Short Writing Assignment 3",
+      "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/short-writing-assignment-3/"
+    },
+    {
+      "title": "Final Essay",
+      "url": "https://ocw.mit.edu/courses/24-131-ethics-of-technology-spring-2023/pages/final-essay/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Ethics of Technology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

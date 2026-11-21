@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/mas-963-technological-tools-for-school-reform-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/mas-963-technological-tools-for-school-reform-fall-2005/",
+  "extracted_at": "2026-11-21T23:01:53.538510+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Media_Arts_and_Sciences"
+  ],
+  "course_information": {
+    "title": "Technological Tools for School Reform",
+    "course_number": "MAS.963",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course explores the potential impact of modern technologies on the school reforms debate. The first part of the course provides an overview of the current state of the school reform debate and reviews the ideas in the progressive school reform movement, as well as examining the new public charter school in …Show more This course explores the potential impact of modern technologies on the school reforms debate. The first part of the course provides an overview of the current state of the school reform debate and reviews the ideas in the progressive school reform movement, as well as examining the new public charter school in Cambridge as a case study. The second part of the course requires critical study of research projects that hold promise as inspirations and guidelines for concrete multidisciplinary activities and curriculum for progressive charter schools. The course concludes with a discussion of the challenges in scaling the successful innovations in school reform to new contexts.Show less",
+    "instructors": [],
+    "departments": [
+      "Media_Arts_and_Sciences",
+      "Media Arts and Sciences"
+    ],
+    "topics": [
+      "Teaching and Education",
+      "Curriculum and Teaching",
+      "Education Policy",
+      "Educational Technology"
+    ],
+    "learning_resource_types": [
+      "Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/mas-963-technological-tools-for-school-reform-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/mas-963-technological-tools-for-school-reform-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/mas-963-technological-tools-for-school-reform-fall-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/mas-963-technological-tools-for-school-reform-fall-2005/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/mas-963-technological-tools-for-school-reform-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/mas-963-technological-tools-for-school-reform-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/mas-963-technological-tools-for-school-reform-fall-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/mas-963-technological-tools-for-school-reform-fall-2005/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Technological Tools for School Reform",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

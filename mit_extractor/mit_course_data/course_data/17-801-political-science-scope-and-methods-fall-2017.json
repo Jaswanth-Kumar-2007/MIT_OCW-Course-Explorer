@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/",
+  "final_url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/",
+  "extracted_at": "2026-11-21T18:35:54.003142+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Political Science Scope and Methods",
+    "course_number": "17.801",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2017",
+    "level": "Undergraduate",
+    "description": "This course is designed to provide an introduction to a variety of empirical research methods used by political scientists. The primary aims of the course are to make you a more sophisticated consumer of diverse empirical research and to allow you to conduct advanced independent work in your junior and senior years. …Show more This course is designed to provide an introduction to a variety of empirical research methods used by political scientists. The primary aims of the course are to make you a more sophisticated consumer of diverse empirical research and to allow you to conduct advanced independent work in your junior and senior years. This is not a course in data analysis. Rather, it is a course on how to approach political science research.Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science",
+      "Political Science"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Calendar and Assignments | Readings | Lecture Slides | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/pages/syllabus/"
+      },
+      {
+        "title": "Hints For Writing Papers",
+        "url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/pages/calendar/hints-for-writing-papers/"
+      },
+      {
+        "title": "Hints for Making Presentations",
+        "url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/pages/calendar/hints-for-making-presentations/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/pages/readings/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/pages/lecture-slides/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/pages/syllabus/"
+    },
+    {
+      "title": "Hints For Writing Papers",
+      "url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/pages/calendar/hints-for-writing-papers/"
+    },
+    {
+      "title": "Hints for Making Presentations",
+      "url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/pages/calendar/hints-for-making-presentations/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/pages/readings/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/pages/lecture-slides/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/17-801-political-science-scope-and-methods-fall-2017/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Political Science Scope and Methods",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

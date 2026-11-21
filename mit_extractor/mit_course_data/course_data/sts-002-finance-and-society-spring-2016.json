@@ -1,0 +1,130 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/",
+  "final_url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/",
+  "extracted_at": "2026-11-21T23:09:22.630712+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Finance and Society",
+    "course_number": "STS.002",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "This course provides students with a broad historical and social-scientific introduction to a central aspect of modern economic life: Finance. By drawing upon a variety of disciplinary perspectives from the humanities and social sciences, the course offers a multi-dimentional picture of finance, not only as an economic …Show more This course provides students with a broad historical and social-scientific introduction to a central aspect of modern economic life: Finance. By drawing upon a variety of disciplinary perspectives from the humanities and social sciences, the course offers a multi-dimentional picture of finance, not only as an economic phenomenon, but as a political, cultural, intellectual, material, and technological one. The course offers an introduction to foundational financial concepts and technologies, and will help students understand finance as a complex and multifaceted phenomenon. This course also provides students with the opportunity to improve skills in written communication, and to learn tools for historical analysis and textual interpretation.Show less",
+    "instructors": [],
+    "departments": [
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Business",
+      "Finance",
+      "Humanities",
+      "History",
+      "History of Science and Technology",
+      "World History",
+      "Social Science",
+      "Economics",
+      "Society"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/assignments/"
+      },
+      {
+        "title": "Paper 1",
+        "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/assignments/paper-1-after-the-fall/"
+      },
+      {
+        "title": "Paper 2",
+        "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/assignments/paper-2-finances-role-in-society/"
+      },
+      {
+        "title": "Rewrite of Paper 1 or 2",
+        "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/assignments/reflect-rethink-rewrite/"
+      },
+      {
+        "title": "Paper 3",
+        "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/assignments/paper-3-finance-in-contemporary-culture-and-society/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/assignments/"
+    },
+    {
+      "title": "Paper 1",
+      "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/assignments/paper-1-after-the-fall/"
+    },
+    {
+      "title": "Paper 2",
+      "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/assignments/paper-2-finances-role-in-society/"
+    },
+    {
+      "title": "Rewrite of Paper 1 or 2",
+      "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/assignments/reflect-rethink-rewrite/"
+    },
+    {
+      "title": "Paper 3",
+      "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/assignments/paper-3-finance-in-contemporary-culture-and-society/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/sts-002-finance-and-society-spring-2016/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Finance and Society",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

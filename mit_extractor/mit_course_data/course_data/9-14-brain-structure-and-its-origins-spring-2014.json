@@ -1,0 +1,139 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/",
+  "final_url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/",
+  "extracted_at": "2026-11-21T22:19:39.414709+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Brain Structure and Its Origins",
+    "course_number": "9.14",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "This course provides an outline of vertebrate functional neuroanatomy, aided by studies of comparative neuroanatomy and evolution, and by studies of brain development. Topics include early steps to a central nervous system, basic patterns of brain and spinal cord connections, regional development and differentiation, …Show more This course provides an outline of vertebrate functional neuroanatomy, aided by studies of comparative neuroanatomy and evolution, and by studies of brain development. Topics include early steps to a central nervous system, basic patterns of brain and spinal cord connections, regional development and differentiation, regeneration, motor and sensory pathways and structures, systems underlying motivations, innate action patterns, formation of habits, and various cognitive functions. In addition, lab techniques are reviewed and students perform brain dissections.Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Anatomy and Physiology",
+      "Science",
+      "Biology",
+      "Neurobiology",
+      "Neuroscience",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Instructor Insights Lecture Audio Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings and Study Questions | Lecture Notes | Audio Lectures | Assignments | Exams | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings and Study Questions",
+        "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/readings/"
+      },
+      {
+        "title": "Recommended Readings",
+        "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/readings/recommended-readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/lecture-notes/"
+      },
+      {
+        "title": "Audio Lectures",
+        "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/video_galleries/audio-lectures/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings and Study Questions",
+      "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/readings/"
+    },
+    {
+      "title": "Recommended Readings",
+      "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/readings/recommended-readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/lecture-notes/"
+    },
+    {
+      "title": "Audio Lectures",
+      "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/video_galleries/audio-lectures/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Brain Structure and Its Origins",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

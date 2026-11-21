@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/7-27-principles-of-human-disease-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/7-27-principles-of-human-disease-spring-2006/",
+  "extracted_at": "2026-11-21T22:05:32.056524+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biology"
+  ],
+  "course_information": {
+    "title": "Principles of Human Disease",
+    "course_number": "7.27",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This course covers current understanding of, and modern approaches to human disease, emphasizing the molecular and cellular basis of both genetic disease and cancer. Topics include: The Genetics of Simple and Complex Traits; Karyotypic Analysis and Positional Cloning; Genetic Diagnosis; The Roles of Oncogenes and Tumor …Show more This course covers current understanding of, and modern approaches to human disease, emphasizing the molecular and cellular basis of both genetic disease and cancer. Topics include: The Genetics of Simple and Complex Traits; Karyotypic Analysis and Positional Cloning; Genetic Diagnosis; The Roles of Oncogenes and Tumor Suppressors in Tumor Initiation, Progression, and Treatment; The Interaction between Genetics and Environment; Animal Models of Human Disease; Cancer; and Conventional and Gene Therapy Treatment Strategies.Show less",
+    "instructors": [
+      "Prof. David Housman",
+      "Prof. Jacqueline Lees"
+    ],
+    "departments": [
+      "Biology"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Cancer",
+      "Pathology and Pathophysiology"
+    ],
+    "learning_resource_types": [
+      "Problem Sets Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/7-27-principles-of-human-disease-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/7-27-principles-of-human-disease-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/7-27-principles-of-human-disease-spring-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/7-27-principles-of-human-disease-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/7-27-principles-of-human-disease-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/7-27-principles-of-human-disease-spring-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Principles of Human Disease",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

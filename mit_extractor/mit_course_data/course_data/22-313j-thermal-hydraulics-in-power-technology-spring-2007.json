@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-313j-thermal-hydraulics-in-power-technology-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/22-313j-thermal-hydraulics-in-power-technology-spring-2007/",
+  "extracted_at": "2026-11-21T20:20:09.377200+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "CHemical_ENgineering",
+    "Mechanical_ENgineering",
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Thermal Hydraulics in Power Technology",
+    "course_number": "22.313J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "This course covers the thermo-fluid dynamic phenomena and analysis methods for conventional and nuclear power stations. Specific topics include: kinematics and dynamics of two-phase flows; steam separation; boiling, instabilities, and critical conditions; single-channel transient analysis; multiple channels connected …Show more This course covers the thermo-fluid dynamic phenomena and analysis methods for conventional and nuclear power stations. Specific topics include: kinematics and dynamics of two-phase flows; steam separation; boiling, instabilities, and critical conditions; single-channel transient analysis; multiple channels connected at plena; loop analysis including single and two-phase natural circulation; and subchannel analysis.Show less",
+    "instructors": [],
+    "departments": [
+      "CHemical_ENgineering",
+      "Mechanical_ENgineering",
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering",
+      "Mechanical Engineering",
+      "Chemical Engineering"
+    ],
+    "topics": [
+      "Energy",
+      "Fossil Fuels",
+      "Nuclear Energy",
+      "Engineering",
+      "Mechanical Engineering",
+      "Fluid Mechanics",
+      "Nuclear Engineering",
+      "Science",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-313j-thermal-hydraulics-in-power-technology-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/22-313j-thermal-hydraulics-in-power-technology-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/22-313j-thermal-hydraulics-in-power-technology-spring-2007/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/22-313j-thermal-hydraulics-in-power-technology-spring-2007/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-313j-thermal-hydraulics-in-power-technology-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/22-313j-thermal-hydraulics-in-power-technology-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/22-313j-thermal-hydraulics-in-power-technology-spring-2007/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/22-313j-thermal-hydraulics-in-power-technology-spring-2007/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Thermal Hydraulics in Power Technology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-9-010-bcs-tutorials-optimizing-the-full-stack-for-generative-image-and-video-models-fall-2025/",
+  "final_url": "https://ocw.mit.edu/courses/res-9-010-bcs-tutorials-optimizing-the-full-stack-for-generative-image-and-video-models-fall-2025/",
+  "extracted_at": "2026-11-21T23:08:15.386242+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Brain and Cognitive Sciences Computational Tutorial: Optimizing the Full Stack for Generative Image and Video Models",
+    "course_number": "RES.9-010",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2025",
+    "level": "NA",
+    "description": "This tutorial covers optimization strategies for diffusion models used in image and video generation; topics include architecture design, hardware efficiency, and inference techniques. Speaker: Sayak Paul, Hugging Face. This tutorial is part of a seminar series led by graduate students and postdocs in the MIT …Show more This tutorial covers optimization strategies for diffusion models used in image and video generation; topics include architecture design, hardware efficiency, and inference techniques. Speaker: Sayak Paul, Hugging Face. This tutorial is part of a seminar series led by graduate students and postdocs in the MIT Department of Brain and Cognitive Sciences (BCS) from 2015 to the present, featuring topics relevant to research on intelligence in neuroscience, cognitive science, and artificial intelligence. The tutorials are aimed at participants who have some computational background but are not experts on these topics. This series was organized by Sol Markman and Ajani Stewart, graduate students in the Department of Brain and Cognitive Sciences. Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Tutorial Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Fall 2025 Seminar"
+      }
+    ],
+    "links": [
+      {
+        "title": "Fall 2025 Seminar",
+        "url": "https://ocw.mit.edu/courses/res-9-010-bcs-tutorials-optimizing-the-full-stack-for-generative-image-and-video-models-fall-2025/pages/fall-2025-seminar-optimizing-the-full-stack-for-generative-image-and-video-models/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Fall 2025 Seminar",
+      "url": "https://ocw.mit.edu/courses/res-9-010-bcs-tutorials-optimizing-the-full-stack-for-generative-image-and-video-models-fall-2025/pages/fall-2025-seminar-optimizing-the-full-stack-for-generative-image-and-video-models/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Brain and Cognitive Sciences Computational Tutorial: Optimizing the Full Stack for Generative Image and Video Models",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

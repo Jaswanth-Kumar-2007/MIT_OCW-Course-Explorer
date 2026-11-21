@@ -1,0 +1,27 @@
+{
+  "department": "Concourse",
+  "source_html": "Concourse.html",
+  "total_courses": 5,
+  "courses": [
+    {
+      "title": "Philosophy of Love",
+      "url": "https://ocw.mit.edu/courses/cc-112-philosophy-of-love-spring-2013/"
+    },
+    {
+      "title": "Prohibition and Permission",
+      "url": "https://ocw.mit.edu/courses/cc-s10-prohibition-and-permission-spring-2007/"
+    },
+    {
+      "title": "History and Philosophy of Mechanics: Newton's Principia Mathematica",
+      "url": "https://ocw.mit.edu/courses/cc-s10-history-and-philosophy-of-mechanics-newtons-principia-mathematica-fall-2011/"
+    },
+    {
+      "title": "Making Books: The Renaissance and Today",
+      "url": "https://ocw.mit.edu/courses/21h-343j-making-books-the-renaissance-and-today-spring-2016/"
+    },
+    {
+      "title": "Modern Conceptions of Freedom",
+      "url": "https://ocw.mit.edu/courses/cc-111-modern-conceptions-of-freedom-spring-2013/"
+    }
+  ]
+}

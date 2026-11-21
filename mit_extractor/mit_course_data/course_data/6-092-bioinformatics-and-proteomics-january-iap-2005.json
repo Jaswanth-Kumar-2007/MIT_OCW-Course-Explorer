@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-092-bioinformatics-and-proteomics-january-iap-2005/",
+  "final_url": "https://ocw.mit.edu/courses/6-092-bioinformatics-and-proteomics-january-iap-2005/",
+  "extracted_at": "2026-11-21T21:19:39.203701+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Bioinformatics and Proteomics",
+    "course_number": "6.092",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This interdisciplinary course provides a hands-on approach to students in the topics of bioinformatics and proteomics. Lectures and labs cover sequence analysis, microarray expression analysis, Bayesian methods, control theory, scale-free networks, and biotechnology applications. Designed for those with a computational …Show more This interdisciplinary course provides a hands-on approach to students in the topics of bioinformatics and proteomics. Lectures and labs cover sequence analysis, microarray expression analysis, Bayesian methods, control theory, scale-free networks, and biotechnology applications. Designed for those with a computational and/or engineering background, it will include current real-world examples, actual implementations, and engineering design issues. Where applicable, engineering issues from signal processing, network theory, machine learning, robotics and other domains will be expounded upon.Show less",
+    "instructors": [
+      "Prof. Gil Alterovitz",
+      "Prof. Manolis Kellis",
+      "Prof. Marco Ramoni"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Computational Biology",
+      "Computer Science",
+      "Data Mining",
+      "Science",
+      "Biology",
+      "Proteomics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Labs | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-092-bioinformatics-and-proteomics-january-iap-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-092-bioinformatics-and-proteomics-january-iap-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-092-bioinformatics-and-proteomics-january-iap-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/6-092-bioinformatics-and-proteomics-january-iap-2005/pages/labs/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/6-092-bioinformatics-and-proteomics-january-iap-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-092-bioinformatics-and-proteomics-january-iap-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-092-bioinformatics-and-proteomics-january-iap-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-092-bioinformatics-and-proteomics-january-iap-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/6-092-bioinformatics-and-proteomics-january-iap-2005/pages/labs/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/6-092-bioinformatics-and-proteomics-january-iap-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Bioinformatics and Proteomics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,315 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f8fa;
+  color: #172033;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page {
+  max-width: 1150px;
+  margin: auto;
+  padding: 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0 25px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.brand {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.catalogue-count {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 10px 55px;
+}
+
+.eyebrow {
+  color: #a51c30;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 64px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin: 20px 0;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.search-box {
+  max-width: 760px;
+  margin: 32px auto 12px;
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 1px solid #dce1e8;
+  border-radius: 13px;
+  padding: 8px 16px;
+  box-shadow: 0 8px 30px #1720330a;
+}
+
+.search-box:focus-within {
+  border-color: #a51c30;
+  box-shadow: 0 0 0 3px #a51c3015;
+}
+
+.search-box > span {
+  font-size: 28px;
+  color: #64748b;
+  margin-right: 12px;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  padding: 13px 0;
+  background: transparent;
+  color: #172033;
+}
+
+.search-box button,
+.back-button {
+  border: 0;
+  background: #f1f3f6;
+  border-radius: 7px;
+  padding: 9px 13px;
+  cursor: pointer;
+}
+
+.search-hint {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.results-section {
+  padding: 20px 0;
+}
+
+.results-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.results-heading h2 {
+  font-size: 20px;
+}
+
+.results-heading span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.course-list {
+  display: grid;
+  gap: 12px;
+}
+
+.course-card {
+  display: grid;
+  grid-template-columns: 36px 1fr 140px;
+  gap: 18px;
+  align-items: center;
+  padding: 22px;
+  background: white;
+  border: 1px solid #e8ebef;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.course-card:hover {
+  border-color: #a51c30;
+  transform: translateY(-2px);
+}
+
+.rank {
+  color: #94a3b8;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.course-code {
+  color: #a51c30;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.course-content h3 {
+  margin: 7px 0;
+  font-size: 18px;
+}
+
+.course-content p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.matched-terms {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.matched-terms span {
+  background: #f1f3f6;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 11px;
+  color: #475569;
+}
+
+.match {
+  text-align: right;
+}
+
+.match strong {
+  display: block;
+  font-size: 23px;
+  color: #a51c30;
+}
+
+.match > span {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.match-bar {
+  height: 5px;
+  margin-top: 9px;
+  background: #e9edf2;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.match-bar div {
+  height: 100%;
+  background: #a51c30;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 55px 15px;
+  color: #64748b;
+}
+
+.empty-state h3 {
+  color: #172033;
+}
+
+.empty-icon {
+  font-size: 45px;
+}
+
+footer {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 12px;
+  padding: 40px 0 20px;
+}
+
+.center {
+  min-height: 100vh;
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+}
+
+.error {
+  color: #a51c30;
+}
+
+.detail-card {
+  margin-top: 25px;
+  background: white;
+  border: 1px solid #e8ebef;
+  border-radius: 12px;
+  padding: 35px;
+}
+
+.detail-card h1 {
+  font-size: 35px;
+}
+
+.detail-section {
+  border-top: 1px solid #e8ebef;
+  padding: 20px 0;
+}
+
+.detail-section p {
+  white-space: pre-wrap;
+  line-height: 1.7;
+  color: #475569;
+}
+
+.course-url a {
+  color: #a51c30;
+}
+
+.json-view {
+  padding: 20px;
+  overflow-x: auto;
+  background: #f1f3f6;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+@media (max-width: 650px) {
+  .page {
+    padding: 15px;
+  }
+
+  .hero {
+    padding-top: 50px;
+  }
+
+  .course-card {
+    grid-template-columns: 25px 1fr;
+    padding: 15px;
+  }
+
+  .match {
+    grid-column: 2;
+    text-align: left;
+    max-width: 150px;
+  }
+
+  .detail-card {
+    padding: 20px;
+  }
+}

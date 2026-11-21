@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/",
+  "extracted_at": "2026-11-21T20:26:58.179437+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "Meta-ethics",
+    "course_number": "24.230",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "This course considers a range of philosophical questions about the foundations of morality, such as whether and in what sense morality is objective, the nature of moral discourse, and how we can come to know right from wrong.",
+    "instructors": [],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Linguistics and Philosophy"
+    ],
+    "topics": [
+      "Humanities",
+      "Philosophy",
+      "Ethics"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/assignments/"
+      },
+      {
+        "title": "Grading Criteria",
+        "url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/assignments/grading-criteria/"
+      },
+      {
+        "title": "Reading Responses",
+        "url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/assignments/reading-responses/"
+      },
+      {
+        "title": "Papers",
+        "url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/assignments/papers/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/assignments/"
+    },
+    {
+      "title": "Grading Criteria",
+      "url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/assignments/grading-criteria/"
+    },
+    {
+      "title": "Reading Responses",
+      "url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/assignments/reading-responses/"
+    },
+    {
+      "title": "Papers",
+      "url": "https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/assignments/papers/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Meta-ethics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

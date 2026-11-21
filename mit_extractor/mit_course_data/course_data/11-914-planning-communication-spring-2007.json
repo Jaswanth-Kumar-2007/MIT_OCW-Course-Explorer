@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-914-planning-communication-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/11-914-planning-communication-spring-2007/",
+  "extracted_at": "2026-11-21T17:50:47.932150+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Planning Communication",
+    "course_number": "11.914",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "This three-week module, centered on a focal case, represents the second part of the Department’s introduction to the challenges of reflection and action in professional planning practice. As such, it builds on the concepts and tools in 11.201 and 11.202 in the fall semester. Working in teams, students will …Show more This three-week module, centered on a focal case, represents the second part of the Department’s introduction to the challenges of reflection and action in professional planning practice. As such, it builds on the concepts and tools in 11.201 and 11.202 in the fall semester. Working in teams, students will deliver a 20-minute oral briefing, with an additional 10 minutes for questions and comments, in the last week of the class (as detailed on the assignment and posted course schedule). The teams will brief invited guests (“briefees”) taking the roles of decision makers. DUSP faculty and fellow students may also be in attendance.Show less",
+    "instructors": [
+      "Prof. Deborah Kobes",
+      "Prof. Langley Keyes",
+      "Prof. Susan Silberberg",
+      "Prof. Xavier de Souza Briggs"
+    ],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Social Science",
+      "Communication",
+      "Sociology",
+      "Community Development",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Presentation Assignments Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-914-planning-communication-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-914-planning-communication-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-914-planning-communication-spring-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-914-planning-communication-spring-2007/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/11-914-planning-communication-spring-2007/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-914-planning-communication-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-914-planning-communication-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-914-planning-communication-spring-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-914-planning-communication-spring-2007/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/11-914-planning-communication-spring-2007/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Planning Communication",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

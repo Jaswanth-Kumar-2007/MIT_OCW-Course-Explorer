@@ -1,0 +1,120 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/",
+  "extracted_at": "2026-11-21T18:34:36.371429+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology",
+    "Gloabl_STudies_and_Languages",
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Introduction to Latin American Studies",
+    "course_number": "17.55J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "Interdisciplinary introduction to contemporary Latin America, drawing on films, literature, popular press accounts, and scholarly research. Topics include economic development, ethnic and racial identity, religion, revolution, democracy, transitional justice, and the rule of law. Examples draw on a range of countries …Show more Interdisciplinary introduction to contemporary Latin America, drawing on films, literature, popular press accounts, and scholarly research. Topics include economic development, ethnic and racial identity, religion, revolution, democracy, transitional justice, and the rule of law. Examples draw on a range of countries in the region, especially Mexico, Chile, and Brazil. Includes a heavy oral participation component, with regular breakout groups, formal class presentations on pressing social issues (such as criminal justice and land tenure), and a structured class debate.Show less",
+    "instructors": [],
+    "departments": [
+      "Anthropology",
+      "Gloabl_STudies_and_Languages",
+      "Political_Science",
+      "Political Science",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Political Science",
+      "Society",
+      "Latin and Caribbean Studies",
+      "The Developing World"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/pages/exams/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/pages/exams/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/17-55j-introduction-to-latin-american-studies-fall-2006/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Latin American Studies",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

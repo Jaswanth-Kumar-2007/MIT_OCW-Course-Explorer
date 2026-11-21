@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/",
+  "final_url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/",
+  "extracted_at": "2026-11-21T19:57:43.983682+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Beethoven to Mahler",
+    "course_number": "21M.250",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "This course surveys Romantic musical genres including song, choral music, opera, piano sonata, character cycle, concerto, symphony, and symphonic poem, including the composers Beethoven, Schubert, Berlioz, Chopin, Brahms, Wagner, Verdi, Tchaikovsky, and Mahler. Written essays and oral presentations are based on live …Show more This course surveys Romantic musical genres including song, choral music, opera, piano sonata, character cycle, concerto, symphony, and symphonic poem, including the composers Beethoven, Schubert, Berlioz, Chopin, Brahms, Wagner, Verdi, Tchaikovsky, and Mahler. Written essays and oral presentations are based on live performances as well as listening and reading assignments.Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Music",
+      "Music History"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Listening and Scores | Lecture Notes | Assignments | Study Materials | Beethoven Concert"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/readings/"
+      },
+      {
+        "title": "Listening and Scores",
+        "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/listening-and-scores/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/study-materials/"
+      },
+      {
+        "title": "Beethoven Concert",
+        "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/beethoven-concert/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/readings/"
+    },
+    {
+      "title": "Listening and Scores",
+      "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/listening-and-scores/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/study-materials/"
+    },
+    {
+      "title": "Beethoven Concert",
+      "url": "https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/beethoven-concert/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Beethoven to Mahler",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

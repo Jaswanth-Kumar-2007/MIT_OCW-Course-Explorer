@@ -1,0 +1,119 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/",
+  "extracted_at": "2026-11-21T21:54:22.991208+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics",
+    "Electrical_Engineering_and_Computer_Science",
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Inventions and Patents",
+    "course_number": "6.901",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course explores the history of private and public rights in scientific discoveries and applied engineering, leading to the development of worldwide patent systems. The classes of invention protectable under the patent laws of the U.S., including the procedures in protecting inventions in the Patent Office and the …Show more This course explores the history of private and public rights in scientific discoveries and applied engineering, leading to the development of worldwide patent systems. The classes of invention protectable under the patent laws of the U.S., including the procedures in protecting inventions in the Patent Office and the courts will be examined. A review of past cases involving inventions and patents in: the chemical process industry and medical pharmaceutical, biological, and genetic-engineering fields; devices in the mechanical, ocean exploration, civil, and/or aeronautical fields; the electrical, computer, software, and electronic areas, including key radio, solid-state, computer and software inventions; and also software protection afforded under copyright laws. Periodic joint real-time class sessions and discussions by video-audio Internet conferencing, with other universities will also be conducted. Show less",
+    "instructors": [],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Electrical_Engineering_and_Computer_Science",
+      "Material_Science_and_Engineering",
+      "Electrical Engineering and Computer Science",
+      "Materials Science and Engineering",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Business",
+      "Entrepreneurship",
+      "Innovation",
+      "Social Science",
+      "Legal Studies"
+    ],
+    "learning_resource_types": [
+      "Open Textbooks Student Work"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Open Textbook | Assignments | Projects | Related Resources | Pedagogy"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/resources/mit6_901_f05_coursetextbook_pdf/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/pages/related-resources/"
+      },
+      {
+        "title": "Pedagogy",
+        "url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/pages/pedagogy/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/resources/mit6_901_f05_coursetextbook_pdf/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/pages/related-resources/"
+    },
+    {
+      "title": "Pedagogy",
+      "url": "https://ocw.mit.edu/courses/6-901-inventions-and-patents-fall-2005/pages/pedagogy/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Inventions and Patents",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

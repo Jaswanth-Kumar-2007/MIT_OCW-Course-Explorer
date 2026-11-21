@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-753-geodynamics-seminar-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/12-753-geodynamics-seminar-spring-2005/",
+  "extracted_at": "2026-11-21T17:59:39.480071+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Geodynamics Seminar",
+    "course_number": "12.753",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "In this year’s seminar, we will embark on a scientific journey through some of the most controversial topics about the origin and formation of our home planet. This journey will take us to other planetary bodies - even to other solar systems - as we immerse ourselves in observations and theories from the …Show more In this year’s seminar, we will embark on a scientific journey through some of the most controversial topics about the origin and formation of our home planet. This journey will take us to other planetary bodies - even to other solar systems - as we immerse ourselves in observations and theories from the microscopic to the universe scale. The seminar will be organized around three broad questions: How was the Earth formed? What did early Earth look like? When did living organisms first appear on Earth? Experts in meteorites, geology of other planets, thermodynamics and tracers of living organisms, and theories of formation and evolution of planets, including early atmosphere and oceans, will come to WHOI and help us address these questions. Show less",
+    "instructors": [
+      "Prof. Glenn Gaetani",
+      "Prof. Laurent Montesi"
+    ],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Geology",
+      "Geophysics",
+      "Planetary Science"
+    ],
+    "learning_resource_types": [
+      "Image Gallery Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Projects | Image Gallery"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-753-geodynamics-seminar-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/12-753-geodynamics-seminar-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/12-753-geodynamics-seminar-spring-2005/pages/projects/"
+      },
+      {
+        "title": "Image Gallery",
+        "url": "https://ocw.mit.edu/courses/12-753-geodynamics-seminar-spring-2005/pages/image-gallery/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-753-geodynamics-seminar-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/12-753-geodynamics-seminar-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/12-753-geodynamics-seminar-spring-2005/pages/projects/"
+    },
+    {
+      "title": "Image Gallery",
+      "url": "https://ocw.mit.edu/courses/12-753-geodynamics-seminar-spring-2005/pages/image-gallery/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Geodynamics Seminar",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

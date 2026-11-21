@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/",
+  "final_url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/",
+  "extracted_at": "2026-11-21T19:00:39.272226+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "CHemical_ENgineering",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Macromolecular Hydrodynamics",
+    "course_number": "2.341J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2016",
+    "level": "Graduate",
+    "description": "The topics cover physical phenomena in polymeric liquids undergoing deformation and flow; kinematics and material functions for complex fluids; techniques of viscometry, rheometry; and linear viscoelastic measurements for polymeric fluids. Also, generalized Newtonian fluids; continuum mechnanics, frame invariance, and …Show more The topics cover physical phenomena in polymeric liquids undergoing deformation and flow; kinematics and material functions for complex fluids; techniques of viscometry, rheometry; and linear viscoelastic measurements for polymeric fluids. Also, generalized Newtonian fluids; continuum mechnanics, frame invariance, and convected derivatives for finite strain viscoelasticity; differential and integral constitutive equations for viscoelastic fluids; analytical solutions to isothermal and non-isothermal flow problems; the roles of non-Newtonian viscosity, linear viscoelasticity, normal stresses, elastic recoil, stress relaxation in processing flows; and introduction to molecular theories for dynamics of polymeric fluids. (Extensive class project and presentation required instead of a final exam).Show less",
+    "instructors": [
+      "Prof. Robert C Armstrong",
+      "Prof. Gareth McKinley"
+    ],
+    "departments": [
+      "CHemical_ENgineering",
+      "Mechanical_ENgineering",
+      "Mechanical Engineering",
+      "Chemical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Molecular Engineering",
+      "Mechanical Engineering",
+      "Fluid Mechanics",
+      "Science",
+      "Physics",
+      "Atomic, Molecular, Optical Physics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Homework | Practice Exams | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/pages/lecture-notes/"
+      },
+      {
+        "title": "Homework",
+        "url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/pages/homework/"
+      },
+      {
+        "title": "Practice Exams",
+        "url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/pages/practice-exams/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/pages/lecture-notes/"
+    },
+    {
+      "title": "Homework",
+      "url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/pages/homework/"
+    },
+    {
+      "title": "Practice Exams",
+      "url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/pages/practice-exams/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/2-341j-macromolecular-hydrodynamics-spring-2016/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Macromolecular Hydrodynamics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

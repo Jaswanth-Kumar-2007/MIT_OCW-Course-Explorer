@@ -1,0 +1,446 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/",
+  "final_url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/",
+  "extracted_at": "2026-11-21T18:01:24.698579+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Principles of Microeconomics",
+    "course_number": "14.01SC",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "14.01 Principles of Microeconomics is an introductory undergraduate course that teaches the fundamentals of microeconomics. This course introduces microeconomic concepts and analysis, supply and demand analysis, theories of the firm and individual behavior, competition and monopoly, and welfare economics. Students will …Show more 14.01 Principles of Microeconomics is an introductory undergraduate course that teaches the fundamentals of microeconomics. This course introduces microeconomic concepts and analysis, supply and demand analysis, theories of the firm and individual behavior, competition and monopoly, and welfare economics. Students will also be introduced to the use of microeconomic applications to address problems in current economic policy throughout the semester. This course is a core subject in MIT’s undergraduate Energy Studies Minor. This Institute-wide program complements the deep expertise obtained in any major with a broad understanding of the interlinked realms of science, technology, and social sciences as they relate to energy and associated environmental challenges. Course Format This course has been designed for independent study. It includes all of the materials you will need to understand the concepts covered in this subject. The materials in this course include: A complete set of Lecture Videos by Prof. Jon Gruber. Reading Assignments in your choice of two textbooks – one of which is a free online edition - as preparation for the lectures. Multiple-choice Quizzes to assess your understanding of the key concepts in each session. Problem Sets with solution keys to test your ability to apply to concepts covered in lecture, and Problem Solving Videos to provide step-by-step instruction through several problem set solutions. A collection of links For Further Study to provide supplemental online content. A full set of Exams, including review material and practice exams to help you prepare. Show less",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Microeconomics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Lecture Videos Open Textbooks Problem Set Solutions Problem Sets Problem-solving Videos Supplemental Exam Materials"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Open Textbook | Unit 1: Supply and Demand | Unit 2: Consumer Theory | Midterm Exam 1 | Unit 3: Producer Theory | Unit 4: Welfare Economics | Unit 5: Monopoly and Oligopoly | Midterm Exam 2 | Unit 6: Topics in Intermediate Microeconomics | Unit 7: Equity and Efficiency | Final Exam"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/syllabus/syllabus/"
+      },
+      {
+        "title": "Meet the TAs",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/syllabus/meet-the-tas/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/resources/mit14_01scf11_rttext_pdf/"
+      },
+      {
+        "title": "Unit 1: Supply and Demand",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-1-supply-and-demand/"
+      },
+      {
+        "title": "Introduction to Microeconomics",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-1-supply-and-demand/introduction-to-microeconomics/"
+      },
+      {
+        "title": "Applying Supply and Demand",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-1-supply-and-demand/applying-supply-and-demand/"
+      },
+      {
+        "title": "Elasticity",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-1-supply-and-demand/elasticity/"
+      },
+      {
+        "title": "Problem Set 1",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-1-supply-and-demand/problem-set-1/"
+      },
+      {
+        "title": "Unit 2: Consumer Theory",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/"
+      },
+      {
+        "title": "Preferences and Utility",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/preferences-and-utility/"
+      },
+      {
+        "title": "Budget Constraints",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/budget-constraints/"
+      },
+      {
+        "title": "Problem Set 2",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/problem-set-2/"
+      },
+      {
+        "title": "Deriving Demand Curves",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/deriving-demand-curves/"
+      },
+      {
+        "title": "Applying Consumer Theory: Labor",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/applying-consumer-theory-labor/"
+      },
+      {
+        "title": "Problem Set 3",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/problem-set-3/"
+      },
+      {
+        "title": "Midterm Exam 1",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/midterm-exam-1/"
+      },
+      {
+        "title": "Unit 3: Producer Theory",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-3-producer-theory/"
+      },
+      {
+        "title": "Introduction to Producer Theory",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-3-producer-theory/introduction-to-producer-theory/"
+      },
+      {
+        "title": "Productivity and Costs",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-3-producer-theory/productivity-and-costs/"
+      },
+      {
+        "title": "Competition I",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-3-producer-theory/competition-i/"
+      },
+      {
+        "title": "Problem Set 4",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-3-producer-theory/problem-set-4/"
+      },
+      {
+        "title": "Competition II",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-3-producer-theory/competition-ii/"
+      },
+      {
+        "title": "Unit 4: Welfare Economics",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-4-welfare-economics/"
+      },
+      {
+        "title": "Competition III",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-4-welfare-economics/competition-iii/"
+      },
+      {
+        "title": "Problem Set 5",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-4-welfare-economics/problem-set-5/"
+      },
+      {
+        "title": "Principles of Welfare Economics",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-4-welfare-economics/principles-of-welfare-economics/"
+      },
+      {
+        "title": "Unit 5: Monopoly and Oligopoly",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/"
+      },
+      {
+        "title": "Monopoly I",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/monopoly-i/"
+      },
+      {
+        "title": "Problem Set 6",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/problem-set-6/"
+      },
+      {
+        "title": "Monopoly II",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/monopoly-ii/"
+      },
+      {
+        "title": "Oligopoly I",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/oligopoly-i/"
+      },
+      {
+        "title": "Problem Set 7",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/problem-set-7/"
+      },
+      {
+        "title": "Oligopoly II",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/oligopoly-ii/"
+      },
+      {
+        "title": "Midterm Exam 2",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/midterm-exam-2/"
+      },
+      {
+        "title": "Unit 6: Topics in Intermediate Microeconomics",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/"
+      },
+      {
+        "title": "Factor Markets",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/factor-markets/"
+      },
+      {
+        "title": "International Trade",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/international-trade/"
+      },
+      {
+        "title": "Uncertainty",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/uncertainty/"
+      },
+      {
+        "title": "Problem Set 8",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/problem-set-8/"
+      },
+      {
+        "title": "Capital Supply and Markets I",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/capital-supply-and-markets-i/"
+      },
+      {
+        "title": "Capital Supply and Markets II",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/capital-supply-and-markets-ii/"
+      },
+      {
+        "title": "Unit 7: Equity and Efficiency",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-7-equity-and-efficiency/"
+      },
+      {
+        "title": "Equity and Efficiency",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-7-equity-and-efficiency/equity-and-efficiency/"
+      },
+      {
+        "title": "Government Redistribution Policy",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-7-equity-and-efficiency/government-redistribution-policy/"
+      },
+      {
+        "title": "Problem Set 9",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-7-equity-and-efficiency/problem-set-9/"
+      },
+      {
+        "title": "U.S. Social Insurance Programs",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-7-equity-and-efficiency/u-s--social-insurance-programs/"
+      },
+      {
+        "title": "Healthcare Economics",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-7-equity-and-efficiency/healthcare-economics/"
+      },
+      {
+        "title": "Final Exam",
+        "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/final-exam/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/syllabus/syllabus/"
+    },
+    {
+      "title": "Meet the TAs",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/syllabus/meet-the-tas/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/resources/mit14_01scf11_rttext_pdf/"
+    },
+    {
+      "title": "Unit 1: Supply and Demand",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-1-supply-and-demand/"
+    },
+    {
+      "title": "Introduction to Microeconomics",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-1-supply-and-demand/introduction-to-microeconomics/"
+    },
+    {
+      "title": "Applying Supply and Demand",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-1-supply-and-demand/applying-supply-and-demand/"
+    },
+    {
+      "title": "Elasticity",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-1-supply-and-demand/elasticity/"
+    },
+    {
+      "title": "Problem Set 1",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-1-supply-and-demand/problem-set-1/"
+    },
+    {
+      "title": "Unit 2: Consumer Theory",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/"
+    },
+    {
+      "title": "Preferences and Utility",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/preferences-and-utility/"
+    },
+    {
+      "title": "Budget Constraints",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/budget-constraints/"
+    },
+    {
+      "title": "Problem Set 2",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/problem-set-2/"
+    },
+    {
+      "title": "Deriving Demand Curves",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/deriving-demand-curves/"
+    },
+    {
+      "title": "Applying Consumer Theory: Labor",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/applying-consumer-theory-labor/"
+    },
+    {
+      "title": "Problem Set 3",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-2-consumer-theory/problem-set-3/"
+    },
+    {
+      "title": "Midterm Exam 1",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/midterm-exam-1/"
+    },
+    {
+      "title": "Unit 3: Producer Theory",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-3-producer-theory/"
+    },
+    {
+      "title": "Introduction to Producer Theory",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-3-producer-theory/introduction-to-producer-theory/"
+    },
+    {
+      "title": "Productivity and Costs",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-3-producer-theory/productivity-and-costs/"
+    },
+    {
+      "title": "Competition I",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-3-producer-theory/competition-i/"
+    },
+    {
+      "title": "Problem Set 4",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-3-producer-theory/problem-set-4/"
+    },
+    {
+      "title": "Competition II",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-3-producer-theory/competition-ii/"
+    },
+    {
+      "title": "Unit 4: Welfare Economics",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-4-welfare-economics/"
+    },
+    {
+      "title": "Competition III",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-4-welfare-economics/competition-iii/"
+    },
+    {
+      "title": "Problem Set 5",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-4-welfare-economics/problem-set-5/"
+    },
+    {
+      "title": "Principles of Welfare Economics",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-4-welfare-economics/principles-of-welfare-economics/"
+    },
+    {
+      "title": "Unit 5: Monopoly and Oligopoly",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/"
+    },
+    {
+      "title": "Monopoly I",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/monopoly-i/"
+    },
+    {
+      "title": "Problem Set 6",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/problem-set-6/"
+    },
+    {
+      "title": "Monopoly II",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/monopoly-ii/"
+    },
+    {
+      "title": "Oligopoly I",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/oligopoly-i/"
+    },
+    {
+      "title": "Problem Set 7",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/problem-set-7/"
+    },
+    {
+      "title": "Oligopoly II",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-5-monopoly-and-oligopoly/oligopoly-ii/"
+    },
+    {
+      "title": "Midterm Exam 2",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/midterm-exam-2/"
+    },
+    {
+      "title": "Unit 6: Topics in Intermediate Microeconomics",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/"
+    },
+    {
+      "title": "Factor Markets",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/factor-markets/"
+    },
+    {
+      "title": "International Trade",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/international-trade/"
+    },
+    {
+      "title": "Uncertainty",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/uncertainty/"
+    },
+    {
+      "title": "Problem Set 8",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/problem-set-8/"
+    },
+    {
+      "title": "Capital Supply and Markets I",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/capital-supply-and-markets-i/"
+    },
+    {
+      "title": "Capital Supply and Markets II",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-6-topics-in-intermediate-microeconomics/capital-supply-and-markets-ii/"
+    },
+    {
+      "title": "Unit 7: Equity and Efficiency",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-7-equity-and-efficiency/"
+    },
+    {
+      "title": "Equity and Efficiency",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-7-equity-and-efficiency/equity-and-efficiency/"
+    },
+    {
+      "title": "Government Redistribution Policy",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-7-equity-and-efficiency/government-redistribution-policy/"
+    },
+    {
+      "title": "Problem Set 9",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-7-equity-and-efficiency/problem-set-9/"
+    },
+    {
+      "title": "U.S. Social Insurance Programs",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-7-equity-and-efficiency/u-s--social-insurance-programs/"
+    },
+    {
+      "title": "Healthcare Economics",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/unit-7-equity-and-efficiency/healthcare-economics/"
+    },
+    {
+      "title": "Final Exam",
+      "url": "https://ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/final-exam/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Principles of Microeconomics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

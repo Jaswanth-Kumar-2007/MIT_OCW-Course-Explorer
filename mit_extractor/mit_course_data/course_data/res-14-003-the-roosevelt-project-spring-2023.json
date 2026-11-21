@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-14-003-the-roosevelt-project-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/res-14-003-the-roosevelt-project-spring-2023/",
+  "extracted_at": "2026-11-21T23:03:41.676728+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "The Roosevelt Project",
+    "course_number": "RES.14-003",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "NA",
+    "description": "This project looks to combine the legacies of these three titans of American history, including Theodore Roosevelt, Franklin Roosevelt, and Eleanor Roosevelt, to develop policy priorities and an action plan that will enable us to move beyond the false choice of economic growth or environmental security.",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Energy",
+      "Climate",
+      "Social Science",
+      "Economics",
+      "Public Administration",
+      "Environmental Policy",
+      "Public Policy"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "The Roosevelt Project",
+        "url": "https://ocw.mit.edu/courses/res-14-003-the-roosevelt-project-spring-2023/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "The Roosevelt Project",
+      "url": "https://ocw.mit.edu/courses/res-14-003-the-roosevelt-project-spring-2023/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "The Roosevelt Project",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

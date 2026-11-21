@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2007/",
+  "final_url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2007/",
+  "extracted_at": "2026-11-21T17:43:56.267532+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Gateway: Planning Action",
+    "course_number": "11.201",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "This course introduces incoming students in the Master in City Planning (MCP) program to the theory and history of planning in the public interest. It relies primarily on challenging real-world cases to highlight persistent dilemmas: the power and limits of planning, the multiple roles in which planners find themselves …Show more This course introduces incoming students in the Master in City Planning (MCP) program to the theory and history of planning in the public interest. It relies primarily on challenging real-world cases to highlight persistent dilemmas: the power and limits of planning, the multiple roles in which planners find themselves in communities around the globe, and the political, ethical, and practical dilemmas that planners face as they try to be effective. As such, the course provides an introduction to the major ideas and debates that define what the field labels “planning theory,” as well as a (necessarily) condensed global history of modern planning. Courses in planning history, politics, and ethics—often several of them—are required in all accredited graduate programs in planning in the U.S. Gateway: Planning Action combines those contents, with a stronger focus on real-world cases than more conventional lecture-based planning theory and history courses at other schools. It also adds several opportunities to strengthen hands-on professional competencies, especially in communication. Show less",
+    "instructors": [],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Social Science",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Communication | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2007/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2007/pages/assignments/"
+      },
+      {
+        "title": "Communication",
+        "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2007/pages/communication/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2007/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2007/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2007/pages/assignments/"
+    },
+    {
+      "title": "Communication",
+      "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2007/pages/communication/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/11-201-gateway-planning-action-fall-2007/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Gateway: Planning Action",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-46-u-s-national-security-policy-fall-2023/",
+  "final_url": "https://ocw.mit.edu/courses/17-46-u-s-national-security-policy-fall-2023/",
+  "extracted_at": "2026-11-21T18:30:32.023392+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "U.S. National Security Policy",
+    "course_number": "17.46",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2023",
+    "level": "Undergraduate",
+    "description": "This course provides a comprehensive introduction to the making of US foreign and national security policy. It examines the laws that guide policy-making, studies the actors and organizations involved in the inter-agency process, and explores how interaction between the executive, legislative, and judicial branches …Show more This course provides a comprehensive introduction to the making of US foreign and national security policy. It examines the laws that guide policy-making, studies the actors and organizations involved in the inter-agency process, and explores how interaction between the executive, legislative, and judicial branches shapes policy development and implementation. Students acquire practical experience through policy writing and a crisis simulation. This course is designed for students interested in international relations, security, and public policy.Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science",
+      "Political Science",
+      "International Relations",
+      "Public Administration",
+      "Security Studies"
+    ],
+    "learning_resource_types": [
+      "Readings Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-46-u-s-national-security-policy-fall-2023/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-46-u-s-national-security-policy-fall-2023/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-46-u-s-national-security-policy-fall-2023/pages/assignments/"
+      },
+      {
+        "title": "Policy Memorandum Project",
+        "url": "https://ocw.mit.edu/courses/17-46-u-s-national-security-policy-fall-2023/pages/policy-memorandum-project/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-46-u-s-national-security-policy-fall-2023/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-46-u-s-national-security-policy-fall-2023/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-46-u-s-national-security-policy-fall-2023/pages/assignments/"
+    },
+    {
+      "title": "Policy Memorandum Project",
+      "url": "https://ocw.mit.edu/courses/17-46-u-s-national-security-policy-fall-2023/pages/policy-memorandum-project/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "U.S. National Security Policy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/",
+  "final_url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/",
+  "extracted_at": "2026-11-21T22:09:24.512570+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Physics III: Vibrations and Waves",
+    "course_number": "8.03SC",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "Vibrations and waves are everywhere. If you take any system and disturb it from a stable equilibrium, the resultant motion will be waves and vibrations. Think of a guitar string—pluck the string, and it vibrates. The sound waves generated make their way to our ears, and we hear the string’s sound. Our eyes see what’s …Show more Vibrations and waves are everywhere. If you take any system and disturb it from a stable equilibrium, the resultant motion will be waves and vibrations. Think of a guitar string—pluck the string, and it vibrates. The sound waves generated make their way to our ears, and we hear the string’s sound. Our eyes see what’s happening because they receive the electromagnetic waves of the light reflected from the guitar string, so that we can recognize the beautiful sinusoidal waves on the string. In fact, without vibrations and waves, we could not recognize the universe around us at all! The amazing thing is that we can describe many fascinating phenomena arising from very different physical systems with mathematics. This course will provide you with the concepts and mathematical tools necessary to understand and explain a broad range of vibrations and waves. You will learn that waves come from many interconnected (coupled) objects when they are vibrating together. We will discuss many of these phenomena, along with related topics, including mechanical vibrations and waves, sound waves, electromagnetic waves, optics, and gravitational waves. Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Atomic, Molecular, Optical Physics",
+      "Classical Mechanics",
+      "Electromagnetism"
+    ],
+    "learning_resource_types": [
+      "Exams Instructor Insights Lecture Notes Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Part I: Mechanical Vibrations and Waves | Part II: Electromagnetic Waves | Part III: Optics | Final Exam | Problem Solving Help Videos | Resource Index"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/instructor-insights/"
+      },
+      {
+        "title": "Instructor Reflections on Teaching 8.03",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/video_galleries/instructor-insights-videos/"
+      },
+      {
+        "title": "Part I: Mechanical Vibrations and Waves",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/"
+      },
+      {
+        "title": "Lecture 1: Periodic Oscillations, Harmonic Oscillators",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-1/"
+      },
+      {
+        "title": "Lecture 2: Damped Free Oscillators",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-2/"
+      },
+      {
+        "title": "Lecture 3: Driven Oscillators, Transient Phenomena, Resonance",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-3/"
+      },
+      {
+        "title": "Lecture 4: Coupled Oscillators, Normal Modes",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-4/"
+      },
+      {
+        "title": "Lecture 5: Beat Phenomena",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-5/"
+      },
+      {
+        "title": "Lecture 6: Driven Oscillators, Resonance",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-6/"
+      },
+      {
+        "title": "Lecture 7: Symmetry, Infinite Number of Coupled Oscillators",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-7/"
+      },
+      {
+        "title": "Lecture 8: Translation Symmetry",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-8/"
+      },
+      {
+        "title": "Lecture 9: Wave Equation, Standing Waves, Fourier Series",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-9/"
+      },
+      {
+        "title": "Exam 1",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/exam-1/"
+      },
+      {
+        "title": "Lecture 10: Traveling Waves",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-10/"
+      },
+      {
+        "title": "Lecture 11: Sound Waves",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-11/"
+      },
+      {
+        "title": "Part II: Electromagnetic Waves",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/"
+      },
+      {
+        "title": "Lecture 12: Maxwell's Equation, Electromagnetic Waves",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/lecture-12/"
+      },
+      {
+        "title": "Lecture 13: Dispersive Medium, Phase Velocity, Group Velocity",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/lecture-13/"
+      },
+      {
+        "title": "Lecture 14: Fourier Transform, AM Radio",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/lecture-14/"
+      },
+      {
+        "title": "Lecture 15: Uncertainty Principle, 2D Waves",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/lecture-15/"
+      },
+      {
+        "title": "Lecture 16: 2D and 3D Waves, Snell's Law",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/lecture-16/"
+      },
+      {
+        "title": "Part III: Optics",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/"
+      },
+      {
+        "title": "Lecture 17: Polarization, Polarizer",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-17/"
+      },
+      {
+        "title": "Exam 2",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/exam-2/"
+      },
+      {
+        "title": "Lecture 18: Wave Plates, Radiation",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-18/"
+      },
+      {
+        "title": "Lecture 19: Waves in Medium",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-19/"
+      },
+      {
+        "title": "Lecture 20: Interference, Soap Bubble",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-20/"
+      },
+      {
+        "title": "Lecture 21: Phased Radar, Single Electron Interference",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-21/"
+      },
+      {
+        "title": "Lecture 22: Diffraction, Resolution",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-22/"
+      },
+      {
+        "title": "Lecture 23: Quantum Waves and Gravitational Waves",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-23/"
+      },
+      {
+        "title": "Lecture 24: Review for Final Exam",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-24/"
+      },
+      {
+        "title": "Final Exam",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/final-exam/"
+      },
+      {
+        "title": "Problem Solving Help Videos",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/problem-solving-help-videos/"
+      },
+      {
+        "title": "Resource Index",
+        "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/resource-index/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/instructor-insights/"
+    },
+    {
+      "title": "Instructor Reflections on Teaching 8.03",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/video_galleries/instructor-insights-videos/"
+    },
+    {
+      "title": "Part I: Mechanical Vibrations and Waves",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/"
+    },
+    {
+      "title": "Lecture 1: Periodic Oscillations, Harmonic Oscillators",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-1/"
+    },
+    {
+      "title": "Lecture 2: Damped Free Oscillators",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-2/"
+    },
+    {
+      "title": "Lecture 3: Driven Oscillators, Transient Phenomena, Resonance",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-3/"
+    },
+    {
+      "title": "Lecture 4: Coupled Oscillators, Normal Modes",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-4/"
+    },
+    {
+      "title": "Lecture 5: Beat Phenomena",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-5/"
+    },
+    {
+      "title": "Lecture 6: Driven Oscillators, Resonance",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-6/"
+    },
+    {
+      "title": "Lecture 7: Symmetry, Infinite Number of Coupled Oscillators",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-7/"
+    },
+    {
+      "title": "Lecture 8: Translation Symmetry",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-8/"
+    },
+    {
+      "title": "Lecture 9: Wave Equation, Standing Waves, Fourier Series",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-9/"
+    },
+    {
+      "title": "Exam 1",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/exam-1/"
+    },
+    {
+      "title": "Lecture 10: Traveling Waves",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-10/"
+    },
+    {
+      "title": "Lecture 11: Sound Waves",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-11/"
+    },
+    {
+      "title": "Part II: Electromagnetic Waves",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/"
+    },
+    {
+      "title": "Lecture 12: Maxwell's Equation, Electromagnetic Waves",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/lecture-12/"
+    },
+    {
+      "title": "Lecture 13: Dispersive Medium, Phase Velocity, Group Velocity",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/lecture-13/"
+    },
+    {
+      "title": "Lecture 14: Fourier Transform, AM Radio",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/lecture-14/"
+    },
+    {
+      "title": "Lecture 15: Uncertainty Principle, 2D Waves",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/lecture-15/"
+    },
+    {
+      "title": "Lecture 16: 2D and 3D Waves, Snell's Law",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-ii-electromagnetic-waves/lecture-16/"
+    },
+    {
+      "title": "Part III: Optics",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/"
+    },
+    {
+      "title": "Lecture 17: Polarization, Polarizer",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-17/"
+    },
+    {
+      "title": "Exam 2",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/exam-2/"
+    },
+    {
+      "title": "Lecture 18: Wave Plates, Radiation",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-18/"
+    },
+    {
+      "title": "Lecture 19: Waves in Medium",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-19/"
+    },
+    {
+      "title": "Lecture 20: Interference, Soap Bubble",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-20/"
+    },
+    {
+      "title": "Lecture 21: Phased Radar, Single Electron Interference",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-21/"
+    },
+    {
+      "title": "Lecture 22: Diffraction, Resolution",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-22/"
+    },
+    {
+      "title": "Lecture 23: Quantum Waves and Gravitational Waves",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-23/"
+    },
+    {
+      "title": "Lecture 24: Review for Final Exam",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-iii-optics/lecture-24/"
+    },
+    {
+      "title": "Final Exam",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/final-exam/"
+    },
+    {
+      "title": "Problem Solving Help Videos",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/problem-solving-help-videos/"
+    },
+    {
+      "title": "Resource Index",
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/resource-index/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Physics III: Vibrations and Waves",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

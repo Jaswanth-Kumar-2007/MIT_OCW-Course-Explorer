@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-750-modeling-issues-in-speech-and-hearing-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/hst-750-modeling-issues-in-speech-and-hearing-spring-2006/",
+  "extracted_at": "2026-11-21T22:51:11.820340+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Modeling Issues in Speech and Hearing",
+    "course_number": "HST.750",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This course explores the theory and practice of scientific modeling in the context of auditory and speech biophysics. Based on seminar-style discussions of the research literature, the class draws on examples from hearing and speech, and explores general, meta-theoretical issues that transcend the particular subject …Show more This course explores the theory and practice of scientific modeling in the context of auditory and speech biophysics. Based on seminar-style discussions of the research literature, the class draws on examples from hearing and speech, and explores general, meta-theoretical issues that transcend the particular subject matter. Examples include: What is a model? What is the process of model building? What are the different approaches to modeling? What is the relationship between theory and experiment? How are models tested? What constitutes a good model?Show less",
+    "instructors": [
+      "Prof. Christopher Shera",
+      "Prof. Jennifer R. Melcher"
+    ],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Engineering",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Health and Medicine",
+      "Sensory-Neural Systems",
+      "Science",
+      "Biology",
+      "Biophysics"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/hst-750-modeling-issues-in-speech-and-hearing-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/hst-750-modeling-issues-in-speech-and-hearing-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/hst-750-modeling-issues-in-speech-and-hearing-spring-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/hst-750-modeling-issues-in-speech-and-hearing-spring-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/hst-750-modeling-issues-in-speech-and-hearing-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/hst-750-modeling-issues-in-speech-and-hearing-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/hst-750-modeling-issues-in-speech-and-hearing-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/hst-750-modeling-issues-in-speech-and-hearing-spring-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Modeling Issues in Speech and Hearing",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

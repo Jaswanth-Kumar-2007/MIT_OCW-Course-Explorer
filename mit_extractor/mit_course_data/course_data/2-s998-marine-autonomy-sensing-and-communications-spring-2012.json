@@ -1,0 +1,143 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/",
+  "final_url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/",
+  "extracted_at": "2026-11-21T19:05:40.907891+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Marine Autonomy, Sensing and Communications",
+    "course_number": "2.S998",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2012",
+    "level": "Graduate",
+    "description": "This course covers basic topics in autonomous marine vehicles, focusing mainly on software and algorithms for autonomous decision making (autonomy) by underwater vehicles operating in the ocean environments, autonomously adapting to the environment for improved sensing performance. It will introduce students to …Show more This course covers basic topics in autonomous marine vehicles, focusing mainly on software and algorithms for autonomous decision making (autonomy) by underwater vehicles operating in the ocean environments, autonomously adapting to the environment for improved sensing performance. It will introduce students to underwater acoustic communication environment, as well as the various options for undersea navigation, both crucial to the operation of collaborative undersea networks for environmental sensing. Sensors for acoustic, biological and chemical sensing by underwater vehicles and their integration with the autonomy system for environmentally adaptive undersea mapping and observation will be covered. The subject will have a significant lab component, involving the use of the MOOS-IvP autonomy software infrastructure for developing integrated sensing, modeling and control solutions for a variety of ocean observation problems, using simulation environments and a field testbed with small autonomous surface craft and underwater vehicles operated on the Charles River.Show less",
+    "instructors": [
+      "Dr. Michael Benjamin",
+      "Prof. Henrik Schmidt"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Guidance and Control Systems",
+      "Ocean Engineering",
+      "Ocean Exploration"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Labs | Related Resources | MOOS Basics"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/syllabus/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/labs/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/related-resources/"
+      },
+      {
+        "title": "MOOS Basics",
+        "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/"
+      },
+      {
+        "title": "Launching the MOOSDB",
+        "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/launching-the-moosdb/"
+      },
+      {
+        "title": "Scoping the MOOSDB",
+        "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/scoping-the-moosdb/"
+      },
+      {
+        "title": "Poking the MOOSDB",
+        "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/poking-the-moosdb/"
+      },
+      {
+        "title": "Launching a Mission with pAntler",
+        "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/launching-a-mission-with-pantler/"
+      },
+      {
+        "title": "Scripted Pokes to the MOOSDB",
+        "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/scripted-pokes-to-the-moosdb/"
+      },
+      {
+        "title": "A Simple Example with pXRelay",
+        "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/a-simple-example-with-pxrelay/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/syllabus/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/labs/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/related-resources/"
+    },
+    {
+      "title": "MOOS Basics",
+      "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/"
+    },
+    {
+      "title": "Launching the MOOSDB",
+      "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/launching-the-moosdb/"
+    },
+    {
+      "title": "Scoping the MOOSDB",
+      "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/scoping-the-moosdb/"
+    },
+    {
+      "title": "Poking the MOOSDB",
+      "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/poking-the-moosdb/"
+    },
+    {
+      "title": "Launching a Mission with pAntler",
+      "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/launching-a-mission-with-pantler/"
+    },
+    {
+      "title": "Scripted Pokes to the MOOSDB",
+      "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/scripted-pokes-to-the-moosdb/"
+    },
+    {
+      "title": "A Simple Example with pXRelay",
+      "url": "https://ocw.mit.edu/courses/2-s998-marine-autonomy-sensing-and-communications-spring-2012/pages/moos-basics/a-simple-example-with-pxrelay/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Marine Autonomy, Sensing and Communications",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

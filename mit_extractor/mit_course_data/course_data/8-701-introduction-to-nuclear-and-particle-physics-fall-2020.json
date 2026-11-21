@@ -1,0 +1,191 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/",
+  "extracted_at": "2026-11-21T22:15:43.827307+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Introduction to Nuclear and Particle Physics",
+    "course_number": "8.701",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "Graduate",
+    "description": "This is an introductory graduate-level course on the phenomenology and experimental foundations of nuclear and particle physics, including the fundamental forces and particles, as well as composites. Emphasis is on the experimental establishment of the leading models, and the theoretical tools and experimental …Show more This is an introductory graduate-level course on the phenomenology and experimental foundations of nuclear and particle physics, including the fundamental forces and particles, as well as composites. Emphasis is on the experimental establishment of the leading models, and the theoretical tools and experimental apparatus used to establish them.Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Nuclear Physics",
+      "Particle Physics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos Presentation Assignments Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Video Lectures | Lecture Slides | Recitations | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/syllabus/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/"
+      },
+      {
+        "title": "Chapter 0. Introduction",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-0--introduction/"
+      },
+      {
+        "title": "Chapter 1. Fermions, Bosons, and Fields",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-1--fermions-bosons-and-fields/"
+      },
+      {
+        "title": "Chapter 2. Symmetries",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-2--symmetries/"
+      },
+      {
+        "title": "Chapter 3. Feynman Calculus",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-3--feynman-calculus/"
+      },
+      {
+        "title": "Chapter 4. QED",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-4--qed/"
+      },
+      {
+        "title": "Chapter 5. QCD",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-5--qcd/"
+      },
+      {
+        "title": "Chapter 6. Weak Interactions",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-6--weak-interactions/"
+      },
+      {
+        "title": "Chapter 7. Higgs Physics",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-7--higgs-physics/"
+      },
+      {
+        "title": "Chapter 8. Neutrino Physics",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-8--neutrino-physics/"
+      },
+      {
+        "title": "Chapter 9. Nuclear Physics",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-9--nuclear-physics/"
+      },
+      {
+        "title": "Chapter 10. Instrumentation",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-10--instrumentation/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/lecture-slides/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/syllabus/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/"
+    },
+    {
+      "title": "Chapter 0. Introduction",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-0--introduction/"
+    },
+    {
+      "title": "Chapter 1. Fermions, Bosons, and Fields",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-1--fermions-bosons-and-fields/"
+    },
+    {
+      "title": "Chapter 2. Symmetries",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-2--symmetries/"
+    },
+    {
+      "title": "Chapter 3. Feynman Calculus",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-3--feynman-calculus/"
+    },
+    {
+      "title": "Chapter 4. QED",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-4--qed/"
+    },
+    {
+      "title": "Chapter 5. QCD",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-5--qcd/"
+    },
+    {
+      "title": "Chapter 6. Weak Interactions",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-6--weak-interactions/"
+    },
+    {
+      "title": "Chapter 7. Higgs Physics",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-7--higgs-physics/"
+    },
+    {
+      "title": "Chapter 8. Neutrino Physics",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-8--neutrino-physics/"
+    },
+    {
+      "title": "Chapter 9. Nuclear Physics",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-9--nuclear-physics/"
+    },
+    {
+      "title": "Chapter 10. Instrumentation",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/video-lectures/chapter-10--instrumentation/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/lecture-slides/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Nuclear and Particle Physics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

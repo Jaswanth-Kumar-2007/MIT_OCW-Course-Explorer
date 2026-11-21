@@ -1,0 +1,118 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/",
+  "final_url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/",
+  "extracted_at": "2026-11-21T22:59:54.548534+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics",
+    "Institute_for_Data_SYstems_and_SOciety"
+  ],
+  "course_information": {
+    "title": "Multidisciplinary System Design Optimization",
+    "course_number": "IDS.338J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2010",
+    "level": "Graduate",
+    "description": "There is need for a rigorous, quantitative multidisciplinary design methodology that works with the non-quantitative and creative side of the design process in engineering systems. The goal of multidisciplinary systems design optimization is to create advanced and complex engineering systems that must be competitive …Show more There is need for a rigorous, quantitative multidisciplinary design methodology that works with the non-quantitative and creative side of the design process in engineering systems. The goal of multidisciplinary systems design optimization is to create advanced and complex engineering systems that must be competitive not only in terms of performance, but also in terms of life-cycle value. The objective of the course is to present tools and methodologies for performing system optimization in a multidisciplinary design context. Focus will be equally strong on all three aspects of the problem: (i) the multidisciplinary character of engineering systems, (ii) design of these complex systems, and (iii) tools for optimization.Show less",
+    "instructors": [
+      "Prof. Olivier de Weck",
+      "Prof. Karen Willcox"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Institute_for_Data_SYstems_and_SOciety",
+      "Institute for Data, Systems, and Society",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Business",
+      "Project Management",
+      "Engineering",
+      "Systems Engineering",
+      "Systems Design",
+      "Systems Optimization"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Presentation Assignments with Examples Problem Set Solutions Problem Sets Projects with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Recitations | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/pages/lecture-notes/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/pages/lecture-notes/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Multidisciplinary System Design Optimization",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

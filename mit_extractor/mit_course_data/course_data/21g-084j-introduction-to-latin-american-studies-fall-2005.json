@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-084j-introduction-to-latin-american-studies-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/21g-084j-introduction-to-latin-american-studies-fall-2005/",
+  "extracted_at": "2026-11-21T19:21:01.320575+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology",
+    "Gloabl_STudies_and_Languages",
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Introduction to Latin American Studies",
+    "course_number": "21G.084J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course is designed as an introduction to Latin American politics and society for undergraduates at MIT. No background on the region is required. Overall workload (reading, writing, class participation, and examinations) is similar to that of other HASS-D courses. Many of the themes raised here are covered in …Show more This course is designed as an introduction to Latin American politics and society for undergraduates at MIT. No background on the region is required. Overall workload (reading, writing, class participation, and examinations) is similar to that of other HASS-D courses. Many of the themes raised here are covered in greater detail in other courses: 21G.020J (New World Literature), 21G.716 (Introduction to Contemporary Hispanic Literature), 21G.730 (Twentieth and Twentyfirst-Century Spanish American Literaturere), 21G.735 (Advanced Topics in Hispanic Literature and Film), 21A.220 (The Conquest of America), 21H.802 (Modern Latin America), 3.982 (The Ancient Andean World), 3.983 (Ancient Mesoamerican Civilization), 17.507 (Democratization and Democratic Collapse), and 17.554 (Political Economy of Latin America).FShow less",
+    "instructors": [],
+    "departments": [
+      "Anthropology",
+      "Gloabl_STudies_and_Languages",
+      "Political_Science",
+      "Global Studies and Languages",
+      "Political Science"
+    ],
+    "topics": [
+      "Humanities",
+      "Philosophy",
+      "Political Philosophy",
+      "Social Science",
+      "Political Science",
+      "Society",
+      "Latin and Caribbean Studies",
+      "The Developing World"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Exams | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-084j-introduction-to-latin-american-studies-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21g-084j-introduction-to-latin-american-studies-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-084j-introduction-to-latin-american-studies-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/21g-084j-introduction-to-latin-american-studies-fall-2005/pages/exams/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21g-084j-introduction-to-latin-american-studies-fall-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-084j-introduction-to-latin-american-studies-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21g-084j-introduction-to-latin-american-studies-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-084j-introduction-to-latin-american-studies-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/21g-084j-introduction-to-latin-american-studies-fall-2005/pages/exams/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21g-084j-introduction-to-latin-american-studies-fall-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Latin American Studies",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

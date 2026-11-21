@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-907-trials-in-history-fall-2000/",
+  "final_url": "https://ocw.mit.edu/courses/21h-907-trials-in-history-fall-2000/",
+  "extracted_at": "2026-11-21T19:40:06.959674+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "Trials in History",
+    "course_number": "21H.907",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2000",
+    "level": "Undergraduate",
+    "description": "This seminar examines a number of famous trials in European and American history. It considers the salient issues (political, social, cultural) of several trials, the ways in which each trial was constructed and covered in public discussions at the time, the ways in which legal reasoning and storytelling interacted in …Show more This seminar examines a number of famous trials in European and American history. It considers the salient issues (political, social, cultural) of several trials, the ways in which each trial was constructed and covered in public discussions at the time, the ways in which legal reasoning and storytelling interacted in each trial and in the later retellings of the trial, and the ways in which trials serve as both spectacle and a forum for moral and political reasoning. Students have an opportunity to study one trial in depth and present their findings to the class.Show less",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "American History",
+      "European History",
+      "Social Science",
+      "Legal Studies",
+      "Sociology",
+      "Social Justice"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-907-trials-in-history-fall-2000/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-907-trials-in-history-fall-2000/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-907-trials-in-history-fall-2000/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-907-trials-in-history-fall-2000/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-907-trials-in-history-fall-2000/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-907-trials-in-history-fall-2000/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Trials in History",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

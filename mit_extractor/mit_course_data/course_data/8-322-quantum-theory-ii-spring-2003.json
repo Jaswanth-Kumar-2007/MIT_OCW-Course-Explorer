@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-322-quantum-theory-ii-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/8-322-quantum-theory-ii-spring-2003/",
+  "extracted_at": "2026-11-21T22:12:33.272226+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Quantum Theory II",
+    "course_number": "8.322",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "8.322 is the second semester of a two-semester subject on quantum theory, stressing principles. Topics covered include: time-dependent perturbation theory and applications to radiation, quantization of EM radiation field, adiabatic theorem and Berry’s phase, symmetries in QM, many-particle systems, scattering …Show more 8.322 is the second semester of a two-semester subject on quantum theory, stressing principles. Topics covered include: time-dependent perturbation theory and applications to radiation, quantization of EM radiation field, adiabatic theorem and Berry’s phase, symmetries in QM, many-particle systems, scattering theory, relativistic quantum mechanics, and Dirac equation.Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Quantum Mechanics",
+      "Theoretical Physics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-322-quantum-theory-ii-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/8-322-quantum-theory-ii-spring-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-322-quantum-theory-ii-spring-2003/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-322-quantum-theory-ii-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/8-322-quantum-theory-ii-spring-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-322-quantum-theory-ii-spring-2003/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Quantum Theory II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

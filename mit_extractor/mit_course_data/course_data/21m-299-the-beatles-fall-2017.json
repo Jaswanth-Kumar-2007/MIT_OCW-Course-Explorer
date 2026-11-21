@@ -1,0 +1,144 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/",
+  "final_url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/",
+  "extracted_at": "2026-11-21T19:59:18.491229+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "The Beatles",
+    "course_number": "21M.299",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2017",
+    "level": "Undergraduate",
+    "description": "This class surveys the music of the Beatles, from the band’s early years to the break-up of the group, mapping how the Beatle’s musical style changed from skiffle and rock to studio-based experimentation. Cultural influences that helped to shape them, as well as the group’s influence worldwide, will be a continuous …Show more This class surveys the music of the Beatles, from the band’s early years to the break-up of the group, mapping how the Beatle’s musical style changed from skiffle and rock to studio-based experimentation. Cultural influences that helped to shape them, as well as the group’s influence worldwide, will be a continuous theme.Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Music",
+      "Music History",
+      "Visual Arts",
+      "Film and Video"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Reading and Listening | Lecture Notes | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/instructor-insights/"
+      },
+      {
+        "title": "Why The Beatles?",
+        "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/instructor-insights/why-the-beatles/"
+      },
+      {
+        "title": "Emulating The Beatles: Learning From Each Other",
+        "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/instructor-insights/emulating-the-beatles-learning-from-each-other/"
+      },
+      {
+        "title": "Using Assignment Guidelines to Make Expectations Explicit",
+        "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/instructor-insights/using-assignment-guidelines-to-make-expectations-explicit/"
+      },
+      {
+        "title": "Critiquing Others’ Work to Improve Your Own",
+        "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/instructor-insights/critiquing-others2019-work-to-improve-your-own/"
+      },
+      {
+        "title": "Reading and Listening",
+        "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/reading-and-listening/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/instructor-insights/"
+    },
+    {
+      "title": "Why The Beatles?",
+      "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/instructor-insights/why-the-beatles/"
+    },
+    {
+      "title": "Emulating The Beatles: Learning From Each Other",
+      "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/instructor-insights/emulating-the-beatles-learning-from-each-other/"
+    },
+    {
+      "title": "Using Assignment Guidelines to Make Expectations Explicit",
+      "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/instructor-insights/using-assignment-guidelines-to-make-expectations-explicit/"
+    },
+    {
+      "title": "Critiquing Others’ Work to Improve Your Own",
+      "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/instructor-insights/critiquing-others2019-work-to-improve-your-own/"
+    },
+    {
+      "title": "Reading and Listening",
+      "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/reading-and-listening/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21m-299-the-beatles-fall-2017/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Beatles",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

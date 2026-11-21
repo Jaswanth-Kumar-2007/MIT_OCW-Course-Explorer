@@ -1,0 +1,88 @@
+======================================================================
+MIT OCW COURSE URL COLLECTION VALIDATION REPORT
+======================================================================
+
+1. FILES CHECK
+   Department JSON files checked: 38/38
+   All 38 HTML files have corresponding department JSON: YES
+
+2. COURSE STATISTICS
+   Total course records checked: 2554
+   Total unique URLs: 2554
+   Total course links before deduplication: 3097
+   Duplicate URLs found: 543
+
+3. URL VALIDITY
+   Invalid URLs: 0
+   All URLs match MIT OCW course pattern (https://ocw.mit.edu/courses/.../): YES
+
+4. DUPLICATE URLs (cross-department)
+   URLs appearing in multiple departments: 399
+   Of 2554 total unique URLs, 543 were duplicates before deduplication
+
+5. TITLE CHECK
+   Courses missing titles: 0
+   All courses have non-empty titles: YES
+
+6. DEPARTMENT ASSOCIATIONS
+   Courses missing department associations: 0
+   All cross-listed courses preserve department associations: YES
+
+7. TXT vs JSON CONSISTENCY
+   .txt unique URLs: 2554
+   .json unique URLs: 2554
+   URLs only in .txt: 0
+   URLs only in .json: 0
+   TXT and JSON file consistency: PERFECT - identical URL sets
+
+8. URL FORMATTING ISSUES
+   URLs with formatting issues: 0
+   All URLs properly formatted (HTTPS, trailing slash, no query/fragment): YES
+
+9. DEPARTMENT-WISE COURSE COUNTS
+   Aeronautics_and_Astronautics: 87 courses
+   Anthropology: 67 courses
+   Architecture: 115 courses
+   Athletics_Physical_Education_and_Recreation: 10 courses
+   Biological_Engineering: 38 courses
+   Biology: 42 courses
+   Brain_and_Cognitive_Science: 93 courses
+   CHemical_ENgineering: 45 courses
+   CHemistry: 37 courses
+   Civil_and_Environmental_ENgineering: 105 courses
+   Comparative_Media_Studies_Writing: 75 courses
+   Concourse: 5 courses
+   Earth_Atmospheric_and_Planetary_Science: 110 courses
+   Economics: 75 courses
+   Edgerton_Center: 27 courses
+   Electrical_Engineering_and_Computer_Science: 284 courses
+   Engineering_System_and_Divison: 66 courses
+   Experimental_Study_Group: 30 courses
+   Gloabl_STudies_and_Languages: 118 courses
+   Health_Sciences_and_Technology: 69 courses
+   History: 92 courses
+   Institute_for_Data_SYstems_and_SOciety: 21 courses
+   Linguisitics_and_Philosophy: 78 courses
+   Literature: 127 courses
+   Material_Science_and_Engineering: 67 courses
+   Mathematics: 198 courses
+   Mechanical_ENgineering: 146 courses
+   Media_Arts_and_Sciences: 47 courses
+   Music: 46 courses
+   Nuclear_Science_and_ENgineering: 51 courses
+   Physics: 87 courses
+   Political_Science: 97 courses
+   SLoan_School_of_Management: 193 courses
+   SPecial_Programs: 2 courses
+   Science_Technology_and_Society: 71 courses
+   Theater_Arts: 19 courses
+   Urban_Studies_and_Planning: 200 courses
+   Womens_and_Gender_STudies: 57 courses
+
+10. CROSS-LISTED COURSES
+   Courses appearing in multiple departments: 399
+   Example cross-listed courses:
+     - https://ocw.mit.edu/courses/21h-154-inventing-the-samurai-fall-2022/... -> Gloabl_STudies_and_Languages, History
+
+11. SUMMARY
+  OVERALL: ALL CHECKS PASSED - Collection is structurally valid and ready for course-data extractor

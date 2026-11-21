@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/",
+  "extracted_at": "2026-11-21T20:40:50.737305+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Organic & Biomaterials Chemistry",
+    "course_number": "3.034",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course covers principles of materials chemistry common to organic materials ranging from biological polypeptides to engineered block copolymers. Topics include molecular structure, polymer synthesis reactions, protein-protein interactions, multifunctional organic materials including polymeric nanoreactors, …Show more This course covers principles of materials chemistry common to organic materials ranging from biological polypeptides to engineered block copolymers. Topics include molecular structure, polymer synthesis reactions, protein-protein interactions, multifunctional organic materials including polymeric nanoreactors, conducting polymers and virus-mediated biomineralization. WARNING NOTICE The experiments described in these materials are potentially hazardous and require a high level of safety training, special facilities and equipment, and supervision by appropriate individuals. You bear the sole responsibility, liability, and risk for the implementation of such safety procedures and measures. MIT shall have no responsibility, liability, or risk for the content or implementation of any of the material presented. Legal Notice Show less",
+    "instructors": [
+      "Prof. Krystyn van Vliet",
+      "Prof. Michael Rubner",
+      "Prof. Angela M. Belcher"
+    ],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Biomaterials",
+      "Chemical Engineering",
+      "Polymers",
+      "Materials Science and Engineering",
+      "Polymeric Materials",
+      "Nanotechnology",
+      "Science",
+      "Chemistry",
+      "Organic Chemistry"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Labs | Assignments | Exams | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/3-034-organic-biomaterials-chemistry-fall-2005/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Organic & Biomaterials Chemistry",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

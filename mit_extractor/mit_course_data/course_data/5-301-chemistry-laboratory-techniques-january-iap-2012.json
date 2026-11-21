@@ -1,0 +1,150 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/",
+  "final_url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/",
+  "extracted_at": "2026-11-21T21:06:40.805655+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "CHemistry"
+  ],
+  "course_information": {
+    "title": "Chemistry Laboratory Techniques",
+    "course_number": "5.301",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "This course is an intensive introduction to the techniques of experimental chemistry and gives first year students an opportunity to learn and master the basic chemistry lab techniques for carrying out experiments. Students who successfully complete the course and obtain a “Competent Chemist” (CC) or …Show more This course is an intensive introduction to the techniques of experimental chemistry and gives first year students an opportunity to learn and master the basic chemistry lab techniques for carrying out experiments. Students who successfully complete the course and obtain a “Competent Chemist” (CC) or “Expert Experimentalist” (EE) rating are likely to secure opportunities for research work in a chemistry lab at MIT. Acknowledgements The laboratory manual and materials for this course were prepared by Dr. Katherine J. Franz and Dr. Kevin M. Shea with the assistance of Professors Rick L. Danheiser and Timothy M. Swager. Materials have been revised by Dr. J. Haseltine, Dr. Kevin M. Shea, Dr. Sarah A. Tabacco, Dr. Kimberly L. Berkowski, Anne M. (Gorham) Rachupka, and Dr. John J. Dolhun. WARNING NOTICE The experiments described in these materials are potentially hazardous and require a high level of safety training, special facilities and equipment, and supervision by appropriate individuals. You bear the sole responsibility, liability, and risk for the implementation of such safety procedures and measures. MIT shall have no responsibility, liability, or risk for the content or implementation of any of the material presented. Legal Notice Show less",
+    "instructors": [],
+    "departments": [
+      "CHemistry",
+      "Chemistry"
+    ],
+    "topics": [
+      "Science",
+      "Chemistry"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos Instructor Insights"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Labs | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/instructor-insights/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/"
+      },
+      {
+        "title": "Transfer and Manipulation",
+        "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/transfer-and-manipulation/"
+      },
+      {
+        "title": "Acids, Bases & In Between",
+        "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/acids-bases-in-between/"
+      },
+      {
+        "title": "Recrystallization and Single Crystal",
+        "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/recrystallization-and-single-crystal/"
+      },
+      {
+        "title": "Distillation",
+        "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/distillation/"
+      },
+      {
+        "title": "Column Chromatography",
+        "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/column-chromatography/"
+      },
+      {
+        "title": "Biochemistry",
+        "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/biochemistry/"
+      },
+      {
+        "title": "Original Research Project",
+        "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/original-research-project/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/instructor-insights/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/"
+    },
+    {
+      "title": "Transfer and Manipulation",
+      "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/transfer-and-manipulation/"
+    },
+    {
+      "title": "Acids, Bases & In Between",
+      "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/acids-bases-in-between/"
+    },
+    {
+      "title": "Recrystallization and Single Crystal",
+      "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/recrystallization-and-single-crystal/"
+    },
+    {
+      "title": "Distillation",
+      "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/distillation/"
+    },
+    {
+      "title": "Column Chromatography",
+      "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/column-chromatography/"
+    },
+    {
+      "title": "Biochemistry",
+      "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/biochemistry/"
+    },
+    {
+      "title": "Original Research Project",
+      "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/labs/original-research-project/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Chemistry Laboratory Techniques",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

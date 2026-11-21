@@ -1,0 +1,457 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/",
+  "final_url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/",
+  "extracted_at": "2026-11-21T18:40:26.582115+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Differential Equations",
+    "course_number": "18.03SC",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "The laws of nature are expressed as differential equations. Scientists and engineers must know how to model the world in terms of differential equations, and how to solve those equations and interpret the solutions. This course focuses on the equations and techniques most useful in science and engineering. Course …Show more The laws of nature are expressed as differential equations. Scientists and engineers must know how to model the world in terms of differential equations, and how to solve those equations and interpret the solutions. This course focuses on the equations and techniques most useful in science and engineering. Course Format This course has been designed for independent study. It provides everything you will need to understand the concepts covered in the course. The materials include: Lecture Videos by Professor Arthur Mattuck. Course Notes on every topic. Practice Problems with Solutions. Problem Solving Videos taught by experienced MIT Recitation Instructors. Problem Sets to do on your own with Solutions to check your answers against when you’re done. A selection of Interactive Java® Demonstrations called Mathlets to illustrate key concepts. A full set of Exams with Solutions, including practice exams to help you prepare. Content Development Haynes Miller Jeremy Orloff Dr. John Lewis Arthur Mattuck Show less",
+    "instructors": [
+      "Prof. Arthur Mattuck",
+      "Prof. Haynes Miller",
+      "Dr. Jeremy Orloff",
+      "Dr. John Lewis"
+    ],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Differential Equations",
+      "Linear Algebra"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Lecture Videos Problem Set Solutions Problem Sets Problem-solving Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Unit I: First Order Differential Equations | Unit II: Second Order Constant Coefficient Linear Equations | Unit III: Fourier Series and Laplace Transform | Unit IV: First-order Systems | Final Exam"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/syllabus/syllabus/"
+      },
+      {
+        "title": "Meet the TAs",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/syllabus/meet-the-tas/"
+      },
+      {
+        "title": "Unit I: First Order Differential Equations",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/"
+      },
+      {
+        "title": "Conventions",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/conventions-and-preliminary-material/"
+      },
+      {
+        "title": "Basic DE's",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/basic-de-and-separable-equations/"
+      },
+      {
+        "title": "Geometric Methods",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/geometric-methods/"
+      },
+      {
+        "title": "Numerical Methods",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/numerical-methods/"
+      },
+      {
+        "title": "Linear ODE's",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/first-order-linear-odes/"
+      },
+      {
+        "title": "Integrating Factors",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/solution-by-integrating-factors/"
+      },
+      {
+        "title": "Complex Arithmetic",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/complex-arithmetic-and-exponentials/"
+      },
+      {
+        "title": "Sinusoidal Functions",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/sinusoidal-functions/"
+      },
+      {
+        "title": "Constant Coefficients",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/first-order-constant-coefficient-linear-odes/"
+      },
+      {
+        "title": "Exponential Input",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/exponential-input-gain-and-phase-lag/"
+      },
+      {
+        "title": "Autonomous Equations",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/first-order-autonomous-differential-equations/"
+      },
+      {
+        "title": "Linear vs. Nonlinear",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/linear-vs--nonlinear/"
+      },
+      {
+        "title": "Exam 1",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/exam-1/"
+      },
+      {
+        "title": "Unit II: Second Order Constant Coefficient Linear Equations",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/"
+      },
+      {
+        "title": "Characteristic Equation",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/modes-and-the-characteristic-equation/"
+      },
+      {
+        "title": "Damped Oscillators",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/damped-harmonic-oscillators/"
+      },
+      {
+        "title": "Exponential Response",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/exponential-response/"
+      },
+      {
+        "title": "Gain and Phase Lag",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/gain-and-phase-lag/"
+      },
+      {
+        "title": "Undetermined Coefficients",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/undetermined-coefficients/"
+      },
+      {
+        "title": "Linear Operators",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/linear-operators-linear-time-invariance/"
+      },
+      {
+        "title": "Pure Resonance",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/pure-resonance/"
+      },
+      {
+        "title": "Frequency Response",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/frequency-response-and-practical-resonance/"
+      },
+      {
+        "title": "Applications",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/applications-lrc-circuits-damping-ratio/"
+      },
+      {
+        "title": "Exam 2",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/exam-2/"
+      },
+      {
+        "title": "Unit III: Fourier Series and Laplace Transform",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/"
+      },
+      {
+        "title": "Fourier Series: Basics",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/fourier-series-basics/"
+      },
+      {
+        "title": "Operations",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/operations-on-fourier-series/"
+      },
+      {
+        "title": "Periodic Input",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/odes-with-periodic-input-resonance/"
+      },
+      {
+        "title": "Step and Delta",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/step-and-delta-functions-integrals-and-generalized-derivatives/"
+      },
+      {
+        "title": "Impulse Response",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/unit-step-and-unit-impulse-response/"
+      },
+      {
+        "title": "Convolution",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/convolution/"
+      },
+      {
+        "title": "Laplace Transform",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/laplace-transform-basics/"
+      },
+      {
+        "title": "Partial Fractions",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/partial-fractions-and-inverse-laplace-transform/"
+      },
+      {
+        "title": "Solving IVP's",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/laplace-transform-solving-initial-value-problems/"
+      },
+      {
+        "title": "Transfer Functions",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/transfer-system-and-weight-functions-greens-formula/"
+      },
+      {
+        "title": "Poles",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/poles-amplitude-response-connection-to-erf/"
+      },
+      {
+        "title": "Exam 3",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/exam-3/"
+      },
+      {
+        "title": "Unit IV: First-order Systems",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/"
+      },
+      {
+        "title": "Linear Systems",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/linear-systems-introduction/"
+      },
+      {
+        "title": "Matrix Methods",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/matrix-methods-eigenvalues-and-normal-modes/"
+      },
+      {
+        "title": "Phase Portraits",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/qualitative-behavior-phase-portraits/"
+      },
+      {
+        "title": "Matrix Exponentials",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/matrix-exponentials/"
+      },
+      {
+        "title": "Nonlinear Systems",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/nonlinear-systems/"
+      },
+      {
+        "title": "Linearization",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/linearization-near-critical-points/"
+      },
+      {
+        "title": "Limit Cycles and Chaos",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/limitations-of-the-linear-limit-cycles-and-chaos/"
+      },
+      {
+        "title": "Final Exam",
+        "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/final-exam/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/syllabus/syllabus/"
+    },
+    {
+      "title": "Meet the TAs",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/syllabus/meet-the-tas/"
+    },
+    {
+      "title": "Unit I: First Order Differential Equations",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/"
+    },
+    {
+      "title": "Conventions",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/conventions-and-preliminary-material/"
+    },
+    {
+      "title": "Basic DE's",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/basic-de-and-separable-equations/"
+    },
+    {
+      "title": "Geometric Methods",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/geometric-methods/"
+    },
+    {
+      "title": "Numerical Methods",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/numerical-methods/"
+    },
+    {
+      "title": "Linear ODE's",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/first-order-linear-odes/"
+    },
+    {
+      "title": "Integrating Factors",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/solution-by-integrating-factors/"
+    },
+    {
+      "title": "Complex Arithmetic",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/complex-arithmetic-and-exponentials/"
+    },
+    {
+      "title": "Sinusoidal Functions",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/sinusoidal-functions/"
+    },
+    {
+      "title": "Constant Coefficients",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/first-order-constant-coefficient-linear-odes/"
+    },
+    {
+      "title": "Exponential Input",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/exponential-input-gain-and-phase-lag/"
+    },
+    {
+      "title": "Autonomous Equations",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/first-order-autonomous-differential-equations/"
+    },
+    {
+      "title": "Linear vs. Nonlinear",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/linear-vs--nonlinear/"
+    },
+    {
+      "title": "Exam 1",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/exam-1/"
+    },
+    {
+      "title": "Unit II: Second Order Constant Coefficient Linear Equations",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/"
+    },
+    {
+      "title": "Characteristic Equation",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/modes-and-the-characteristic-equation/"
+    },
+    {
+      "title": "Damped Oscillators",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/damped-harmonic-oscillators/"
+    },
+    {
+      "title": "Exponential Response",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/exponential-response/"
+    },
+    {
+      "title": "Gain and Phase Lag",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/gain-and-phase-lag/"
+    },
+    {
+      "title": "Undetermined Coefficients",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/undetermined-coefficients/"
+    },
+    {
+      "title": "Linear Operators",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/linear-operators-linear-time-invariance/"
+    },
+    {
+      "title": "Pure Resonance",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/pure-resonance/"
+    },
+    {
+      "title": "Frequency Response",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/frequency-response-and-practical-resonance/"
+    },
+    {
+      "title": "Applications",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/applications-lrc-circuits-damping-ratio/"
+    },
+    {
+      "title": "Exam 2",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-ii-second-order-constant-coefficient-linear-equations/exam-2/"
+    },
+    {
+      "title": "Unit III: Fourier Series and Laplace Transform",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/"
+    },
+    {
+      "title": "Fourier Series: Basics",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/fourier-series-basics/"
+    },
+    {
+      "title": "Operations",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/operations-on-fourier-series/"
+    },
+    {
+      "title": "Periodic Input",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/odes-with-periodic-input-resonance/"
+    },
+    {
+      "title": "Step and Delta",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/step-and-delta-functions-integrals-and-generalized-derivatives/"
+    },
+    {
+      "title": "Impulse Response",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/unit-step-and-unit-impulse-response/"
+    },
+    {
+      "title": "Convolution",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/convolution/"
+    },
+    {
+      "title": "Laplace Transform",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/laplace-transform-basics/"
+    },
+    {
+      "title": "Partial Fractions",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/partial-fractions-and-inverse-laplace-transform/"
+    },
+    {
+      "title": "Solving IVP's",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/laplace-transform-solving-initial-value-problems/"
+    },
+    {
+      "title": "Transfer Functions",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/transfer-system-and-weight-functions-greens-formula/"
+    },
+    {
+      "title": "Poles",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/poles-amplitude-response-connection-to-erf/"
+    },
+    {
+      "title": "Exam 3",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/exam-3/"
+    },
+    {
+      "title": "Unit IV: First-order Systems",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/"
+    },
+    {
+      "title": "Linear Systems",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/linear-systems-introduction/"
+    },
+    {
+      "title": "Matrix Methods",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/matrix-methods-eigenvalues-and-normal-modes/"
+    },
+    {
+      "title": "Phase Portraits",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/qualitative-behavior-phase-portraits/"
+    },
+    {
+      "title": "Matrix Exponentials",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/matrix-exponentials/"
+    },
+    {
+      "title": "Nonlinear Systems",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/nonlinear-systems/"
+    },
+    {
+      "title": "Linearization",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/linearization-near-critical-points/"
+    },
+    {
+      "title": "Limit Cycles and Chaos",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/limitations-of-the-linear-limit-cycles-and-chaos/"
+    },
+    {
+      "title": "Final Exam",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/final-exam/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Differential Equations",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

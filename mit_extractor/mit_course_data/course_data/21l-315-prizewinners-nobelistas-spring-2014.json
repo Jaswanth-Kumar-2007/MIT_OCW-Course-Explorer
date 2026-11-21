@@ -1,0 +1,119 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/",
+  "final_url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/",
+  "extracted_at": "2026-11-21T19:46:59.338975+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Prizewinners: Nobelistas",
+    "course_number": "21L.315",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "This half-semester Samplings course, worth six instead of the typical twelve credits, drew attention to the thirteen female Nobel laureates. As the MIT Literature website explains, Samplings serve students looking for “a less intensive, more discussion and reading oriented way of continuing literary study.” …Show more This half-semester Samplings course, worth six instead of the typical twelve credits, drew attention to the thirteen female Nobel laureates. As the MIT Literature website explains, Samplings serve students looking for “a less intensive, more discussion and reading oriented way of continuing literary study.” Secondly, “they allow the Literature Faculty to offer occasional subjects that cannot be permanently and regularly offered. Finally, they are a site of experimentation—a way of trying out new authors and new themes.”Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Comparative Literature",
+      "Criticism"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Presentation Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/instructor-insights/"
+      },
+      {
+        "title": "Selecting the Nobelistas",
+        "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/instructor-insights/selecting-the-nobelistas/"
+      },
+      {
+        "title": "Facilitating Discussions",
+        "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/instructor-insights/facilitating-discussions/"
+      },
+      {
+        "title": "Teaching Novices",
+        "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/instructor-insights/teaching-novices/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/instructor-insights/"
+    },
+    {
+      "title": "Selecting the Nobelistas",
+      "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/instructor-insights/selecting-the-nobelistas/"
+    },
+    {
+      "title": "Facilitating Discussions",
+      "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/instructor-insights/facilitating-discussions/"
+    },
+    {
+      "title": "Teaching Novices",
+      "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/instructor-insights/teaching-novices/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Prizewinners: Nobelistas",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

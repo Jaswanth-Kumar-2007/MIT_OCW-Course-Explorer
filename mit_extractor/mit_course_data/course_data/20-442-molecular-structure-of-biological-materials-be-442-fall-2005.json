@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/",
+  "extracted_at": "2026-11-21T19:07:42.830272+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Biological_Engineering"
+  ],
+  "course_information": {
+    "title": "Molecular Structure of Biological Materials (BE.442)",
+    "course_number": "20.442",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course, intended for both graduate and upper level undergraduate students, will focus on understanding of the basic molecular structural principles of biological materials. It will address the molecular structures of various materials of biological origin, such as several types of collagen, silk, spider silk, …Show more This course, intended for both graduate and upper level undergraduate students, will focus on understanding of the basic molecular structural principles of biological materials. It will address the molecular structures of various materials of biological origin, such as several types of collagen, silk, spider silk, wool, hair, bones, shells, protein adhesives, GFP, and self-assembling peptides. It will also address molecular design of new biological materials applying the molecular structural principles. The long-term goal of this course is to teach molecular design of new biological materials for a broad range of applications. A brief history of biological materials and its future perspective as well as its impact to the society will also be discussed. Several experts will be invited to give guest lectures.Show less",
+    "instructors": [],
+    "departments": [
+      "Biological_Engineering",
+      "Biological Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Biomaterials",
+      "Biotechnology",
+      "Nanotechnology",
+      "Science",
+      "Biology",
+      "Molecular Biology",
+      "Structural Biology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Presentation Assignments with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/pages/exams/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/pages/exams/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/20-442-molecular-structure-of-biological-materials-be-442-fall-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Molecular Structure of Biological Materials (BE.442)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

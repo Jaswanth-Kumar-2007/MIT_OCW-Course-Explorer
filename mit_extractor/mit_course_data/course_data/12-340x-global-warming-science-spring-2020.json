@@ -1,0 +1,74 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-340x-global-warming-science-spring-2020/",
+  "final_url": "https://ocw.mit.edu/courses/12-340x-global-warming-science-spring-2020/",
+  "extracted_at": "2026-11-21T17:56:37.026356+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Global Warming Science",
+    "course_number": "12.340X",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2020",
+    "level": "Undergraduate",
+    "description": "This course introduces the basic science underpinning our knowledge of the climate system, how climate has changed in the past, and how it may change in the future. The course focuses on the fundamental energy balance between incoming solar radiation and outgoing infrared radiation in the climate system, and how this …Show more This course introduces the basic science underpinning our knowledge of the climate system, how climate has changed in the past, and how it may change in the future. The course focuses on the fundamental energy balance between incoming solar radiation and outgoing infrared radiation in the climate system, and how this balance is affected by greenhouse gases. We will also discuss physical processes that shape the climate, such as atmospheric and oceanic convection and large-scale circulation, solar variability, orbital mechanics, and aerosols, as well as the evidence for past and present climate change. We will discuss climate models of varying degrees of complexity, and you will be able to run a model of a single column of the Earth’s atmosphere to simulate many of the important elements of climate change. This course is part of the Open Learning Library, which is free to use. You have the option to sign up and enroll in the course if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [
+      "Prof. Kerry Emanuel",
+      "Prof. Daniel Cziczo",
+      "Prof. David McGee"
+    ],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Energy",
+      "Climate",
+      "Science",
+      "Earth Science",
+      "Atmospheric Science",
+      "Climate Studies",
+      "Environmental Science"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Global Warming Science",
+        "url": "https://ocw.mit.edu/courses/12-340x-global-warming-science-spring-2020/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Global Warming Science",
+      "url": "https://ocw.mit.edu/courses/12-340x-global-warming-science-spring-2020/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Global Warming Science",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

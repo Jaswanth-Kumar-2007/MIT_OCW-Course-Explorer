@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-720-physiology-of-the-ear-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/hst-720-physiology-of-the-ear-fall-2004/",
+  "extracted_at": "2026-11-21T22:50:38.223051+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Physiology of the Ear",
+    "course_number": "HST.720",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "Topics for this course are based primarily on reading and discussions of original research literature that cover the analysis as well as the underlying physical and physiological mechanisms of acoustic signals in the auditory periphery. Topics include the acoustics, mechanics, and hydrodynamics of sound transmission; …Show more Topics for this course are based primarily on reading and discussions of original research literature that cover the analysis as well as the underlying physical and physiological mechanisms of acoustic signals in the auditory periphery. Topics include the acoustics, mechanics, and hydrodynamics of sound transmission; the biophysical basis for cochlear amplification; the physiology of hair-cell transduction and synaptic transmission; efferent feedback control; the analysis and coding of simple and complex sounds by the inner ear; and the physiological bases for hearing disorders.Show less",
+    "instructors": [
+      "Prof. Christopher Shera",
+      "Prof. John Guinan",
+      "Prof. John Rosowski"
+    ],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Anatomy and Physiology",
+      "Sensory-Neural Systems",
+      "Science",
+      "Biology",
+      "Biophysics",
+      "Neuroscience"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/hst-720-physiology-of-the-ear-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/hst-720-physiology-of-the-ear-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/hst-720-physiology-of-the-ear-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/hst-720-physiology-of-the-ear-fall-2004/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/hst-720-physiology-of-the-ear-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/hst-720-physiology-of-the-ear-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/hst-720-physiology-of-the-ear-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/hst-720-physiology-of-the-ear-fall-2004/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Physiology of the Ear",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

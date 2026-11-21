@@ -1,0 +1,134 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/",
+  "final_url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/",
+  "extracted_at": "2026-11-21T18:02:30.461202+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Psychology and Economics",
+    "course_number": "14.13",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2020",
+    "level": "Undergraduate, Graduate",
+    "description": "Psychology and Economics (aka Behavioral Economics) is a growing subfield of economics that incorporates insights from psychology and other social sciences into economics. This course covers recent advances in behavioral economics by reviewing some of the assumptions made in mainstream economic models, and by …Show more Psychology and Economics (aka Behavioral Economics) is a growing subfield of economics that incorporates insights from psychology and other social sciences into economics. This course covers recent advances in behavioral economics by reviewing some of the assumptions made in mainstream economic models, and by discussing how human behavior systematically departs from these assumptions. Applications will cover a wide range of fields, including labor and public economics, industrial organization, health economics, finance, and development economics.Show less",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Psychology"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Instructor Insights Lecture Notes Lecture Videos Podcasts Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus and Calendar | Instructor Insights | Readings | Video Lectures | Lecture Slides | Recitations | Problem Sets | Quizzes and Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus and Calendar",
+        "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/readings/"
+      },
+      {
+        "title": "Books of Interest",
+        "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/readings/books-of-interest/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/lecture-slides/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/recitations/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/problemsets/"
+      },
+      {
+        "title": "Quizzes and Exams",
+        "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/quizzes_exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus and Calendar",
+      "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/readings/"
+    },
+    {
+      "title": "Books of Interest",
+      "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/readings/books-of-interest/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/lecture-slides/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/recitations/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/problemsets/"
+    },
+    {
+      "title": "Quizzes and Exams",
+      "url": "https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/pages/quizzes_exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Psychology and Economics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

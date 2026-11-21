@@ -1,0 +1,366 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/",
+  "final_url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/",
+  "extracted_at": "2026-11-21T22:10:52.258829+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Experimental Physics I & II \"Junior Lab\"",
+    "course_number": "8.13-14",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "Junior Lab consists of two undergraduate courses in experimental physics. The course sequence is usually taken by Juniors (hence the name). Officially, the courses are called Experimental Physics I and II and are numbered 8.13 for the first half, given in the fall semester, and 8.14 for the second half, given in the …Show more Junior Lab consists of two undergraduate courses in experimental physics. The course sequence is usually taken by Juniors (hence the name). Officially, the courses are called Experimental Physics I and II and are numbered 8.13 for the first half, given in the fall semester, and 8.14 for the second half, given in the spring. Each term, students do experiments on phenomena whose discoveries led to major advances in physics. In the process, they deepen their understanding of the relations between experiment and theory, mostly in atomic and nuclear physics. Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Atomic, Molecular, Optical Physics"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Laboratory Safety and Regulations in Junior Lab | Lab Notebooks | Experiments | Reports and Presentations | Student Presentations | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/syllabus/"
+      },
+      {
+        "title": "Schedule Summaries",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/syllabus/schedule-summaries/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/syllabus/readings/"
+      },
+      {
+        "title": "Expectations and Grading Policy",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/syllabus/expectations-and-grading-policy/"
+      },
+      {
+        "title": "Ethics in Science and Education",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/syllabus/ethics/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/"
+      },
+      {
+        "title": "Prof. Janet Conrad's Insights",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/prof--janet-conrads-insights/"
+      },
+      {
+        "title": "Prof. Gunther Roland's Insights",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/prof--gunther-rolands-insights/"
+      },
+      {
+        "title": "Dr. Sean Robinson's Insights",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/dr--sean-robinsons-insights/"
+      },
+      {
+        "title": "Atissa Banuazizi's Insights",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/atissa-banuazizis-insights/"
+      },
+      {
+        "title": "Student Insights",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/student-insights/"
+      },
+      {
+        "title": "Re-Designing “Junior Lab”",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/re-designing-junior-lab/"
+      },
+      {
+        "title": "Laboratory Safety and Regulations in Junior Lab",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/laboratory-safety-and-regulations-in-junior-lab/"
+      },
+      {
+        "title": "Lab Notebooks",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/requirements-for-experimental-notebooks/"
+      },
+      {
+        "title": "Experiments",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/"
+      },
+      {
+        "title": "Photoelectric Effect",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/photoelectric-effect/"
+      },
+      {
+        "title": "Poisson Statistics",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/poisson-statistics/"
+      },
+      {
+        "title": "Michelson Interferometer",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/michelson-interferometer/"
+      },
+      {
+        "title": "Compton Scattering",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/compton-scattering/"
+      },
+      {
+        "title": "The Franck-Hertz Experiment",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/the-franck-hertz-experiment/"
+      },
+      {
+        "title": "Relativistic Dynamics",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/relativistic-dynamics/"
+      },
+      {
+        "title": "Pulsed NMR: Spin Echoes",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/pulsed-nmr-spin-echoes/"
+      },
+      {
+        "title": "The Speed and Mean Life of Cosmic-Ray Muons",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/the-speed-and-mean-life-of-cosmic-ray-muons/"
+      },
+      {
+        "title": "Rutherford Scattering",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/rutherford-scattering/"
+      },
+      {
+        "title": "Optical Emission Spectra of Hydrogenic Atoms",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/optical-emission-spectra-of-hydrogenic-atoms/"
+      },
+      {
+        "title": "X-Ray Physics",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/x-ray-physics/"
+      },
+      {
+        "title": "Johnson Noise and Shot Noise",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/johnson-noise-and-shot-noise/"
+      },
+      {
+        "title": "21-cm Radio Astrophysics",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/21-cm-radio-astrophysics/"
+      },
+      {
+        "title": "Optical Trapping",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/optical-trapping/"
+      },
+      {
+        "title": "Optical Pumping of Rubidium Vapor",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/optical-pumping-of-rubidium-vapor/"
+      },
+      {
+        "title": "Mössbauer Spectroscopy",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/moessbauer-spectroscopy/"
+      },
+      {
+        "title": "Superconductivity",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/superconductivity/"
+      },
+      {
+        "title": "Doppler-Free Laser Spectroscopy",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/doppler-free-laser-spectroscopy/"
+      },
+      {
+        "title": "Quantum Information Processing",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/quantum-information-processing/"
+      },
+      {
+        "title": "Raman Spectroscopy",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/raman-spectroscopy/"
+      },
+      {
+        "title": "Reports and Presentations",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/written-and-oral-report-resources/"
+      },
+      {
+        "title": "Student Presentations",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/student-presentations/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/syllabus/"
+    },
+    {
+      "title": "Schedule Summaries",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/syllabus/schedule-summaries/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/syllabus/readings/"
+    },
+    {
+      "title": "Expectations and Grading Policy",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/syllabus/expectations-and-grading-policy/"
+    },
+    {
+      "title": "Ethics in Science and Education",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/syllabus/ethics/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/"
+    },
+    {
+      "title": "Prof. Janet Conrad's Insights",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/prof--janet-conrads-insights/"
+    },
+    {
+      "title": "Prof. Gunther Roland's Insights",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/prof--gunther-rolands-insights/"
+    },
+    {
+      "title": "Dr. Sean Robinson's Insights",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/dr--sean-robinsons-insights/"
+    },
+    {
+      "title": "Atissa Banuazizi's Insights",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/atissa-banuazizis-insights/"
+    },
+    {
+      "title": "Student Insights",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/student-insights/"
+    },
+    {
+      "title": "Re-Designing “Junior Lab”",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/instructor-insights/re-designing-junior-lab/"
+    },
+    {
+      "title": "Laboratory Safety and Regulations in Junior Lab",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/laboratory-safety-and-regulations-in-junior-lab/"
+    },
+    {
+      "title": "Lab Notebooks",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/requirements-for-experimental-notebooks/"
+    },
+    {
+      "title": "Experiments",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/"
+    },
+    {
+      "title": "Photoelectric Effect",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/photoelectric-effect/"
+    },
+    {
+      "title": "Poisson Statistics",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/poisson-statistics/"
+    },
+    {
+      "title": "Michelson Interferometer",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/michelson-interferometer/"
+    },
+    {
+      "title": "Compton Scattering",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/compton-scattering/"
+    },
+    {
+      "title": "The Franck-Hertz Experiment",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/the-franck-hertz-experiment/"
+    },
+    {
+      "title": "Relativistic Dynamics",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/relativistic-dynamics/"
+    },
+    {
+      "title": "Pulsed NMR: Spin Echoes",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/pulsed-nmr-spin-echoes/"
+    },
+    {
+      "title": "The Speed and Mean Life of Cosmic-Ray Muons",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/the-speed-and-mean-life-of-cosmic-ray-muons/"
+    },
+    {
+      "title": "Rutherford Scattering",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/rutherford-scattering/"
+    },
+    {
+      "title": "Optical Emission Spectra of Hydrogenic Atoms",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/optical-emission-spectra-of-hydrogenic-atoms/"
+    },
+    {
+      "title": "X-Ray Physics",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/x-ray-physics/"
+    },
+    {
+      "title": "Johnson Noise and Shot Noise",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/johnson-noise-and-shot-noise/"
+    },
+    {
+      "title": "21-cm Radio Astrophysics",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/21-cm-radio-astrophysics/"
+    },
+    {
+      "title": "Optical Trapping",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/optical-trapping/"
+    },
+    {
+      "title": "Optical Pumping of Rubidium Vapor",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/optical-pumping-of-rubidium-vapor/"
+    },
+    {
+      "title": "Mössbauer Spectroscopy",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/moessbauer-spectroscopy/"
+    },
+    {
+      "title": "Superconductivity",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/superconductivity/"
+    },
+    {
+      "title": "Doppler-Free Laser Spectroscopy",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/doppler-free-laser-spectroscopy/"
+    },
+    {
+      "title": "Quantum Information Processing",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/quantum-information-processing/"
+    },
+    {
+      "title": "Raman Spectroscopy",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/experiments/raman-spectroscopy/"
+    },
+    {
+      "title": "Reports and Presentations",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/written-and-oral-report-resources/"
+    },
+    {
+      "title": "Student Presentations",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/student-presentations/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/8-13-14-experimental-physics-i-ii-junior-lab-fall-2016-spring-2017/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Experimental Physics I & II \"Junior Lab\"",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

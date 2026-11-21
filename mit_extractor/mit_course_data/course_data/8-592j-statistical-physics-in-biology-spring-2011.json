@@ -1,0 +1,318 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/",
+  "extracted_at": "2026-11-21T22:15:38.299958+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology",
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Statistical Physics in Biology",
+    "course_number": "8.592J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Graduate",
+    "description": "Statistical Physics in Biology is a survey of problems at the interface of statistical physics and modern biology. Topics include: bioinformatic methods for extracting information content of DNA; gene finding, sequence comparison, and phylogenetic trees; physical interactions responsible for structure of biopolymers; …Show more Statistical Physics in Biology is a survey of problems at the interface of statistical physics and modern biology. Topics include: bioinformatic methods for extracting information content of DNA; gene finding, sequence comparison, and phylogenetic trees; physical interactions responsible for structure of biopolymers; DNA double helix, secondary structure of RNA, and elements of protein folding; considerations of force, motion, and packaging; protein motors, membranes. We also look at collective behavior of biological elements, cellular networks, neural networks, and evolution.Show less",
+    "instructors": [
+      "Prof. Mehran Kardar",
+      "Prof. Leonid Mirny"
+    ],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Physics",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Biostatistics",
+      "Science",
+      "Biology",
+      "Computation and Systems Biology",
+      "Physics"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lecture Notes | Assignments | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/instructor-insights/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/"
+      },
+      {
+        "title": "Introduction",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/introduction/"
+      },
+      {
+        "title": "Elements of Population Genetic",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/elements-of-population-genetics/"
+      },
+      {
+        "title": "Evolving Populations",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/evolving-populations/"
+      },
+      {
+        "title": "Population Genetics",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/population-genetics/"
+      },
+      {
+        "title": "Fixation",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/evolving-populations-1/"
+      },
+      {
+        "title": "Sequence Alignment (Intro)",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/sequence-comparison/"
+      },
+      {
+        "title": "Sequence Alignment (Algo)",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/substitution-matrices-blast/"
+      },
+      {
+        "title": "Significance of Alignments",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/significance-of-sequences/"
+      },
+      {
+        "title": "Ionic Interactions",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/electostatic-interactions/"
+      },
+      {
+        "title": "Polymer Theory 1",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/statistical-physics/"
+      },
+      {
+        "title": "Polymer Theory 2",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/phases-of-polymers/"
+      },
+      {
+        "title": "Protein Folding 1",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/protein-folding-1/"
+      },
+      {
+        "title": "Protein Folding 2",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/protein-structure/"
+      },
+      {
+        "title": "Protein Folding 3",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/lattice-model/"
+      },
+      {
+        "title": "Protein Folding 4",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/kinetics-of-protein-folding/"
+      },
+      {
+        "title": "DNA (Melting)",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/dna-denaturation/"
+      },
+      {
+        "title": "RNA (Secondary Structure)",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/rna-secondary-structure/"
+      },
+      {
+        "title": "Protein-DNA Interactions 1",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/protein-dna-interactions/"
+      },
+      {
+        "title": "Protein-DNA Interactions 2",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/protein-dna/"
+      },
+      {
+        "title": "Microtubules",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/microtubules/"
+      },
+      {
+        "title": "Molecular Motors",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/molecular-motors/"
+      },
+      {
+        "title": "Introduction to Networks",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/introduction-to-networks/"
+      },
+      {
+        "title": "Dynamics on Networks 1",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/dynamic-behaviors/"
+      },
+      {
+        "title": "Dynamics on Networks 2",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/collective-behaviors/"
+      },
+      {
+        "title": "Packing of DNA Inside Cells",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/cooperativity/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/instructor-insights/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/"
+    },
+    {
+      "title": "Introduction",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/introduction/"
+    },
+    {
+      "title": "Elements of Population Genetic",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/elements-of-population-genetics/"
+    },
+    {
+      "title": "Evolving Populations",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/evolving-populations/"
+    },
+    {
+      "title": "Population Genetics",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/population-genetics/"
+    },
+    {
+      "title": "Fixation",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/evolving-populations-1/"
+    },
+    {
+      "title": "Sequence Alignment (Intro)",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/sequence-comparison/"
+    },
+    {
+      "title": "Sequence Alignment (Algo)",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/substitution-matrices-blast/"
+    },
+    {
+      "title": "Significance of Alignments",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/significance-of-sequences/"
+    },
+    {
+      "title": "Ionic Interactions",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/electostatic-interactions/"
+    },
+    {
+      "title": "Polymer Theory 1",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/statistical-physics/"
+    },
+    {
+      "title": "Polymer Theory 2",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/phases-of-polymers/"
+    },
+    {
+      "title": "Protein Folding 1",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/protein-folding-1/"
+    },
+    {
+      "title": "Protein Folding 2",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/protein-structure/"
+    },
+    {
+      "title": "Protein Folding 3",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/lattice-model/"
+    },
+    {
+      "title": "Protein Folding 4",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/kinetics-of-protein-folding/"
+    },
+    {
+      "title": "DNA (Melting)",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/dna-denaturation/"
+    },
+    {
+      "title": "RNA (Secondary Structure)",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/rna-secondary-structure/"
+    },
+    {
+      "title": "Protein-DNA Interactions 1",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/protein-dna-interactions/"
+    },
+    {
+      "title": "Protein-DNA Interactions 2",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/protein-dna/"
+    },
+    {
+      "title": "Microtubules",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/microtubules/"
+    },
+    {
+      "title": "Molecular Motors",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/molecular-motors/"
+    },
+    {
+      "title": "Introduction to Networks",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/introduction-to-networks/"
+    },
+    {
+      "title": "Dynamics on Networks 1",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/dynamic-behaviors/"
+    },
+    {
+      "title": "Dynamics on Networks 2",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/collective-behaviors/"
+    },
+    {
+      "title": "Packing of DNA Inside Cells",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/lecture-notes/cooperativity/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/8-592j-statistical-physics-in-biology-spring-2011/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Statistical Physics in Biology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

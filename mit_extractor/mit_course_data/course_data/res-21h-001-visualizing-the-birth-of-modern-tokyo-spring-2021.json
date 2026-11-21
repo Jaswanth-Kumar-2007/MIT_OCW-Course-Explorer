@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-21h-001-visualizing-the-birth-of-modern-tokyo-spring-2021/",
+  "final_url": "https://ocw.mit.edu/courses/res-21h-001-visualizing-the-birth-of-modern-tokyo-spring-2021/",
+  "extracted_at": "2026-11-21T23:05:40.459354+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "Visualizing the Birth of Modern Tokyo",
+    "course_number": "RES.21H-001",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2021",
+    "level": "Undergraduate",
+    "description": "This course shows the emergence of modern Tokyo through artist renderings of its neighborhoods, daily life and nightlife, nested between its recurring destruction by natural disasters and war. Students will learn about the tradition of the “100 views,” and through these composite depictions of the city, will witness …Show more This course shows the emergence of modern Tokyo through artist renderings of its neighborhoods, daily life and nightlife, nested between its recurring destruction by natural disasters and war. Students will learn about the tradition of the “100 views,” and through these composite depictions of the city, will witness the excitement and loss of change. Kiyochika Kobayashi’s woodblock prints of Tokyo in the late 1870s convey a moody view on the cusp of change as the new capital, formerly Edo, begins modernization with Western influences. Koizumi Kishio’s depictions of the “Imperial Capital” in the 1930s show the lively cosmopolitanism and move toward ultranationalism that placed the emperor at its center. This course is part of the Open Learning Library, which is free to use. You have the option to sign up and enroll in the course if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Visual Arts",
+      "Humanities",
+      "History",
+      "Asian History",
+      "Modern History"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Visualizing the Birth of Modern Tokyo",
+        "url": "https://ocw.mit.edu/courses/res-21h-001-visualizing-the-birth-of-modern-tokyo-spring-2021/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Visualizing the Birth of Modern Tokyo",
+      "url": "https://ocw.mit.edu/courses/res-21h-001-visualizing-the-birth-of-modern-tokyo-spring-2021/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Visualizing the Birth of Modern Tokyo",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

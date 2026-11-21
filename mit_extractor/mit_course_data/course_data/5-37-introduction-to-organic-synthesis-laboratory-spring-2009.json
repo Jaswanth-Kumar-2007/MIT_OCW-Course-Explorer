@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/5-37-introduction-to-organic-synthesis-laboratory-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/5-37-introduction-to-organic-synthesis-laboratory-spring-2009/",
+  "extracted_at": "2026-11-21T21:06:56.926423+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "CHemistry"
+  ],
+  "course_information": {
+    "title": "Introduction to Organic Synthesis Laboratory",
+    "course_number": "5.37",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "This course, which spans a third of a semester, provides students with experience using techniques employed in synthetic organic chemistry. It also introduces them to the exciting research area of catalytic chiral catalysis. This class is part of the new laboratory curriculum in the MIT Department of Chemistry. …Show more This course, which spans a third of a semester, provides students with experience using techniques employed in synthetic organic chemistry. It also introduces them to the exciting research area of catalytic chiral catalysis. This class is part of the new laboratory curriculum in the MIT Department of Chemistry. Undergraduate Research-Inspired Experimental Chemistry Alternatives (URIECA) introduces students to cutting edge research topics in a modular format. Show less",
+    "instructors": [
+      "Prof. Rick Danheiser",
+      "Prof. Timothy Swager"
+    ],
+    "departments": [
+      "CHemistry",
+      "Chemistry"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Science",
+      "Chemistry",
+      "Organic Chemistry"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Labs"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/5-37-introduction-to-organic-synthesis-laboratory-spring-2009/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/5-37-introduction-to-organic-synthesis-laboratory-spring-2009/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/5-37-introduction-to-organic-synthesis-laboratory-spring-2009/pages/labs/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/5-37-introduction-to-organic-synthesis-laboratory-spring-2009/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/5-37-introduction-to-organic-synthesis-laboratory-spring-2009/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/5-37-introduction-to-organic-synthesis-laboratory-spring-2009/pages/labs/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Organic Synthesis Laboratory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

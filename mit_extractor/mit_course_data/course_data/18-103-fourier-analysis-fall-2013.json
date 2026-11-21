@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/",
+  "final_url": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/",
+  "extracted_at": "2026-11-21T18:44:08.664843+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Fourier Analysis",
+    "course_number": "18.103",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "This course continues the content covered in 18.100 Analysis I. Roughly half of the subject is devoted to the theory of the Lebesgue integral with applications to probability, and the other half to Fourier series and Fourier integrals.",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Mathematical Analysis",
+      "Probability and Statistics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes & Readings | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes & Readings",
+        "url": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes & Readings",
+      "url": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Fourier Analysis",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

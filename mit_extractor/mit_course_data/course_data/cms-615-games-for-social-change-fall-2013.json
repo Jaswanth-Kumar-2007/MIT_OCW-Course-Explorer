@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/cms-615-games-for-social-change-fall-2013/",
+  "final_url": "https://ocw.mit.edu/courses/cms-615-games-for-social-change-fall-2013/",
+  "extracted_at": "2026-11-21T22:31:09.806038+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Games for Social Change",
+    "course_number": "CMS.615",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "Run as a workshop, students collaborate in teams to design and prototype games for social change and civic engagement. Through readings, discussion, and presentations, we explore principles of game design and the social history of games. Guest speakers from academia, industry, the non-profit sector, and the gaming …Show more Run as a workshop, students collaborate in teams to design and prototype games for social change and civic engagement. Through readings, discussion, and presentations, we explore principles of game design and the social history of games. Guest speakers from academia, industry, the non-profit sector, and the gaming community contribute unique and diverse perspectives. Course culminates in an end of semester open house to showcase our games.Show less",
+    "instructors": [],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Game Design",
+      "Media Studies",
+      "Digital Media"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Calendar and Readings | Assignments | Serious Games"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/cms-615-games-for-social-change-fall-2013/pages/syllabus/"
+      },
+      {
+        "title": "Calendar and Readings",
+        "url": "https://ocw.mit.edu/courses/cms-615-games-for-social-change-fall-2013/pages/calendar-and-readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/cms-615-games-for-social-change-fall-2013/pages/assignments/"
+      },
+      {
+        "title": "Serious Games",
+        "url": "https://ocw.mit.edu/courses/cms-615-games-for-social-change-fall-2013/pages/serious-games/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/cms-615-games-for-social-change-fall-2013/pages/syllabus/"
+    },
+    {
+      "title": "Calendar and Readings",
+      "url": "https://ocw.mit.edu/courses/cms-615-games-for-social-change-fall-2013/pages/calendar-and-readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/cms-615-games-for-social-change-fall-2013/pages/assignments/"
+    },
+    {
+      "title": "Serious Games",
+      "url": "https://ocw.mit.edu/courses/cms-615-games-for-social-change-fall-2013/pages/serious-games/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Games for Social Change",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

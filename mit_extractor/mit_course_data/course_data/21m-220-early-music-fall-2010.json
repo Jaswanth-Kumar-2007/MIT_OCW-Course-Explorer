@@ -1,0 +1,123 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/",
+  "final_url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/",
+  "extracted_at": "2026-11-21T19:57:12.268065+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Early Music",
+    "course_number": "21M.220",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2010",
+    "level": "Undergraduate",
+    "description": "This course examines European music from the early Middle Ages until the end of the Renaissance. It includes a chronological survey and intensive study of three topics: chant and its development, music in Italy 1340-1420, and music in Elizabethan England. Instruction focuses on methods and pitfalls in studying music of …Show more This course examines European music from the early Middle Ages until the end of the Renaissance. It includes a chronological survey and intensive study of three topics: chant and its development, music in Italy 1340-1420, and music in Elizabethan England. Instruction focuses on methods and pitfalls in studying music of the distant past. Students’ papers, problem sets, and presentations explore lives, genres, and works in depth. Works are studied in facsimile of original notation, and from original manuscripts at MIT, where possible.Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Music",
+      "Music History",
+      "Humanities",
+      "History",
+      "European History",
+      "Historical Methods",
+      "Medieval History"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Projects with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Listening and Scores | Lecture Notes | Assignments | Exams | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/readings/"
+      },
+      {
+        "title": "Listening and Scores",
+        "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/listening-and-scores/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/video_galleries/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/exams/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/readings/"
+    },
+    {
+      "title": "Listening and Scores",
+      "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/listening-and-scores/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/video_galleries/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/exams/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Early Music",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

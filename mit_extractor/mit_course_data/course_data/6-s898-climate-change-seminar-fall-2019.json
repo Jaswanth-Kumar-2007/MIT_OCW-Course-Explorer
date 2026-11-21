@@ -1,0 +1,120 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/",
+  "final_url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/",
+  "extracted_at": "2026-11-21T21:58:44.608863+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science",
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Climate Change Seminar",
+    "course_number": "6.S898",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2019",
+    "level": "Graduate",
+    "description": "This course provides a broad overview of issues related to climate change, with an emphasis on those aspects most relevant to computer scientists. Topics include climate science, climate models and simulations, decision-making under uncertainty, economics, mitigation strategies, adaptation strategies, geoengineering, …Show more This course provides a broad overview of issues related to climate change, with an emphasis on those aspects most relevant to computer scientists. Topics include climate science, climate models and simulations, decision-making under uncertainty, economics, mitigation strategies, adaptation strategies, geoengineering, policy-making, messaging, and politics.The course will culminate in a presentation of a research project which might include a paper, a blog, software etc.Show less",
+    "instructors": [
+      "Prof. Alan Edelman",
+      "Prof. John Fernandez",
+      "Prof. Ronald Rivest",
+      "Henri Drake"
+    ],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Science",
+      "Earth Science",
+      "Climate Studies"
+    ],
+    "learning_resource_types": [
+      "Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Projects | Additional Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/pages/readings/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/pages/projects/"
+      },
+      {
+        "title": "Project Ideas",
+        "url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/pages/projects/project-ideas/"
+      },
+      {
+        "title": "Student Projects",
+        "url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/pages/projects/student-projects/"
+      },
+      {
+        "title": "Additional Resources",
+        "url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/pages/additional-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/pages/readings/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/pages/projects/"
+    },
+    {
+      "title": "Project Ideas",
+      "url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/pages/projects/project-ideas/"
+    },
+    {
+      "title": "Student Projects",
+      "url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/pages/projects/student-projects/"
+    },
+    {
+      "title": "Additional Resources",
+      "url": "https://ocw.mit.edu/courses/6-s898-climate-change-seminar-fall-2019/pages/additional-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Climate Change Seminar",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

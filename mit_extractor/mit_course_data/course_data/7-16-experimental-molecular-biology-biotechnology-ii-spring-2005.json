@@ -1,0 +1,116 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/",
+  "extracted_at": "2026-11-21T22:03:54.554079+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biology"
+  ],
+  "course_information": {
+    "title": "Experimental Molecular Biology: Biotechnology II",
+    "course_number": "7.16",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "The course applies molecular biology and reverse genetics approaches to the study of apoptosis, or programmed cell death (PCD), in Drosophila cells. RNA interference (RNAi), or double stranded RNA-mediated gene silencing, will be used to inhibit expression of candidate apoptosis-related genes in cultured Drosophila …Show more The course applies molecular biology and reverse genetics approaches to the study of apoptosis, or programmed cell death (PCD), in Drosophila cells. RNA interference (RNAi), or double stranded RNA-mediated gene silencing, will be used to inhibit expression of candidate apoptosis-related genes in cultured Drosophila cells. Teams of 2 or 3 students will design and carry out experiments to address questions about the genes involved in the regulation and execution of PCD in this system. Some projects involve the use of DNA damaging agents or other cytotoxic chemicals or drugs to help understand the pathways that control a cell’s decision to undergo apoptosis. Instruction and practice in written and oral communication are provided.Show less",
+    "instructors": [
+      "Prof. Christopher Burge",
+      "Prof. David Sabatini",
+      "Dr. Marilee Ogren-Balkema",
+      "Dr. Alice Rushforth"
+    ],
+    "departments": [
+      "Biology"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Biotechnology",
+      "Science",
+      "Biology",
+      "Molecular Biology"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Labs | Assignments | Scientific Comm. | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Scientific Comm.",
+        "url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/pages/scientific-comm/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Scientific Comm.",
+      "url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/pages/scientific-comm/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Experimental Molecular Biology: Biotechnology II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-011-the-brain-and-cognitive-sciences-i-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/9-011-the-brain-and-cognitive-sciences-i-fall-2002/",
+  "extracted_at": "2026-11-21T22:17:41.639709+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "The Brain and Cognitive Sciences I",
+    "course_number": "9.011",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Graduate",
+    "description": "Survey of principles underlying the structure and function of the nervous system, integrating molecular, cellular, and systems approaches. Topics: development of the nervous system and its connections, cell biology or neurons, neurotransmitters and synaptic transmission, sensory systems of the brain, the …Show more Survey of principles underlying the structure and function of the nervous system, integrating molecular, cellular, and systems approaches. Topics: development of the nervous system and its connections, cell biology or neurons, neurotransmitters and synaptic transmission, sensory systems of the brain, the neuro-endocrine system, the motor system, higher cortical functions, behavioral and cellular analyses of learning and memory. First half of an intensive two-term survey of brain and behavioral studies for first-year graduate students.Show less",
+    "instructors": [
+      "Prof. Earl Miller",
+      "Prof. M. Christian Brown",
+      "Prof. Matt Wilson",
+      "Prof. Peter H. Schiller",
+      "Prof. Ann M. Graybiel"
+    ],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Neuroscience",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-011-the-brain-and-cognitive-sciences-i-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/9-011-the-brain-and-cognitive-sciences-i-fall-2002/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-011-the-brain-and-cognitive-sciences-i-fall-2002/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/9-011-the-brain-and-cognitive-sciences-i-fall-2002/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-011-the-brain-and-cognitive-sciences-i-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/9-011-the-brain-and-cognitive-sciences-i-fall-2002/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-011-the-brain-and-cognitive-sciences-i-fall-2002/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/9-011-the-brain-and-cognitive-sciences-i-fall-2002/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Brain and Cognitive Sciences I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

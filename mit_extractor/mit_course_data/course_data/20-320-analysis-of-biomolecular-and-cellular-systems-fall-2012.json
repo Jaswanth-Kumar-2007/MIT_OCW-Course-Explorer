@@ -1,0 +1,145 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/",
+  "extracted_at": "2026-11-21T19:06:58.810309+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biological_Engineering"
+  ],
+  "course_information": {
+    "title": "Analysis of Biomolecular and Cellular Systems",
+    "course_number": "20.320",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "This course focuses on computational and experimental analysis of biological systems across a hierarchy of scales, including genetic, molecular, cellular, and cell population levels. The two central themes of the course are modeling of complex dynamic systems and protein design and engineering. Topics include gene …Show more This course focuses on computational and experimental analysis of biological systems across a hierarchy of scales, including genetic, molecular, cellular, and cell population levels. The two central themes of the course are modeling of complex dynamic systems and protein design and engineering. Topics include gene sequence analysis, molecular modeling, metabolic and gene regulation networks, signal transduction pathways and cell populations in tissues. Emphasis is placed on experimental methods, quantitative analysis, and computational modeling.Show less",
+    "instructors": [
+      "Prof. Ernest Fraenkel",
+      "Prof. Forest White"
+    ],
+    "departments": [
+      "Biological_Engineering",
+      "Biological Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Science",
+      "Biology"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Instructor Insights Lecture Notes Problem Set Solutions Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Modeling of Cellular Systems | Modeling and Manipulating Biomolecular Interactions | Exams | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/instructor-insights/"
+      },
+      {
+        "title": "Modeling of Cellular Systems",
+        "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/modeling-of-cellular-systems/"
+      },
+      {
+        "title": "Study Problems",
+        "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/modeling-of-cellular-systems/study-problems/"
+      },
+      {
+        "title": "Protein Networks Project",
+        "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/modeling-of-cellular-systems/protein-networks-project/"
+      },
+      {
+        "title": "Modeling and Manipulating Biomolecular Interactions",
+        "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/modeling-and-manipulating-biomolecular-interactions/"
+      },
+      {
+        "title": "Study Problems",
+        "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/modeling-and-manipulating-biomolecular-interactions/study-problems/"
+      },
+      {
+        "title": "Protein Design Project",
+        "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/modeling-and-manipulating-biomolecular-interactions/protein-design-project/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/instructor-insights/"
+    },
+    {
+      "title": "Modeling of Cellular Systems",
+      "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/modeling-of-cellular-systems/"
+    },
+    {
+      "title": "Study Problems",
+      "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/modeling-of-cellular-systems/study-problems/"
+    },
+    {
+      "title": "Protein Networks Project",
+      "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/modeling-of-cellular-systems/protein-networks-project/"
+    },
+    {
+      "title": "Modeling and Manipulating Biomolecular Interactions",
+      "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/modeling-and-manipulating-biomolecular-interactions/"
+    },
+    {
+      "title": "Study Problems",
+      "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/modeling-and-manipulating-biomolecular-interactions/study-problems/"
+    },
+    {
+      "title": "Protein Design Project",
+      "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/modeling-and-manipulating-biomolecular-interactions/protein-design-project/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/20-320-analysis-of-biomolecular-and-cellular-systems-fall-2012/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Analysis of Biomolecular and Cellular Systems",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-931-development-of-inventions-and-creative-ideas-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/6-931-development-of-inventions-and-creative-ideas-spring-2008/",
+  "extracted_at": "2026-11-21T21:55:34.732760+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Development of Inventions and Creative Ideas",
+    "course_number": "6.931",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Graduate",
+    "description": "This course examines the role of the engineer as patent expert and as technical witness in court and patent interference and related proceedings. It discusses the rights and obligations of engineers in connection with educational institutions, government, and large and small businesses. It compares various manners of …Show more This course examines the role of the engineer as patent expert and as technical witness in court and patent interference and related proceedings. It discusses the rights and obligations of engineers in connection with educational institutions, government, and large and small businesses. It compares various manners of transplanting inventions into business operations, including development of New England and other U.S. electronics and biotechnology industries and their different types of institutions. The course also considers American systems of incentive to creativity apart from the patent laws in the atomic energy and space fields. Acknowledgment The instructors would like to thank Joanne Rines and Elijah Ercolino for their efforts in preparing this course. Show less",
+    "instructors": [
+      "Dr. Dedric Carter",
+      "Dr. Robert Rines"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Business",
+      "Innovation",
+      "Engineering",
+      "Social Science",
+      "Legal Studies",
+      "Public Administration",
+      "Science and Technology Policy"
+    ],
+    "learning_resource_types": [
+      "Open Textbooks Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Open Textbook | Assignments | Pedagogy"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-931-development-of-inventions-and-creative-ideas-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/6-931-development-of-inventions-and-creative-ideas-spring-2008/resources/create-or-perish-the-case-for-inventions-and-patents_pdf/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-931-development-of-inventions-and-creative-ideas-spring-2008/pages/assignments/"
+      },
+      {
+        "title": "Pedagogy",
+        "url": "https://ocw.mit.edu/courses/6-931-development-of-inventions-and-creative-ideas-spring-2008/pages/pedagogy/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-931-development-of-inventions-and-creative-ideas-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/6-931-development-of-inventions-and-creative-ideas-spring-2008/resources/create-or-perish-the-case-for-inventions-and-patents_pdf/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-931-development-of-inventions-and-creative-ideas-spring-2008/pages/assignments/"
+    },
+    {
+      "title": "Pedagogy",
+      "url": "https://ocw.mit.edu/courses/6-931-development-of-inventions-and-creative-ideas-spring-2008/pages/pedagogy/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Development of Inventions and Creative Ideas",
+    "Course Description",
+    "Acknowledgment",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

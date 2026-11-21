@@ -1,0 +1,116 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2006/",
+  "final_url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2006/",
+  "extracted_at": "2026-11-21T17:45:23.409475+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Architecture",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Beijing Urban Design Studio",
+    "course_number": "11.307",
+    "cross_listed_numbers": [],
+    "semester": "Summer",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This is the 20th anniversary of the Beijing Urban Design Studio, which is a joint program between the MIT and Tsinghua University Schools of Architecture and Planning. The goal of the studio is to foster international cooperation through the undertaking of a joint urban design and planning initiative in the city of …Show more This is the 20th anniversary of the Beijing Urban Design Studio, which is a joint program between the MIT and Tsinghua University Schools of Architecture and Planning. The goal of the studio is to foster international cooperation through the undertaking of a joint urban design and planning initiative in the city of Beijing involving important, often controversial, sites and projects. Since 1995, almost 250 MIT and Tsinghua University students and faculty have participated in this annual studio, making it one of the most successful and enduring international academic programs between China and the U.S. It has received the Irwin Sizer Award from MIT for outstanding innovation in education. The studio takes place over five weeks in June and July including several weeks in residence at Tsinghua University and two brief study tours to locations and projects that inform the work. It will include 18-20 MIT and 10-15 Tsinghua Architecture and Planning students. The Beijing City Planning Institute, responsible for strategic planning in the city, participates in the studio as the client.Show less",
+    "instructors": [
+      "Prof. Dennis Frenchman",
+      "Prof. Jan Wampler",
+      "Prof. Juan Du",
+      "Prof. Pericles (Chris) Zegras",
+      "Prof. Yung Ho Chang"
+    ],
+    "departments": [
+      "Architecture",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Environmental Design",
+      "Social Science",
+      "Economics",
+      "International Development",
+      "Political Science",
+      "International Relations",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Image Gallery Presentation Assignments with Examples Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects | Image Gallery"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2006/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2006/pages/projects/"
+      },
+      {
+        "title": "Image Gallery",
+        "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2006/pages/image-gallery/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2006/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2006/pages/projects/"
+    },
+    {
+      "title": "Image Gallery",
+      "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2006/pages/image-gallery/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Beijing Urban Design Studio",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

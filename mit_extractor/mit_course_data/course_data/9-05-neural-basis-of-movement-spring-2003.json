@@ -1,0 +1,119 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/",
+  "extracted_at": "2026-11-21T22:18:19.106282+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Neural Basis of Movement",
+    "course_number": "9.05",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Undergraduate",
+    "description": "Surveys general principles and specific examples of motor control in biological systems. Emphasizes the neural mechanisms underlying different aspects of movement and movement planning. Covers sensory reception, reflex arcs, spinal cord organization, pattern generators, muscle function, locomotion, eye movement, and …Show more Surveys general principles and specific examples of motor control in biological systems. Emphasizes the neural mechanisms underlying different aspects of movement and movement planning. Covers sensory reception, reflex arcs, spinal cord organization, pattern generators, muscle function, locomotion, eye movement, and cognitive aspects of motor control. Functions of central motor structures including cerebellum, basal ganglia, and cerebral cortex considered. Cortical plasticity, motor learning and computational approaches to motor control, and motor disorders are discussed.Show less",
+    "instructors": [
+      "Prof. Chris Moore",
+      "Prof. Emilio Bizzi",
+      "Prof. Mriganka Sur",
+      "Prof. Peter H. Schiller",
+      "Prof. Ann M. Graybiel"
+    ],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Anatomy and Physiology",
+      "Sensory-Neural Systems",
+      "Science",
+      "Biology",
+      "Neurobiology",
+      "Neuroscience"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Exams | Study Materials | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/pages/study-materials/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/pages/study-materials/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/9-05-neural-basis-of-movement-spring-2003/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Neural Basis of Movement",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-611-foundations-of-theater-practice-fall-2009/",
+  "final_url": "https://ocw.mit.edu/courses/21m-611-foundations-of-theater-practice-fall-2009/",
+  "extracted_at": "2026-11-21T20:06:01.767226+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Theater_Arts"
+  ],
+  "course_information": {
+    "title": "Foundations of Theater Practice",
+    "course_number": "21T.1000",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "The goals of this class are two-fold: the first is to experience the creative processes and storytelling behind several of theater’s arts and to acquire the analytical skills necessary in assessing the meaning they transmit when they come together in production. Secondly, we will introduce you to these languages …Show more The goals of this class are two-fold: the first is to experience the creative processes and storytelling behind several of theater’s arts and to acquire the analytical skills necessary in assessing the meaning they transmit when they come together in production. Secondly, we will introduce you to these languages in a creative way by giving you hands-on experience in each. To that end, several Visiting Artists and MIT faculty in Theater Arts will guest lecture, lead workshops, and give you practical instruction in their individual art forms.Show less",
+    "instructors": [],
+    "departments": [
+      "Theater_Arts",
+      "Theater Arts"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Performance Arts",
+      "Theater",
+      "Humanities",
+      "Literature",
+      "Criticism"
+    ],
+    "learning_resource_types": [
+      "Image Gallery Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Image Gallery"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-611-foundations-of-theater-practice-fall-2009/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-611-foundations-of-theater-practice-fall-2009/pages/assignments/"
+      },
+      {
+        "title": "Image Gallery",
+        "url": "https://ocw.mit.edu/courses/21m-611-foundations-of-theater-practice-fall-2009/pages/image-gallery/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-611-foundations-of-theater-practice-fall-2009/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-611-foundations-of-theater-practice-fall-2009/pages/assignments/"
+    },
+    {
+      "title": "Image Gallery",
+      "url": "https://ocw.mit.edu/courses/21m-611-foundations-of-theater-practice-fall-2009/pages/image-gallery/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Foundations of Theater Practice",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

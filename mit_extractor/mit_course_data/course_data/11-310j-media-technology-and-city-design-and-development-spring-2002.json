@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-310j-media-technology-and-city-design-and-development-spring-2002/",
+  "final_url": "https://ocw.mit.edu/courses/11-310j-media-technology-and-city-design-and-development-spring-2002/",
+  "extracted_at": "2026-11-21T17:46:15.760714+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Architecture",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Media Technology and City Design and Development",
+    "course_number": "11.310J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2002",
+    "level": "Undergraduate",
+    "description": "This workshop explores the potential of media technology and the Internet to enhance communication and transform city design and community development in inner-city neighborhoods. The class introduces a variety of methods for describing or representing a place and its residents, for simulating actions and changes, for …Show more This workshop explores the potential of media technology and the Internet to enhance communication and transform city design and community development in inner-city neighborhoods. The class introduces a variety of methods for describing or representing a place and its residents, for simulating actions and changes, for presenting visions of the future, and for engaging multiple actors in the process of envisioning change and guiding action. Students will engage two neighborhoods: the Mill Creek neighborhood of West Philadelphia, PA, and the Brightwood/Northend neighborhood of Springfield, MA. Students will meet real people working on real projects, put theory into practice, and reflect on insights gained in the process. Our hope is that student work will contribute to new initiatives in both communities. The class Web site can be found here: Media Technology and City Design and Development. It is sponsored by the West Philadelphia Landscape Project and the Center for Reflective Community Practice. Show less",
+    "instructors": [
+      "Prof. Ceasar McDowell",
+      "Prof. Anne Whiston Spirn"
+    ],
+    "departments": [
+      "Architecture",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Digital Media",
+      "Social Science",
+      "Communication",
+      "Sociology",
+      "Community Development",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Projects with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-310j-media-technology-and-city-design-and-development-spring-2002/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-310j-media-technology-and-city-design-and-development-spring-2002/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-310j-media-technology-and-city-design-and-development-spring-2002/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/11-310j-media-technology-and-city-design-and-development-spring-2002/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-310j-media-technology-and-city-design-and-development-spring-2002/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-310j-media-technology-and-city-design-and-development-spring-2002/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-310j-media-technology-and-city-design-and-development-spring-2002/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/11-310j-media-technology-and-city-design-and-development-spring-2002/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Media Technology and City Design and Development",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

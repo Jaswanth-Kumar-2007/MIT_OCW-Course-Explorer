@@ -1,0 +1,215 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+  "final_url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+  "extracted_at": "2026-11-21T18:40:43.076098+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Introduction to Probability and Statistics",
+    "course_number": "18.05",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2022",
+    "level": "Undergraduate",
+    "description": "This course provides an elementary introduction to probability and statistics with applications. Topics include basic combinatorics, random variables, probability distributions, Bayesian inference, hypothesis testing, confidence intervals, and linear regression. These same course materials, including interactive …Show more This course provides an elementary introduction to probability and statistics with applications. Topics include basic combinatorics, random variables, probability distributions, Bayesian inference, hypothesis testing, confidence intervals, and linear regression. These same course materials, including interactive components (online reading questions and problem checkers) are available on MIT’s Open Learning Library, which is free to use. You have the option to enroll and track your progress, or you can view and use the materials without enrolling. Show less",
+    "instructors": [
+      "Dr. Jeremy Orloff",
+      "Dr. Jennifer French Kamrin"
+    ],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Discrete Mathematics",
+      "Probability and Statistics"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments with Examples Exam Solutions Exams Instructor Insights Lecture Notes Problem Set Solutions Problem Sets Readings Supplemental Exam Materials"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Classes: Reading and In-class Materials | Problem Sets | Exams | R Studio Resources | Materials for Teachers | R: Information, Tutorials, and Sample Code | Mathlets Applets"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/instructor-insights/"
+      },
+      {
+        "title": "Why Teach Probability and Statistics Together?",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/why-teach-probability-and-statistics-together/"
+      },
+      {
+        "title": "A Shift to Active Learning",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/a-shift-to-active-learning/"
+      },
+      {
+        "title": "Learning and Teaching with R",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/learning-and-teaching-with-r/"
+      },
+      {
+        "title": "Using the Applets",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/using-the-applets/"
+      },
+      {
+        "title": "Including Materials for Teachers",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/including-materials-for-teachers/"
+      },
+      {
+        "title": "Classes: Reading and In-class Materials",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/classes-reading-and-in-class-materials/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/problem-sets/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/exams/"
+      },
+      {
+        "title": "R Studio Resources",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/studio-resources/"
+      },
+      {
+        "title": "Materials for Teachers",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/materials-for-teachers/"
+      },
+      {
+        "title": "R: Information, Tutorials, and Sample Code",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/r-and-rstudio/"
+      },
+      {
+        "title": "R Tutorial A: Basics",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/r-tutorial-a-basics/"
+      },
+      {
+        "title": "R Tutorial B: Random Numbers",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/r-tutorial-b-random-numbers/"
+      },
+      {
+        "title": "R Tutorial: Functions",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/r-tutorial-functions/"
+      },
+      {
+        "title": "R Tutorial: for Loops",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/r-tutorial-for-loops/"
+      },
+      {
+        "title": "R Tutorial: Run Length Encoding",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/r-tutorial-run-length-encoding/"
+      },
+      {
+        "title": "Mathlets Applets",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/mathlets-applets/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/instructor-insights/"
+    },
+    {
+      "title": "Why Teach Probability and Statistics Together?",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/why-teach-probability-and-statistics-together/"
+    },
+    {
+      "title": "A Shift to Active Learning",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/a-shift-to-active-learning/"
+    },
+    {
+      "title": "Learning and Teaching with R",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/learning-and-teaching-with-r/"
+    },
+    {
+      "title": "Using the Applets",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/using-the-applets/"
+    },
+    {
+      "title": "Including Materials for Teachers",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/including-materials-for-teachers/"
+    },
+    {
+      "title": "Classes: Reading and In-class Materials",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/classes-reading-and-in-class-materials/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/problem-sets/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/exams/"
+    },
+    {
+      "title": "R Studio Resources",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/studio-resources/"
+    },
+    {
+      "title": "Materials for Teachers",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/materials-for-teachers/"
+    },
+    {
+      "title": "R: Information, Tutorials, and Sample Code",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/r-and-rstudio/"
+    },
+    {
+      "title": "R Tutorial A: Basics",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/r-tutorial-a-basics/"
+    },
+    {
+      "title": "R Tutorial B: Random Numbers",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/r-tutorial-b-random-numbers/"
+    },
+    {
+      "title": "R Tutorial: Functions",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/r-tutorial-functions/"
+    },
+    {
+      "title": "R Tutorial: for Loops",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/r-tutorial-for-loops/"
+    },
+    {
+      "title": "R Tutorial: Run Length Encoding",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/r-tutorial-run-length-encoding/"
+    },
+    {
+      "title": "Mathlets Applets",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/mathlets-applets/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Probability and Statistics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

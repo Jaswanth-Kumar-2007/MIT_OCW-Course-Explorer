@@ -1,0 +1,267 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/",
+  "final_url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/",
+  "extracted_at": "2026-11-21T23:07:54.398658+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Brains, Minds and Machines Summer Course",
+    "course_number": "RES.9-003",
+    "cross_listed_numbers": [],
+    "semester": "Summer",
+    "year": "2015",
+    "level": "Graduate",
+    "description": "This course explores the problem of intelligence—its nature, how it is produced by the brain and how it could be replicated in machines—using an approach that integrates cognitive science, which studies the mind; neuroscience, which studies the brain; and computer science and artificial intelligence, which study the …Show more This course explores the problem of intelligence—its nature, how it is produced by the brain and how it could be replicated in machines—using an approach that integrates cognitive science, which studies the mind; neuroscience, which studies the brain; and computer science and artificial intelligence, which study the computations needed to develop intelligent machines. Materials are drawn from the Brains, Minds and Machines Summer Course offered annually at the Marine Biological Laboratory in Woods Hole, MA, taught by faculty affiliated with the Center for Brains, Minds and Machines headquartered at MIT. Elements of the summer course are integrated into the MIT course, 9.523 Aspects of a Computational Theory of Intelligence. Contributors This course includes the contributions of many instructors, guest speakers, and a team of iCub researchers. See the complete list of contributors. Show less",
+    "instructors": [
+      "Prof. Tomaso Poggio",
+      "Prof. Gabriel Kreiman"
+    ],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Electrical Engineering",
+      "Robotics and Control Systems",
+      "Health and Medicine",
+      "Sensory-Neural Systems",
+      "Science",
+      "Biology",
+      "Neuroscience",
+      "Cognitive Science",
+      "Social Science",
+      "Psychology"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Lecture Videos Other Video Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Introduction | Unit 1. Neural Circuits of Intelligence | Unit 2. Modeling Human Cognition | Unit 3. Development of Intelligence | Unit 4. Visual Intelligence | Unit 5. Vision and Language | Unit 6. Social Intelligence | Unit 7. Audition and Speech | Unit 8. Robotics | Unit 9. Theory of Intelligence | Tutorials | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/syllabus/"
+      },
+      {
+        "title": "Course Instructors, Guest Speakers, and iCub Team",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/syllabus/course-instructors-guest-speakers-and-icub-team/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/instructor-insights/"
+      },
+      {
+        "title": "Fostering the Development of Interdisciplinary Thinking",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/instructor-insights/fostering-the-development-of-interdisciplinary-thinking/"
+      },
+      {
+        "title": "Maintaining Intellectual Coherence across a Wide Range of Topics",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/instructor-insights/maintaining-intellectual-coherence-across-a-wide-range-of-topics/"
+      },
+      {
+        "title": "Designing Full-semester Courses with More Focused Content",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/instructor-insights/designing-full-semester-courses-with-more-focused-content/"
+      },
+      {
+        "title": "Introduction",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/introduction/"
+      },
+      {
+        "title": "Unit 1. Neural Circuits of Intelligence",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-1--neural-circuits-of-intelligence/"
+      },
+      {
+        "title": "Unit 2. Modeling Human Cognition",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-2--modeling-human-cognition/"
+      },
+      {
+        "title": "Unit 3. Development of Intelligence",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-3--development-of-intelligence/"
+      },
+      {
+        "title": "Unit 4. Visual Intelligence",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-4--visual-intelligence/"
+      },
+      {
+        "title": "Unit 5. Vision and Language",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-5--vision-and-language/"
+      },
+      {
+        "title": "Unit 6. Social Intelligence",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-6--social-intelligence/"
+      },
+      {
+        "title": "Unit 7. Audition and Speech",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-7--audition-and-speech/"
+      },
+      {
+        "title": "Unit 8. Robotics",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-8--robotics/"
+      },
+      {
+        "title": "Unit 9. Theory of Intelligence",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-9--theory-of-intelligence/"
+      },
+      {
+        "title": "Tutorials",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/"
+      },
+      {
+        "title": "Tutorial 1. Basic Neuroscience",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/tutorial-1--basic-neuroscience/"
+      },
+      {
+        "title": "Tutorial 2: MATLAB Programming",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/tutorial-2-matlab-programming/"
+      },
+      {
+        "title": "Tutorial 3. Machine Learning",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/tutorial-3--machine-learning/"
+      },
+      {
+        "title": "Tutorial 4. Neural Decoding",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/tutorial-4--neural-decoding/"
+      },
+      {
+        "title": "Tutorial 5: Church Programming",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/tutorial-5-church-programming/"
+      },
+      {
+        "title": "Tutorial 6. Amazon Mechanical Turk",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/tutorial-6--amazon-mechanical-turk/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/syllabus/"
+    },
+    {
+      "title": "Course Instructors, Guest Speakers, and iCub Team",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/syllabus/course-instructors-guest-speakers-and-icub-team/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/instructor-insights/"
+    },
+    {
+      "title": "Fostering the Development of Interdisciplinary Thinking",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/instructor-insights/fostering-the-development-of-interdisciplinary-thinking/"
+    },
+    {
+      "title": "Maintaining Intellectual Coherence across a Wide Range of Topics",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/instructor-insights/maintaining-intellectual-coherence-across-a-wide-range-of-topics/"
+    },
+    {
+      "title": "Designing Full-semester Courses with More Focused Content",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/instructor-insights/designing-full-semester-courses-with-more-focused-content/"
+    },
+    {
+      "title": "Introduction",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/introduction/"
+    },
+    {
+      "title": "Unit 1. Neural Circuits of Intelligence",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-1--neural-circuits-of-intelligence/"
+    },
+    {
+      "title": "Unit 2. Modeling Human Cognition",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-2--modeling-human-cognition/"
+    },
+    {
+      "title": "Unit 3. Development of Intelligence",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-3--development-of-intelligence/"
+    },
+    {
+      "title": "Unit 4. Visual Intelligence",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-4--visual-intelligence/"
+    },
+    {
+      "title": "Unit 5. Vision and Language",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-5--vision-and-language/"
+    },
+    {
+      "title": "Unit 6. Social Intelligence",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-6--social-intelligence/"
+    },
+    {
+      "title": "Unit 7. Audition and Speech",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-7--audition-and-speech/"
+    },
+    {
+      "title": "Unit 8. Robotics",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-8--robotics/"
+    },
+    {
+      "title": "Unit 9. Theory of Intelligence",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/unit-9--theory-of-intelligence/"
+    },
+    {
+      "title": "Tutorials",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/"
+    },
+    {
+      "title": "Tutorial 1. Basic Neuroscience",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/tutorial-1--basic-neuroscience/"
+    },
+    {
+      "title": "Tutorial 2: MATLAB Programming",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/tutorial-2-matlab-programming/"
+    },
+    {
+      "title": "Tutorial 3. Machine Learning",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/tutorial-3--machine-learning/"
+    },
+    {
+      "title": "Tutorial 4. Neural Decoding",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/tutorial-4--neural-decoding/"
+    },
+    {
+      "title": "Tutorial 5: Church Programming",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/tutorial-5-church-programming/"
+    },
+    {
+      "title": "Tutorial 6. Amazon Mechanical Turk",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/pages/tutorials/tutorial-6--amazon-mechanical-turk/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/res-9-003-brains-minds-and-machines-summer-course-summer-2015/video_galleries/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Brains, Minds and Machines Summer Course",
+    "Course Description",
+    "Contributors",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

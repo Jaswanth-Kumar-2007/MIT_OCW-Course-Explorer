@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-5950-secure-hardware-design-spring-2025/",
+  "final_url": "https://ocw.mit.edu/courses/6-5950-secure-hardware-design-spring-2025/",
+  "extracted_at": "2026-11-21T21:31:26.017622+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Secure Hardware Design",
+    "course_number": "6.5950",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2025",
+    "level": "Graduate, Undergraduate",
+    "description": "MIT’s Secure Hardware Design Class (6.5950/6.5951) is an open-source course that teaches students both how to attack modern CPUs and how to design architectures resilient to those attacks. Students gain hands-on experience hacking real processors and are taught various state-of-the-art hardware attacks and defenses. …Show more MIT’s Secure Hardware Design Class (6.5950/6.5951) is an open-source course that teaches students both how to attack modern CPUs and how to design architectures resilient to those attacks. Students gain hands-on experience hacking real processors and are taught various state-of-the-art hardware attacks and defenses. Secure Hardware Design is the culmination of years of effort by Prof. Yan and a team of students. The course philosophy involves three pillars⁠—Think, Play, Do: Think In lecture, students are encouraged to think critically about hardware security as a part of greater systems. Play In recitation, students are encouraged to play with the course materials through interactive hands-on games. Recitations consist of interactive learning sessions, leveraging the Capture-the-Flag (CTF) format for friendly competitions amongst students. Students team up and work with their peers to conquer various challenges together.‍ Do In labs, students have a chance to actually put the concepts from class to work. The attack labs involve implementing attacks taught in class on real hardware. No simulators, no trickery, no nonsense. Real implementations on real hardware.‍ Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Computer Design and Engineering"
+    ],
+    "learning_resource_types": [
+      "Design Assignments Programming Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Secure Hardware Design",
+        "url": "https://ocw.mit.edu/courses/6-5950-secure-hardware-design-spring-2025/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Secure Hardware Design",
+      "url": "https://ocw.mit.edu/courses/6-5950-secure-hardware-design-spring-2025/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Secure Hardware Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

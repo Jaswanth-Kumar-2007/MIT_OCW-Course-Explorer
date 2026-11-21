@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/",
+  "extracted_at": "2026-11-21T18:43:03.901503+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Real Analysis",
+    "course_number": "18.100A",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "Undergraduate, Graduate",
+    "description": "This course covers the fundamentals of mathematical analysis: convergence of sequences and series, continuity, differentiability, Riemann integral, sequences and series of functions, uniformity, and the interchange of limit operations. It shows the utility of abstract concepts through a study of real numbers, and …Show more This course covers the fundamentals of mathematical analysis: convergence of sequences and series, continuity, differentiability, Riemann integral, sequences and series of functions, uniformity, and the interchange of limit operations. It shows the utility of abstract concepts through a study of real numbers, and teaches an understanding and construction of proofs.Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Calculus",
+      "Mathematical Analysis"
+    ],
+    "learning_resource_types": [
+      "Editable Files Exams Lecture Notes Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes and Readings | Lecture Videos | Recitations | Assignments and Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes and Readings",
+        "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/pages/lecture-notes-and-readings/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/pages/recitations/"
+      },
+      {
+        "title": "Assignments and Exams",
+        "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/pages/assignments-and-exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes and Readings",
+      "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/pages/lecture-notes-and-readings/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/pages/recitations/"
+    },
+    {
+      "title": "Assignments and Exams",
+      "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/pages/assignments-and-exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Real Analysis",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

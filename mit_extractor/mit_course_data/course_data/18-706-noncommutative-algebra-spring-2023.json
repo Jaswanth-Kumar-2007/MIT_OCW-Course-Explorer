@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/",
+  "extracted_at": "2026-11-21T18:51:03.256983+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Noncommutative Algebra",
+    "course_number": "18.706",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "Graduate",
+    "description": "Noncommutative algebra studies algebraic phenomena involving multiplication for which commutativity law fails, such as product of matrices in linear algebra; such phenomena arise in various disciplines ranging from quantum physics to number theory.",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Algebra and Number Theory"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/lists/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/pages/assignments/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/lists/problem-sets/"
+      },
+      {
+        "title": "Optional Paper",
+        "url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/pages/optional-paper/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/lists/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/lists/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/pages/assignments/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/lists/problem-sets/"
+    },
+    {
+      "title": "Optional Paper",
+      "url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/pages/optional-paper/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/lists/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Noncommutative Algebra",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

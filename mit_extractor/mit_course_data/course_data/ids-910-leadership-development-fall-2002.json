@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/ids-910-leadership-development-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/ids-910-leadership-development-fall-2002/",
+  "extracted_at": "2026-11-21T23:00:12.664329+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Institute_for_Data_SYstems_and_SOciety"
+  ],
+  "course_information": {
+    "title": "Leadership Development",
+    "course_number": "IDS.910",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Graduate",
+    "description": "Students work in a team environment to develop five core leadership capabilities: Visioning, Analyzing, Relating, Inventing and Enabling. In addition, students participate in a negotiation simulation, improve communication skills and learn about cross-cultural negotiation. A structured set of outdoor experiences …Show more Students work in a team environment to develop five core leadership capabilities: Visioning, Analyzing, Relating, Inventing and Enabling. In addition, students participate in a negotiation simulation, improve communication skills and learn about cross-cultural negotiation. A structured set of outdoor experiences complements classroom activities. Restricted to entering students in the Technology and Policy Program.Show less",
+    "instructors": [],
+    "departments": [
+      "Institute_for_Data_SYstems_and_SOciety",
+      "Institute for Data, Systems, and Society"
+    ],
+    "topics": [
+      "Business",
+      "Leadership"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/ids-910-leadership-development-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/ids-910-leadership-development-fall-2002/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/ids-910-leadership-development-fall-2002/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/ids-910-leadership-development-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/ids-910-leadership-development-fall-2002/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/ids-910-leadership-development-fall-2002/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Leadership Development",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

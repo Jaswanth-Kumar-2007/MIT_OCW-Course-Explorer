@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-312-basic-themes-in-french-literature-and-culture-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/21g-312-basic-themes-in-french-literature-and-culture-spring-2011/",
+  "extracted_at": "2026-11-21T19:24:22.497639+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "Basic Themes in French Literature and Culture",
+    "course_number": "21G.312",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "Childhood is a source of fascination in most Western cultures. It is both a major inspiration for artistic creation and a political ideal, which aims at protecting future generations. Which role does it play in French society and in other francophone areas? Why is the French national anthem (“La …Show more Childhood is a source of fascination in most Western cultures. It is both a major inspiration for artistic creation and a political ideal, which aims at protecting future generations. Which role does it play in French society and in other francophone areas? Why is the French national anthem (“La Marseillaise”) addressed to its “children”? This course will study the transformation of childhood since the 18th century and the development of sentimentality within the family. We will examine various representations of childhood in literature (e.g. Pagnol, Proust, Sarraute, Laye, Morgièvre), movies (e.g. Truffaut), and songs (e.g. Brel, Barbara). Course taught in French.Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "French",
+      "Literature",
+      "International Literature",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-312-basic-themes-in-french-literature-and-culture-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21g-312-basic-themes-in-french-literature-and-culture-spring-2011/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-312-basic-themes-in-french-literature-and-culture-spring-2011/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-312-basic-themes-in-french-literature-and-culture-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21g-312-basic-themes-in-french-literature-and-culture-spring-2011/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-312-basic-themes-in-french-literature-and-culture-spring-2011/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Basic Themes in French Literature and Culture",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

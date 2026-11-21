@@ -1,0 +1,515 @@
+{
+  "department": "Literature",
+  "source_html": "Literature.html",
+  "total_courses": 127,
+  "courses": [
+    {
+      "title": "Major English Novels",
+      "url": "https://ocw.mit.edu/courses/21l-471-major-english-novels-spring-2009/"
+    },
+    {
+      "title": "Literary Studies: The Legacy of England",
+      "url": "https://ocw.mit.edu/courses/21l-420-literary-studies-the-legacy-of-england-spring-2006/"
+    },
+    {
+      "title": "Old English and Beowulf",
+      "url": "https://ocw.mit.edu/courses/21l-601j-old-english-and-beowulf-spring-2023/"
+    },
+    {
+      "title": "Comedy",
+      "url": "https://ocw.mit.edu/courses/21l-021-comedy-spring-2022/"
+    },
+    {
+      "title": "Introduction to Drama",
+      "url": "https://ocw.mit.edu/courses/21l-005-introduction-to-drama-fall-2016/"
+    },
+    {
+      "title": "Shakespeare, Film and Media",
+      "url": "https://ocw.mit.edu/courses/21l-435-shakespeare-film-and-media-fall-2002/"
+    },
+    {
+      "title": "Romantic Poetry",
+      "url": "https://ocw.mit.edu/courses/21l-476-romantic-poetry-spring-2005/"
+    },
+    {
+      "title": "Medieval Literature: Love, Sex, and Marriage",
+      "url": "https://ocw.mit.edu/courses/21l-460-medieval-literature-love-sex-and-marriage-spring-2015/"
+    },
+    {
+      "title": "Studies in Film",
+      "url": "https://ocw.mit.edu/courses/21l-706-studies-in-film-fall-2005/"
+    },
+    {
+      "title": "Introduction to Anglo-American Folk Music",
+      "url": "https://ocw.mit.edu/courses/21l-423j-introduction-to-anglo-american-folk-music-fall-2005/"
+    },
+    {
+      "title": "Modern Drama",
+      "url": "https://ocw.mit.edu/courses/21l-486-modern-drama-spring-2006/"
+    },
+    {
+      "title": "Foundations of Western Culture II: Renaissance to Modernity",
+      "url": "https://ocw.mit.edu/courses/21l-002-2-foundations-of-western-culture-ii-renaissance-to-modernity-spring-2003/"
+    },
+    {
+      "title": "At the Limit: Violence in Contemporary Representation",
+      "url": "https://ocw.mit.edu/courses/cms-840-at-the-limit-violence-in-contemporary-representation-fall-2013/"
+    },
+    {
+      "title": "Foundations of World Culture I: World Civilizations and Texts",
+      "url": "https://ocw.mit.edu/courses/21l-001x-foundations-of-world-culture-i-world-civilizations-and-texts-fall-2011/"
+    },
+    {
+      "title": "Bestsellers: The Memoir",
+      "url": "https://ocw.mit.edu/courses/21l-310-bestsellers-the-memoir-spring-2010/"
+    },
+    {
+      "title": "Introduction to Media Studies",
+      "url": "https://ocw.mit.edu/courses/21l-015-introduction-to-media-studies-fall-2003/"
+    },
+    {
+      "title": "Bestsellers: Detective Fiction",
+      "url": "https://ocw.mit.edu/courses/21l-310-bestsellers-detective-fiction-fall-2006/"
+    },
+    {
+      "title": "American Authors: American Women Authors",
+      "url": "https://ocw.mit.edu/courses/21l-512-american-authors-american-women-authors-spring-2003/"
+    },
+    {
+      "title": "Major English Novels: Reading Romantic Fiction",
+      "url": "https://ocw.mit.edu/courses/21l-471-major-english-novels-reading-romantic-fiction-spring-2002/"
+    },
+    {
+      "title": "Literary Interpretation: Virginia Woolf's Shakespeare",
+      "url": "https://ocw.mit.edu/courses/21l-701-literary-interpretation-virginia-woolfs-shakespeare-spring-2001/"
+    },
+    {
+      "title": "Literary Interpretation: Literature and Photography: The Image",
+      "url": "https://ocw.mit.edu/courses/21l-701-literary-interpretation-literature-and-photography-the-image-fall-2005/"
+    },
+    {
+      "title": "The American Novel",
+      "url": "https://ocw.mit.edu/courses/21l-501-the-american-novel-fall-2006/"
+    },
+    {
+      "title": "Introduction to Drama",
+      "url": "https://ocw.mit.edu/courses/21l-005-introduction-to-drama-fall-2004/"
+    },
+    {
+      "title": "Major English Novels",
+      "url": "https://ocw.mit.edu/courses/21l-471-major-english-novels-spring-2004/"
+    },
+    {
+      "title": "Literary Interpretation: Beyond the Limits of the Lyric",
+      "url": "https://ocw.mit.edu/courses/21l-701-literary-interpretation-beyond-the-limits-of-the-lyric-fall-2006/"
+    },
+    {
+      "title": "Studies in Poetry: From the Sonneteers to the Metaphysicals",
+      "url": "https://ocw.mit.edu/courses/21l-704-studies-in-poetry-from-the-sonneteers-to-the-metaphysicals-spring-2006/"
+    },
+    {
+      "title": "Studies in Poetry: \"What's the Use of Beauty?\"",
+      "url": "https://ocw.mit.edu/courses/21l-704-studies-in-poetry-whats-the-use-of-beauty-fall-2005/"
+    },
+    {
+      "title": "Studies in Literary History: Modernism: From Nietzsche to Fellini",
+      "url": "https://ocw.mit.edu/courses/21l-709-studies-in-literary-history-modernism-from-nietzsche-to-fellini-fall-2010/"
+    },
+    {
+      "title": "Studies in Drama: Stoppard and Company",
+      "url": "https://ocw.mit.edu/courses/21l-703-studies-in-drama-stoppard-and-company-spring-2014/"
+    },
+    {
+      "title": "Introduction to European and Latin American Fiction: Great Books on the Page and on the Screen",
+      "url": "https://ocw.mit.edu/courses/21l-019-introduction-to-european-and-latin-american-fiction-great-books-on-the-page-and-on-the-screen-spring-2017/"
+    },
+    {
+      "title": "Contemporary Literature: Street Haunting in the Global City",
+      "url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-street-haunting-in-the-global-city-spring-2018/"
+    },
+    {
+      "title": "American Literature",
+      "url": "https://ocw.mit.edu/courses/21l-006-american-literature-spring-2013/"
+    },
+    {
+      "title": "Race and Identity in American Literature: Keepin' it Real Fake",
+      "url": "https://ocw.mit.edu/courses/21l-504j-race-and-identity-in-american-literature-keepin-it-real-fake-spring-2007/"
+    },
+    {
+      "title": "Comedy",
+      "url": "https://ocw.mit.edu/courses/21l-021-comedy-spring-2016/"
+    },
+    {
+      "title": "Forms of Western Narrative",
+      "url": "https://ocw.mit.edu/courses/21l-012-forms-of-western-narrative-fall-2007/"
+    },
+    {
+      "title": "The New Spain:1977-Present",
+      "url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/"
+    },
+    {
+      "title": "Literary Interpretation: Literature and Urban Experience",
+      "url": "https://ocw.mit.edu/courses/21l-701-literary-interpretation-literature-and-urban-experience-spring-2009/"
+    },
+    {
+      "title": "Special Topics in Literature: Milton's \"Paradise Lost\"",
+      "url": "https://ocw.mit.edu/courses/21l-995-special-topics-in-literature-miltons-paradise-lost-january-iap-2008/"
+    },
+    {
+      "title": "Reading Poetry",
+      "url": "https://ocw.mit.edu/courses/21l-004-reading-poetry-spring-2018/"
+    },
+    {
+      "title": "Studies in Drama: Too Hot to Handle: Forbidden Plays in Modern America",
+      "url": "https://ocw.mit.edu/courses/21l-703-studies-in-drama-too-hot-to-handle-forbidden-plays-in-modern-america-fall-2008/"
+    },
+    {
+      "title": "Small Wonders: Staying Alive",
+      "url": "https://ocw.mit.edu/courses/21l-325-small-wonders-staying-alive-spring-2007/"
+    },
+    {
+      "title": "Popular Culture and Narrative: Serial Storytelling",
+      "url": "https://ocw.mit.edu/courses/21l-430-popular-culture-and-narrative-serial-storytelling-spring-2013/"
+    },
+    {
+      "title": "Studies in Drama: Theater and Science in a Time of War",
+      "url": "https://ocw.mit.edu/courses/21l-703-studies-in-drama-theater-and-science-in-a-time-of-war-spring-2005/"
+    },
+    {
+      "title": "World Literatures: Travel Writing",
+      "url": "https://ocw.mit.edu/courses/21l-007-world-literatures-travel-writing-fall-2008/"
+    },
+    {
+      "title": "After Columbus",
+      "url": "https://ocw.mit.edu/courses/21l-007j-after-columbus-fall-2003/"
+    },
+    {
+      "title": "Classical Literature: The Golden Age of Augustan Rome",
+      "url": "https://ocw.mit.edu/courses/21l-455-classical-literature-the-golden-age-of-augustan-rome-fall-2004/"
+    },
+    {
+      "title": "End of Nature",
+      "url": "https://ocw.mit.edu/courses/21l-449-end-of-nature-spring-2002/"
+    },
+    {
+      "title": "Comedy",
+      "url": "https://ocw.mit.edu/courses/21l-421-comedy-spring-2008/"
+    },
+    {
+      "title": "Tragedy",
+      "url": "https://ocw.mit.edu/courses/21l-422-tragedy-fall-2002/"
+    },
+    {
+      "title": "Reading Poetry: Social Poetics",
+      "url": "https://ocw.mit.edu/courses/21l-004-reading-poetry-social-poetics-spring-2023/"
+    },
+    {
+      "title": "Modern Poetry",
+      "url": "https://ocw.mit.edu/courses/21l-487-modern-poetry-spring-2002/"
+    },
+    {
+      "title": "Foundations of Western Culture II",
+      "url": "https://ocw.mit.edu/courses/21l-002-foundations-of-western-culture-ii-fall-2002/"
+    },
+    {
+      "title": "The American Novel: Stranger and Stranger",
+      "url": "https://ocw.mit.edu/courses/21l-501-the-american-novel-stranger-and-stranger-spring-2013/"
+    },
+    {
+      "title": "Empire: Introduction to Ancient and Medieval Studies",
+      "url": "https://ocw.mit.edu/courses/21h-007j-empire-introduction-to-ancient-and-medieval-studies-fall-2012/"
+    },
+    {
+      "title": "Studies in Poetry: 20th Century Irish Poetry: The Shadow of W. B. Yeats",
+      "url": "https://ocw.mit.edu/courses/21l-704-studies-in-poetry-20th-century-irish-poetry-the-shadow-of-w-b-yeats-spring-2008/"
+    },
+    {
+      "title": "Darwin and Design",
+      "url": "https://ocw.mit.edu/courses/21l-448j-darwin-and-design-fall-2010/"
+    },
+    {
+      "title": "Major Authors: Rewriting Genesis: \"Paradise Lost\" and Twentieth-Century Fantasy",
+      "url": "https://ocw.mit.edu/courses/21l-705-major-authors-rewriting-genesis-paradise-lost-and-twentieth-century-fantasy-spring-2009/"
+    },
+    {
+      "title": "Medieval Literature: Dante, Boccaccio, Chaucer",
+      "url": "https://ocw.mit.edu/courses/21l-460-medieval-literature-dante-boccaccio-chaucer-spring-2005/"
+    },
+    {
+      "title": "Prizewinners",
+      "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-spring-2007/"
+    },
+    {
+      "title": "Popular Narrative: Masterminds",
+      "url": "https://ocw.mit.edu/courses/21l-430-popular-narrative-masterminds-fall-2004/"
+    },
+    {
+      "title": "Medieval Literature: Medieval Women Writers",
+      "url": "https://ocw.mit.edu/courses/21l-460-medieval-literature-medieval-women-writers-spring-2004/"
+    },
+    {
+      "title": "Major Authors: America's Literary Scientists",
+      "url": "https://ocw.mit.edu/courses/21l-705-major-authors-americas-literary-scientists-fall-2010/"
+    },
+    {
+      "title": "Major Authors: Melville and Morrison",
+      "url": "https://ocw.mit.edu/courses/21l-705-major-authors-melville-and-morrison-fall-2003/"
+    },
+    {
+      "title": "Writing Early American Lives: Gender, Race, Nation, Faith",
+      "url": "https://ocw.mit.edu/courses/21l-707-writing-early-american-lives-gender-race-nation-faith-fall-2005/"
+    },
+    {
+      "title": "Studies in Fiction: Rethinking the American Masterpiece",
+      "url": "https://ocw.mit.edu/courses/21l-702-studies-in-fiction-rethinking-the-american-masterpiece-fall-2007/"
+    },
+    {
+      "title": "Bestsellers: Out for the Count",
+      "url": "https://ocw.mit.edu/courses/21l-310-bestsellers-out-for-the-count-fall-2018/"
+    },
+    {
+      "title": "Writing with Shakespeare",
+      "url": "https://ocw.mit.edu/courses/21l-010-writing-with-shakespeare-fall-2010/"
+    },
+    {
+      "title": "Small Wonders: Media, Modernity, and the Moment: Experiments in Time",
+      "url": "https://ocw.mit.edu/courses/21l-325-small-wonders-media-modernity-and-the-moment-experiments-in-time-fall-2010/"
+    },
+    {
+      "title": "The Supernatural in Music, Literature and Culture",
+      "url": "https://ocw.mit.edu/courses/21m-013j-the-supernatural-in-music-literature-and-culture-fall-2013/"
+    },
+    {
+      "title": "Introduction to Fiction",
+      "url": "https://ocw.mit.edu/courses/21l-003-introduction-to-fiction-spring-2002/"
+    },
+    {
+      "title": "Studies in Poetry: \"Does Poetry Matter\"",
+      "url": "https://ocw.mit.edu/courses/21l-704-studies-in-poetry-does-poetry-matter-fall-2002/"
+    },
+    {
+      "title": "Media in Cultural Context",
+      "url": "https://ocw.mit.edu/courses/21l-715-media-in-cultural-context-spring-2007/"
+    },
+    {
+      "title": "Darwin and Design",
+      "url": "https://ocw.mit.edu/courses/21l-448j-darwin-and-design-fall-2003/"
+    },
+    {
+      "title": "Reading Poetry",
+      "url": "https://ocw.mit.edu/courses/21l-004-reading-poetry-spring-2009/"
+    },
+    {
+      "title": "Major Poets",
+      "url": "https://ocw.mit.edu/courses/21l-004-major-poets-fall-2001/"
+    },
+    {
+      "title": "Studies in Fiction: Stowe, Twain, and the Transformation of 19th-Century America",
+      "url": "https://ocw.mit.edu/courses/21l-702-studies-in-fiction-stowe-twain-and-the-transformation-of-19th-century-america-fall-2004/"
+    },
+    {
+      "title": "Media in Cultural Context: Popular Readerships",
+      "url": "https://ocw.mit.edu/courses/21l-715-media-in-cultural-context-popular-readerships-fall-2007/"
+    },
+    {
+      "title": "American Authors: Autobiography and Memoir",
+      "url": "https://ocw.mit.edu/courses/21l-512-american-authors-autobiography-and-memoir-fall-2013/"
+    },
+    {
+      "title": "Reading Fiction",
+      "url": "https://ocw.mit.edu/courses/21l-003-2-reading-fiction-spring-2007/"
+    },
+    {
+      "title": "Learning from the Past: Drama, Science, Performance",
+      "url": "https://ocw.mit.edu/courses/21l-016-learning-from-the-past-drama-science-performance-spring-2009/"
+    },
+    {
+      "title": "Foundations of Western Culture: The Making of the Modern World",
+      "url": "https://ocw.mit.edu/courses/21l-002-foundations-of-western-culture-the-making-of-the-modern-world-spring-2010/"
+    },
+    {
+      "title": "The Bible",
+      "url": "https://ocw.mit.edu/courses/21l-458-the-bible-spring-2007/"
+    },
+    {
+      "title": "Modern Fiction",
+      "url": "https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/"
+    },
+    {
+      "title": "Foundations of World Culture II: World Literatures and Texts",
+      "url": "https://ocw.mit.edu/courses/21l-002x-foundations-of-world-culture-ii-world-literatures-and-texts-spring-2012/"
+    },
+    {
+      "title": "Studies in Poetry: Gender and Lyric -- Renaissance Men and Women Writing about Love",
+      "url": "https://ocw.mit.edu/courses/21l-704-studies-in-poetry-gender-and-lyric-renaissance-men-and-women-writing-about-love-spring-2003/"
+    },
+    {
+      "title": "Studies in Poetry - British Poetry and the Sciences of the Mind",
+      "url": "https://ocw.mit.edu/courses/21l-704-studies-in-poetry-british-poetry-and-the-sciences-of-the-mind-fall-2004/"
+    },
+    {
+      "title": "Forms of Western Narrative",
+      "url": "https://ocw.mit.edu/courses/21l-012-forms-of-western-narrative-spring-2004/"
+    },
+    {
+      "title": "Writing About Literature",
+      "url": "https://ocw.mit.edu/courses/21l-000j-writing-about-literature-fall-2010/"
+    },
+    {
+      "title": "Introduction to Fiction",
+      "url": "https://ocw.mit.edu/courses/21l-003-introduction-to-fiction-fall-2003/"
+    },
+    {
+      "title": "Literary Interpretation: Interpreting Poetry",
+      "url": "https://ocw.mit.edu/courses/21l-701-literary-interpretation-interpreting-poetry-fall-2003/"
+    },
+    {
+      "title": "Contemporary Literature: Literature, Development, and Human Rights",
+      "url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-literature-development-and-human-rights-spring-2008/"
+    },
+    {
+      "title": "Contemporary Literature: British Novels Now",
+      "url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-british-novels-now-spring-2007/"
+    },
+    {
+      "title": "Major Poets",
+      "url": "https://ocw.mit.edu/courses/21l-004-major-poets-fall-2005/"
+    },
+    {
+      "title": "Contemporary Literature",
+      "url": "https://ocw.mit.edu/courses/21l-488-contemporary-literature-spring-2003/"
+    },
+    {
+      "title": "Reading Fiction",
+      "url": "https://ocw.mit.edu/courses/21l-003-2-reading-fiction-fall-2006/"
+    },
+    {
+      "title": "Prizewinners: Nobelistas",
+      "url": "https://ocw.mit.edu/courses/21l-315-prizewinners-nobelistas-spring-2014/"
+    },
+    {
+      "title": "Major European Novels",
+      "url": "https://ocw.mit.edu/courses/21l-472-major-european-novels-fall-2008/"
+    },
+    {
+      "title": "Ethnic Literature in America",
+      "url": "https://ocw.mit.edu/courses/21l-709-ethnic-literature-in-america-spring-2017/"
+    },
+    {
+      "title": "Globalization: The Good, the Bad and the In-Between",
+      "url": "https://ocw.mit.edu/courses/21l-020j-globalization-the-good-the-bad-and-the-in-between-fall-2016/"
+    },
+    {
+      "title": "Literature and Ethical Values",
+      "url": "https://ocw.mit.edu/courses/21l-450-literature-and-ethical-values-fall-2002/"
+    },
+    {
+      "title": "The Film Experience",
+      "url": "https://ocw.mit.edu/courses/21l-011-the-film-experience-fall-2013/"
+    },
+    {
+      "title": "Reading Cookbooks: from The Forme of Cury to The Smitten Kitchen",
+      "url": "https://ocw.mit.edu/courses/21l-707-reading-cookbooks-from-the-forme-of-cury-to-the-smitten-kitchen-spring-2017/"
+    },
+    {
+      "title": "Reading Fiction: Dysfunctional Families",
+      "url": "https://ocw.mit.edu/courses/21l-003-1-reading-fiction-dysfunctional-families-spring-2007/"
+    },
+    {
+      "title": "Popular Culture and Narrative: Use and Abuse of the Fairy Tale",
+      "url": "https://ocw.mit.edu/courses/21l-430-popular-culture-and-narrative-use-and-abuse-of-the-fairy-tale-fall-2015/"
+    },
+    {
+      "title": "Writing About Literature: Writing About Love",
+      "url": "https://ocw.mit.edu/courses/21l-000j-writing-about-literature-writing-about-love-fall-2015/"
+    },
+    {
+      "title": "Media in Cultural Context",
+      "url": "https://ocw.mit.edu/courses/21l-715-media-in-cultural-context-fall-2015/"
+    },
+    {
+      "title": "Foundations of Western Culture: Homer to Dante",
+      "url": "https://ocw.mit.edu/courses/21l-001-foundations-of-western-culture-homer-to-dante-fall-2008/"
+    },
+    {
+      "title": "Reading Fiction: Imaginary Journeys",
+      "url": "https://ocw.mit.edu/courses/21l-003-reading-fiction-imaginary-journeys-fall-2015/"
+    },
+    {
+      "title": "Introduction to Literary Theory",
+      "url": "https://ocw.mit.edu/courses/21l-451-introduction-to-literary-theory-fall-2014/"
+    },
+    {
+      "title": "Arthurian Literature and Celtic Colonization",
+      "url": "https://ocw.mit.edu/courses/21l-707-arthurian-literature-and-celtic-colonization-spring-2005/"
+    },
+    {
+      "title": "Major Authors: Oscar Wilde and the '90's",
+      "url": "https://ocw.mit.edu/courses/21l-705-major-authors-oscar-wilde-and-the-90s-spring-2003/"
+    },
+    {
+      "title": "Popular Culture and Narrative: Literature, Comics, and Culture",
+      "url": "https://ocw.mit.edu/courses/21l-430-popular-culture-and-narrative-literature-comics-and-culture-fall-2010/"
+    },
+    {
+      "title": "Major Authors: John Milton",
+      "url": "https://ocw.mit.edu/courses/21l-705-major-authors-john-milton-spring-2008/"
+    },
+    {
+      "title": "Medieval Literature: Legends of Arthur",
+      "url": "https://ocw.mit.edu/courses/21l-460-medieval-literature-legends-of-arthur-fall-2013/"
+    },
+    {
+      "title": "English Renaissance Drama: Theatre and Society in the Age of Shakespeare",
+      "url": "https://ocw.mit.edu/courses/21l-703-english-renaissance-drama-theatre-and-society-in-the-age-of-shakespeare-fall-2003/"
+    },
+    {
+      "title": "Major Authors: After the Masterpiece: Novels by Melville, Twain, Faulkner, and Morrison",
+      "url": "https://ocw.mit.edu/courses/21l-705-major-authors-after-the-masterpiece-novels-by-melville-twain-faulkner-and-morrison-fall-2006/"
+    },
+    {
+      "title": "Masterworks in American Short Fiction",
+      "url": "https://ocw.mit.edu/courses/21l-705-masterworks-in-american-short-fiction-fall-2005/"
+    },
+    {
+      "title": "Renaissance Literature",
+      "url": "https://ocw.mit.edu/courses/21l-463-renaissance-literature-fall-2008/"
+    },
+    {
+      "title": "Understanding Television",
+      "url": "https://ocw.mit.edu/courses/21l-432-understanding-television-spring-2003/"
+    },
+    {
+      "title": "Shakespeare",
+      "url": "https://ocw.mit.edu/courses/21l-009-shakespeare-spring-2004/"
+    },
+    {
+      "title": "Victorian Literature and Culture",
+      "url": "https://ocw.mit.edu/courses/21l-481-victorian-literature-and-culture-spring-2003/"
+    },
+    {
+      "title": "Introduction to Media Studies",
+      "url": "https://ocw.mit.edu/courses/21l-015-introduction-to-media-studies-fall-2005/"
+    },
+    {
+      "title": "The Science Fiction of Freedom",
+      "url": "https://ocw.mit.edu/courses/21l-434-the-science-fiction-of-freedom-fall-2024/"
+    },
+    {
+      "title": "Black Matters: Introduction to Black Studies",
+      "url": "https://ocw.mit.edu/courses/24-912-black-matters-introduction-to-black-studies-spring-2017/"
+    },
+    {
+      "title": "The Art of the Probable: Literature and Probability",
+      "url": "https://ocw.mit.edu/courses/21l-017-the-art-of-the-probable-literature-and-probability-spring-2008/"
+    },
+    {
+      "title": "Eighteenth-Century Literature: Versions of the Self in 18th-C Britain",
+      "url": "https://ocw.mit.edu/courses/21l-470-eighteenth-century-literature-versions-of-the-self-in-18th-c-britain-spring-2003/"
+    },
+    {
+      "title": "Technologies of Humanism",
+      "url": "https://ocw.mit.edu/courses/21l-708-technologies-of-humanism-spring-2003/"
+    }
+  ]
+}

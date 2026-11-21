@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-18-003-calculus-for-beginners-and-artists-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/res-18-003-calculus-for-beginners-and-artists-spring-2005/",
+  "extracted_at": "2026-11-21T23:04:19.370606+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Calculus for Beginners and Artists",
+    "course_number": "RES.18-003",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This online textbook provides an overview of Calculus in clear, easy to understand language designed for the non-mathematician. Online Publication",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Calculus",
+      "Differential Equations"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Calculus for Beginners and Artists",
+        "url": "https://ocw.mit.edu/courses/res-18-003-calculus-for-beginners-and-artists-spring-2005/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Calculus for Beginners and Artists",
+      "url": "https://ocw.mit.edu/courses/res-18-003-calculus-for-beginners-and-artists-spring-2005/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Calculus for Beginners and Artists",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

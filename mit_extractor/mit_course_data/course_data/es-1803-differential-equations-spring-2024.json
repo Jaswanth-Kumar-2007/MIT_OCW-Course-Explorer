@@ -1,0 +1,151 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/",
+  "final_url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/",
+  "extracted_at": "2026-11-21T22:38:25.102616+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Experimental_Study_Group"
+  ],
+  "course_information": {
+    "title": "Differential Equations",
+    "course_number": "ES.1803",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2024",
+    "level": "Undergraduate",
+    "description": "This course, taught to students in MIT’s Experimental Study Group, is equivalent to the Mathematics Department’s 18.03 Differential Equations. They satisfy the same prerequisites and are geared to preparing students for downstream science and engineering classes. MIT’s Experimental Study Group (ESG) is one of …Show more This course, taught to students in MIT’s Experimental Study Group, is equivalent to the Mathematics Department’s 18.03 Differential Equations. They satisfy the same prerequisites and are geared to preparing students for downstream science and engineering classes. MIT’s Experimental Study Group (ESG) is one of MIT’s first-year learning communities. Small class sizes allow for teaching interactively and staying in close touch with what every student is finding easy or difficult. Show less",
+    "instructors": [],
+    "departments": [
+      "Experimental_Study_Group",
+      "Experimental Study Group"
+    ],
+    "topics": [
+      "Mathematics",
+      "Differential Equations",
+      "Linear Algebra"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Open Textbooks Problem Set Solutions Problem Sets Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Unit 1: Linear Differential Equations | Unit 2: First-Order Differential Equations | Unit 3: Linear Algebra | Unit 4: Impulses, Fourier Series, Partial Differential Equations | Unit 5: Qualitative Descriptions of Systems | Open Textbook | Topic Notes | MATLAB Tutorials | Problem Sets | Quizzes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/syllabus/"
+      },
+      {
+        "title": "Unit 1: Linear Differential Equations",
+        "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/unit-1-linear-differential-equations/"
+      },
+      {
+        "title": "Unit 2: First-Order Differential Equations",
+        "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/unit-2-first-order-differential-equations/"
+      },
+      {
+        "title": "Unit 3: Linear Algebra",
+        "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/unit-3-linear-algebra/"
+      },
+      {
+        "title": "Unit 4: Impulses, Fourier Series, Partial Differential Equations",
+        "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/unit-4-impulses-fourier-series-partial-differential-equations/"
+      },
+      {
+        "title": "Unit 5: Qualitative Descriptions of Systems",
+        "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/unit-5-qualitative-descriptions-of-systems/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/resources/mites_1803_s24_topic_full_pdf/"
+      },
+      {
+        "title": "Topic Notes",
+        "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/topic-notes/"
+      },
+      {
+        "title": "MATLAB Tutorials",
+        "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/lists/matlab-tutorial/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/homework/"
+      },
+      {
+        "title": "Quizzes",
+        "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/quizzes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/syllabus/"
+    },
+    {
+      "title": "Unit 1: Linear Differential Equations",
+      "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/unit-1-linear-differential-equations/"
+    },
+    {
+      "title": "Unit 2: First-Order Differential Equations",
+      "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/unit-2-first-order-differential-equations/"
+    },
+    {
+      "title": "Unit 3: Linear Algebra",
+      "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/unit-3-linear-algebra/"
+    },
+    {
+      "title": "Unit 4: Impulses, Fourier Series, Partial Differential Equations",
+      "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/unit-4-impulses-fourier-series-partial-differential-equations/"
+    },
+    {
+      "title": "Unit 5: Qualitative Descriptions of Systems",
+      "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/unit-5-qualitative-descriptions-of-systems/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/resources/mites_1803_s24_topic_full_pdf/"
+    },
+    {
+      "title": "Topic Notes",
+      "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/topic-notes/"
+    },
+    {
+      "title": "MATLAB Tutorials",
+      "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/lists/matlab-tutorial/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/homework/"
+    },
+    {
+      "title": "Quizzes",
+      "url": "https://ocw.mit.edu/courses/es-1803-differential-equations-spring-2024/pages/quizzes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Differential Equations",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

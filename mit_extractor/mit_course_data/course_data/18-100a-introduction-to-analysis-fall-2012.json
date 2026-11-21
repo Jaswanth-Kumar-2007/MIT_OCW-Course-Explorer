@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-100a-introduction-to-analysis-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/18-100a-introduction-to-analysis-fall-2012/",
+  "extracted_at": "2026-11-21T18:42:58.830063+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Introduction to Analysis",
+    "course_number": "18.100A",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "Analysis I (18.100) in its various versions covers fundamentals of mathematical analysis: continuity, differentiability, some form of the Riemann integral, sequences and series of numbers and functions, uniform convergence with applications to interchange of limit operations, some point-set topology, including some …Show more Analysis I (18.100) in its various versions covers fundamentals of mathematical analysis: continuity, differentiability, some form of the Riemann integral, sequences and series of numbers and functions, uniform convergence with applications to interchange of limit operations, some point-set topology, including some work in Euclidean n-space. MIT students may choose to take one of three versions of 18.100: Option A (18.100A) chooses less abstract definitions and proofs, and gives applications where possible. Option B (18.100B) is more demanding and for students with more mathematical maturity; it places more emphasis from the beginning on point-set topology and n-space, whereas Option A is concerned primarily with analysis on the real line, saving for the last weeks work in 2-space (the plane) and its point-set topology. Option C (18.100C) is a 15-unit variant of Option B, with further instruction and practice in written and oral communication. Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Calculus",
+      "Differential Equations",
+      "Mathematical Analysis",
+      "Mathematical Logic"
+    ],
+    "learning_resource_types": [
+      "Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-100a-introduction-to-analysis-fall-2012/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Assignments",
+        "url": "https://ocw.mit.edu/courses/18-100a-introduction-to-analysis-fall-2012/pages/readings/"
+      },
+      {
+        "title": "Textbook Corrections",
+        "url": "https://ocw.mit.edu/courses/18-100a-introduction-to-analysis-fall-2012/pages/readings/textbook-corrections/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/18-100a-introduction-to-analysis-fall-2012/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-100a-introduction-to-analysis-fall-2012/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Assignments",
+      "url": "https://ocw.mit.edu/courses/18-100a-introduction-to-analysis-fall-2012/pages/readings/"
+    },
+    {
+      "title": "Textbook Corrections",
+      "url": "https://ocw.mit.edu/courses/18-100a-introduction-to-analysis-fall-2012/pages/readings/textbook-corrections/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/18-100a-introduction-to-analysis-fall-2012/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Analysis",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

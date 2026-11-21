@@ -1,0 +1,418 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+  "extracted_at": "2026-11-21T21:06:14.519165+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "CHemistry"
+  ],
+  "course_information": {
+    "title": "Principles of Chemical Science",
+    "course_number": "5.111SC",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "This course provides an introduction to the chemistry of biological, inorganic, and organic molecules. The emphasis is on basic principles of atomic and molecular electronic structure, thermodynamics, acid-base and redox equilibria, chemical kinetics, and catalysis. One year of high school chemistry is the expected …Show more This course provides an introduction to the chemistry of biological, inorganic, and organic molecules. The emphasis is on basic principles of atomic and molecular electronic structure, thermodynamics, acid-base and redox equilibria, chemical kinetics, and catalysis. One year of high school chemistry is the expected background for this freshman-level course. The aims include developing a unified and intuitive view of how electronic structure controls the three-dimensional shape of molecules, the physical and chemical properties of molecules in gases, liquids and solids, and ultimately the assembly of macromolecules as in polymers and DNA. Relationships between chemistry and other fundamental sciences such as biology and physics are emphasized, as are the relationships between the science of chemistry to its applications in environmental science, atmospheric chemistry and electronic devices. Acknowledgements Professor Drennan would like to acknowledge the contributions of MIT Lecturer Dr. Elizabeth Vogel Taylor, Professor Sylvia Ceyer, and Professor Robert Silbey to the development of this course and its materials. Show less",
+    "instructors": [],
+    "departments": [
+      "CHemistry",
+      "Chemistry"
+    ],
+    "topics": [
+      "Science",
+      "Chemistry",
+      "Inorganic Chemistry",
+      "Organic Chemistry",
+      "Physical Chemistry"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Instructor Insights Lecture Notes Lecture Videos Other Video Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Unit I : THE ATOM | Unit II: CHEMICAL BONDING & STRUCTURE | Unit III: THERMODYNAMICS & CHEMICAL EQUILIBRIUM | Unit IV: TRANSITION METALS & OXIDATION-REDUCTION REACTIONS | Unit V: CHEMICAL KINETICS | Exams | RESOURCE INDEX"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/instructor-insights/"
+      },
+      {
+        "title": "Unit I : THE ATOM",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/"
+      },
+      {
+        "title": "Lecture 1",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-1/"
+      },
+      {
+        "title": "Lecture 2",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-2/"
+      },
+      {
+        "title": "Lecture 3: Wave-Particle Duality of Light",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-3-wave-particle-duality-of-light/"
+      },
+      {
+        "title": "Lecture 4: Wave-Particle Duality of Matter; Schrödinger Equation",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-4-wave-particle-duality-of-matter-schrodinger-equation/"
+      },
+      {
+        "title": "Lecture 5",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-5/"
+      },
+      {
+        "title": "Lecture 6: Hydrogen Atom Wavefunctions (Orbitals)",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-6-hydrogen-atom-wavefunctions-orbitals/"
+      },
+      {
+        "title": "Lecture 7",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-7/"
+      },
+      {
+        "title": "Unit II: CHEMICAL BONDING & STRUCTURE",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/"
+      },
+      {
+        "title": "Lecture 8",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-8/"
+      },
+      {
+        "title": "Lecture 9: Periodic Table; Ionic and Covalent Bonds",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-9-periodic-table-ionic-and-covalent-bonds/"
+      },
+      {
+        "title": "Lecture 10",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-10/"
+      },
+      {
+        "title": "Lecture 11",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-11/"
+      },
+      {
+        "title": "Lecture 12: The Shapes of Molecules: VSEPR Theory",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-12-the-shapes-of-molecules-vsepr-theory/"
+      },
+      {
+        "title": "Lecture 13",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-13/"
+      },
+      {
+        "title": "Lecture 14",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-14/"
+      },
+      {
+        "title": "Unit III: THERMODYNAMICS & CHEMICAL EQUILIBRIUM",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/"
+      },
+      {
+        "title": "Lecture 15",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-15/"
+      },
+      {
+        "title": "Lecture 16",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-16/"
+      },
+      {
+        "title": "Lecture 17: Thermodynamics: Now What Happens When You Heat It Up?",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-17-thermodynamics-now-what-happens-when-you-heat-it-up/"
+      },
+      {
+        "title": "Lecture 18: Introduction to Chemical Equilibrium",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-18-introduction-to-chemical-equilibrium/"
+      },
+      {
+        "title": "Lecture 19",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-19/"
+      },
+      {
+        "title": "Lecture 20: Solubility and Acid-Base Equilibrium",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-20-solubility-and-acid-base-equilibrium/"
+      },
+      {
+        "title": "Lecture 21",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-21/"
+      },
+      {
+        "title": "Lecture 22",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-22/"
+      },
+      {
+        "title": "Lecture 23",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-23/"
+      },
+      {
+        "title": "Lecture 24: Acid-Base Titrations Part II",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-24-acid-base-titrations-part-ii/"
+      },
+      {
+        "title": "Unit IV: TRANSITION METALS & OXIDATION-REDUCTION REACTIONS",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iv-transition-metals-oxidation-reduction-reactions/"
+      },
+      {
+        "title": "Lecture 25",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iv-transition-metals-oxidation-reduction-reactions/lecture-25/"
+      },
+      {
+        "title": "Lecture 26: Chemical and Biological Oxidations",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iv-transition-metals-oxidation-reduction-reactions/lecture-26-chemical-and-biological-oxidations/"
+      },
+      {
+        "title": "Lecture 27: Introduction to Transition Metals",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iv-transition-metals-oxidation-reduction-reactions/lecture-27-introduction-to-transition-metals/"
+      },
+      {
+        "title": "Lecture 28",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iv-transition-metals-oxidation-reduction-reactions/lecture-28/"
+      },
+      {
+        "title": "Lecture 29",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iv-transition-metals-oxidation-reduction-reactions/lecture-29/"
+      },
+      {
+        "title": "Unit V: CHEMICAL KINETICS",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/"
+      },
+      {
+        "title": "Lecture 30",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/lecture-30/"
+      },
+      {
+        "title": "Lecture 31",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/lecture-31/"
+      },
+      {
+        "title": "Lecture 32",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/lecture-32/"
+      },
+      {
+        "title": "Lecture 33",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/lecture-33/"
+      },
+      {
+        "title": "Lecture 34: Kinetics: Catalysts",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/lecture-34-kinetics-catalysts/"
+      },
+      {
+        "title": "Lecture 35",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/lecture-35/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/exams/"
+      },
+      {
+        "title": "RESOURCE INDEX",
+        "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/resource-index/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/instructor-insights/"
+    },
+    {
+      "title": "Unit I : THE ATOM",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/"
+    },
+    {
+      "title": "Lecture 1",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-1/"
+    },
+    {
+      "title": "Lecture 2",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-2/"
+    },
+    {
+      "title": "Lecture 3: Wave-Particle Duality of Light",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-3-wave-particle-duality-of-light/"
+    },
+    {
+      "title": "Lecture 4: Wave-Particle Duality of Matter; Schrödinger Equation",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-4-wave-particle-duality-of-matter-schrodinger-equation/"
+    },
+    {
+      "title": "Lecture 5",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-5/"
+    },
+    {
+      "title": "Lecture 6: Hydrogen Atom Wavefunctions (Orbitals)",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-6-hydrogen-atom-wavefunctions-orbitals/"
+    },
+    {
+      "title": "Lecture 7",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-i-the-atom/lecture-7/"
+    },
+    {
+      "title": "Unit II: CHEMICAL BONDING & STRUCTURE",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/"
+    },
+    {
+      "title": "Lecture 8",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-8/"
+    },
+    {
+      "title": "Lecture 9: Periodic Table; Ionic and Covalent Bonds",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-9-periodic-table-ionic-and-covalent-bonds/"
+    },
+    {
+      "title": "Lecture 10",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-10/"
+    },
+    {
+      "title": "Lecture 11",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-11/"
+    },
+    {
+      "title": "Lecture 12: The Shapes of Molecules: VSEPR Theory",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-12-the-shapes-of-molecules-vsepr-theory/"
+    },
+    {
+      "title": "Lecture 13",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-13/"
+    },
+    {
+      "title": "Lecture 14",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-ii-chemical-bonding-structure/lecture-14/"
+    },
+    {
+      "title": "Unit III: THERMODYNAMICS & CHEMICAL EQUILIBRIUM",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/"
+    },
+    {
+      "title": "Lecture 15",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-15/"
+    },
+    {
+      "title": "Lecture 16",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-16/"
+    },
+    {
+      "title": "Lecture 17: Thermodynamics: Now What Happens When You Heat It Up?",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-17-thermodynamics-now-what-happens-when-you-heat-it-up/"
+    },
+    {
+      "title": "Lecture 18: Introduction to Chemical Equilibrium",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-18-introduction-to-chemical-equilibrium/"
+    },
+    {
+      "title": "Lecture 19",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-19/"
+    },
+    {
+      "title": "Lecture 20: Solubility and Acid-Base Equilibrium",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-20-solubility-and-acid-base-equilibrium/"
+    },
+    {
+      "title": "Lecture 21",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-21/"
+    },
+    {
+      "title": "Lecture 22",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-22/"
+    },
+    {
+      "title": "Lecture 23",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-23/"
+    },
+    {
+      "title": "Lecture 24: Acid-Base Titrations Part II",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iii-thermodynamics-chemical-equilibrium/lecture-24-acid-base-titrations-part-ii/"
+    },
+    {
+      "title": "Unit IV: TRANSITION METALS & OXIDATION-REDUCTION REACTIONS",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iv-transition-metals-oxidation-reduction-reactions/"
+    },
+    {
+      "title": "Lecture 25",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iv-transition-metals-oxidation-reduction-reactions/lecture-25/"
+    },
+    {
+      "title": "Lecture 26: Chemical and Biological Oxidations",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iv-transition-metals-oxidation-reduction-reactions/lecture-26-chemical-and-biological-oxidations/"
+    },
+    {
+      "title": "Lecture 27: Introduction to Transition Metals",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iv-transition-metals-oxidation-reduction-reactions/lecture-27-introduction-to-transition-metals/"
+    },
+    {
+      "title": "Lecture 28",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iv-transition-metals-oxidation-reduction-reactions/lecture-28/"
+    },
+    {
+      "title": "Lecture 29",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-iv-transition-metals-oxidation-reduction-reactions/lecture-29/"
+    },
+    {
+      "title": "Unit V: CHEMICAL KINETICS",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/"
+    },
+    {
+      "title": "Lecture 30",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/lecture-30/"
+    },
+    {
+      "title": "Lecture 31",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/lecture-31/"
+    },
+    {
+      "title": "Lecture 32",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/lecture-32/"
+    },
+    {
+      "title": "Lecture 33",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/lecture-33/"
+    },
+    {
+      "title": "Lecture 34: Kinetics: Catalysts",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/lecture-34-kinetics-catalysts/"
+    },
+    {
+      "title": "Lecture 35",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/unit-v-chemical-kinetics/lecture-35/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/exams/"
+    },
+    {
+      "title": "RESOURCE INDEX",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/resource-index/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Principles of Chemical Science",
+    "Course Description",
+    "Acknowledgements",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

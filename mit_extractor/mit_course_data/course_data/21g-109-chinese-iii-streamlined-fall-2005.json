@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-109-chinese-iii-streamlined-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/21g-109-chinese-iii-streamlined-fall-2005/",
+  "extracted_at": "2026-11-21T19:22:52.682123+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "Chinese III (Streamlined)",
+    "course_number": "21G.109",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course is the intermediate level of the streamlined curriculum, which is intended for students who, when they began streamlined I, had some background in the language, whether it be comprehension with limited speaking ability or quite fluent speaking ability. The focus of the course is on standard pronunciation …Show more This course is the intermediate level of the streamlined curriculum, which is intended for students who, when they began streamlined I, had some background in the language, whether it be comprehension with limited speaking ability or quite fluent speaking ability. The focus of the course is on standard pronunciation and usage, on reading in both complex and simplified characters, and on writing. It is presupposed that students in Chinese III have already learned the pinyin system of representing pronunciation sufficiently well to be able to read texts in pinyin accurately. (If not, there are pinyin tutorials to assist you to learn the system.)Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "Chinese"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Exams | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-109-chinese-iii-streamlined-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-109-chinese-iii-streamlined-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/21g-109-chinese-iii-streamlined-fall-2005/pages/exams/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21g-109-chinese-iii-streamlined-fall-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-109-chinese-iii-streamlined-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-109-chinese-iii-streamlined-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/21g-109-chinese-iii-streamlined-fall-2005/pages/exams/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21g-109-chinese-iii-streamlined-fall-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Chinese III (Streamlined)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

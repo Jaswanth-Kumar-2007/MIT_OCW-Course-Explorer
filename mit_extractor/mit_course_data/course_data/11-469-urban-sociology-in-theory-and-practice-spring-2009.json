@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-469-urban-sociology-in-theory-and-practice-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/11-469-urban-sociology-in-theory-and-practice-spring-2009/",
+  "extracted_at": "2026-11-21T17:49:02.446498+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Urban Sociology in Theory and Practice",
+    "course_number": "11.469",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Graduate",
+    "description": "This course is intended to introduce graduate students to a set of core writings in the field of urban sociology. Topics include the changing nature of community, social inequality, political power, socio-spatial change, technological change, and the relationship between the built environment and human behavior. We …Show more This course is intended to introduce graduate students to a set of core writings in the field of urban sociology. Topics include the changing nature of community, social inequality, political power, socio-spatial change, technological change, and the relationship between the built environment and human behavior. We examine the key theoretical paradigms that have constituted the field since its founding, assess how and why they have changed over time, and discuss the implications of these paradigmatic shifts for urban scholarship, social policy and the planning practice.Show less",
+    "instructors": [],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Social Science",
+      "Anthropology",
+      "Social Anthropology",
+      "Sociology",
+      "Social Justice",
+      "Urban Studies"
+    ],
+    "learning_resource_types": [
+      "Problem Sets Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-469-urban-sociology-in-theory-and-practice-spring-2009/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-469-urban-sociology-in-theory-and-practice-spring-2009/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-469-urban-sociology-in-theory-and-practice-spring-2009/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-469-urban-sociology-in-theory-and-practice-spring-2009/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-469-urban-sociology-in-theory-and-practice-spring-2009/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-469-urban-sociology-in-theory-and-practice-spring-2009/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Urban Sociology in Theory and Practice",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

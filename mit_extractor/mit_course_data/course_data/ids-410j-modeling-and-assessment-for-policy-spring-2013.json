@@ -1,0 +1,145 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/",
+  "extracted_at": "2026-11-21T22:59:57.628731+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science",
+    "Institute_for_Data_SYstems_and_SOciety"
+  ],
+  "course_information": {
+    "title": "Modeling and Assessment for Policy",
+    "course_number": "IDS.410J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Graduate",
+    "description": "IDS.410J Modeling and Assessment for Policy explores how scientific information and quantitative models can be used to inform policy decision-making. Students will develop an understanding of quantitative modeling techniques and their role in the policy process through case studies and interactive activities. The …Show more IDS.410J Modeling and Assessment for Policy explores how scientific information and quantitative models can be used to inform policy decision-making. Students will develop an understanding of quantitative modeling techniques and their role in the policy process through case studies and interactive activities. The course addresses issues such as analysis of scientific assessment processes, uses of integrated assessment models, public perception of quantitative information, methods for dealing with uncertainties, and design choices in building policy-relevant models. Examples used in this class focus on models and information used in earth system governance.Show less",
+    "instructors": [],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Institute_for_Data_SYstems_and_SOciety",
+      "Institute for Data, Systems, and Society",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Data Mining",
+      "Environmental Engineering",
+      "Environmental Management",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Science",
+      "Earth Science",
+      "Atmospheric Science",
+      "Climate Studies",
+      "Environmental Science",
+      "Sustainability",
+      "Social Science",
+      "Public Administration",
+      "Environmental Policy",
+      "Public Policy",
+      "Science and Technology Policy"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Instructor Insights Lecture Notes Projects with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Slides | Assignments | Projects | Quizzes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/readings/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/lecture-slides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/projects/"
+      },
+      {
+        "title": "Student Work",
+        "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/projects/student-work/"
+      },
+      {
+        "title": "Quizzes",
+        "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/quizzes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/readings/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/lecture-slides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/projects/"
+    },
+    {
+      "title": "Student Work",
+      "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/projects/student-work/"
+    },
+    {
+      "title": "Quizzes",
+      "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/quizzes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Modeling and Assessment for Policy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

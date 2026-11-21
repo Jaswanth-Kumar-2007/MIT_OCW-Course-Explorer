@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-9-004-nancys-brain-talks-fall-2022/",
+  "final_url": "https://ocw.mit.edu/courses/res-9-004-nancys-brain-talks-fall-2022/",
+  "extracted_at": "2026-11-21T23:07:57.264712+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Nancy's Brain Talks",
+    "course_number": "RES.9-004",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2022",
+    "level": "NA",
+    "description": "Professor Nancy Kanwisher uses a brain imaging method called fMRI to study the human brain. Her website, Nancy’s Brain Talks, is a collection of short videos that explore the different scientific techniques used to study the human mind and brain. You do not need any background in the field to understand the …Show more Professor Nancy Kanwisher uses a brain imaging method called fMRI to study the human brain. Her website, Nancy’s Brain Talks, is a collection of short videos that explore the different scientific techniques used to study the human mind and brain. You do not need any background in the field to understand the talks. Topics include: What Kinds of Minds and Brains Do We Have? How Can You Study the Human Mind and Brain? Face Perception fMRI Imaging of the Human Brain at Work The site also includes lecture videos from Prof. Kanwisher’s undergraduate MIT course 9.13 The Human Brain. You can find a complete version of this course here on MIT OpenCourseWare. Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Sensory-Neural Systems",
+      "Science",
+      "Biology",
+      "Neuroscience"
+    ],
+    "learning_resource_types": [
+      "Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Nancy's Brain Talks",
+        "url": "https://ocw.mit.edu/courses/res-9-004-nancys-brain-talks-fall-2022/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Nancy's Brain Talks",
+      "url": "https://ocw.mit.edu/courses/res-9-004-nancys-brain-talks-fall-2022/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Nancy's Brain Talks",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

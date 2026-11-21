@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2025/",
+  "final_url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2025/",
+  "extracted_at": "2026-11-21T19:03:30.121442+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Design of Medical Devices and Implants",
+    "course_number": "2.782J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2025",
+    "level": "Graduate",
+    "description": "This design course teaches a systematic approach for development of an implantable or injectable medical device to treat a specific and well-defined clinical problem, criteria for preparing applications to the US Food and Drug Administration for approval to conduct clinical trials, and the steps to start a company to …Show more This design course teaches a systematic approach for development of an implantable or injectable medical device to treat a specific and well-defined clinical problem, criteria for preparing applications to the US Food and Drug Administration for approval to conduct clinical trials, and the steps to start a company to make it available to the patient. Students work in teams to develop the design for an FDA Class III medical device or combination product (incorporating drugs and/or biologics). The emphasis is on the science and engineering underlying the design of novel treatments for problems in any one of the 78 organs of the body.Show less",
+    "instructors": [
+      "Prof. Myron Spector",
+      "Prof. Ioannis Yannas"
+    ],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Mechanical_ENgineering",
+      "Mechanical Engineering",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Biomaterials",
+      "Biotechnology",
+      "Mechanical Engineering",
+      "Mechanical Design"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos Projects Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lecture Videos | Lecture Notes and Readings | Design Projects | Supplementary Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2025/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2025/pages/instructor-insights/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2025/pages/lecture-videos/"
+      },
+      {
+        "title": "Lecture Notes and Readings",
+        "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2025/pages/lecture-notes-and-readings/"
+      },
+      {
+        "title": "Design Projects",
+        "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2025/pages/design-projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2025/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2025/pages/instructor-insights/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2025/pages/lecture-videos/"
+    },
+    {
+      "title": "Lecture Notes and Readings",
+      "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2025/pages/lecture-notes-and-readings/"
+    },
+    {
+      "title": "Design Projects",
+      "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2025/pages/design-projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Design of Medical Devices and Implants",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

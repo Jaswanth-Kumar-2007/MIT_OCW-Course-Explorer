@@ -1,0 +1,135 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/",
+  "final_url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/",
+  "extracted_at": "2026-11-21T19:01:16.128816+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Internal Combustion Engines",
+    "course_number": "2.61",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2017",
+    "level": "Graduate",
+    "description": "This course studies the fundamentals of how the design and operation of internal combustion engines affect their performance, efficiency, fuel requirements, and environmental impact. Topics include fluid flow, thermodynamics, combustion, heat transfer and friction phenomena, and fuel properties, with reference to …Show more This course studies the fundamentals of how the design and operation of internal combustion engines affect their performance, efficiency, fuel requirements, and environmental impact. Topics include fluid flow, thermodynamics, combustion, heat transfer and friction phenomena, and fuel properties, with reference to engine power, efficiency, and emissions. Students examine the design features and operating characteristics of different types of internal combustion engines: spark-ignition, diesel, stratified-charge, and mixed-cycle engines. The class includes lab project in the Engine Laboratory.Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Energy",
+      "Combustion",
+      "Fossil Fuels",
+      "Transportation",
+      "Engineering",
+      "Chemical Engineering",
+      "Transport Processes",
+      "Mechanical Engineering",
+      "Science",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Labs | Assignments | Exams | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/labs/"
+      },
+      {
+        "title": "Measurement Record Form",
+        "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/labs/measurement-record-form/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/exams/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/labs/"
+    },
+    {
+      "title": "Measurement Record Form",
+      "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/labs/measurement-record-form/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/exams/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Internal Combustion Engines",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/",
+  "final_url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/",
+  "extracted_at": "2026-11-21T20:04:07.836382+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Music and Technology: Recording Techniques and Audio Production",
+    "course_number": "21M.380",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "This course is an introduction to music recording and audio production from both a practical and a theoretical perspective. Learn about the physical nature and human perception of sound, how it is transformed to and from electrical signals by means of microphones and loudspeakers, and how it can be creatively modeled …Show more This course is an introduction to music recording and audio production from both a practical and a theoretical perspective. Learn about the physical nature and human perception of sound, how it is transformed to and from electrical signals by means of microphones and loudspeakers, and how it can be creatively modeled through mixing consoles, signal processors, and digital audio workstations. The course covers making informed choices about microphone selection and positioning, and various editing, mixing, and mastering techniques.Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Signal Processing",
+      "Fine Arts",
+      "Media Studies",
+      "Digital Media",
+      "Music",
+      "Music History",
+      "Music Performance",
+      "Music Theory"
+    ],
+    "learning_resource_types": [
+      "Demonstration Audio Exam Solutions Exams Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Readings and Assignments | Quizzes | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/pages/lecture-notes/"
+      },
+      {
+        "title": "Readings and Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/pages/readings-and-assignments/"
+      },
+      {
+        "title": "Quizzes",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/pages/quizzes/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/pages/lecture-notes/"
+    },
+    {
+      "title": "Readings and Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/pages/readings-and-assignments/"
+    },
+    {
+      "title": "Quizzes",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/pages/quizzes/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/21m-380-music-and-technology-recording-techniques-and-audio-production-fall-2016/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Music and Technology: Recording Techniques and Audio Production",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

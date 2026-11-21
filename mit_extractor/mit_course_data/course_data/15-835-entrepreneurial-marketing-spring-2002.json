@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/",
+  "final_url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/",
+  "extracted_at": "2026-11-21T18:17:24.703443+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Entrepreneurial Marketing",
+    "course_number": "15.835",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2002",
+    "level": "Graduate",
+    "description": "This course clarifies key marketing concepts, methods, and strategic issues relevant for start-up and early-stage entrepreneurs. At this course, there are two major questions: Marketing Question: What and how am I selling to whom? New Venture Question: How do I best leverage my limited marketing recourses? …Show more This course clarifies key marketing concepts, methods, and strategic issues relevant for start-up and early-stage entrepreneurs. At this course, there are two major questions: Marketing Question: What and how am I selling to whom? New Venture Question: How do I best leverage my limited marketing recourses? Specifically, this course is designed to give students a broad and deep understanding of such topics as: What are major strategic constraints and issues confronted by entrepreneurs today? How can one identify and evaluate marketing opportunities? How do entrepreneurs achieve competitive advantages given limited marketing resources? What major marketing/sales tools are most useful in an entrepreneurial setting? Because there is no universal marketing solution applicable to all entrepreneurial ventures, this course is designed to help students develop a flexible way of thinking about marketing problems in general. Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Entrepreneurship",
+      "Marketing"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Readings | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/pages/assignments/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/pages/readings/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/pages/assignments/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/pages/readings/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Entrepreneurial Marketing",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/esd-141-technology-policy-negotiations-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/esd-141-technology-policy-negotiations-spring-2006/",
+  "extracted_at": "2026-11-21T22:42:28.922898+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Engineering_System_and_Divison"
+  ],
+  "course_information": {
+    "title": "Technology Policy Negotiations",
+    "course_number": "ESD.141",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This course features a core framework for an interest-based, problem-solving approach to technology, logistics and other systems-oriented negotiations. A comprehensive approach to dispute resolution in organizations and complex engineered systems is also developed. The course builds key interactive skills, including …Show more This course features a core framework for an interest-based, problem-solving approach to technology, logistics and other systems-oriented negotiations. A comprehensive approach to dispute resolution in organizations and complex engineered systems is also developed. The course builds key interactive skills, including communications skills, dealing with difficult people, negotiating over the “rules of game,” and cross-cultural negotiations. Assignments center on analysis of negotiated interactions and assessing dispute resolution systems.Show less",
+    "instructors": [],
+    "departments": [
+      "Engineering_System_and_Divison",
+      "Engineering Systems Division"
+    ],
+    "topics": [
+      "Business",
+      "Organizational Behavior",
+      "Engineering",
+      "Systems Engineering",
+      "Social Science",
+      "Public Administration",
+      "Science and Technology Policy"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/esd-141-technology-policy-negotiations-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/esd-141-technology-policy-negotiations-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/esd-141-technology-policy-negotiations-spring-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/esd-141-technology-policy-negotiations-spring-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/esd-141-technology-policy-negotiations-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/esd-141-technology-policy-negotiations-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/esd-141-technology-policy-negotiations-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/esd-141-technology-policy-negotiations-spring-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Technology Policy Negotiations",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

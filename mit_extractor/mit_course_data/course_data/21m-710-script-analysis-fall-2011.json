@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-710-script-analysis-fall-2011/",
+  "final_url": "https://ocw.mit.edu/courses/21m-710-script-analysis-fall-2011/",
+  "extracted_at": "2026-11-21T20:07:31.716098+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Theater_Arts"
+  ],
+  "course_information": {
+    "title": "Script Analysis",
+    "course_number": "21T.131",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "This course focuses on reading a script theatrically with a view to mounting a coherent production. Through careful, intensive reading of a variety of plays from different periods and different aesthetics, a pattern emerges for discerning what options exist for interpretating a script. The Fall 2005 version of this …Show more This course focuses on reading a script theatrically with a view to mounting a coherent production. Through careful, intensive reading of a variety of plays from different periods and different aesthetics, a pattern emerges for discerning what options exist for interpretating a script. The Fall 2005 version of this course contains alternate readings and assignments sections. Show less",
+    "instructors": [],
+    "departments": [
+      "Theater_Arts",
+      "Theater Arts"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Performance Arts",
+      "Theater",
+      "Humanities",
+      "Literature",
+      "Criticism",
+      "Drama"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-710-script-analysis-fall-2011/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21m-710-script-analysis-fall-2011/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-710-script-analysis-fall-2011/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-710-script-analysis-fall-2011/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21m-710-script-analysis-fall-2011/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-710-script-analysis-fall-2011/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Script Analysis",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

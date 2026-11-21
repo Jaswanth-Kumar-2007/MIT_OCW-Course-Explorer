@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-405j-the-ancient-city-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/21h-405j-the-ancient-city-spring-2005/",
+  "extracted_at": "2026-11-21T19:37:01.218071+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "The Ancient City",
+    "course_number": "21H.405J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course focuses on the archaeology of the Greek and Roman city. It investigates the relationship between urban architecture and the political, social, and economic role of cities in the Greek and Roman world, by analyzing a range of archaeological and literary evidence relevant to the use of space in Greek and …Show more This course focuses on the archaeology of the Greek and Roman city. It investigates the relationship between urban architecture and the political, social, and economic role of cities in the Greek and Roman world, by analyzing a range of archaeological and literary evidence relevant to the use of space in Greek and Roman cities (e.g. Athens, Paestum, Rome, Pompeii) and a range of theoretical frameworks for the study of ancient urbanism.Show less",
+    "instructors": [],
+    "departments": [
+      "History",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural History and Criticism",
+      "Humanities",
+      "History",
+      "Ancient History",
+      "Social Science",
+      "Archaeology",
+      "Urban Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-405j-the-ancient-city-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-405j-the-ancient-city-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-405j-the-ancient-city-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21h-405j-the-ancient-city-spring-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-405j-the-ancient-city-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-405j-the-ancient-city-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-405j-the-ancient-city-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21h-405j-the-ancient-city-spring-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Ancient City",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

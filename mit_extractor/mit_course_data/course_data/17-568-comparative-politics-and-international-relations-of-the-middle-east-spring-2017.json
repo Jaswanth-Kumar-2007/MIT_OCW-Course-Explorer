@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-568-comparative-politics-and-international-relations-of-the-middle-east-spring-2017/",
+  "final_url": "https://ocw.mit.edu/courses/17-568-comparative-politics-and-international-relations-of-the-middle-east-spring-2017/",
+  "extracted_at": "2026-11-21T18:34:55.719024+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Comparative Politics and International Relations of the Middle East",
+    "course_number": "17.568",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2017",
+    "level": "Graduate",
+    "description": "This course surveys both classic and cutting-edge work on the politics of the Middle East, broadly defined. Topics include the causes and consequences of political and economic development, authoritarianism and democratization, the influence of social movements, the role of women in Middle Eastern politics, regional …Show more This course surveys both classic and cutting-edge work on the politics of the Middle East, broadly defined. Topics include the causes and consequences of political and economic development, authoritarianism and democratization, the influence of social movements, the role of women in Middle Eastern politics, regional inter-state relations, Islamism, terrorism, colonialism and foreign occupation, state-building, resistance and rebellion, and the Arab uprisings.Show less",
+    "instructors": [
+      "Prof. Fotini Christia",
+      "Prof. Richard Nielsen"
+    ],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science",
+      "Political Science",
+      "Comparative Politics",
+      "International Relations"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus and Calendar | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus and Calendar",
+        "url": "https://ocw.mit.edu/courses/17-568-comparative-politics-and-international-relations-of-the-middle-east-spring-2017/pages/syllabus-and-calendar/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-568-comparative-politics-and-international-relations-of-the-middle-east-spring-2017/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-568-comparative-politics-and-international-relations-of-the-middle-east-spring-2017/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus and Calendar",
+      "url": "https://ocw.mit.edu/courses/17-568-comparative-politics-and-international-relations-of-the-middle-east-spring-2017/pages/syllabus-and-calendar/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-568-comparative-politics-and-international-relations-of-the-middle-east-spring-2017/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-568-comparative-politics-and-international-relations-of-the-middle-east-spring-2017/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Comparative Politics and International Relations of the Middle East",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

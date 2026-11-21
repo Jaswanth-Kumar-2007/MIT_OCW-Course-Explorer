@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-509-social-movements-in-comparative-perspective-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/17-509-social-movements-in-comparative-perspective-spring-2005/",
+  "extracted_at": "2026-11-21T18:33:39.266372+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Social Movements in Comparative Perspective",
+    "course_number": "17.509",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course seeks to provide students with a general understanding of the form of collective action known as the social movement. Our task will be guided by the close examination of several twentieth century social movements in the United States. We will read about the U.S. civil rights, the unemployed workers’, …Show more This course seeks to provide students with a general understanding of the form of collective action known as the social movement. Our task will be guided by the close examination of several twentieth century social movements in the United States. We will read about the U.S. civil rights, the unemployed workers’, welfare rights, pro-choice / pro-life and gay rights movements. We will compare and contrast certain of these movements with their counterparts in other countries. For all, we will identify the reasons for their successes and failures.Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "Comparative History",
+      "Philosophy",
+      "Political Philosophy",
+      "Social Science",
+      "Political Science",
+      "Comparative Politics",
+      "Sociology"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-509-social-movements-in-comparative-perspective-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-509-social-movements-in-comparative-perspective-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-509-social-movements-in-comparative-perspective-spring-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-509-social-movements-in-comparative-perspective-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-509-social-movements-in-comparative-perspective-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-509-social-movements-in-comparative-perspective-spring-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Social Movements in Comparative Perspective",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

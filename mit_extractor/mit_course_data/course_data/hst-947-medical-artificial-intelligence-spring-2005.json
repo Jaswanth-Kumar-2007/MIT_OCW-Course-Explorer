@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/",
+  "extracted_at": "2026-11-21T22:52:43.862675+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Medical Artificial Intelligence",
+    "course_number": "HST.947",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course provides an intensive introduction to artificial intelligence and its applications to problems of medical diagnosis, therapy selection, and monitoring and learning from databases. It meets with lectures and recitations of 6.034 Artificial Intelligence, whose material is supplemented by additional …Show more This course provides an intensive introduction to artificial intelligence and its applications to problems of medical diagnosis, therapy selection, and monitoring and learning from databases. It meets with lectures and recitations of 6.034 Artificial Intelligence, whose material is supplemented by additional medical-specific readings in a weekly discussion session. Students are responsible for completing all homework assignments in 6.034 and for additional problems and/or papers.Show less",
+    "instructors": [
+      "Prof. Lucila Ohno-Machado",
+      "Prof. Peter Szolovits"
+    ],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Biotechnology",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Health and Medicine",
+      "Biomedicine"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Exams | Projects | Study Materials | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/projects/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/study-materials/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/projects/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/study-materials/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/hst-947-medical-artificial-intelligence-spring-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Medical Artificial Intelligence",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

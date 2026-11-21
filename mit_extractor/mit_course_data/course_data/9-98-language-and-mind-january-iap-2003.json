@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-98-language-and-mind-january-iap-2003/",
+  "final_url": "https://ocw.mit.edu/courses/9-98-language-and-mind-january-iap-2003/",
+  "extracted_at": "2026-11-21T22:27:39.205409+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Language and Mind",
+    "course_number": "9.98",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2003",
+    "level": "Undergraduate",
+    "description": "This course will address some fundamental questions regarding human language: (1) how language is represented in our minds; (2) how language is acquired by children; (3) how language is processed by adults; (4) the relationship between language and thought; (5) exploring how language is represented and processed using …Show more This course will address some fundamental questions regarding human language: (1) how language is represented in our minds; (2) how language is acquired by children; (3) how language is processed by adults; (4) the relationship between language and thought; (5) exploring how language is represented and processed using brain imaging methods; and (6) computational modeling of human language acquisition and processing.Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Humanities",
+      "Linguistics",
+      "Science",
+      "Biology",
+      "Neuroscience",
+      "Cognitive Science",
+      "Social Science",
+      "Psychology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Study Materials | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-98-language-and-mind-january-iap-2003/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/9-98-language-and-mind-january-iap-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/9-98-language-and-mind-january-iap-2003/pages/study-materials/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/9-98-language-and-mind-january-iap-2003/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-98-language-and-mind-january-iap-2003/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/9-98-language-and-mind-january-iap-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/9-98-language-and-mind-january-iap-2003/pages/study-materials/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/9-98-language-and-mind-january-iap-2003/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Language and Mind",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/",
+  "extracted_at": "2026-11-21T20:56:04.523053+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Precedents in Critical Practice",
+    "course_number": "4.210",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Graduate",
+    "description": "This course provides students with the opportunity to develop a map of contemporary architectural practice and discourse. The seminar examines six themes in terms of their recent history: city and global economy, urban plan and map of operations, program and performance, drawing and scripting, image and surface, and …Show more This course provides students with the opportunity to develop a map of contemporary architectural practice and discourse. The seminar examines six themes in terms of their recent history: city and global economy, urban plan and map of operations, program and performance, drawing and scripting, image and surface, and utopia and projection. Students will study buildings and read relevant texts in order to place recent architectural projects in disciplinary and cultural context.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Architectural History and Criticism"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Projects | Presentations"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/"
+      },
+      {
+        "title": "Introduction",
+        "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/introduction/"
+      },
+      {
+        "title": "City → Global Economy",
+        "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/city-2192-global-economy/"
+      },
+      {
+        "title": "Urban Plan → Map of Operations",
+        "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/urban-plan-2192-map-of-operations/"
+      },
+      {
+        "title": "Program → Performance",
+        "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/program-2192-performance-relations-effects-atmospheres/"
+      },
+      {
+        "title": "Drawing → Scripting",
+        "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/drawing-2192-scripting/"
+      },
+      {
+        "title": "Image → Surface",
+        "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/image-2192-surface/"
+      },
+      {
+        "title": "Utopia → Projection",
+        "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/utopia-2192-projection/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/projects/"
+      },
+      {
+        "title": "Presentations",
+        "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/presentations/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/"
+    },
+    {
+      "title": "Introduction",
+      "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/introduction/"
+    },
+    {
+      "title": "City → Global Economy",
+      "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/city-2192-global-economy/"
+    },
+    {
+      "title": "Urban Plan → Map of Operations",
+      "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/urban-plan-2192-map-of-operations/"
+    },
+    {
+      "title": "Program → Performance",
+      "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/program-2192-performance-relations-effects-atmospheres/"
+    },
+    {
+      "title": "Drawing → Scripting",
+      "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/drawing-2192-scripting/"
+    },
+    {
+      "title": "Image → Surface",
+      "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/image-2192-surface/"
+    },
+    {
+      "title": "Utopia → Projection",
+      "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/readings/utopia-2192-projection/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/projects/"
+    },
+    {
+      "title": "Presentations",
+      "url": "https://ocw.mit.edu/courses/4-210-precedents-in-critical-practice-fall-2012/pages/presentations/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Precedents in Critical Practice",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

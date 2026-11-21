@@ -1,0 +1,129 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/",
+  "extracted_at": "2026-11-21T18:20:40.931986+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "Estimation and Control of Aerospace Systems",
+    "course_number": "16.30",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This course focuses on the design of control systems. Topics covered include: frequency domain and state space techniques; control law design using Nyquist diagrams and Bode plots; state feedback, state estimation, and the design of dynamic control laws; and elementary analysis of nonlinearities and their impact on …Show more This course focuses on the design of control systems. Topics covered include: frequency domain and state space techniques; control law design using Nyquist diagrams and Bode plots; state feedback, state estimation, and the design of dynamic control laws; and elementary analysis of nonlinearities and their impact on control design. There is extensive use of computer-aided control design tools. Applications to various aerospace systems, including navigation, guidance, and control of vehicles, are also discussed.Show less",
+    "instructors": [
+      "Prof. Eric Feron",
+      "Prof. James Paduano"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Avionics",
+      "Guidance and Control Systems"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Open Textbooks Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Open Textbook | Lecture Notes | Labs | Assignments | Exams | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/resources/mit16_30_s04_coursetextbook_pdf/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/exams/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/resources/mit16_30_s04_coursetextbook_pdf/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/exams/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/16-30-estimation-and-control-of-aerospace-systems-spring-2004/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Estimation and Control of Aerospace Systems",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

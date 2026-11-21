@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/10-491-integrated-chemical-engineering-ii-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/10-491-integrated-chemical-engineering-ii-spring-2006/",
+  "extracted_at": "2026-11-21T17:40:59.981095+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "CHemical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Integrated Chemical Engineering II",
+    "course_number": "10.491",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This course introduces students to methods and background needed for the conceptual design of continuously operating chemical plants. Particular attention is paid to the use of process modeling tools such as Aspen that are used in industry and to problems of current interest. Each student team is assigned to evaluate …Show more This course introduces students to methods and background needed for the conceptual design of continuously operating chemical plants. Particular attention is paid to the use of process modeling tools such as Aspen that are used in industry and to problems of current interest. Each student team is assigned to evaluate and design a different technology and prepare a final design report. For spring 2006, the theme of the course is to design technologies for lowering the emissions of climatically active gases from processes that use coal as the primary fuel. Show less",
+    "instructors": [],
+    "departments": [
+      "CHemical_ENgineering",
+      "Chemical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Environmental Engineering",
+      "Environmental Management"
+    ],
+    "learning_resource_types": [
+      "Problem Sets Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/10-491-integrated-chemical-engineering-ii-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/10-491-integrated-chemical-engineering-ii-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/10-491-integrated-chemical-engineering-ii-spring-2006/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/10-491-integrated-chemical-engineering-ii-spring-2006/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/10-491-integrated-chemical-engineering-ii-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/10-491-integrated-chemical-engineering-ii-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/10-491-integrated-chemical-engineering-ii-spring-2006/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/10-491-integrated-chemical-engineering-ii-spring-2006/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Integrated Chemical Engineering II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-220-global-strategy-and-organization-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/15-220-global-strategy-and-organization-spring-2008/",
+  "extracted_at": "2026-11-21T18:09:08.797393+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Global Strategy and Organization",
+    "course_number": "15.220",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Graduate",
+    "description": "Companies today confront an increasing array of choices regarding markets, locations for key activities, outsourcing and ownership modes, and organization and processes for managing across borders. This course provides students with the conceptual tools necessary to understand and work effectively in today’s …Show more Companies today confront an increasing array of choices regarding markets, locations for key activities, outsourcing and ownership modes, and organization and processes for managing across borders. This course provides students with the conceptual tools necessary to understand and work effectively in today’s interconnected world by developing strategic perspectives that link this changing environment, the state of the global industry, and the capabilities and position of the firm. The goal of this subject is to provide the foundations for taking effective action in the multi-layered world of international business. The first section of the course provides frameworks for identifying and taking advantage of the opportunities presented in a dynamic global environment at the level of the country and industry. The second section of the course focuses on firm-level strategic choices regarding where to engage in which activities. The third section focuses on the challenges of integrating the multiple perspectives, functions, and interests that constitute the multinational firm. Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Globalization",
+      "Management",
+      "Social Science",
+      "Economics",
+      "Industrial Organization"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-220-global-strategy-and-organization-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-220-global-strategy-and-organization-spring-2008/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-220-global-strategy-and-organization-spring-2008/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-220-global-strategy-and-organization-spring-2008/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-220-global-strategy-and-organization-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-220-global-strategy-and-organization-spring-2008/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-220-global-strategy-and-organization-spring-2008/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-220-global-strategy-and-organization-spring-2008/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Global Strategy and Organization",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-301-introduction-to-the-visual-arts-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/4-301-introduction-to-the-visual-arts-spring-2007/",
+  "extracted_at": "2026-11-21T20:56:45.925701+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Introduction to the Visual Arts",
+    "course_number": "4.301",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "This class will introduce students to a variety of contemporary art practices and ideas. The class will begin with a brief overview of ‘visual language’ by looking at a variety of artworks and discussing basic concepts revolving around artistic practice. The rest of the class will focus on notions of the …Show more This class will introduce students to a variety of contemporary art practices and ideas. The class will begin with a brief overview of ‘visual language’ by looking at a variety of artworks and discussing basic concepts revolving around artistic practice. The rest of the class will focus on notions of the real/unreal as explored with various mediums and practices. The class will work in video, sculpture and in public space.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Visual Arts"
+    ],
+    "learning_resource_types": [
+      "Image Gallery Lecture Videos Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-301-introduction-to-the-visual-arts-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-301-introduction-to-the-visual-arts-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/4-301-introduction-to-the-visual-arts-spring-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-301-introduction-to-the-visual-arts-spring-2007/pages/projects/"
+      },
+      {
+        "title": "Student Work 2004",
+        "url": "https://ocw.mit.edu/courses/4-301-introduction-to-the-visual-arts-spring-2007/pages/projects/student-work-2004/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-301-introduction-to-the-visual-arts-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-301-introduction-to-the-visual-arts-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/4-301-introduction-to-the-visual-arts-spring-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-301-introduction-to-the-visual-arts-spring-2007/pages/projects/"
+    },
+    {
+      "title": "Student Work 2004",
+      "url": "https://ocw.mit.edu/courses/4-301-introduction-to-the-visual-arts-spring-2007/pages/projects/student-work-2004/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to the Visual Arts",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

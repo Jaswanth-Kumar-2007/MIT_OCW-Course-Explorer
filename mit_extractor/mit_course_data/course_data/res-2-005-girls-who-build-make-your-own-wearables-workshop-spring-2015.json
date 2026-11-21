@@ -1,0 +1,207 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/",
+  "final_url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/",
+  "extracted_at": "2026-11-21T23:04:58.159850+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Girls Who Build: Make Your Own Wearables Workshop",
+    "course_number": "RES.2-005",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2015",
+    "level": "NA",
+    "description": "The Girls Who Build: Make Your Own Wearables workshop for high school girls is an introduction to computer science, electrical and mechanical engineering through wearable technology. The workshop, developed by MIT Lincoln Laboratory, consists of two major hands-on projects in manufacturing and wearable electronics. …Show more The Girls Who Build: Make Your Own Wearables workshop for high school girls is an introduction to computer science, electrical and mechanical engineering through wearable technology. The workshop, developed by MIT Lincoln Laboratory, consists of two major hands-on projects in manufacturing and wearable electronics. These include 3D printing jewelry and laser cutting a purse, as well as programming LEDs to light up when walking. Participants learn the design process, 3D computer modeling, and machine shop tools, in addition to writing code and building a circuit.Show less",
+    "instructors": [
+      "Kristen E Railey",
+      "Leslie Watkins",
+      "David Scott",
+      "Elisabeth Astle",
+      "Gavin Lund",
+      "Mike Gibson",
+      "Katy Olesnavage"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Mechanical Engineering",
+      "Teaching and Education",
+      "Curriculum and Teaching"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Image Gallery Instructor Insights Lecture Notes Tutorial Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Introduction to Engineering & its Applications | Manufacturing & Mechanical Design | Circuits and Code | Host Your Own Workshop | Image Gallery"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/syllabus/"
+      },
+      {
+        "title": "Workshop Schedule",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/syllabus/workshop-schedule/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/instructor-insights/"
+      },
+      {
+        "title": "Inspiration for the Workshop",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/instructor-insights/inspiration-for-the-workshop/"
+      },
+      {
+        "title": "Framing Engineering as Problem Solving",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/instructor-insights/framing-engineering-as-problem-solving/"
+      },
+      {
+        "title": "Supporting Girls with Different Levels of Coding Experience",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/instructor-insights/supporting-girls-with-different-levels-of-coding-experience/"
+      },
+      {
+        "title": "Preparing Volunteers",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/instructor-insights/preparing-volunteers/"
+      },
+      {
+        "title": "Advice for Educators",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/instructor-insights/advice-for-educators/"
+      },
+      {
+        "title": "Introduction to Engineering & its Applications",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/introduction-to-engineering-its-applications/"
+      },
+      {
+        "title": "Manufacturing & Mechanical Design",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/manufacturing-mechanical-design/"
+      },
+      {
+        "title": "CAD and 3D Print Bracelet",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/manufacturing-mechanical-design/cad-and-3d-print-bracelet/"
+      },
+      {
+        "title": "CAD and Lasercut Purse",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/manufacturing-mechanical-design/cad-and-lasercut-purse/"
+      },
+      {
+        "title": "Circuits and Code",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/circuits-and-code/"
+      },
+      {
+        "title": "Build and Test a Wearable Circuit",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/circuits-and-code/build-and-test-a-wearable-circuit/"
+      },
+      {
+        "title": "Computer Programming",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/circuits-and-code/computer-programming/"
+      },
+      {
+        "title": "Host Your Own Workshop",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/host-your-own-workshop/"
+      },
+      {
+        "title": "Image Gallery",
+        "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/image-gallery/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/syllabus/"
+    },
+    {
+      "title": "Workshop Schedule",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/syllabus/workshop-schedule/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/instructor-insights/"
+    },
+    {
+      "title": "Inspiration for the Workshop",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/instructor-insights/inspiration-for-the-workshop/"
+    },
+    {
+      "title": "Framing Engineering as Problem Solving",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/instructor-insights/framing-engineering-as-problem-solving/"
+    },
+    {
+      "title": "Supporting Girls with Different Levels of Coding Experience",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/instructor-insights/supporting-girls-with-different-levels-of-coding-experience/"
+    },
+    {
+      "title": "Preparing Volunteers",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/instructor-insights/preparing-volunteers/"
+    },
+    {
+      "title": "Advice for Educators",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/instructor-insights/advice-for-educators/"
+    },
+    {
+      "title": "Introduction to Engineering & its Applications",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/introduction-to-engineering-its-applications/"
+    },
+    {
+      "title": "Manufacturing & Mechanical Design",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/manufacturing-mechanical-design/"
+    },
+    {
+      "title": "CAD and 3D Print Bracelet",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/manufacturing-mechanical-design/cad-and-3d-print-bracelet/"
+    },
+    {
+      "title": "CAD and Lasercut Purse",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/manufacturing-mechanical-design/cad-and-lasercut-purse/"
+    },
+    {
+      "title": "Circuits and Code",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/circuits-and-code/"
+    },
+    {
+      "title": "Build and Test a Wearable Circuit",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/circuits-and-code/build-and-test-a-wearable-circuit/"
+    },
+    {
+      "title": "Computer Programming",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/circuits-and-code/computer-programming/"
+    },
+    {
+      "title": "Host Your Own Workshop",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/host-your-own-workshop/"
+    },
+    {
+      "title": "Image Gallery",
+      "url": "https://ocw.mit.edu/courses/res-2-005-girls-who-build-make-your-own-wearables-workshop-spring-2015/pages/image-gallery/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Girls Who Build: Make Your Own Wearables Workshop",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

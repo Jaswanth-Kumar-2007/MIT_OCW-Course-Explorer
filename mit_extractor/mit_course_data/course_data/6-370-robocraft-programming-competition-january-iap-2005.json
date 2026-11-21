@@ -1,0 +1,81 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-370-robocraft-programming-competition-january-iap-2005/",
+  "final_url": "https://ocw.mit.edu/courses/6-370-robocraft-programming-competition-january-iap-2005/",
+  "extracted_at": "2026-11-21T21:26:36.782612+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Robocraft Programming Competition",
+    "course_number": "6.370",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "The 6.370 Robocraft programming competition is a unique challenge that combines battle strategy and software engineering. In short, the objective is to write the best player program for the computer game Robocraft.",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Software Design and Engineering",
+      "Electrical Engineering",
+      "Robotics and Control Systems",
+      "Fine Arts",
+      "Game Design"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-370-robocraft-programming-competition-january-iap-2005/pages/syllabus/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/6-370-robocraft-programming-competition-january-iap-2005/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-370-robocraft-programming-competition-january-iap-2005/pages/syllabus/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/6-370-robocraft-programming-competition-january-iap-2005/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Robocraft Programming Competition",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

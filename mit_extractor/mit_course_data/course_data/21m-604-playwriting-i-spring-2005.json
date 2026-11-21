@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-604-playwriting-i-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/21m-604-playwriting-i-spring-2005/",
+  "extracted_at": "2026-11-21T20:05:44.547649+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Theater_Arts"
+  ],
+  "course_information": {
+    "title": "Playwriting I",
+    "course_number": "21T.150",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This class introduces the craft of writing for the theater. Through weekly assignments, in class writing exercises, and work on a sustained piece, students explore scene structure, action, events, voice, and dialogue. We examine produced playscripts and discuss student work. This class’s emphasis is on process, …Show more This class introduces the craft of writing for the theater. Through weekly assignments, in class writing exercises, and work on a sustained piece, students explore scene structure, action, events, voice, and dialogue. We examine produced playscripts and discuss student work. This class’s emphasis is on process, risk-taking, and finding one’s own voice and vision.Show less",
+    "instructors": [],
+    "departments": [
+      "Theater_Arts",
+      "Theater Arts"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Performance Arts",
+      "Theater",
+      "Humanities",
+      "Literature",
+      "Creative Writing",
+      "Drama"
+    ],
+    "learning_resource_types": [
+      "Projects with Examples Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-604-playwriting-i-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21m-604-playwriting-i-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-604-playwriting-i-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/21m-604-playwriting-i-spring-2005/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-604-playwriting-i-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21m-604-playwriting-i-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-604-playwriting-i-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/21m-604-playwriting-i-spring-2005/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Playwriting I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

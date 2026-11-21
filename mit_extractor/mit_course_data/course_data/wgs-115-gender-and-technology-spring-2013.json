@@ -1,0 +1,121 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/",
+  "extracted_at": "2026-11-21T23:11:38.619107+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Womens_and_Gender_STudies"
+  ],
+  "course_information": {
+    "title": "Gender and Technology",
+    "course_number": "WGS.115",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "This course considers a wide range of issues related to the contemporary and historical use of technology, the development of new technologies, and the cultural representation of technology, including the role women have played in the development of technology and the effect of technological change on the roles of …Show more This course considers a wide range of issues related to the contemporary and historical use of technology, the development of new technologies, and the cultural representation of technology, including the role women have played in the development of technology and the effect of technological change on the roles of women and ideas of gender. It discusses the social implications of technology and its understanding and deployment in different cultural contexts. It investigates the relationships between technology and identity categories, such as gender, race, class, and sexuality, and examines how technology offers possibilities for new social relations and how to evaluate them.Show less",
+    "instructors": [],
+    "departments": [
+      "Womens_and_Gender_STudies",
+      "Women's and Gender Studies"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "History of Science and Technology",
+      "Society",
+      "Gender Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/assignments/"
+      },
+      {
+        "title": "Paper 1",
+        "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/assignments/paper-1/"
+      },
+      {
+        "title": "Paper 2",
+        "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/assignments/paper-2/"
+      },
+      {
+        "title": "Final Paper",
+        "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/assignments/final-paper/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/assignments/"
+    },
+    {
+      "title": "Paper 1",
+      "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/assignments/paper-1/"
+    },
+    {
+      "title": "Paper 2",
+      "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/assignments/paper-2/"
+    },
+    {
+      "title": "Final Paper",
+      "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/assignments/final-paper/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/wgs-115-gender-and-technology-spring-2013/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Gender and Technology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/",
+  "final_url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/",
+  "extracted_at": "2026-11-21T18:05:58.160787+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Development Economics",
+    "course_number": "14.771",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2021",
+    "level": "Graduate",
+    "description": "This course provides rigorous introduction to core microeconomic issues in economic development, focusing on both key theoretical contributions and empirical applications to understand both why some countries are poor and on how markets function differently in poor economies. Topics include human capital (education and …Show more This course provides rigorous introduction to core microeconomic issues in economic development, focusing on both key theoretical contributions and empirical applications to understand both why some countries are poor and on how markets function differently in poor economies. Topics include human capital (education and health); labor markets; credit markets; land markets; firms; and the role of the public sector.Show less",
+    "instructors": [
+      "Prof. Esther Duflo",
+      "Prof. Benjamin Olken"
+    ],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Developmental Economics",
+      "Microeconomics"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Problem Sets Videos Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Video Lectures | Lecture Slides | Readings | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/instructor-insights/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/lecture-slides/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/assignments/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/problem-sets/"
+      },
+      {
+        "title": "Replication Assignment",
+        "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/replication-assignment/"
+      },
+      {
+        "title": "Research Proposal",
+        "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/research-proposal/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/instructor-insights/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/lecture-slides/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/assignments/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/problem-sets/"
+    },
+    {
+      "title": "Replication Assignment",
+      "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/replication-assignment/"
+    },
+    {
+      "title": "Research Proposal",
+      "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/research-proposal/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Development Economics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

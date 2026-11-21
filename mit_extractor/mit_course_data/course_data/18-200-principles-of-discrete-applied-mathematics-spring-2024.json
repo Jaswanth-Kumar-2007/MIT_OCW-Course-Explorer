@@ -1,0 +1,219 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/",
+  "final_url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/",
+  "extracted_at": "2026-11-21T18:45:45.484382+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Principles of Discrete Applied Mathematics",
+    "course_number": "18.200",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2024",
+    "level": "Undergraduate",
+    "description": "This course will teach you illustrative topics in discrete applied mathematics, including counting, generating functions, probability, linear optimization, algebraic structures, basic number theory, information theory, and coding theory. It is a CI-M (Communication Intensive in the Major) course and thus includes a …Show more This course will teach you illustrative topics in discrete applied mathematics, including counting, generating functions, probability, linear optimization, algebraic structures, basic number theory, information theory, and coding theory. It is a CI-M (Communication Intensive in the Major) course and thus includes a writing component.Show less",
+    "instructors": [
+      "Prof. Ankur Moitra",
+      "Prof. Peter Shor",
+      "Susan Ruff"
+    ],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Applied Mathematics",
+      "Discrete Mathematics",
+      "Probability and Statistics",
+      "Social Science",
+      "Communication"
+    ],
+    "learning_resource_types": [
+      "Editable Files Lecture Notes Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Videos | Lecture Notes | Assignments | Writing Resources | Recitations"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/lists/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/lists/assignments/"
+      },
+      {
+        "title": "Writing Resources",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/writing-resources/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitations/"
+      },
+      {
+        "title": "Recitation 1",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-1-generating-proofs/"
+      },
+      {
+        "title": "Recitation 2",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-2-probability/"
+      },
+      {
+        "title": "Recitation 3",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-3-known-to-new-structure/"
+      },
+      {
+        "title": "Recitation 4",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-4-genrerhetorical-analysis/"
+      },
+      {
+        "title": "Recitation 5",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-5-quiz-review/"
+      },
+      {
+        "title": "Recitation 6",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-6-probabalistic-method-and-chernoff-bound/"
+      },
+      {
+        "title": "Recitation 7",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-7-chernoff-bound-cont/"
+      },
+      {
+        "title": "Recitation 8",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-8-linear-programming/"
+      },
+      {
+        "title": "Recitation 9",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-9-quiz-review/"
+      },
+      {
+        "title": "Recitation 10",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-10-post-quiz-review/"
+      },
+      {
+        "title": "Recitation 11",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-11-huffman-coding/"
+      },
+      {
+        "title": "Recitation 12",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-12-term-paper-problems/"
+      },
+      {
+        "title": "Recitation 13",
+        "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-13-quiz-review/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/lists/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/lists/assignments/"
+    },
+    {
+      "title": "Writing Resources",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/writing-resources/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitations/"
+    },
+    {
+      "title": "Recitation 1",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-1-generating-proofs/"
+    },
+    {
+      "title": "Recitation 2",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-2-probability/"
+    },
+    {
+      "title": "Recitation 3",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-3-known-to-new-structure/"
+    },
+    {
+      "title": "Recitation 4",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-4-genrerhetorical-analysis/"
+    },
+    {
+      "title": "Recitation 5",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-5-quiz-review/"
+    },
+    {
+      "title": "Recitation 6",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-6-probabalistic-method-and-chernoff-bound/"
+    },
+    {
+      "title": "Recitation 7",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-7-chernoff-bound-cont/"
+    },
+    {
+      "title": "Recitation 8",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-8-linear-programming/"
+    },
+    {
+      "title": "Recitation 9",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-9-quiz-review/"
+    },
+    {
+      "title": "Recitation 10",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-10-post-quiz-review/"
+    },
+    {
+      "title": "Recitation 11",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-11-huffman-coding/"
+    },
+    {
+      "title": "Recitation 12",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-12-term-paper-problems/"
+    },
+    {
+      "title": "Recitation 13",
+      "url": "https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/pages/recitation-13-quiz-review/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Principles of Discrete Applied Mathematics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/",
+  "final_url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/",
+  "extracted_at": "2026-11-21T23:09:28.499289+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "The Rise of Modern Science",
+    "course_number": "STS.003",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2010",
+    "level": "Undergraduate",
+    "description": "This subject introduces the history of science from antiquity to the present. Students consider the impact of philosophy, art, magic, social structure, and folk knowledge on the development of what has come to be called “science” in the Western tradition, including those fields today designated as physics, …Show more This subject introduces the history of science from antiquity to the present. Students consider the impact of philosophy, art, magic, social structure, and folk knowledge on the development of what has come to be called “science” in the Western tradition, including those fields today designated as physics, biology, chemistry, medicine, astronomy and the mind sciences. Topics include concepts of matter, nature, motion, body, heavens, and mind as these have been shaped over the course of history. Students read original works by Aristotle, Vesalius, Newton, Lavoisier, Darwin, Freud, and Einstein, among others.Show less",
+    "instructors": [
+      "Prof. David Jones",
+      "Prof. David Kaiser"
+    ],
+    "departments": [
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "History of Science and Technology",
+      "Social Science",
+      "Public Administration",
+      "Science and Technology Policy"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Lecture Notes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/"
+      },
+      {
+        "title": "Paper 1",
+        "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/assn1/"
+      },
+      {
+        "title": "Paper 2",
+        "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/assn2/"
+      },
+      {
+        "title": "Paper 2 Rewrite",
+        "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/assn3/"
+      },
+      {
+        "title": "Final Paper Proposal",
+        "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/assn4prop/"
+      },
+      {
+        "title": "Final Paper, Option A",
+        "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/assn4a/"
+      },
+      {
+        "title": "Final Paper, Option B",
+        "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/assn4b/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/lecture-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/"
+    },
+    {
+      "title": "Paper 1",
+      "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/assn1/"
+    },
+    {
+      "title": "Paper 2",
+      "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/assn2/"
+    },
+    {
+      "title": "Paper 2 Rewrite",
+      "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/assn3/"
+    },
+    {
+      "title": "Final Paper Proposal",
+      "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/assn4prop/"
+    },
+    {
+      "title": "Final Paper, Option A",
+      "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/assn4a/"
+    },
+    {
+      "title": "Final Paper, Option B",
+      "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/assignments/assn4b/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/lecture-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Rise of Modern Science",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

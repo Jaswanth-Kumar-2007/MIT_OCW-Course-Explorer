@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/",
+  "final_url": "https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/",
+  "extracted_at": "2026-11-21T21:00:38.123710+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Modern Art and Mass Culture",
+    "course_number": "4.602",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "This class provides an introduction to modern art and theories of modernism and postmodernism. It focuses on the way artists use the tension between fine art and mass culture to mobilize a critique of both. We will examine objects of visual art, including painting, sculpture, architecture, photography, prints, …Show more This class provides an introduction to modern art and theories of modernism and postmodernism. It focuses on the way artists use the tension between fine art and mass culture to mobilize a critique of both. We will examine objects of visual art, including painting, sculpture, architecture, photography, prints, performance and video. These objects will be viewed in their interaction with advertising, caricature, comics, graffiti, television, fashion, folk art, and “primitive” art.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Visual Arts",
+      "Humanities",
+      "History",
+      "Modern History"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Modern Art and Mass Culture",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

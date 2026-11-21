@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-263-music-since-1960-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/21m-263-music-since-1960-spring-2006/",
+  "extracted_at": "2026-11-21T19:58:22.603439+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Music Since 1960",
+    "course_number": "21M.263",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This course begins with the premise that the 1960s mark a great dividing point in the history of 20th century Western musical culture, and explores the ways in which various social and artistic concerns of composers, performers, and listeners have evolved since that decade. It focuses on works by classical composers …Show more This course begins with the premise that the 1960s mark a great dividing point in the history of 20th century Western musical culture, and explores the ways in which various social and artistic concerns of composers, performers, and listeners have evolved since that decade. It focuses on works by classical composers from around the world. Topics include the impact of rock, as it developed during the 1960s - 70s; the concurrent emergence of post serial, neotonal, minimalist, and new age styles; the globalization of Western musical traditions; the impact of new technologies; and the significance of music video, video games, and other versions of multimedia. The course interweaves discussion of these topics with close study of seminal musical works, evenly distributed across the four decades since 1960; works by MIT composers are included.Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Music",
+      "Music History",
+      "Music Theory"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Listening | Readings | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-263-music-since-1960-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Listening",
+        "url": "https://ocw.mit.edu/courses/21m-263-music-since-1960-spring-2006/pages/listening/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21m-263-music-since-1960-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-263-music-since-1960-spring-2006/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/21m-263-music-since-1960-spring-2006/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-263-music-since-1960-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Listening",
+      "url": "https://ocw.mit.edu/courses/21m-263-music-since-1960-spring-2006/pages/listening/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21m-263-music-since-1960-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-263-music-since-1960-spring-2006/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/21m-263-music-since-1960-spring-2006/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Music Since 1960",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

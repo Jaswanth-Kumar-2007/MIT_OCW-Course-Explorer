@@ -1,0 +1,143 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/",
+  "final_url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/",
+  "extracted_at": "2026-11-21T18:40:38.557469+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Complex Variables with Applications",
+    "course_number": "18.04",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2018",
+    "level": "Undergraduate",
+    "description": "Complex analysis is a basic tool with a great many practical applications to the solution of physical problems. It revolves around complex analytic functions—functions that have a complex derivative. Unlike calculus using real variables, the mere existence of a complex derivative has strong implications for the …Show more Complex analysis is a basic tool with a great many practical applications to the solution of physical problems. It revolves around complex analytic functions—functions that have a complex derivative. Unlike calculus using real variables, the mere existence of a complex derivative has strong implications for the properties of the function. Applications reviewed in this class include harmonic functions, two dimensional fluid flow, easy methods for computing (seemingly) hard integrals, Laplace transforms, and Fourier transforms with applications to engineering and physics.Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Algebra and Number Theory",
+      "Calculus",
+      "Mathematical Analysis"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets Problem-solving Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Recitations | Problem Sets | Exams | Study Materials | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/lecture-notes/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/recitations/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/problem-sets-and-solutions/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/study-materials/"
+      },
+      {
+        "title": "MATLAB Tutorial 1: Basics",
+        "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/study-materials/matlab-tutorial-1-basics/"
+      },
+      {
+        "title": "MATLAB Tutorial 2: Plotting",
+        "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/study-materials/matlab-tutorial-2-plotting/"
+      },
+      {
+        "title": "MATLAB Tutorial 3: Eigenstuff",
+        "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/study-materials/matlab-tutorial-3-eigenstuff/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/lecture-notes/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/recitations/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/problem-sets-and-solutions/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/study-materials/"
+    },
+    {
+      "title": "MATLAB Tutorial 1: Basics",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/study-materials/matlab-tutorial-1-basics/"
+    },
+    {
+      "title": "MATLAB Tutorial 2: Plotting",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/study-materials/matlab-tutorial-2-plotting/"
+    },
+    {
+      "title": "MATLAB Tutorial 3: Eigenstuff",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/study-materials/matlab-tutorial-3-eigenstuff/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Complex Variables with Applications",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

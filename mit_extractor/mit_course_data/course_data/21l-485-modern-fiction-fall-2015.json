@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/",
+  "extracted_at": "2026-11-21T19:49:57.868510+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Modern Fiction",
+    "course_number": "21L.485",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "Tradition and innovation in representative fiction of the early modern period. Recurring themes include the role of the artist in the modern period; the representation of psychological and sexual experience; and the virtues (and defects) of the aggressively experimental character. Works by Conrad, Kipling, Babel, …Show more Tradition and innovation in representative fiction of the early modern period. Recurring themes include the role of the artist in the modern period; the representation of psychological and sexual experience; and the virtues (and defects) of the aggressively experimental character. Works by Conrad, Kipling, Babel, Kafka, James, Lawrence, Mann, Ford Madox Ford, Joyce, Woolf, Faulkner, and Nabokov.Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Fiction"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Reading Schedule | Essays | Oral Reports"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/pages/syllabus/"
+      },
+      {
+        "title": "Reading Schedule",
+        "url": "https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/pages/reading-schedule/"
+      },
+      {
+        "title": "Essays",
+        "url": "https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/pages/essays/"
+      },
+      {
+        "title": "Advice on Writing",
+        "url": "https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/pages/essays/advice-on-writing/"
+      },
+      {
+        "title": "Oral Reports",
+        "url": "https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/pages/oral-reports/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/pages/syllabus/"
+    },
+    {
+      "title": "Reading Schedule",
+      "url": "https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/pages/reading-schedule/"
+    },
+    {
+      "title": "Essays",
+      "url": "https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/pages/essays/"
+    },
+    {
+      "title": "Advice on Writing",
+      "url": "https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/pages/essays/advice-on-writing/"
+    },
+    {
+      "title": "Oral Reports",
+      "url": "https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/pages/oral-reports/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Modern Fiction",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

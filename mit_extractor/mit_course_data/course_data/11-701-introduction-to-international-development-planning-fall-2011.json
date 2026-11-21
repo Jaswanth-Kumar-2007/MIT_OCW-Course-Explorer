@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-701-introduction-to-international-development-planning-fall-2011/",
+  "final_url": "https://ocw.mit.edu/courses/11-701-introduction-to-international-development-planning-fall-2011/",
+  "extracted_at": "2026-11-21T17:50:32.966313+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Introduction to International Development Planning",
+    "course_number": "11.701",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2011",
+    "level": "Graduate",
+    "description": "This introductory survey course is intended to develop an understanding of key issues and dilemmas of planning in non-Western countries. The issues covered by the course include state intervention, governance, law and institutions in development, privatization, participatory planning, decentralization, poverty, …Show more This introductory survey course is intended to develop an understanding of key issues and dilemmas of planning in non-Western countries. The issues covered by the course include state intervention, governance, law and institutions in development, privatization, participatory planning, decentralization, poverty, urban-rural linkages, corruption and civil service reform, trade and outsourcing and labor standards, post-conflict development and the role of aid in development.Show less",
+    "instructors": [],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Developmental Economics",
+      "International Development",
+      "Public Administration",
+      "Regional Politics",
+      "Urban Studies",
+      "Regional Planning",
+      "Society",
+      "Global Poverty",
+      "The Developing World"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Programming Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Study Questions | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-701-introduction-to-international-development-planning-fall-2011/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-701-introduction-to-international-development-planning-fall-2011/pages/readings/"
+      },
+      {
+        "title": "Study Questions",
+        "url": "https://ocw.mit.edu/courses/11-701-introduction-to-international-development-planning-fall-2011/pages/lecture-summaries/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-701-introduction-to-international-development-planning-fall-2011/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-701-introduction-to-international-development-planning-fall-2011/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-701-introduction-to-international-development-planning-fall-2011/pages/readings/"
+    },
+    {
+      "title": "Study Questions",
+      "url": "https://ocw.mit.edu/courses/11-701-introduction-to-international-development-planning-fall-2011/pages/lecture-summaries/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-701-introduction-to-international-development-planning-fall-2011/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to International Development Planning",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

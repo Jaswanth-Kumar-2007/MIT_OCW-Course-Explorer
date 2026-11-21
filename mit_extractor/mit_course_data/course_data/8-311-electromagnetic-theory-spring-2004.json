@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/",
+  "extracted_at": "2026-11-21T22:12:22.259799+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Electromagnetic Theory",
+    "course_number": "8.311",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "Electromagnetic Theory covers the basic principles of electromagnetism: experimental basis, electrostatics, magnetic fields of steady currents, motional e.m.f. and electromagnetic induction, Maxwell’s equations, propagation and radiation of electromagnetic waves, electric and magnetic properties of matter, and …Show more Electromagnetic Theory covers the basic principles of electromagnetism: experimental basis, electrostatics, magnetic fields of steady currents, motional e.m.f. and electromagnetic induction, Maxwell’s equations, propagation and radiation of electromagnetic waves, electric and magnetic properties of matter, and conservation laws. This is a graduate level subject which uses appropriate mathematics but whose emphasis is on physical phenomena and principles.Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Electromagnetism",
+      "Theoretical Physics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Electromagnetic Theory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

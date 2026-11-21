@@ -1,0 +1,234 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/",
+  "final_url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/",
+  "extracted_at": "2026-11-21T18:50:22.029127+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Topics in Mathematics with Applications in Finance",
+    "course_number": "18.642",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2024",
+    "level": "Undergraduate",
+    "description": "This is an updated version of 18.S096 Topics in Mathematics with Applications in Finance from Fall 2013. Please visit the 18.S096 site for more materials and lecture recordings. An investment game is also available as an additional learning resource. The purpose of the class is to expose undergraduate and graduate …Show more This is an updated version of 18.S096 Topics in Mathematics with Applications in Finance from Fall 2013. Please visit the 18.S096 site for more materials and lecture recordings. An investment game is also available as an additional learning resource. The purpose of the class is to expose undergraduate and graduate students to the mathematical concepts and techniques used in the financial industry. The course will consist of a set of mathematics lectures on topics in linear algebra, probability, statistics, stochastic processes, and numerical methods. Mathematics lectures will be mixed with lectures illustrating the corresponding application in the financial industry. MIT mathematicians will teach the mathematics part while industry professionals will give the lectures on applications in finance. Show less",
+    "instructors": [
+      "Dr. Peter Kempthorne",
+      "Dr. Vasily Strela",
+      "Dr. Jake Xia"
+    ],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Business",
+      "Finance",
+      "Mathematics",
+      "Applied Mathematics",
+      "Probability and Statistics"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes Lecture Videos Problem Sets Projects Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Week 1 | Week 2 | Week 3 | Week 4 | Week 5 | Week 6 | Week 7 | Week 8 | Week 9 | Week 10 | Week 11 | Week 12 | Week 13 | Week 14 | Week 15 | Assignments | 18.S096 (Fall 2013)"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/syllabus/"
+      },
+      {
+        "title": "Week 1",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-1/"
+      },
+      {
+        "title": "Week 2",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-2/"
+      },
+      {
+        "title": "Week 3",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-3/"
+      },
+      {
+        "title": "Week 4",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-4/"
+      },
+      {
+        "title": "Week 5",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-5/"
+      },
+      {
+        "title": "Week 6",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-6/"
+      },
+      {
+        "title": "Week 7",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-7/"
+      },
+      {
+        "title": "Week 8",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-8/"
+      },
+      {
+        "title": "Week 9",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-9/"
+      },
+      {
+        "title": "Week 10",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-10/"
+      },
+      {
+        "title": "Week 11",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-11/"
+      },
+      {
+        "title": "Week 12",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-12/"
+      },
+      {
+        "title": "Week 13",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-13/"
+      },
+      {
+        "title": "Week 14",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-14/"
+      },
+      {
+        "title": "Week 15",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-15/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/assignments/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/problem-sets/"
+      },
+      {
+        "title": "Investment Game",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/investment-game/"
+      },
+      {
+        "title": "Group Project",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/group-project/"
+      },
+      {
+        "title": "Final Paper",
+        "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/final-paper/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/syllabus/"
+    },
+    {
+      "title": "Week 1",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-1/"
+    },
+    {
+      "title": "Week 2",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-2/"
+    },
+    {
+      "title": "Week 3",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-3/"
+    },
+    {
+      "title": "Week 4",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-4/"
+    },
+    {
+      "title": "Week 5",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-5/"
+    },
+    {
+      "title": "Week 6",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-6/"
+    },
+    {
+      "title": "Week 7",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-7/"
+    },
+    {
+      "title": "Week 8",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-8/"
+    },
+    {
+      "title": "Week 9",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-9/"
+    },
+    {
+      "title": "Week 10",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-10/"
+    },
+    {
+      "title": "Week 11",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-11/"
+    },
+    {
+      "title": "Week 12",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-12/"
+    },
+    {
+      "title": "Week 13",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-13/"
+    },
+    {
+      "title": "Week 14",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-14/"
+    },
+    {
+      "title": "Week 15",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/week-15/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/assignments/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/problem-sets/"
+    },
+    {
+      "title": "Investment Game",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/investment-game/"
+    },
+    {
+      "title": "Group Project",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/group-project/"
+    },
+    {
+      "title": "Final Paper",
+      "url": "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/pages/final-paper/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Topics in Mathematics with Applications in Finance",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

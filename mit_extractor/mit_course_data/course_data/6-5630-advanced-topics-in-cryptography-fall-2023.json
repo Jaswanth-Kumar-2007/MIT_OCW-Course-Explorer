@@ -1,0 +1,151 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/",
+  "final_url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/",
+  "extracted_at": "2026-11-21T21:29:52.146767+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Advanced Topics in Cryptography",
+    "course_number": "6.5630",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2023",
+    "level": "Graduate",
+    "description": "This course is about the evolution of proofs in computer science. We will learn about the power of interactive proofs, multi-prover interactive proofs, and probabilistically checkable proofs. We will then show how to use cryptography to convert these powerful proof systems into computationally sound non-interactive …Show more This course is about the evolution of proofs in computer science. We will learn about the power of interactive proofs, multi-prover interactive proofs, and probabilistically checkable proofs. We will then show how to use cryptography to convert these powerful proof systems into computationally sound non-interactive arguments (SNARGs).Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Cryptography"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture 1: Interactive Proofs and the Sum-Check Protocol | Lecture 2: Doubly Efficient Interactive Proofs | Lecture 3: Continuation of the GKR Protocol and Corollaries | Lecture 4: PCP via GKR and Interactive Arguments | Lecture 5: The Kilian-Micali Protocol | Lecture 6: Fiat-Shamir Paradigm and Zero-Knowledge Proofs | Lecture 7: Soundness of the Fiat-Shamir Paradigm in the Standard Model | Lecture 8: Succinct Non-interactive Arguments for Batch NP (BARGs) from LWE | Lecture 9: BARGs Implies SNARGs and Connection to Non-signaling PCPs | Lecture Videos"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/syllabus/"
+      },
+      {
+        "title": "Lecture 1: Interactive Proofs and the Sum-Check Protocol",
+        "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-1-interactive-proofs-and-the-sum-check-protocol/"
+      },
+      {
+        "title": "Lecture 2: Doubly Efficient Interactive Proofs",
+        "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-2-doubly-efficient-interactive-proofs/"
+      },
+      {
+        "title": "Lecture 3: Continuation of the GKR Protocol and Corollaries",
+        "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-3-continuation-of-the-gkr-protocol-and-corollaries/"
+      },
+      {
+        "title": "Lecture 4: PCP via GKR and Interactive Arguments",
+        "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-4/"
+      },
+      {
+        "title": "Lecture 5: The Kilian-Micali Protocol",
+        "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-5-the-kilian-micali-protocol/"
+      },
+      {
+        "title": "Lecture 6: Fiat-Shamir Paradigm and Zero-Knowledge Proofs",
+        "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-6-fiat-shamir-paradigm-and-zero-knowledge-proofs/"
+      },
+      {
+        "title": "Lecture 7: Soundness of the Fiat-Shamir Paradigm in the Standard Model",
+        "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-7-soundness-of-the-fiat-shamir-paradigm-in-the-standard-model/"
+      },
+      {
+        "title": "Lecture 8: Succinct Non-interactive Arguments for Batch NP (BARGs) from LWE",
+        "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-8-succinct-non-interactive-arguments-for-batch-np-bargs-from-lwe/"
+      },
+      {
+        "title": "Lecture 9: BARGs Implies SNARGs and Connection to Non-signaling PCPs",
+        "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-9-bargs-implies-snargs-and-connection-to-non-signaling-pcps/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/video_galleries/lecture-videos/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/syllabus/"
+    },
+    {
+      "title": "Lecture 1: Interactive Proofs and the Sum-Check Protocol",
+      "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-1-interactive-proofs-and-the-sum-check-protocol/"
+    },
+    {
+      "title": "Lecture 2: Doubly Efficient Interactive Proofs",
+      "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-2-doubly-efficient-interactive-proofs/"
+    },
+    {
+      "title": "Lecture 3: Continuation of the GKR Protocol and Corollaries",
+      "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-3-continuation-of-the-gkr-protocol-and-corollaries/"
+    },
+    {
+      "title": "Lecture 4: PCP via GKR and Interactive Arguments",
+      "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-4/"
+    },
+    {
+      "title": "Lecture 5: The Kilian-Micali Protocol",
+      "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-5-the-kilian-micali-protocol/"
+    },
+    {
+      "title": "Lecture 6: Fiat-Shamir Paradigm and Zero-Knowledge Proofs",
+      "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-6-fiat-shamir-paradigm-and-zero-knowledge-proofs/"
+    },
+    {
+      "title": "Lecture 7: Soundness of the Fiat-Shamir Paradigm in the Standard Model",
+      "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-7-soundness-of-the-fiat-shamir-paradigm-in-the-standard-model/"
+    },
+    {
+      "title": "Lecture 8: Succinct Non-interactive Arguments for Batch NP (BARGs) from LWE",
+      "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-8-succinct-non-interactive-arguments-for-batch-np-bargs-from-lwe/"
+    },
+    {
+      "title": "Lecture 9: BARGs Implies SNARGs and Connection to Non-signaling PCPs",
+      "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/pages/lecture-9-bargs-implies-snargs-and-connection-to-non-signaling-pcps/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/6-5630-advanced-topics-in-cryptography-fall-2023/video_galleries/lecture-videos/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Advanced Topics in Cryptography",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

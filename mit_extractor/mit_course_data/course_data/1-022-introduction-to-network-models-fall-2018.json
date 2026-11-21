@@ -1,0 +1,127 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/",
+  "final_url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/",
+  "extracted_at": "2026-11-21T17:34:01.625587+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering"
+  ],
+  "course_information": {
+    "title": "Introduction to Network Models",
+    "course_number": "1.022",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2018",
+    "level": "Undergraduate",
+    "description": "This course provides an introduction to complex networks and their structure and function, with examples from engineering, applied mathematics, and social sciences. Topics include spectral graph theory, notions of centrality, random graph models, contagion phenomena, cascades and diffusion, and opinion dynamics.",
+    "instructors": [],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Systems Engineering",
+      "Computational Modeling and Simulation"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Final Project | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/assignments/"
+      },
+      {
+        "title": "Final Project",
+        "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/final-project/"
+      },
+      {
+        "title": "Controlling Epidemics on Networks",
+        "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/final-project/controlling-epidemics-on-networks/"
+      },
+      {
+        "title": "Proposing Your Own Application of Interest",
+        "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/final-project/proposing-your-own-application-of-interest/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/assignments/"
+    },
+    {
+      "title": "Final Project",
+      "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/final-project/"
+    },
+    {
+      "title": "Controlling Epidemics on Networks",
+      "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/final-project/controlling-epidemics-on-networks/"
+    },
+    {
+      "title": "Proposing Your Own Application of Interest",
+      "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/final-project/proposing-your-own-application-of-interest/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Network Models",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/",
+  "extracted_at": "2026-11-21T18:16:31.019977+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Operations Strategy",
+    "course_number": "15.769",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "This course will address operations strategy by building on the concepts of: Reengineering and process design developed by Dr. Michael Hammer. Manufacturing strategy as developed in the literature, primarily by people at HBS. Supply chain design and 3-D concurrent engineering literature as developed in Charles Fine’s …Show more This course will address operations strategy by building on the concepts of: Reengineering and process design developed by Dr. Michael Hammer. Manufacturing strategy as developed in the literature, primarily by people at HBS. Supply chain design and 3-D concurrent engineering literature as developed in Charles Fine’s book, Clockspeed: Winning Industry Control in the Age of Temporary Advantage. Perseus Books, 1999. The concepts there emphasize the necessity of integrating product strategy, manufacturing strategy, and supply chain strategy. As a result, each of these will be touched upon in the course. Show less",
+    "instructors": [
+      "Prof. Charles H. Fine",
+      "Prof. Michael Hammer"
+    ],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Operations Management",
+      "Supply Chain Management"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/pages/projects/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/pages/projects/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/15-769-operations-strategy-spring-2003/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Operations Strategy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

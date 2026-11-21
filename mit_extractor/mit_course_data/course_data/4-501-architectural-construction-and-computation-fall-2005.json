@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-501-architectural-construction-and-computation-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/4-501-architectural-construction-and-computation-fall-2005/",
+  "extracted_at": "2026-11-21T20:59:45.164784+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Architectural Construction and Computation",
+    "course_number": "4.501",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This class investigates the use of computers in architectural design and construction. It begins with a pre-prepared design computer model, which is used for testing and process investigation in construction. It then explores the process of construction from all sides of the practice: detail design, structural design, …Show more This class investigates the use of computers in architectural design and construction. It begins with a pre-prepared design computer model, which is used for testing and process investigation in construction. It then explores the process of construction from all sides of the practice: detail design, structural design, and both legal and computational issues.Show less",
+    "instructors": [
+      "Prof. Joel Turkel",
+      "Prof. Lawrence Sass"
+    ],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Engineering",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Fine Arts",
+      "Architecture",
+      "Architectural Engineering"
+    ],
+    "learning_resource_types": [
+      "Design Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Recitations | Labs | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-501-architectural-construction-and-computation-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/4-501-architectural-construction-and-computation-fall-2005/pages/recitations/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/4-501-architectural-construction-and-computation-fall-2005/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-501-architectural-construction-and-computation-fall-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-501-architectural-construction-and-computation-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/4-501-architectural-construction-and-computation-fall-2005/pages/recitations/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/4-501-architectural-construction-and-computation-fall-2005/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-501-architectural-construction-and-computation-fall-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Architectural Construction and Computation",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

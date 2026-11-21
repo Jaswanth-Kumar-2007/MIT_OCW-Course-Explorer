@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-759-marine-chemistry-seminar-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/12-759-marine-chemistry-seminar-spring-2006/",
+  "extracted_at": "2026-11-21T17:59:51.550991+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Marine Chemistry Seminar",
+    "course_number": "12.759",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "The structure of the course is designed to have students acquire a broad understanding of the field of Marine Chemistry; to get a feel for experimental methodologies, the results that they have generated and the theoretical insights they have yielded to date.",
+    "instructors": [
+      "Prof. Benjamin Van Mooy",
+      "Prof. Daniel Repeta"
+    ],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Chemistry",
+      "Earth Science",
+      "Geobiology",
+      "Geochemistry",
+      "Oceanography"
+    ],
+    "learning_resource_types": [
+      "Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-759-marine-chemistry-seminar-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/12-759-marine-chemistry-seminar-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/12-759-marine-chemistry-seminar-spring-2006/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-759-marine-chemistry-seminar-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/12-759-marine-chemistry-seminar-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/12-759-marine-chemistry-seminar-spring-2006/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Marine Chemistry Seminar",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

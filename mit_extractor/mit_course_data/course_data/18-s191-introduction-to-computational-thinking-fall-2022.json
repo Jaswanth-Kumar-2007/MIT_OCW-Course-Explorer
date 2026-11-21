@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2022/",
+  "final_url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2022/",
+  "extracted_at": "2026-11-21T18:54:34.180303+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics",
+    "Civil_and_Environmental_ENgineering",
+    "Earth_Atmospheric_and_Planetary_Science",
+    "Electrical_Engineering_and_Computer_Science",
+    "Mathematics",
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Introduction to Computational Thinking",
+    "course_number": "18.S191",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2022",
+    "level": "Undergraduate",
+    "description": "This class uses revolutionary programmable interactivity to combine material from three fields – Computer Science + Mathematics + Applications – creating an engaging, efficient learning solution to prepare students to be sophisticated and intuitive thinkers, programmers, and solution providers for the …Show more This class uses revolutionary programmable interactivity to combine material from three fields – Computer Science + Mathematics + Applications – creating an engaging, efficient learning solution to prepare students to be sophisticated and intuitive thinkers, programmers, and solution providers for the modern interconnected online world. Upon completion, students are well trained to be scientific “trilinguals,” seeing and experimenting with mathematics interactively as math is meant to be seen, and ready to participate and contribute to open source development of large projects and ecosystems. Show less",
+    "instructors": [
+      "Prof. Alan Edelman",
+      "Prof. David P. Sanders",
+      "Prof. Charles Leiserson"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Civil_and_Environmental_ENgineering",
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Electrical_Engineering_and_Computer_Science",
+      "Mathematics",
+      "Nuclear_Science_and_ENgineering",
+      "Civil and Environmental Engineering",
+      "Electrical Engineering and Computer Science",
+      "Earth, Atmospheric, and Planetary Sciences",
+      "Aeronautics and Astronautics",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Energy",
+      "Climate",
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures",
+      "Computer Design and Engineering",
+      "Computer Networks",
+      "Mathematics",
+      "Applied Mathematics",
+      "Computation"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Problem Sets Programming Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Fall 2022 Course"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2022/pages/syllabus/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2022/pages/syllabus/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Computational Thinking",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

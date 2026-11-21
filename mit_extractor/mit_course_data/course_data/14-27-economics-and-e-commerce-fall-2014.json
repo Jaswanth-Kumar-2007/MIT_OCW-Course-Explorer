@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/",
+  "extracted_at": "2026-11-21T18:02:56.314747+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Economics and E-Commerce",
+    "course_number": "14.27",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "This course uses theoretical models and empirical studies to help understand the economics behind various internet businesses. We will begin with a discussion of relevant topics from industrial organization (IO) including monopoly pricing, price discrimination, product differentiation, and barriers to entry. The main …Show more This course uses theoretical models and empirical studies to help understand the economics behind various internet businesses. We will begin with a discussion of relevant topics from industrial organization (IO) including monopoly pricing, price discrimination, product differentiation, and barriers to entry. The main part of the course will be a discussion of a number of online businesses. In the context of those businesses, we will discuss extensions and applications of the ideas from the first section of the course.Show less",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Industrial Organization"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Lecture Slides | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/pages/lecture-notes/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/pages/lecture-slides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/pages/lecture-notes/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/pages/lecture-slides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-27-economics-and-e-commerce-fall-2014/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Economics and E-Commerce",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

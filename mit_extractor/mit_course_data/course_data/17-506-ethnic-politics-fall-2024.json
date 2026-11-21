@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-506-ethnic-politics-fall-2024/",
+  "final_url": "https://ocw.mit.edu/courses/17-506-ethnic-politics-fall-2024/",
+  "extracted_at": "2026-11-21T18:33:23.983958+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Ethnic Politics",
+    "course_number": "17.506",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2024",
+    "level": "Graduate",
+    "description": "This course introduces students to the classic works on ethnic politics, familiarizes them with new research and methodological innovations in the study of ethnic politics, and helps them design and execute original research projects related to ethnic politics. Readings are drawn from across disciplines, including …Show more This course introduces students to the classic works on ethnic politics, familiarizes them with new research and methodological innovations in the study of ethnic politics, and helps them design and execute original research projects related to ethnic politics. Readings are drawn from across disciplines, including political science, anthropology, sociology, and economics. Students read across the four subfields within political science: American Politics, Comparative Politics, International Relations, and Political Theory. Graduate students specializing in any subfield are encouraged to take this subject, regardless of their previous empirical or theoretical background.Show less",
+    "instructors": [
+      "Prof. Volha Charnysh",
+      "Prof. Evan Lieberman"
+    ],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science",
+      "Anthropology",
+      "Ethnography",
+      "Social Anthropology",
+      "Political Science"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Readings Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus and Calendar | Readings | Assignments | Suggested Books for Book Reviews and Final Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus and Calendar",
+        "url": "https://ocw.mit.edu/courses/17-506-ethnic-politics-fall-2024/pages/syllabus-and-calendar/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-506-ethnic-politics-fall-2024/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-506-ethnic-politics-fall-2024/pages/assignments/"
+      },
+      {
+        "title": "Suggested Books for Book Reviews and Final Projects",
+        "url": "https://ocw.mit.edu/courses/17-506-ethnic-politics-fall-2024/pages/suggested-books-for-book-reviews-and-final-projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus and Calendar",
+      "url": "https://ocw.mit.edu/courses/17-506-ethnic-politics-fall-2024/pages/syllabus-and-calendar/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-506-ethnic-politics-fall-2024/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-506-ethnic-politics-fall-2024/pages/assignments/"
+    },
+    {
+      "title": "Suggested Books for Book Reviews and Final Projects",
+      "url": "https://ocw.mit.edu/courses/17-506-ethnic-politics-fall-2024/pages/suggested-books-for-book-reviews-and-final-projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Ethnic Politics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/",
+  "final_url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/",
+  "extracted_at": "2026-11-21T23:08:39.858037+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Edgerton_Center"
+  ],
+  "course_information": {
+    "title": "Exploring Fairness in Machine Learning for International Development",
+    "course_number": "RES.EC-001",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2020",
+    "level": "NA",
+    "description": "In an effort to build the capacity of the students and faculty on the topics of bias and fairness in machine learning (ML) and appropriate use of ML, the MIT CITE team developed capacity-building activities and material. This material covers content through four modules that an be integrated into existing courses over …Show more In an effort to build the capacity of the students and faculty on the topics of bias and fairness in machine learning (ML) and appropriate use of ML, the MIT CITE team developed capacity-building activities and material. This material covers content through four modules that an be integrated into existing courses over a one to two week period.Show less",
+    "instructors": [
+      "Dr. Richard Fletcher",
+      "Prof. Daniel Frey",
+      "Dr. Mike Teodorescu",
+      "Amit Gandhi",
+      "Audace Nakeshimana"
+    ],
+    "departments": [
+      "Edgerton_Center",
+      "Edgerton Center"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Teaching and Education",
+      "Curriculum and Teaching"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Module 1: Introduction to Ethics in Machine Learning | Module 2: Examples of Ethical Challenges in ML | Module 3: Pedagogical Framework for Addressing Ethical Challenges | Module 4: Case Studies with Data"
+      }
+    ],
+    "links": [
+      {
+        "title": "Module 1: Introduction to Ethics in Machine Learning",
+        "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-one-introduction/"
+      },
+      {
+        "title": "Background",
+        "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-one-introduction/background/"
+      },
+      {
+        "title": "Module 2: Examples of Ethical Challenges in ML",
+        "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-two-ethical-challenges/"
+      },
+      {
+        "title": "USAID Appropriate Use Framework",
+        "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-two-ethical-challenges/fairness-criteria/"
+      },
+      {
+        "title": "Solar Lighting Example",
+        "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-two-ethical-challenges/solar-lighting-example/"
+      },
+      {
+        "title": "Module 3: Pedagogical Framework for Addressing Ethical Challenges",
+        "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-three-framework/"
+      },
+      {
+        "title": "Protected Attributes and Fairness through Unawareness",
+        "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-three-framework/protected-attributes/"
+      },
+      {
+        "title": "Fairness Criteria",
+        "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-three-framework/fairness-criteria/"
+      },
+      {
+        "title": "Module 4: Case Studies with Data",
+        "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-four-case-studies/"
+      },
+      {
+        "title": "Mitigating Gender Bias",
+        "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-four-case-studies/case-study-mitigating-gender-bias/"
+      },
+      {
+        "title": "Case Study on Pulmonary Health",
+        "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-four-case-studies/case-study-on-pulmonary-health/"
+      },
+      {
+        "title": "Demographic Bias in NLP",
+        "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-four-case-studies/case-study-on-nlp/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Module 1: Introduction to Ethics in Machine Learning",
+      "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-one-introduction/"
+    },
+    {
+      "title": "Background",
+      "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-one-introduction/background/"
+    },
+    {
+      "title": "Module 2: Examples of Ethical Challenges in ML",
+      "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-two-ethical-challenges/"
+    },
+    {
+      "title": "USAID Appropriate Use Framework",
+      "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-two-ethical-challenges/fairness-criteria/"
+    },
+    {
+      "title": "Solar Lighting Example",
+      "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-two-ethical-challenges/solar-lighting-example/"
+    },
+    {
+      "title": "Module 3: Pedagogical Framework for Addressing Ethical Challenges",
+      "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-three-framework/"
+    },
+    {
+      "title": "Protected Attributes and Fairness through Unawareness",
+      "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-three-framework/protected-attributes/"
+    },
+    {
+      "title": "Fairness Criteria",
+      "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-three-framework/fairness-criteria/"
+    },
+    {
+      "title": "Module 4: Case Studies with Data",
+      "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-four-case-studies/"
+    },
+    {
+      "title": "Mitigating Gender Bias",
+      "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-four-case-studies/case-study-mitigating-gender-bias/"
+    },
+    {
+      "title": "Case Study on Pulmonary Health",
+      "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-four-case-studies/case-study-on-pulmonary-health/"
+    },
+    {
+      "title": "Demographic Bias in NLP",
+      "url": "https://ocw.mit.edu/courses/res-ec-001-exploring-fairness-in-machine-learning-for-international-development-spring-2020/pages/module-four-case-studies/case-study-on-nlp/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Exploring Fairness in Machine Learning for International Development",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

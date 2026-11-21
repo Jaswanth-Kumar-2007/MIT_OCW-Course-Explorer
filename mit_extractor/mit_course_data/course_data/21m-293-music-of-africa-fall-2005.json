@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-293-music-of-africa-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/21m-293-music-of-africa-fall-2005/",
+  "extracted_at": "2026-11-21T19:58:57.130776+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Music of Africa",
+    "course_number": "21M.293",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course is an introduction to selected musical traditions of West Africa. A variety of musical practices and their cultural contexts will be explored through listening, reading, and written assignments, with an emphasis on class discussion. The course includes in-class instruction in West African drumming, song and …Show more This course is an introduction to selected musical traditions of West Africa. A variety of musical practices and their cultural contexts will be explored through listening, reading, and written assignments, with an emphasis on class discussion. The course includes in-class instruction in West African drumming, song and dance, as well as lecture-demonstrations by guest artists. After an introductory unit, the course will be organized around four main geographical areas: Senegal, Mali, Ghana, and Nigeria. An in-depth study of music from these countries will be interspersed with brief overviews of Southern, Central, and East Africa. Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Music",
+      "Music History",
+      "Performance Arts",
+      "Dance",
+      "Humanities",
+      "History",
+      "African History",
+      "Social Science",
+      "Anthropology",
+      "Ethnography"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Listening | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-293-music-of-africa-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21m-293-music-of-africa-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-293-music-of-africa-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Listening",
+        "url": "https://ocw.mit.edu/courses/21m-293-music-of-africa-fall-2005/pages/listening/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21m-293-music-of-africa-fall-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-293-music-of-africa-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21m-293-music-of-africa-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-293-music-of-africa-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Listening",
+      "url": "https://ocw.mit.edu/courses/21m-293-music-of-africa-fall-2005/pages/listening/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21m-293-music-of-africa-fall-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Music of Africa",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

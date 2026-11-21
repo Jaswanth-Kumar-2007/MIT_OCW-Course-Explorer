@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-328-team-project-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/15-328-team-project-fall-2003/",
+  "extracted_at": "2026-11-21T18:11:35.039792+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Team Project",
+    "course_number": "15.328",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "The Team Project has the goals of (1) developing teamwork and leadership skills and (2) learning from the analysis of a change initiative in a real-world company using concepts from other core courses. This class has no regular class schedule or weekly readings. Almost everything is oriented around your team and your …Show more The Team Project has the goals of (1) developing teamwork and leadership skills and (2) learning from the analysis of a change initiative in a real-world company using concepts from other core courses. This class has no regular class schedule or weekly readings. Almost everything is oriented around your team and your project, with only a few deadlines. Each team is responsible for analyzing a recent, ongoing, or anticipated initiative at a real company. Examples might be a strategic reorientation, organizational restructuring, introduction of a new technology, or worker participation program. This course is closely integrated with other MBA core classes: readings are assigned through Organizational Processes (15.311) and oral presentations are given in Communication for Managers (15.280). Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Innovation",
+      "Leadership",
+      "Management"
+    ],
+    "learning_resource_types": [
+      "Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Project | Course Pedagogy"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-328-team-project-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Project",
+        "url": "https://ocw.mit.edu/courses/15-328-team-project-fall-2003/pages/project/"
+      },
+      {
+        "title": "Course Pedagogy",
+        "url": "https://ocw.mit.edu/courses/15-328-team-project-fall-2003/pages/course-pedagogy/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-328-team-project-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Project",
+      "url": "https://ocw.mit.edu/courses/15-328-team-project-fall-2003/pages/project/"
+    },
+    {
+      "title": "Course Pedagogy",
+      "url": "https://ocw.mit.edu/courses/15-328-team-project-fall-2003/pages/course-pedagogy/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Team Project",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

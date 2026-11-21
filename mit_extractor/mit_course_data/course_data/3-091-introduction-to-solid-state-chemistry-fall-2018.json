@@ -1,0 +1,169 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/",
+  "final_url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/",
+  "extracted_at": "2026-11-21T20:43:23.299974+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Introduction to Solid-State Chemistry",
+    "course_number": "3.091",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2018",
+    "level": "Undergraduate",
+    "description": "In this course, we will explore what makes things in the world the way they are and why, to understand the science and consider the engineering. We learn not only why the physical world behaves the way it does, but also how to think with chemical intuition, which can’t be gained simply by observing the macroscopic …Show more In this course, we will explore what makes things in the world the way they are and why, to understand the science and consider the engineering. We learn not only why the physical world behaves the way it does, but also how to think with chemical intuition, which can’t be gained simply by observing the macroscopic world. This 2018 version of 3.091 by Jeffrey Grossman and the 2010 OCW version by Don Sadoway cover similar topics and both provide complete learning materials. This 2018 version also includes Jeffrey Grossman’s innovative Goodie Bags, Why This Matters, and CHEMATLAS content, as well as additional practice problems, quizzes, and exams. Show less",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Materials Science and Engineering",
+      "Science",
+      "Chemistry"
+    ],
+    "learning_resource_types": [
+      "Exams Instructor Insights Lecture Videos Podcasts Problem Set Solutions Problem Sets Tutorial Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lecture Videos | Why This Matters | Readings | Goodie Bag Tutorials and Problems | Recitations | Practice Problems | Exams and Quizzes | Resource Index"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/instructor-insights/"
+      },
+      {
+        "title": "Interview: \"Why this Matters” Moments",
+        "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/instructor-insights/interview-why-this-matters/"
+      },
+      {
+        "title": "Interview: Hands-on Learning",
+        "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/instructor-insights/interview-hands-on-learning/"
+      },
+      {
+        "title": "Interview: Goodie Bags",
+        "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/instructor-insights/interview-goodie-bags/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Why This Matters",
+        "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/why-this-matters-videos/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/readings/"
+      },
+      {
+        "title": "Goodie Bag Tutorials and Problems",
+        "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/goodie-bags/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/recitations/"
+      },
+      {
+        "title": "Practice Problems",
+        "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/practice-problems/"
+      },
+      {
+        "title": "Exams and Quizzes",
+        "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/exams-and-quizzes/"
+      },
+      {
+        "title": "Resource Index",
+        "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/resource-index/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/instructor-insights/"
+    },
+    {
+      "title": "Interview: \"Why this Matters” Moments",
+      "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/instructor-insights/interview-why-this-matters/"
+    },
+    {
+      "title": "Interview: Hands-on Learning",
+      "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/instructor-insights/interview-hands-on-learning/"
+    },
+    {
+      "title": "Interview: Goodie Bags",
+      "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/instructor-insights/interview-goodie-bags/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Why This Matters",
+      "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/why-this-matters-videos/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/readings/"
+    },
+    {
+      "title": "Goodie Bag Tutorials and Problems",
+      "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/goodie-bags/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/recitations/"
+    },
+    {
+      "title": "Practice Problems",
+      "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/practice-problems/"
+    },
+    {
+      "title": "Exams and Quizzes",
+      "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/exams-and-quizzes/"
+    },
+    {
+      "title": "Resource Index",
+      "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/pages/resource-index/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Solid-State Chemistry",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

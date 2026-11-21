@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/",
+  "extracted_at": "2026-11-21T22:38:12.806871+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Experimental_Study_Group"
+  ],
+  "course_information": {
+    "title": "Chemistry of Sports",
+    "course_number": "ES.010",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "The seminar is designed to look at the science of triathlons and sports from a molecular/chemical biological point of view. We will be able to use our own bodies to see how exercise affects the system, through observations written in a training journal. We will also improve the overall fitness of the class through …Show more The seminar is designed to look at the science of triathlons and sports from a molecular/chemical biological point of view. We will be able to use our own bodies to see how exercise affects the system, through observations written in a training journal. We will also improve the overall fitness of the class through maintaining a physical fitness program over the course of the term. The end of the term will have us all participate in a mini-triathlon.Show less",
+    "instructors": [
+      "Dr. Patricia Christie",
+      "Mr. Steve Lyons"
+    ],
+    "departments": [
+      "Experimental_Study_Group",
+      "Experimental Study Group"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Anatomy and Physiology",
+      "Health and Exercise Science",
+      "Physical Education and Recreation"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Demonstration Videos Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/pages/readings/"
+      },
+      {
+        "title": "Additional Readings",
+        "url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/pages/readings/additional-readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/pages/readings/"
+    },
+    {
+      "title": "Additional Readings",
+      "url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/pages/readings/additional-readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/es-010-chemistry-of-sports-spring-2013/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Chemistry of Sports",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

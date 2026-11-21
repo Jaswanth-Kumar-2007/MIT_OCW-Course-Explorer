@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-105-geometric-disciplines-and-architecture-skills-reciprocal-methodologies-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/4-105-geometric-disciplines-and-architecture-skills-reciprocal-methodologies-fall-2012/",
+  "extracted_at": "2026-11-21T20:48:31.793003+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Geometric Disciplines and Architecture Skills: Reciprocal Methodologies",
+    "course_number": "4.105",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Graduate",
+    "description": "This course is an intensive introduction to architectural design tools and process, and is taught through a series of short exercises. The conceptual basis of each exercise is in the interrogation of the geometric principles that lie at the core of each skill. Skills covered in this course range from techniques of hand …Show more This course is an intensive introduction to architectural design tools and process, and is taught through a series of short exercises. The conceptual basis of each exercise is in the interrogation of the geometric principles that lie at the core of each skill. Skills covered in this course range from techniques of hand drafting, to generation of 3D computer models, physical model-building, sketching, and diagramming. Weekly lectures and pin-ups address the conventions associated with modes of architectural representation and their capacity to convey ideas. This course is tailored and offered only to first-year M.Arch students.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Design Assignments Lecture Notes Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-105-geometric-disciplines-and-architecture-skills-reciprocal-methodologies-fall-2012/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-105-geometric-disciplines-and-architecture-skills-reciprocal-methodologies-fall-2012/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/4-105-geometric-disciplines-and-architecture-skills-reciprocal-methodologies-fall-2012/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-105-geometric-disciplines-and-architecture-skills-reciprocal-methodologies-fall-2012/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-105-geometric-disciplines-and-architecture-skills-reciprocal-methodologies-fall-2012/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-105-geometric-disciplines-and-architecture-skills-reciprocal-methodologies-fall-2012/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-105-geometric-disciplines-and-architecture-skills-reciprocal-methodologies-fall-2012/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/4-105-geometric-disciplines-and-architecture-skills-reciprocal-methodologies-fall-2012/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-105-geometric-disciplines-and-architecture-skills-reciprocal-methodologies-fall-2012/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-105-geometric-disciplines-and-architecture-skills-reciprocal-methodologies-fall-2012/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Geometric Disciplines and Architecture Skills: Reciprocal Methodologies",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

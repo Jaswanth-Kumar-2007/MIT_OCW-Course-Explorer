@@ -1,0 +1,364 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/",
+  "extracted_at": "2026-11-21T17:39:01.687682+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering"
+  ],
+  "course_information": {
+    "title": "Land, Water, Food, and Climate",
+    "course_number": "1.74",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "Graduate",
+    "description": "This reading seminar examines land, water, food, and climate in a changing world, with an emphasis on key scientific questions about the connections between natural resources and food production. Students read and discuss papers on a range of topics, including water and land resources, climate change, demography, …Show more This reading seminar examines land, water, food, and climate in a changing world, with an emphasis on key scientific questions about the connections between natural resources and food production. Students read and discuss papers on a range of topics, including water and land resources, climate change, demography, agroecology, biotechnology, trade, and food security. The readings are supplemented by short lectures that provide context and summarize main points. The seminar provides a broad perspective on one of the defining global issues of this century. Students consider scientific controversies as well as areas of general agreement and examine practical solutions for addressing critical problems.Show less",
+    "instructors": [],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Energy",
+      "Climate",
+      "Renewables",
+      "Science",
+      "Earth Science",
+      "Climate Studies",
+      "Environmental Science",
+      "Sustainability"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Podcasts"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | SECTION 1 | Framing the Discussion | SECTION 2 | Food and Natural Resources | SECTION 3 | Reconciling Demand and Supply: Context | SECTION 4 | Reconciling Demand and Supply: Options | SECTION 5 | The Way Forward | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/instructor-insights/"
+      },
+      {
+        "title": "Course Readings as Catalysts for Discussion",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/instructor-insights/course-readings-as-catalysts-for-discussion/"
+      },
+      {
+        "title": "Teaching the Uncertainty",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/instructor-insights/teaching-the-uncertainty/"
+      },
+      {
+        "title": "Conversations on Values",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/instructor-insights/conversations-on-values/"
+      },
+      {
+        "title": "Presenting the Science",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/instructor-insights/presenting-the-science/"
+      },
+      {
+        "title": "SECTION 1 | Framing the Discussion",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/framing-the-discussion/"
+      },
+      {
+        "title": "Class 1: The Food Security Debate",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/framing-the-discussion/class-1-the-food-security-debate/"
+      },
+      {
+        "title": "SECTION 2 | Food and Natural Resources",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/"
+      },
+      {
+        "title": "Class 2: Demand for Food",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/demand-for-food/"
+      },
+      {
+        "title": "Class 3: Resources for Food Production: Water",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/resources-for-food-production-water/"
+      },
+      {
+        "title": "Class 4: Resources for Food Production: Land and Nutrients",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/resource-for-food-production-land-and-nutrients/"
+      },
+      {
+        "title": "S1. UN Global and Regional Population Projections",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/un-global-and-regional-population-projections/"
+      },
+      {
+        "title": "S2. FAO Food Loss Charts",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/fao-food-loss-charts/"
+      },
+      {
+        "title": "S3. FAOSTAT Food Balance Sheets",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/faostat-food-balance-sheets/"
+      },
+      {
+        "title": "S4. Background Data on Food Security",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/background-data-on-food-security/"
+      },
+      {
+        "title": "S5. Food and Natural Resource Demands",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/food-and-natural-resource-demands/"
+      },
+      {
+        "title": "S6. The Water Cycle",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/the-water-cycle/"
+      },
+      {
+        "title": "S7. Recent Cropland Expansion from Deforestation",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/recent-cropland-expansion-from-deforestation/"
+      },
+      {
+        "title": "S8. Global Variability in Climate, Crop Suitability & Crop Yield",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/global-variability-in-climate-crop-suitability-and-crop-yield/"
+      },
+      {
+        "title": "SECTION 3 | Reconciling Demand and Supply: Context",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/"
+      },
+      {
+        "title": "Class 5: Crop Yield",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/crop-yield/"
+      },
+      {
+        "title": "Class 6: Environmental Impacts of Agriculture",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/environmental-impacts-of-agriculture/"
+      },
+      {
+        "title": "Class 7: Smallholder Farming: Focus on Africa",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/smallholder-farming-focus-on-africa/"
+      },
+      {
+        "title": "Class 8: Climate Change and Agriculture",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/climate-change-and-agriculture/"
+      },
+      {
+        "title": "Class 9: New Technologies and Practices",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/new-technologies-and-practices/"
+      },
+      {
+        "title": "Class 10: Trade and Optimal Resource Allocation",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/trade-optimal-resource-allocation/"
+      },
+      {
+        "title": "S9. Soil Properties, Soil Suitability Measures, etc",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/soil-properties/"
+      },
+      {
+        "title": "S10. Global and Regional Farm Characteristics",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/global-and-regional-farm-characteristics/"
+      },
+      {
+        "title": "S11. World Greenhouse Gas Emissions: 2016",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/world-greenhouse-gas-emissions/"
+      },
+      {
+        "title": "S12. Adoption of Genetically Engineered Crops in the USA",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/adoption-of-genetically-engineered-crops-in-the-usa/"
+      },
+      {
+        "title": "SECTION 4 | Reconciling Demand and Supply: Options",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-ii/"
+      },
+      {
+        "title": "Class 11: Green Revolutions Past and Future",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-ii/green-revolutions-past-and-future/"
+      },
+      {
+        "title": "Class 12: Agroecology",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-ii/agroecology/"
+      },
+      {
+        "title": "S13. Comparison of Three Global Crop Production Systems",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-ii/comparison-of-three-crop-production-systems/"
+      },
+      {
+        "title": "SECTION 5 | The Way Forward",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/the-way-forward/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/instructor-insights/"
+    },
+    {
+      "title": "Course Readings as Catalysts for Discussion",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/instructor-insights/course-readings-as-catalysts-for-discussion/"
+    },
+    {
+      "title": "Teaching the Uncertainty",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/instructor-insights/teaching-the-uncertainty/"
+    },
+    {
+      "title": "Conversations on Values",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/instructor-insights/conversations-on-values/"
+    },
+    {
+      "title": "Presenting the Science",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/instructor-insights/presenting-the-science/"
+    },
+    {
+      "title": "SECTION 1 | Framing the Discussion",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/framing-the-discussion/"
+    },
+    {
+      "title": "Class 1: The Food Security Debate",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/framing-the-discussion/class-1-the-food-security-debate/"
+    },
+    {
+      "title": "SECTION 2 | Food and Natural Resources",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/"
+    },
+    {
+      "title": "Class 2: Demand for Food",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/demand-for-food/"
+    },
+    {
+      "title": "Class 3: Resources for Food Production: Water",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/resources-for-food-production-water/"
+    },
+    {
+      "title": "Class 4: Resources for Food Production: Land and Nutrients",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/resource-for-food-production-land-and-nutrients/"
+    },
+    {
+      "title": "S1. UN Global and Regional Population Projections",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/un-global-and-regional-population-projections/"
+    },
+    {
+      "title": "S2. FAO Food Loss Charts",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/fao-food-loss-charts/"
+    },
+    {
+      "title": "S3. FAOSTAT Food Balance Sheets",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/faostat-food-balance-sheets/"
+    },
+    {
+      "title": "S4. Background Data on Food Security",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/background-data-on-food-security/"
+    },
+    {
+      "title": "S5. Food and Natural Resource Demands",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/food-and-natural-resource-demands/"
+    },
+    {
+      "title": "S6. The Water Cycle",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/the-water-cycle/"
+    },
+    {
+      "title": "S7. Recent Cropland Expansion from Deforestation",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/recent-cropland-expansion-from-deforestation/"
+    },
+    {
+      "title": "S8. Global Variability in Climate, Crop Suitability & Crop Yield",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/food-and-natural-resources/global-variability-in-climate-crop-suitability-and-crop-yield/"
+    },
+    {
+      "title": "SECTION 3 | Reconciling Demand and Supply: Context",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/"
+    },
+    {
+      "title": "Class 5: Crop Yield",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/crop-yield/"
+    },
+    {
+      "title": "Class 6: Environmental Impacts of Agriculture",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/environmental-impacts-of-agriculture/"
+    },
+    {
+      "title": "Class 7: Smallholder Farming: Focus on Africa",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/smallholder-farming-focus-on-africa/"
+    },
+    {
+      "title": "Class 8: Climate Change and Agriculture",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/climate-change-and-agriculture/"
+    },
+    {
+      "title": "Class 9: New Technologies and Practices",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/new-technologies-and-practices/"
+    },
+    {
+      "title": "Class 10: Trade and Optimal Resource Allocation",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/trade-optimal-resource-allocation/"
+    },
+    {
+      "title": "S9. Soil Properties, Soil Suitability Measures, etc",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/soil-properties/"
+    },
+    {
+      "title": "S10. Global and Regional Farm Characteristics",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/global-and-regional-farm-characteristics/"
+    },
+    {
+      "title": "S11. World Greenhouse Gas Emissions: 2016",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/world-greenhouse-gas-emissions/"
+    },
+    {
+      "title": "S12. Adoption of Genetically Engineered Crops in the USA",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-i/adoption-of-genetically-engineered-crops-in-the-usa/"
+    },
+    {
+      "title": "SECTION 4 | Reconciling Demand and Supply: Options",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-ii/"
+    },
+    {
+      "title": "Class 11: Green Revolutions Past and Future",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-ii/green-revolutions-past-and-future/"
+    },
+    {
+      "title": "Class 12: Agroecology",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-ii/agroecology/"
+    },
+    {
+      "title": "S13. Comparison of Three Global Crop Production Systems",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/reconciling-demand-and-supply-ii/comparison-of-three-crop-production-systems/"
+    },
+    {
+      "title": "SECTION 5 | The Way Forward",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/the-way-forward/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/1-74-land-water-food-and-climate-fall-2020/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Land, Water, Food, and Climate",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

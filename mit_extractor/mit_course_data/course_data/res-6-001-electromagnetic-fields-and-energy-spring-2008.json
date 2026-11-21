@@ -1,0 +1,212 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/",
+  "extracted_at": "2026-11-21T23:06:11.586873+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Electromagnetic Fields and Energy",
+    "course_number": "RES.6-001",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "Published in 1989 by Prentice-Hall, this book is a useful resource for educators and self-learners alike. The text is aimed at those who have seen Maxwell’s equations in integral and differential form and who have been exposed to some integral theorems and differential operators. A hypertext version of this …Show more Published in 1989 by Prentice-Hall, this book is a useful resource for educators and self-learners alike. The text is aimed at those who have seen Maxwell’s equations in integral and differential form and who have been exposed to some integral theorems and differential operators. A hypertext version of this textbook can be found here. An accompanying set of video demonstrations is available below. These video demonstrations convey electromagnetism concepts. The demonstrations are related to topics covered in the textbook. They were prepared by Markus Zahn, James R. Melcher, and Manuel L. Silva and were produced by the Department of Electrical Engineering and Computer Science at the Massachusetts Institute of Technology. The purpose of these demonstrations is to make mathematical analysis of electromagnetism take on physical meaning. Based on relatively simple configurations and arrangements of equipment, they make a direct connection between what has been analytically derived and what is observed. They permit the student to observe physically what has been described symbolically. Often presented with a plot of theoretical predictions that are compared to measured data, these demonstrations give the opportunity to test the range of validity of the theory and present a quantitative approach to dealing with the physical world. The short form of these videos contains the demonstrations only. The long form also presents theory, diagrams, and calculations in support of the demonstrations. These videos are used in the courses 6.013/ESD.013J and 6.641. Show less",
+    "instructors": [
+      "Hermann A. Haus",
+      "James R. Melcher",
+      "Markus Zahn",
+      "Manuel L. Silva"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Science",
+      "Physics",
+      "Electromagnetism"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Open Textbooks Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Full Open Textbook | Front-End Matter | Chapter 1 | Chapter 2 | Chapter 3 | Chapter 4 | Chapter 5 | Chapter 6 | Chapter 7 | Chapter 8 | Chapter 9 | Chapter 10 | Chapter 11 | Chapter 12 | Chapter 13 | Chapter 14 | Chapter 15 | Solutions Manual"
+      }
+    ],
+    "links": [
+      {
+        "title": "Full Open Textbook",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/resources/res_6_001_s_08coursetextbook_pdf/"
+      },
+      {
+        "title": "Front-End Matter",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/front-end-matter/"
+      },
+      {
+        "title": "Chapter 1",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-1/"
+      },
+      {
+        "title": "Chapter 2",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-2/"
+      },
+      {
+        "title": "Chapter 3",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-3/"
+      },
+      {
+        "title": "Chapter 4",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-4/"
+      },
+      {
+        "title": "Chapter 5",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-5/"
+      },
+      {
+        "title": "Chapter 6",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-6/"
+      },
+      {
+        "title": "Chapter 7",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-7/"
+      },
+      {
+        "title": "Chapter 8",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-8/"
+      },
+      {
+        "title": "Chapter 9",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-9/"
+      },
+      {
+        "title": "Chapter 10",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-10/"
+      },
+      {
+        "title": "Chapter 11",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-11/"
+      },
+      {
+        "title": "Chapter 12",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-12/"
+      },
+      {
+        "title": "Chapter 13",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-13/"
+      },
+      {
+        "title": "Chapter 14",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-14/"
+      },
+      {
+        "title": "Chapter 15",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-15/"
+      },
+      {
+        "title": "Solutions Manual",
+        "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/solutions-manual/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Full Open Textbook",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/resources/res_6_001_s_08coursetextbook_pdf/"
+    },
+    {
+      "title": "Front-End Matter",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/front-end-matter/"
+    },
+    {
+      "title": "Chapter 1",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-1/"
+    },
+    {
+      "title": "Chapter 2",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-2/"
+    },
+    {
+      "title": "Chapter 3",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-3/"
+    },
+    {
+      "title": "Chapter 4",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-4/"
+    },
+    {
+      "title": "Chapter 5",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-5/"
+    },
+    {
+      "title": "Chapter 6",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-6/"
+    },
+    {
+      "title": "Chapter 7",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-7/"
+    },
+    {
+      "title": "Chapter 8",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-8/"
+    },
+    {
+      "title": "Chapter 9",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-9/"
+    },
+    {
+      "title": "Chapter 10",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-10/"
+    },
+    {
+      "title": "Chapter 11",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-11/"
+    },
+    {
+      "title": "Chapter 12",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-12/"
+    },
+    {
+      "title": "Chapter 13",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-13/"
+    },
+    {
+      "title": "Chapter 14",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-14/"
+    },
+    {
+      "title": "Chapter 15",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/chapter-15/"
+    },
+    {
+      "title": "Solutions Manual",
+      "url": "https://ocw.mit.edu/courses/res-6-001-electromagnetic-fields-and-energy-spring-2008/pages/solutions-manual/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Electromagnetic Fields and Energy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

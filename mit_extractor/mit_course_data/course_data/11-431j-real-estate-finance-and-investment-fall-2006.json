@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/",
+  "extracted_at": "2026-11-21T17:48:25.191996+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "SLoan_School_of_Management",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Real Estate Finance and Investment",
+    "course_number": "11.431J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This course is an introduction to the most fundamental concepts, principles, analytical methods and tools useful for making investment and finance decisions regarding commercial real estate assets. As the first of a two-course sequence, this course will focus on the basic building blocks and the “micro” …Show more This course is an introduction to the most fundamental concepts, principles, analytical methods and tools useful for making investment and finance decisions regarding commercial real estate assets. As the first of a two-course sequence, this course will focus on the basic building blocks and the “micro” level, which pertains to individual properties and deals.Show less",
+    "instructors": [
+      "Prof. David Geltner",
+      "Prof. Tod McGrath"
+    ],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Finance",
+      "Real Estate"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Real Estate Finance and Investment",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-770-introduction-to-political-economy-fall-2017/",
+  "final_url": "https://ocw.mit.edu/courses/14-770-introduction-to-political-economy-fall-2017/",
+  "extracted_at": "2026-11-21T18:05:54.661398+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Introduction to Political Economy",
+    "course_number": "14.770",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2017",
+    "level": "Graduate",
+    "description": "This course is intended as an introduction to the field of political economy. It is the first part of a two-part sequence in political economy, along with 14.773 Political Economy: Institutions and Development. Combined, the purpose of the two classes is to give you both a sense of the frontier research topics and a …Show more This course is intended as an introduction to the field of political economy. It is the first part of a two-part sequence in political economy, along with 14.773 Political Economy: Institutions and Development. Combined, the purpose of the two classes is to give you both a sense of the frontier research topics and a good command of the tools in the area.Show less",
+    "instructors": [
+      "Prof. Daron Acemoglu",
+      "Prof. Benjamin Olken"
+    ],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Political Economy",
+      "Political Science"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Slides | Assignments and Exam | Recitations"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-770-introduction-to-political-economy-fall-2017/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-770-introduction-to-political-economy-fall-2017/pages/readings/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/14-770-introduction-to-political-economy-fall-2017/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments and Exam",
+        "url": "https://ocw.mit.edu/courses/14-770-introduction-to-political-economy-fall-2017/pages/assignments-and-exams/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/14-770-introduction-to-political-economy-fall-2017/pages/recitations/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-770-introduction-to-political-economy-fall-2017/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-770-introduction-to-political-economy-fall-2017/pages/readings/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/14-770-introduction-to-political-economy-fall-2017/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments and Exam",
+      "url": "https://ocw.mit.edu/courses/14-770-introduction-to-political-economy-fall-2017/pages/assignments-and-exams/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/14-770-introduction-to-political-economy-fall-2017/pages/recitations/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Political Economy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

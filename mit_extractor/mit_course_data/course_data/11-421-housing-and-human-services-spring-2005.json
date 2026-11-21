@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-421-housing-and-human-services-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/11-421-housing-and-human-services-spring-2005/",
+  "extracted_at": "2026-11-21T17:48:14.075654+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Housing and Human Services",
+    "course_number": "11.421",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This class focuses on how the housing and human service systems interact: how networks and social capital can build between elements of the two systems. It explores ways in which the differing world views, professional perspectives, and institutional needs of the two systems play out operationally. Part I establishes …Show more This class focuses on how the housing and human service systems interact: how networks and social capital can build between elements of the two systems. It explores ways in which the differing world views, professional perspectives, and institutional needs of the two systems play out operationally. Part I establishes the nature of the action frames of these two systems. Part II applies these insights to particular vulnerable groups: “at risk” households in transitional housing, the chronically mentally ill, and the frail elderly.Show less",
+    "instructors": [
+      "Prof. Langley Keyes",
+      "Prof. Martin Rein"
+    ],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Social Science",
+      "Public Administration",
+      "Public Policy",
+      "Social Welfare",
+      "Sociology",
+      "Community Development",
+      "Urban Studies",
+      "Housing Development"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-421-housing-and-human-services-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-421-housing-and-human-services-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-421-housing-and-human-services-spring-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-421-housing-and-human-services-spring-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-421-housing-and-human-services-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-421-housing-and-human-services-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-421-housing-and-human-services-spring-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-421-housing-and-human-services-spring-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Housing and Human Services",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

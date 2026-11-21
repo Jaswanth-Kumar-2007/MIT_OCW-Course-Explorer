@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-269-studies-in-western-music-history-quantitative-and-computational-approaches-to-music-history-spring-2012/",
+  "final_url": "https://ocw.mit.edu/courses/21m-269-studies-in-western-music-history-quantitative-and-computational-approaches-to-music-history-spring-2012/",
+  "extracted_at": "2026-11-21T19:58:28.258511+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Studies in Western Music History: Quantitative and Computational Approaches to Music History",
+    "course_number": "21M.269",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "The disciplines of music history and music theory have been slow to embrace the digital revolutions that have transformed other fields’ text-based scholarship (history and literature in particular). Computational musicology opens the door to the possibility of understanding—even if at a broad level—trends and …Show more The disciplines of music history and music theory have been slow to embrace the digital revolutions that have transformed other fields’ text-based scholarship (history and literature in particular). Computational musicology opens the door to the possibility of understanding—even if at a broad level—trends and norms of behavior of large repertories of music. This class presents the major approaches, results, and challenges of computational musicology through readings in the field, gaining familiarity with datasets, and hands on workshops and assignments on data analysis and “corpus” (i.e., repertory) studies. Class sessions alternate between discussion/lecture and labs on digital tools for studying music. A background in music theory and/or history is required, and experience in computer programming will be extremely helpful. Coursework culminates in an independent research project in quantitative or computational musicology that will be presented to the class as a whole.Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Music",
+      "Music History",
+      "Music Theory"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Projects with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings & Listening | Assignments | music21 Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-269-studies-in-western-music-history-quantitative-and-computational-approaches-to-music-history-spring-2012/pages/syllabus/"
+      },
+      {
+        "title": "More on Grading Scale and Course Policies",
+        "url": "https://ocw.mit.edu/courses/21m-269-studies-in-western-music-history-quantitative-and-computational-approaches-to-music-history-spring-2012/pages/syllabus/more-on-grading-scale-and-course-policies/"
+      },
+      {
+        "title": "Readings & Listening",
+        "url": "https://ocw.mit.edu/courses/21m-269-studies-in-western-music-history-quantitative-and-computational-approaches-to-music-history-spring-2012/pages/readings-listening/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-269-studies-in-western-music-history-quantitative-and-computational-approaches-to-music-history-spring-2012/pages/assignments/"
+      },
+      {
+        "title": "music21 Tools",
+        "url": "https://ocw.mit.edu/courses/21m-269-studies-in-western-music-history-quantitative-and-computational-approaches-to-music-history-spring-2012/pages/music21-tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-269-studies-in-western-music-history-quantitative-and-computational-approaches-to-music-history-spring-2012/pages/syllabus/"
+    },
+    {
+      "title": "More on Grading Scale and Course Policies",
+      "url": "https://ocw.mit.edu/courses/21m-269-studies-in-western-music-history-quantitative-and-computational-approaches-to-music-history-spring-2012/pages/syllabus/more-on-grading-scale-and-course-policies/"
+    },
+    {
+      "title": "Readings & Listening",
+      "url": "https://ocw.mit.edu/courses/21m-269-studies-in-western-music-history-quantitative-and-computational-approaches-to-music-history-spring-2012/pages/readings-listening/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-269-studies-in-western-music-history-quantitative-and-computational-approaches-to-music-history-spring-2012/pages/assignments/"
+    },
+    {
+      "title": "music21 Tools",
+      "url": "https://ocw.mit.edu/courses/21m-269-studies-in-western-music-history-quantitative-and-computational-approaches-to-music-history-spring-2012/pages/music21-tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Studies in Western Music History: Quantitative and Computational Approaches to Music History",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

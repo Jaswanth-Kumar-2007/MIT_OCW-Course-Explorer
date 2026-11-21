@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/sts-089-technology-and-innovation-in-africa-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/sts-089-technology-and-innovation-in-africa-fall-2014/",
+  "extracted_at": "2026-11-21T23:10:38.446497+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Technology and Innovation in Africa",
+    "course_number": "STS.089",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "What do technology and innovation mean from Africa? This is the central question of this course, which tackles a double absence: Of the meanings and role of technology in African history, on the one hand, and of Africa’s place in the global history of technology, on the other. This course alternates between …Show more What do technology and innovation mean from Africa? This is the central question of this course, which tackles a double absence: Of the meanings and role of technology in African history, on the one hand, and of Africa’s place in the global history of technology, on the other. This course alternates between technologies from outside and technologies from within Africa and their itineraries in everyday life, and it is designed to provide students with grounded understandings of technology in Africa for intellectual and action-oriented purposes.Show less",
+    "instructors": [],
+    "departments": [
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Business",
+      "Innovation",
+      "Humanities",
+      "History",
+      "African History",
+      "History of Science and Technology",
+      "Social Science",
+      "Anthropology",
+      "Ethnography",
+      "Society",
+      "The Developing World"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/sts-089-technology-and-innovation-in-africa-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/sts-089-technology-and-innovation-in-africa-fall-2014/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/sts-089-technology-and-innovation-in-africa-fall-2014/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/sts-089-technology-and-innovation-in-africa-fall-2014/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/sts-089-technology-and-innovation-in-africa-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/sts-089-technology-and-innovation-in-africa-fall-2014/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/sts-089-technology-and-innovation-in-africa-fall-2014/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/sts-089-technology-and-innovation-in-africa-fall-2014/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Technology and Innovation in Africa",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

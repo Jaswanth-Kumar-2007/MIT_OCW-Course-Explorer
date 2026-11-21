@@ -1,0 +1,129 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/",
+  "final_url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/",
+  "extracted_at": "2026-11-21T22:29:39.983114+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Education Technology Studio",
+    "course_number": "CMS.594",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2019",
+    "level": "Undergraduate",
+    "description": "Students use media and technology to develop new forms of learning experiences in schools, workplaces, and informal settings. Students participate in a range of new and ongoing projects that hone understanding and skills in learning science, instructional design, development and evaluation.",
+    "instructors": [
+      "Dr. Rachel Slama",
+      "Garron Hillaire",
+      "Dr. Joshua Littenberg-Tobias",
+      "Dr. Jose Ruiperez-Valiente"
+    ],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Teaching and Education",
+      "Educational Technology"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Notes | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/projects/"
+      },
+      {
+        "title": "Design Journal",
+        "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/projects/design-journal/"
+      },
+      {
+        "title": "Mini Projects",
+        "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/projects/mini-projects/"
+      },
+      {
+        "title": "Final Project",
+        "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/projects/final-project/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/projects/"
+    },
+    {
+      "title": "Design Journal",
+      "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/projects/design-journal/"
+    },
+    {
+      "title": "Mini Projects",
+      "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/projects/mini-projects/"
+    },
+    {
+      "title": "Final Project",
+      "url": "https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/projects/final-project/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Education Technology Studio",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

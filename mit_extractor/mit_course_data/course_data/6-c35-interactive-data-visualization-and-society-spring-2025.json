@@ -1,0 +1,85 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-c35-interactive-data-visualization-and-society-spring-2025/",
+  "final_url": "https://ocw.mit.edu/courses/6-c35-interactive-data-visualization-and-society-spring-2025/",
+  "extracted_at": "2026-11-21T21:56:59.221554+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing",
+    "Electrical_Engineering_and_Computer_Science",
+    "Institute_for_Data_SYstems_and_SOciety",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Interactive Data Visualization and Society",
+    "course_number": "6.C35",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2025",
+    "level": "Undergraduate, Graduate",
+    "description": "The world is awash with increasing amounts of data, and we must keep afloat with our relatively constant perceptual and cognitive abilities. Visualization provides one means of combating information overload, as a well-designed visual encoding can supplant cognitive calculations with simpler perceptual inferences and …Show more The world is awash with increasing amounts of data, and we must keep afloat with our relatively constant perceptual and cognitive abilities. Visualization provides one means of combating information overload, as a well-designed visual encoding can supplant cognitive calculations with simpler perceptual inferences and improve comprehension, memory, and decision-making. Moreover, visual representations may help engage more diverse audiences in the process of analytic thinking. This course covers the design, ethical, and technical skills for creating effective visualizations. Short assignments will build familiarity with the data analysis and visualization design process and weekly lab sessions present coding and technical skills. A final project provides experience working with real-world big data, provided by external partners, in order to expose and communicate insights about societal issues. Students taking the graduate version of the course complete additional assignments. Show less",
+    "instructors": [
+      "Prof. Arvind Satyanarayan",
+      "Prof. Catherine D'Ignazio",
+      "Prof. Crystal Lee"
+    ],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Electrical_Engineering_and_Computer_Science",
+      "Institute_for_Data_SYstems_and_SOciety",
+      "Urban_Studies_and_Planning",
+      "Electrical Engineering and Computer Science",
+      "Urban Studies and Planning",
+      "Comparative Media Studies/Writing",
+      "Institute for Data, Systems, and Society"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Graphics and Visualization",
+      "Humanities",
+      "Philosophy",
+      "Ethics",
+      "Social Science",
+      "Urban Studies",
+      "Housing Development"
+    ],
+    "learning_resource_types": [
+      "Laboratory Assignments Lecture Notes Multiple Assignment Types Projects Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Interactive Data Visualization and Society",
+        "url": "https://ocw.mit.edu/courses/6-c35-interactive-data-visualization-and-society-spring-2025/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Interactive Data Visualization and Society",
+      "url": "https://ocw.mit.edu/courses/6-c35-interactive-data-visualization-and-society-spring-2025/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Interactive Data Visualization and Society",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

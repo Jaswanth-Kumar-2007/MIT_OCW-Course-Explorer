@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-091-radon-research-in-multidisciplines-a-review-january-iap-2007/",
+  "final_url": "https://ocw.mit.edu/courses/12-091-radon-research-in-multidisciplines-a-review-january-iap-2007/",
+  "extracted_at": "2026-11-21T17:54:59.023355+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Radon Research in Multidisciplines: A Review",
+    "course_number": "12.091",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "This course introduces fundamentals of radon physics, geology, radiation biology; provides hands on experience of measurement of radon in MIT environments, and discusses current radon research in the fields of geology, environment, building and construction, medicine and health physics. The course is offered during the …Show more This course introduces fundamentals of radon physics, geology, radiation biology; provides hands on experience of measurement of radon in MIT environments, and discusses current radon research in the fields of geology, environment, building and construction, medicine and health physics. The course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month. Show less",
+    "instructors": [],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Nuclear Engineering",
+      "Nuclear Materials",
+      "Health and Medicine",
+      "Public Health",
+      "Science",
+      "Earth Science",
+      "Environmental Science",
+      "Geochemistry",
+      "Physics",
+      "Nuclear Physics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Presentation Assignments with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-091-radon-research-in-multidisciplines-a-review-january-iap-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/12-091-radon-research-in-multidisciplines-a-review-january-iap-2007/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/12-091-radon-research-in-multidisciplines-a-review-january-iap-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/12-091-radon-research-in-multidisciplines-a-review-january-iap-2007/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/12-091-radon-research-in-multidisciplines-a-review-january-iap-2007/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-091-radon-research-in-multidisciplines-a-review-january-iap-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/12-091-radon-research-in-multidisciplines-a-review-january-iap-2007/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/12-091-radon-research-in-multidisciplines-a-review-january-iap-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/12-091-radon-research-in-multidisciplines-a-review-january-iap-2007/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/12-091-radon-research-in-multidisciplines-a-review-january-iap-2007/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Radon Research in Multidisciplines: A Review",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

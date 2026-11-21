@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-195-special-problems-in-architectural-design-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/4-195-special-problems-in-architectural-design-spring-2005/",
+  "extracted_at": "2026-11-21T20:55:48.923091+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Special Problems in Architectural Design",
+    "course_number": "4.195",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This class focuses on representation tools used by architects during the design process and attempts to discuss the relationship they develop with the object of design. Representation plays a key role in architectural design, not only as a medium of conveying and narrating a determined meaning or a preconceived idea, …Show more This class focuses on representation tools used by architects during the design process and attempts to discuss the relationship they develop with the object of design. Representation plays a key role in architectural design, not only as a medium of conveying and narrating a determined meaning or a preconceived idea, but also as a code of creating new meaning, while the medium seeks to establish a relationship with itself. In this sense, mediums of representation, as external parameters to the design process, are not neutral tools of translating an idea into its concrete form. They are neither authentic means of creativity, nor vapid carriers of an idea. Therefore, an important aspect in issues of meaning is how the architect manipulates the play of translating a concept to its concrete version, through the use of a medium of representation. The course is a continuation of the equivalent course taught in the fall semester and specifically focuses on digital media. The course is intended to establish a reciprocal relationship with the design studio, feeding from and contributing to its content.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Graphics and Visualization",
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Media Studies",
+      "Digital Media"
+    ],
+    "learning_resource_types": [
+      "Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-195-special-problems-in-architectural-design-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-195-special-problems-in-architectural-design-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-195-special-problems-in-architectural-design-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-195-special-problems-in-architectural-design-spring-2005/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-195-special-problems-in-architectural-design-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-195-special-problems-in-architectural-design-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-195-special-problems-in-architectural-design-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-195-special-problems-in-architectural-design-spring-2005/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Special Problems in Architectural Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-983j-gender-historical-perspectives-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/21h-983j-gender-historical-perspectives-fall-2020/",
+  "extracted_at": "2026-11-21T19:42:21.025880+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "History",
+    "Womens_and_Gender_STudies"
+  ],
+  "course_information": {
+    "title": "Gender: Historical Perspectives",
+    "course_number": "21H.983J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "Graduate, Undergraduate",
+    "description": "This course examines the definition of gender in scientific, societal, and historical contexts. It explores how gender influences state formation and the work of the state, what role gender plays in imperialism and in the welfare state, the ever-present relationship between gender and war, and different states’ …Show more This course examines the definition of gender in scientific, societal, and historical contexts. It explores how gender influences state formation and the work of the state, what role gender plays in imperialism and in the welfare state, the ever-present relationship between gender and war, and different states’ regulation of the body in gendered ways at different times. It also investigates new directions in the study of gender as historians, anthropologists and others have taken on this fascinating set of problems. Students taking the graduate version complete additional assignments.Show less",
+    "instructors": [
+      "Prof. Lerna Ekmekcioglu",
+      "Prof. Elizabeth A. Wood"
+    ],
+    "departments": [
+      "History",
+      "Womens_and_Gender_STudies",
+      "Women's and Gender Studies"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "American History",
+      "European History",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Social Anthropology",
+      "Society",
+      "Gender Studies"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Videos | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-983j-gender-historical-perspectives-fall-2020/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Videos",
+        "url": "https://ocw.mit.edu/courses/21h-983j-gender-historical-perspectives-fall-2020/pages/readings-and-videos/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-983j-gender-historical-perspectives-fall-2020/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-983j-gender-historical-perspectives-fall-2020/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Videos",
+      "url": "https://ocw.mit.edu/courses/21h-983j-gender-historical-perspectives-fall-2020/pages/readings-and-videos/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-983j-gender-historical-perspectives-fall-2020/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Gender: Historical Perspectives",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

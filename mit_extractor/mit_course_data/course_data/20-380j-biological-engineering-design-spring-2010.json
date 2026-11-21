@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/20-380j-biological-engineering-design-spring-2010/",
+  "final_url": "https://ocw.mit.edu/courses/20-380j-biological-engineering-design-spring-2010/",
+  "extracted_at": "2026-11-21T19:07:06.183400+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biological_Engineering",
+    "CHemistry"
+  ],
+  "course_information": {
+    "title": "Biological Engineering Design",
+    "course_number": "20.380J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2010",
+    "level": "Undergraduate",
+    "description": "This course illustrates how knowledge and principles of biology, biochemistry, and engineering are integrated to create new products for societal benefit. It uses a case study format to examine recently developed products of pharmaceutical and biotechnology industries: how a product evolves from initial idea, through …Show more This course illustrates how knowledge and principles of biology, biochemistry, and engineering are integrated to create new products for societal benefit. It uses a case study format to examine recently developed products of pharmaceutical and biotechnology industries: how a product evolves from initial idea, through patents, testing, evaluation, production, and marketing. Emphasizes scientific and engineering principles; the responsibility scientists, engineers, and business executives have for the consequences of their technology; and instruction and practice in written and oral communication. The topic focus of this class will vary from year to year. This version looks at inflammation underlying many diseases, specifically its role in cancer, diabetes, and cardiovascular disease. Show less",
+    "instructors": [
+      "Prof. John Essigmann",
+      "Prof. Darrell Irvine",
+      "Prof. Forest White",
+      "Dr. Atissa Banuazizi",
+      "Mr. Harlan Breindel",
+      "Dr. Mya Poe"
+    ],
+    "departments": [
+      "Biological_Engineering",
+      "CHemistry",
+      "Biological Engineering",
+      "Chemistry"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Health and Medicine",
+      "Biomedical Enterprise",
+      "Pathology and Pathophysiology",
+      "Public Health"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lectures and Readings | Exams | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/20-380j-biological-engineering-design-spring-2010/pages/syllabus/"
+      },
+      {
+        "title": "Lectures and Readings",
+        "url": "https://ocw.mit.edu/courses/20-380j-biological-engineering-design-spring-2010/pages/other/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/20-380j-biological-engineering-design-spring-2010/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/20-380j-biological-engineering-design-spring-2010/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/20-380j-biological-engineering-design-spring-2010/pages/syllabus/"
+    },
+    {
+      "title": "Lectures and Readings",
+      "url": "https://ocw.mit.edu/courses/20-380j-biological-engineering-design-spring-2010/pages/other/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/20-380j-biological-engineering-design-spring-2010/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/20-380j-biological-engineering-design-spring-2010/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Biological Engineering Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

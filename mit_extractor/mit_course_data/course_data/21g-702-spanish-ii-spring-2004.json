@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-702-spanish-ii-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/21g-702-spanish-ii-spring-2004/",
+  "extracted_at": "2026-11-21T19:26:19.534677+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "Spanish II",
+    "course_number": "21G.702",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "Spanish II continues to develop students’ listening, speaking, reading and writing skills using the second part of the video-based program, Destinos, begun in Spanish I. Destinos is a soap opera that allows students to learn Spanish and experience its cultural diversity while following a good story full of …Show more Spanish II continues to develop students’ listening, speaking, reading and writing skills using the second part of the video-based program, Destinos, begun in Spanish I. Destinos is a soap opera that allows students to learn Spanish and experience its cultural diversity while following a good story full of surprises and human emotions. Spanish II also includes additional materials, such as Spanish films and other media, various types of reading selections and online resources.Show less",
+    "instructors": [
+      "Margarita Ribas Groeger",
+      "José A. Ramos",
+      "Solivia Márquez"
+    ],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "Spanish"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Related Resources | In-class Activities"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-702-spanish-ii-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-702-spanish-ii-spring-2004/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21g-702-spanish-ii-spring-2004/pages/related-resources/"
+      },
+      {
+        "title": "In-class Activities",
+        "url": "https://ocw.mit.edu/courses/21g-702-spanish-ii-spring-2004/pages/in-class-activities/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-702-spanish-ii-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-702-spanish-ii-spring-2004/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21g-702-spanish-ii-spring-2004/pages/related-resources/"
+    },
+    {
+      "title": "In-class Activities",
+      "url": "https://ocw.mit.edu/courses/21g-702-spanish-ii-spring-2004/pages/in-class-activities/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Spanish II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-21g-505-kanji-learning-any-time-any-place-for-japanese-v-spring-2022/",
+  "final_url": "https://ocw.mit.edu/courses/res-21g-505-kanji-learning-any-time-any-place-for-japanese-v-spring-2022/",
+  "extracted_at": "2026-11-21T23:05:31.849165+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "Kanji Learning Any Time, Any Place for Japanese V",
+    "course_number": "RES.21G-505",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2022",
+    "level": "Undergraduate",
+    "description": "This resource aims to enhance students’ learning of kanji by providing a series of video lectures that cover the kanji characters in Tobira lessons 1–5. The video lectures not only teach how to write kanji but also provide stories behind the kanji characters.Show more This resource aims to enhance students’ learning of kanji by providing a series of video lectures that cover the kanji characters in Tobira lessons 1–5. The video lectures not only teach how to write kanji but also provide stories behind the kanji characters.Show less",
+    "instructors": [
+      "Dr. Takako Aikawa",
+      "Dr. Meghan Perdue"
+    ],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "Japanese"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Kanji Video Lectures"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/res-21g-505-kanji-learning-any-time-any-place-for-japanese-v-spring-2022/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-21g-505-kanji-learning-any-time-any-place-for-japanese-v-spring-2022/pages/insturctor-insights/"
+      },
+      {
+        "title": "Kanji Video Lectures",
+        "url": "https://ocw.mit.edu/courses/res-21g-505-kanji-learning-any-time-any-place-for-japanese-v-spring-2022/video_galleries/kanji-video-lectures/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/res-21g-505-kanji-learning-any-time-any-place-for-japanese-v-spring-2022/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-21g-505-kanji-learning-any-time-any-place-for-japanese-v-spring-2022/pages/insturctor-insights/"
+    },
+    {
+      "title": "Kanji Video Lectures",
+      "url": "https://ocw.mit.edu/courses/res-21g-505-kanji-learning-any-time-any-place-for-japanese-v-spring-2022/video_galleries/kanji-video-lectures/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Kanji Learning Any Time, Any Place for Japanese V",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

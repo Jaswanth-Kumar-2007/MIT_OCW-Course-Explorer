@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-953-comparative-land-use-and-transportation-planning-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/11-953-comparative-land-use-and-transportation-planning-spring-2006/",
+  "extracted_at": "2026-11-21T17:52:32.615073+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Comparative Land Use and Transportation Planning",
+    "course_number": "11.953",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This course focuses on the land use-transportation “interaction space” in metropolitan settings. The course aims to develop an understanding of relevant theories and analytical techniques, through the exploration of various cases drawn from different parts of the world. The course begins with an overview of …Show more This course focuses on the land use-transportation “interaction space” in metropolitan settings. The course aims to develop an understanding of relevant theories and analytical techniques, through the exploration of various cases drawn from different parts of the world. The course begins with an overview of the role of transportation in patterns of urban development and metropolitan growth. It introduces the concept of accessibility and related issues of individual and firm travel demand. Later in the semester, students will explore the influence of the metropolitan built environment on travel behavior and the role of transportation on metropolitan land development. The course will conclude with an examination of the implications of the land use-transportation interaction space for metropolitan futures, and our abilities to forecast them.Show less",
+    "instructors": [],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Social Science",
+      "Urban Studies",
+      "Regional Planning",
+      "Transportation Planning",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-953-comparative-land-use-and-transportation-planning-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-953-comparative-land-use-and-transportation-planning-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-953-comparative-land-use-and-transportation-planning-spring-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-953-comparative-land-use-and-transportation-planning-spring-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-953-comparative-land-use-and-transportation-planning-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-953-comparative-land-use-and-transportation-planning-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-953-comparative-land-use-and-transportation-planning-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-953-comparative-land-use-and-transportation-planning-spring-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Comparative Land Use and Transportation Planning",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

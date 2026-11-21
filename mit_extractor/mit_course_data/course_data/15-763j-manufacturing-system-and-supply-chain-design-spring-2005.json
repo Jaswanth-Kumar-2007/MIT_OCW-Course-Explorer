@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/",
+  "extracted_at": "2026-11-21T18:16:14.359096+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering",
+    "Institute_for_Data_SYstems_and_SOciety",
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Manufacturing System and Supply Chain Design",
+    "course_number": "15.763J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "15.763J focuses on decision making for system design, as it arises in manufacturing systems and supply chains. Students are exposed to frameworks and models for structuring the key issues and trade-offs. The class presents and discusses new opportunities, issues and concepts introduced by the internet and e-commerce. …Show more 15.763J focuses on decision making for system design, as it arises in manufacturing systems and supply chains. Students are exposed to frameworks and models for structuring the key issues and trade-offs. The class presents and discusses new opportunities, issues and concepts introduced by the internet and e-commerce. It also introduces various models, methods and software tools for logistics network design, capacity planning and flexibility, make-buy, and integration with product development. Industry applications and cases illustrate concepts and challenges. The class is recommended for anyone concentrating in Operations Management, and is a second half-term subject.Show less",
+    "instructors": [
+      "Prof. David Simchi-Levi",
+      "Prof. Stephen Graves"
+    ],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Institute_for_Data_SYstems_and_SOciety",
+      "SLoan_School_of_Management",
+      "Sloan School of Management",
+      "Civil and Environmental Engineering",
+      "Institute for Data, Systems, and Society"
+    ],
+    "topics": [
+      "Business",
+      "Operations Management",
+      "Supply Chain Management"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Recitations | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Manufacturing System and Supply Chain Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

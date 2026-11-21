@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-297-special-problems-in-architecture-studies-fall-2000/",
+  "final_url": "https://ocw.mit.edu/courses/4-297-special-problems-in-architecture-studies-fall-2000/",
+  "extracted_at": "2026-11-21T20:56:42.248707+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Special Problems in Architecture Studies",
+    "course_number": "4.297",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2000",
+    "level": "Graduate",
+    "description": "The course investigates e-Learning systems from a business, policy, technical and legal perspective. The issues presented will be tackled by discussion of the design and structure of the various example systems. The connection between information architectures and the physical workplace of the users will also be …Show more The course investigates e-Learning systems from a business, policy, technical and legal perspective. The issues presented will be tackled by discussion of the design and structure of the various example systems. The connection between information architectures and the physical workplace of the users will also be examined. The course will be comprised of readings, discussions, guest speakers and group design sessions. Laboratory sessions will be focused on implementation tools and opportunities to create one’s own working prototypes. Students will learn to describe information architectures using the Unified Modeling Language (used to specify, design and structure web applications) and XML (to designate meaningful content).Show less",
+    "instructors": [
+      "Daniel Greenwood",
+      "Prof. William Mitchell"
+    ],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Environmental Design",
+      "Media Studies",
+      "Digital Media",
+      "Teaching and Education",
+      "Educational Technology"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Labs | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-297-special-problems-in-architecture-studies-fall-2000/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-297-special-problems-in-architecture-studies-fall-2000/pages/readings/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/4-297-special-problems-in-architecture-studies-fall-2000/pages/labs/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-297-special-problems-in-architecture-studies-fall-2000/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/4-297-special-problems-in-architecture-studies-fall-2000/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-297-special-problems-in-architecture-studies-fall-2000/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-297-special-problems-in-architecture-studies-fall-2000/pages/readings/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/4-297-special-problems-in-architecture-studies-fall-2000/pages/labs/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-297-special-problems-in-architecture-studies-fall-2000/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/4-297-special-problems-in-architecture-studies-fall-2000/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Special Problems in Architecture Studies",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

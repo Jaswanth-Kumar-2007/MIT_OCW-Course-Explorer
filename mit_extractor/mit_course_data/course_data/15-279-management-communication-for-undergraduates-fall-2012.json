@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/",
+  "extracted_at": "2026-11-21T18:10:19.395741+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Management Communication for Undergraduates",
+    "course_number": "15.279",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "The goal of this course is to help students learn to communicate strategically within a professional setting. Students are asked to analyze their intended audience, the purpose of their communication, and the context in which they are operating before developing the message. The course focuses specifically on improving …Show more The goal of this course is to help students learn to communicate strategically within a professional setting. Students are asked to analyze their intended audience, the purpose of their communication, and the context in which they are operating before developing the message. The course focuses specifically on improving students’ ability to write, speak, work in a team, and communicate across cultures in their roles as future managers.Show less",
+    "instructors": [
+      "Dr. Lori Breslow",
+      "Dr. Terence Heagney"
+    ],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Leadership",
+      "Management"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Notes | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/15-279-management-communication-for-undergraduates-fall-2012/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Management Communication for Undergraduates",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-107-march-portfolio-seminar-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/4-107-march-portfolio-seminar-fall-2003/",
+  "extracted_at": "2026-11-21T20:48:42.079842+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "MArch Portfolio Seminar",
+    "course_number": "4.107",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "The aim of the Portfolio Seminar is to assist in developing a critical position in relationship to their design work. By engaging multiple forms of representation, written and visual, students will explore methods that facilitate describing and representing their design work. Through a critical assessment of their …Show more The aim of the Portfolio Seminar is to assist in developing a critical position in relationship to their design work. By engaging multiple forms of representation, written and visual, students will explore methods that facilitate describing and representing their design work. Through a critical assessment of their existing portfolios, students will first be challenged to articulate design theses and interests in their past projects. Different mediums of representation will then be studied in order to hone an understanding of the relationship between form and content, and more specifically, the understanding of particular modes of representation as different filters through which their work can be read. Some of the questions that will be addressed are: How does one go about describing an image? How does one theorize representation? How does one articulate a design thesis in writing verses visual media? How can the two interact to enhance each other? How do different media, printed verses web publishing, affect the representation of work? How is your work best communicated? Show less",
+    "instructors": [
+      "Prof. Mark Jarzombek",
+      "Prof. Meejin Yoon"
+    ],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Architectural History and Criticism"
+    ],
+    "learning_resource_types": [
+      "Design Assignments with Examples Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Portfolios"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-107-march-portfolio-seminar-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-107-march-portfolio-seminar-fall-2003/pages/assignments/"
+      },
+      {
+        "title": "Portfolios",
+        "url": "https://ocw.mit.edu/courses/4-107-march-portfolio-seminar-fall-2003/pages/portfolios/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-107-march-portfolio-seminar-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-107-march-portfolio-seminar-fall-2003/pages/assignments/"
+    },
+    {
+      "title": "Portfolios",
+      "url": "https://ocw.mit.edu/courses/4-107-march-portfolio-seminar-fall-2003/pages/portfolios/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "MArch Portfolio Seminar",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/",
+  "final_url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/",
+  "extracted_at": "2026-11-21T23:07:36.903377+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Cosmic Origin of the Chemical Elements",
+    "course_number": "RES.8-007",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2019",
+    "level": "Undergraduate",
+    "description": "Everything around us is made from different chemical elements: carbon, silicon, iron, and all the other elements from the Periodic Table. The lighter elements were mostly produced in the Big Bang, but the rest were (and are) formed within stars and in the explosions of supernovae. In this series of short lecture …Show more Everything around us is made from different chemical elements: carbon, silicon, iron, and all the other elements from the Periodic Table. The lighter elements were mostly produced in the Big Bang, but the rest were (and are) formed within stars and in the explosions of supernovae. In this series of short lecture videos, created to accompany her book Searching for the Oldest Stars: Ancient Relics from the Early Universe (Princeton University Press, 2019), Professor Anna Frebel reveals the secrets of stardust and explains the cosmic origin of the elements.Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Chemistry",
+      "Organic Chemistry",
+      "Physics",
+      "Astrophysics"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Videos Podcasts"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Instructor Insights | Videos | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/instructor-insights/"
+      },
+      {
+        "title": "Videos",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/"
+      },
+      {
+        "title": "1: Introduction and Overview",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode1/"
+      },
+      {
+        "title": "2: What the Universe is Made Of",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode2/"
+      },
+      {
+        "title": "3: Early Chemical Evolution",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode3/"
+      },
+      {
+        "title": "4: The First Chemical Enrichment Events",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode4/"
+      },
+      {
+        "title": "5: Stellar Archaeology",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode5/"
+      },
+      {
+        "title": "6: Element Production (Fusion)—Part 1",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode6/"
+      },
+      {
+        "title": "7: Element Production (Fusion)—Part 2",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode7/"
+      },
+      {
+        "title": "8: Spectroscopy",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode8/"
+      },
+      {
+        "title": "9: Formation of the Heaviest Elements",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode9/"
+      },
+      {
+        "title": "10: Telescopes and Observing",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode10/"
+      },
+      {
+        "title": "11: Summary",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode11/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/relatedresources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/instructor-insights/"
+    },
+    {
+      "title": "Videos",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/"
+    },
+    {
+      "title": "1: Introduction and Overview",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode1/"
+    },
+    {
+      "title": "2: What the Universe is Made Of",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode2/"
+    },
+    {
+      "title": "3: Early Chemical Evolution",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode3/"
+    },
+    {
+      "title": "4: The First Chemical Enrichment Events",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode4/"
+    },
+    {
+      "title": "5: Stellar Archaeology",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode5/"
+    },
+    {
+      "title": "6: Element Production (Fusion)—Part 1",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode6/"
+    },
+    {
+      "title": "7: Element Production (Fusion)—Part 2",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode7/"
+    },
+    {
+      "title": "8: Spectroscopy",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode8/"
+    },
+    {
+      "title": "9: Formation of the Heaviest Elements",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode9/"
+    },
+    {
+      "title": "10: Telescopes and Observing",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode10/"
+    },
+    {
+      "title": "11: Summary",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/videos/episode11/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/res-8-007-cosmic-origin-of-the-chemical-elements-fall-2019/pages/relatedresources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Cosmic Origin of the Chemical Elements",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

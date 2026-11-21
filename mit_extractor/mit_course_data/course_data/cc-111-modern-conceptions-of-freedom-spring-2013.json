@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/cc-111-modern-conceptions-of-freedom-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/cc-111-modern-conceptions-of-freedom-spring-2013/",
+  "extracted_at": "2026-11-21T22:28:00.454786+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Concourse"
+  ],
+  "course_information": {
+    "title": "Modern Conceptions of Freedom",
+    "course_number": "CC.111",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "This course examines the modern definition of freedom, and the obligations that people accept in honoring it. It investigates how these obligations are captured in the principles of our political associations. This course also studies how the centrality of freedom plays out in the political thought of such authors as …Show more This course examines the modern definition of freedom, and the obligations that people accept in honoring it. It investigates how these obligations are captured in the principles of our political associations. This course also studies how the centrality of freedom plays out in the political thought of such authors as Hobbes, Locke, Rousseau, Burke and Montesquieu, as well as debating which notions of freedom inspire and sustain the American experiment by careful reading of the documents and arguments of the founding of the United States. This course is part of the Concourse program at MIT. Show less",
+    "instructors": [],
+    "departments": [
+      "Concourse"
+    ],
+    "topics": [
+      "Humanities",
+      "Philosophy",
+      "Political Philosophy"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Study Questions"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/cc-111-modern-conceptions-of-freedom-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/cc-111-modern-conceptions-of-freedom-spring-2013/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/cc-111-modern-conceptions-of-freedom-spring-2013/pages/assignments/"
+      },
+      {
+        "title": "Study Questions",
+        "url": "https://ocw.mit.edu/courses/cc-111-modern-conceptions-of-freedom-spring-2013/pages/study-questions/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/cc-111-modern-conceptions-of-freedom-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/cc-111-modern-conceptions-of-freedom-spring-2013/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/cc-111-modern-conceptions-of-freedom-spring-2013/pages/assignments/"
+    },
+    {
+      "title": "Study Questions",
+      "url": "https://ocw.mit.edu/courses/cc-111-modern-conceptions-of-freedom-spring-2013/pages/study-questions/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Modern Conceptions of Freedom",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

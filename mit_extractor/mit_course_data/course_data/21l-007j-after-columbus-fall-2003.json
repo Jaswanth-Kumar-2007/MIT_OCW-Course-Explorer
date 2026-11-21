@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-007j-after-columbus-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/21l-007j-after-columbus-fall-2003/",
+  "extracted_at": "2026-11-21T19:45:28.811800+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages",
+    "Literature"
+  ],
+  "course_information": {
+    "title": "After Columbus",
+    "course_number": "21L.007J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Undergraduate",
+    "description": "Sometime after 1492, the concept of the New World or America came into being, and this concept appeared differently - as an experience or an idea - for different people and in different places. This semester, we will read three groups of texts: first, participant accounts of contact between native Americans and French …Show more Sometime after 1492, the concept of the New World or America came into being, and this concept appeared differently - as an experience or an idea - for different people and in different places. This semester, we will read three groups of texts: first, participant accounts of contact between native Americans and French or English speaking Europeans, both in North America and in the Caribbean and Brazil; second, transformations of these documents into literary works by contemporaries; third, modern texts which take these earlier materials as a point of departure for rethinking the experience and aftermath of contact. The reading will allow us to compare perspectives across time and space, across the cultural geographies of religion, nation and ethnicity, and finally across a range of genres - reports, captivity narratives, essays, novels, poetry, drama, and film. Some of the earlier authors we will read are Michel Montaigne, William Shakespeare, Jean de Léry, Daniel Defoe and Mary Rowlandson; more recent authors include Derek Walcott, and J. M. Coetzee.Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Literature",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "American Literature",
+      "Comparative Literature",
+      "International Literature"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-007j-after-columbus-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-007j-after-columbus-fall-2003/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-007j-after-columbus-fall-2003/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-007j-after-columbus-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-007j-after-columbus-fall-2003/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-007j-after-columbus-fall-2003/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "After Columbus",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

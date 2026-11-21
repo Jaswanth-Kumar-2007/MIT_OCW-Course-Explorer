@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-902-astrophysics-ii-fall-2023/",
+  "final_url": "https://ocw.mit.edu/courses/8-902-astrophysics-ii-fall-2023/",
+  "extracted_at": "2026-11-21T22:16:49.431601+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Astrophysics II",
+    "course_number": "8.902",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2023",
+    "level": "Graduate",
+    "description": "This course broadly covers galactic dynamics and large-scale structure in the universe. Major topics include: galaxies, cosmology, structure formation, cosmic microwave background, Big Bang nucleosynthesis, and thermal history of the universe.",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Astrophysics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Problem Sets | Numerical Project"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-902-astrophysics-ii-fall-2023/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/8-902-astrophysics-ii-fall-2023/lists/lecture-notes/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/8-902-astrophysics-ii-fall-2023/lists/problem-sets/"
+      },
+      {
+        "title": "Numerical Project",
+        "url": "https://ocw.mit.edu/courses/8-902-astrophysics-ii-fall-2023/pages/numerical-project/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-902-astrophysics-ii-fall-2023/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/8-902-astrophysics-ii-fall-2023/lists/lecture-notes/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/8-902-astrophysics-ii-fall-2023/lists/problem-sets/"
+    },
+    {
+      "title": "Numerical Project",
+      "url": "https://ocw.mit.edu/courses/8-902-astrophysics-ii-fall-2023/pages/numerical-project/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Astrophysics II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

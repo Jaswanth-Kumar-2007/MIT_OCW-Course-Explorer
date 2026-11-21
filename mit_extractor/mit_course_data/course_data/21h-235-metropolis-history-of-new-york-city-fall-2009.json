@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-235-metropolis-history-of-new-york-city-fall-2009/",
+  "final_url": "https://ocw.mit.edu/courses/21h-235-metropolis-history-of-new-york-city-fall-2009/",
+  "extracted_at": "2026-11-21T19:31:24.689306+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "Metropolis: History of New York City",
+    "course_number": "21H.235",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "Hitherto it had gone by the original Indian name Manna-hatta, or as some still have it, ‘The Manhattoes’; but this was now decried as savage and heathenish… At length, when the council was almost in despair, a burgher, remarkable for the size and squareness of his head, proposed that they should …Show more Hitherto it had gone by the original Indian name Manna-hatta, or as some still have it, ‘The Manhattoes’; but this was now decried as savage and heathenish… At length, when the council was almost in despair, a burgher, remarkable for the size and squareness of his head, proposed that they should call it New-Amsterdam. The proposition took every body by surprise; it was so striking, so apposite, so ingenious. The name was adopted by acclamation, and New-Amsterdam the metropolis was thenceforth called. —Washington Irving, 1808 In less tongue-in-cheek style, this course examines the evolution of New York City from 1607 to the present. The readings focus on the city’s social and physical histories, and the class discussions compare New York’s development to patterns in other cities. Show less",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "American History",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Urban Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-235-metropolis-history-of-new-york-city-fall-2009/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-235-metropolis-history-of-new-york-city-fall-2009/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-235-metropolis-history-of-new-york-city-fall-2009/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-235-metropolis-history-of-new-york-city-fall-2009/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-235-metropolis-history-of-new-york-city-fall-2009/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-235-metropolis-history-of-new-york-city-fall-2009/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Metropolis: History of New York City",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

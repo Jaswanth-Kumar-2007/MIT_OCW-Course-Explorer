@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-590-biomedical-engineering-seminar-series-developing-professional-skills-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/hst-590-biomedical-engineering-seminar-series-developing-professional-skills-fall-2006/",
+  "extracted_at": "2026-11-21T22:50:28.172598+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Biomedical Engineering Seminar Series: Developing Professional Skills",
+    "course_number": "HST.590",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This course consists of a series of seminars focused on the development of professional skills. Each semester focuses on a different topic, resulting in a repeating cycle that covers medical ethics, responsible conduct of research, written and oral technical communication, and translational issues. Material and …Show more This course consists of a series of seminars focused on the development of professional skills. Each semester focuses on a different topic, resulting in a repeating cycle that covers medical ethics, responsible conduct of research, written and oral technical communication, and translational issues. Material and activities include guest lectures, case studies, interactive small group discussions, and role-playing simulations.Show less",
+    "instructors": [],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Academic Writing",
+      "Philosophy",
+      "Ethics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/hst-590-biomedical-engineering-seminar-series-developing-professional-skills-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/hst-590-biomedical-engineering-seminar-series-developing-professional-skills-fall-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/hst-590-biomedical-engineering-seminar-series-developing-professional-skills-fall-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/hst-590-biomedical-engineering-seminar-series-developing-professional-skills-fall-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/hst-590-biomedical-engineering-seminar-series-developing-professional-skills-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/hst-590-biomedical-engineering-seminar-series-developing-professional-skills-fall-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/hst-590-biomedical-engineering-seminar-series-developing-professional-skills-fall-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/hst-590-biomedical-engineering-seminar-series-developing-professional-skills-fall-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Biomedical Engineering Seminar Series: Developing Professional Skills",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

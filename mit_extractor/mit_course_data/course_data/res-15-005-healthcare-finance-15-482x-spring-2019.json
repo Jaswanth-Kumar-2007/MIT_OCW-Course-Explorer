@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-15-005-healthcare-finance-15-482x-spring-2019/",
+  "final_url": "https://ocw.mit.edu/courses/res-15-005-healthcare-finance-15-482x-spring-2019/",
+  "extracted_at": "2026-11-21T23:03:56.315552+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Healthcare Finance (15.482x)",
+    "course_number": "RES.15-005",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2019",
+    "level": "Graduate",
+    "description": "Healthcare Finance (15.482x) provides students with the background, resources, and framework to influence the healthcare industry. Topics include applying financial techniques such as portfolio theory, securitization, and option pricing to biomedical contexts to develop more efficient funding structures to reduce …Show more Healthcare Finance (15.482x) provides students with the background, resources, and framework to influence the healthcare industry. Topics include applying financial techniques such as portfolio theory, securitization, and option pricing to biomedical contexts to develop more efficient funding structures to reduce financial risks, lower the cost of capital, and bring more life-saving therapies to patients faster. As part of the Open Learning Library, this course is free to use. You have the option to sign up and enroll if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Finance",
+      "Health Care Management",
+      "Management"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Instructor Insights"
+      }
+    ],
+    "links": [
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-15-005-healthcare-finance-15-482x-spring-2019/pages/instructor-insights/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-15-005-healthcare-finance-15-482x-spring-2019/pages/instructor-insights/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Healthcare Finance (15.482x)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

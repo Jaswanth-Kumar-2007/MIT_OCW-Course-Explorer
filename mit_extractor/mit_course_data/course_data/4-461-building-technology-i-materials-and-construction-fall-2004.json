@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-461-building-technology-i-materials-and-construction-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/4-461-building-technology-i-materials-and-construction-fall-2004/",
+  "extracted_at": "2026-11-21T20:58:42.302217+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Building Technology I: Materials and Construction",
+    "course_number": "4.461",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This course offers an introduction to the history, theory, and construction of basic structural systems as well as an introduction to energy issues in buildings. It emphasizes basic systematic and elemental behavior, principles of structural behavior, and analysis of individual structural elements and strategies for …Show more This course offers an introduction to the history, theory, and construction of basic structural systems as well as an introduction to energy issues in buildings. It emphasizes basic systematic and elemental behavior, principles of structural behavior, and analysis of individual structural elements and strategies for load carrying. The course also introduces fundamental energy topics including thermodynamics, psychrometrics, and comfort. It is a required class for M. Arch. students.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Engineering",
+      "Civil Engineering",
+      "Structural Engineering",
+      "Materials Science and Engineering",
+      "Fine Arts",
+      "Architecture",
+      "Architectural Engineering"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Tools | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-461-building-technology-i-materials-and-construction-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-461-building-technology-i-materials-and-construction-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/4-461-building-technology-i-materials-and-construction-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/4-461-building-technology-i-materials-and-construction-fall-2004/pages/tools/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/4-461-building-technology-i-materials-and-construction-fall-2004/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-461-building-technology-i-materials-and-construction-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-461-building-technology-i-materials-and-construction-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/4-461-building-technology-i-materials-and-construction-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/4-461-building-technology-i-materials-and-construction-fall-2004/pages/tools/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/4-461-building-technology-i-materials-and-construction-fall-2004/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Building Technology I: Materials and Construction",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

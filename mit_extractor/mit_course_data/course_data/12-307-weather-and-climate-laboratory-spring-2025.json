@@ -1,0 +1,71 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2025/",
+  "final_url": "https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2025/",
+  "extracted_at": "2026-11-21T17:56:14.900654+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Weather and Climate Laboratory",
+    "course_number": "12.307",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2025",
+    "level": "Undergraduate",
+    "description": "This course engages students in projects involving rotating tank laboratory experiments, analysis of data on the sphere, and report writing and presentation. Project themes explore fundamentals of climate science and make contact points with major contemporary environmental challenges facing mankind. Topics include …Show more This course engages students in projects involving rotating tank laboratory experiments, analysis of data on the sphere, and report writing and presentation. Project themes explore fundamentals of climate science and make contact points with major contemporary environmental challenges facing mankind. Topics include heat and moisture transport in the atmosphere; weather and weather extremes; aerosols, dust, and atmospheric pollution; and ocean circulation and transport and plastics in the ocean. Students gain practical experience in interpreting noisy, imperfect datasets and develop essential skills in both written and oral scientific communication.Show less",
+    "instructors": [
+      "Prof. Talia Tamarin-Brodsky",
+      "Prof. John Marshall"
+    ],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Atmospheric Science",
+      "Climate Studies",
+      "Oceanography"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Weather and Climate Laboratory",
+        "url": "https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2025/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Weather and Climate Laboratory",
+      "url": "https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2025/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Weather and Climate Laboratory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-s950-emotions-and-politics-fall-2018/",
+  "final_url": "https://ocw.mit.edu/courses/17-s950-emotions-and-politics-fall-2018/",
+  "extracted_at": "2026-11-21T18:38:05.476576+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Emotions and Politics",
+    "course_number": "17.S950",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2018",
+    "level": "Graduate",
+    "description": "This course is premised on the belief that emotions are a fundamental part of human nature. Accordingly, understanding emotions and incorporating emotions into our research can help us better explain variation in important political phenomena. Research on emotions and how emotions can influence decision-making has …Show more This course is premised on the belief that emotions are a fundamental part of human nature. Accordingly, understanding emotions and incorporating emotions into our research can help us better explain variation in important political phenomena. Research on emotions and how emotions can influence decision-making has dramatically increased over the past two decades. This class aims to pick up on new findings from psychology and other disciplines and marshal this knowledge toward the most important issues of political science.Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science",
+      "Political Science",
+      "Psychology"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus and Calendar | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus and Calendar",
+        "url": "https://ocw.mit.edu/courses/17-s950-emotions-and-politics-fall-2018/pages/syllabus-and-calendar/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-s950-emotions-and-politics-fall-2018/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-s950-emotions-and-politics-fall-2018/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus and Calendar",
+      "url": "https://ocw.mit.edu/courses/17-s950-emotions-and-politics-fall-2018/pages/syllabus-and-calendar/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-s950-emotions-and-politics-fall-2018/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-s950-emotions-and-politics-fall-2018/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Emotions and Politics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

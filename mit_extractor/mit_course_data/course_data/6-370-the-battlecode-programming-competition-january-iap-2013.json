@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-370-the-battlecode-programming-competition-january-iap-2013/",
+  "final_url": "https://ocw.mit.edu/courses/6-370-the-battlecode-programming-competition-january-iap-2013/",
+  "extracted_at": "2026-11-21T21:26:40.659528+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "The Battlecode Programming Competition",
+    "course_number": "6.370",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "This course is conducted as an artificial intelligence programming contest in Java. Students work in teams to program virtual robots to play Battlecode, a real-time strategy game. Optional lectures are provided on topics and programming practices relevant to the game, and students learn and improve their programming …Show more This course is conducted as an artificial intelligence programming contest in Java. Students work in teams to program virtual robots to play Battlecode, a real-time strategy game. Optional lectures are provided on topics and programming practices relevant to the game, and students learn and improve their programming skills experientially. The competition culminates in a live Battlecode tournament. This course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month. Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Programming Languages",
+      "Fine Arts",
+      "Game Design"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Videos | Specs and Software"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-370-the-battlecode-programming-competition-january-iap-2013/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/6-370-the-battlecode-programming-competition-january-iap-2013/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Specs and Software",
+        "url": "https://ocw.mit.edu/courses/6-370-the-battlecode-programming-competition-january-iap-2013/pages/specs-and-software/specs-and-software/"
+      },
+      {
+        "title": "Gameplay Specs",
+        "url": "https://ocw.mit.edu/courses/6-370-the-battlecode-programming-competition-january-iap-2013/pages/specs-and-software/battlecode-2013-gameplay-specs/"
+      },
+      {
+        "title": "Software",
+        "url": "https://ocw.mit.edu/courses/6-370-the-battlecode-programming-competition-january-iap-2013/pages/specs-and-software/battlecode-2013-software/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-370-the-battlecode-programming-competition-january-iap-2013/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/6-370-the-battlecode-programming-competition-january-iap-2013/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Specs and Software",
+      "url": "https://ocw.mit.edu/courses/6-370-the-battlecode-programming-competition-january-iap-2013/pages/specs-and-software/specs-and-software/"
+    },
+    {
+      "title": "Gameplay Specs",
+      "url": "https://ocw.mit.edu/courses/6-370-the-battlecode-programming-competition-january-iap-2013/pages/specs-and-software/battlecode-2013-gameplay-specs/"
+    },
+    {
+      "title": "Software",
+      "url": "https://ocw.mit.edu/courses/6-370-the-battlecode-programming-competition-january-iap-2013/pages/specs-and-software/battlecode-2013-software/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Battlecode Programming Competition",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

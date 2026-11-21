@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-21g-3001-teaching-la-princesse-de-cleves-fall-2023/",
+  "final_url": "https://ocw.mit.edu/courses/res-21g-3001-teaching-la-princesse-de-cleves-fall-2023/",
+  "extracted_at": "2026-11-21T23:05:19.771365+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "Teaching La Princesse de Clèves",
+    "course_number": "RES.21G",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2023",
+    "level": "NA",
+    "description": "This website has been designed to offer strategies for teaching this seminal work to intermediate-level college students in a way that is dynamic, engaging, and perhaps most importantly highlights the connection between Madame de Lafayette’s seventeenth-century work La Princesse de Clèves and the contemporary social …Show more This website has been designed to offer strategies for teaching this seminal work to intermediate-level college students in a way that is dynamic, engaging, and perhaps most importantly highlights the connection between Madame de Lafayette’s seventeenth-century work La Princesse de Clèves and the contemporary social concerns of young people in today’s world. There was a recent heated debate in France about the modern relevance of this literary text that began when Nicolas Sarkozy suggested that the study of this text was useless. His comments incited fervent discussion in French academic, artistic, and political circles. The compelling history of the text, along with its importance in contemporary French society and culture, makes the study of this work highly relevant for students. The La Princesse de Clèves website is published under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA) International license. Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "French",
+      "Literature",
+      "International Literature"
+    ],
+    "learning_resource_types": [
+      "Image Gallery Multiple Assignment Types Other Video"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Teaching La Princesse de Clèves",
+        "url": "https://ocw.mit.edu/courses/res-21g-3001-teaching-la-princesse-de-cleves-fall-2023/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Teaching La Princesse de Clèves",
+      "url": "https://ocw.mit.edu/courses/res-21g-3001-teaching-la-princesse-de-cleves-fall-2023/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Teaching La Princesse de Clèves",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

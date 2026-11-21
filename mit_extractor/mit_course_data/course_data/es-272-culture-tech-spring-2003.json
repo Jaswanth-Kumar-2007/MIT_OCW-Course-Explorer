@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/",
+  "extracted_at": "2026-11-21T22:40:28.795391+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Experimental_Study_Group"
+  ],
+  "course_information": {
+    "title": "Culture Tech",
+    "course_number": "ES.272",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Undergraduate",
+    "description": "This class is divided into a series of sections or “modules”, each of which concentrates on a particular large technology-related topic in a cultural context. The class will start with a four-week module on Samurai Swords and Blacksmithing, followed by smaller units on Chinese Cooking, the Invention of …Show more This class is divided into a series of sections or “modules”, each of which concentrates on a particular large technology-related topic in a cultural context. The class will start with a four-week module on Samurai Swords and Blacksmithing, followed by smaller units on Chinese Cooking, the Invention of Clocks, and Andean Weaving, and end with a four-week module on Automobiles and Engines. In addition, there will be a series of hands-on projects that tie theory and practice together. The class discussions range across anthropology, history, and individual development, emphasizing recurring themes, such as the interaction between technology and culture and the relation between “skill” knowledge and “craft” knowledge. Culture Tech evolved from a more extensive, two-semester course which formed the centerpiece of the Integrated Studies Program at MIT. For 13 years, ISP was an alternative first-year program combining humanities, physics, learning-by-doing, and weekly luncheons. Culture Tech represents the core principles of ISP distilled into a 6-unit seminar. Although many collections of topics have been used over the years, the modules presented here are a representative sequence. Show less",
+    "instructors": [
+      "James Rising",
+      "Amilio Aviles"
+    ],
+    "departments": [
+      "Experimental_Study_Group",
+      "Experimental Study Group"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Digital Media",
+      "Humanities",
+      "History",
+      "History of Science and Technology",
+      "Social Science",
+      "Anthropology"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Samurai Swords | Chinese Cooking | Clocks and Longitude | Andean Textiles | U.S. Cars and Engines"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Samurai Swords",
+        "url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/pages/samurai-swords/"
+      },
+      {
+        "title": "Chinese Cooking",
+        "url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/pages/chinese-cooking/"
+      },
+      {
+        "title": "Clocks and Longitude",
+        "url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/pages/clocks-and-longitude/"
+      },
+      {
+        "title": "Andean Textiles",
+        "url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/pages/andean-textiles/"
+      },
+      {
+        "title": "U.S. Cars and Engines",
+        "url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/pages/u-s--cars-and-engines/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Samurai Swords",
+      "url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/pages/samurai-swords/"
+    },
+    {
+      "title": "Chinese Cooking",
+      "url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/pages/chinese-cooking/"
+    },
+    {
+      "title": "Clocks and Longitude",
+      "url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/pages/clocks-and-longitude/"
+    },
+    {
+      "title": "Andean Textiles",
+      "url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/pages/andean-textiles/"
+    },
+    {
+      "title": "U.S. Cars and Engines",
+      "url": "https://ocw.mit.edu/courses/es-272-culture-tech-spring-2003/pages/u-s--cars-and-engines/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Culture Tech",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

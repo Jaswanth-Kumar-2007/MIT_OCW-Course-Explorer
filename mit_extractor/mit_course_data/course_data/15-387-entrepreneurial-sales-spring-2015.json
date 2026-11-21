@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-387-entrepreneurial-sales-spring-2015/",
+  "final_url": "https://ocw.mit.edu/courses/15-387-entrepreneurial-sales-spring-2015/",
+  "extracted_at": "2026-11-21T18:12:45.457134+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Entrepreneurial Sales",
+    "course_number": "15.387",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2015",
+    "level": "Graduate",
+    "description": "This course outlines the practical and tactical ins and outs of how to sell technical products to a sophisticated marketplace. How to build and manage a sales force; building compensation systems for a sales force, assigning territories, resolving disputes, and dealing with channel conflicts. Focus on selling to …Show more This course outlines the practical and tactical ins and outs of how to sell technical products to a sophisticated marketplace. How to build and manage a sales force; building compensation systems for a sales force, assigning territories, resolving disputes, and dealing with channel conflicts. Focus on selling to customers, whether through a direct salesforce, a channel salesforce, or building an OEM relationship.Show less",
+    "instructors": [
+      "Lou Shipley",
+      "Kirk Arnold",
+      "Dennis Hoffman"
+    ],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Entrepreneurship",
+      "Management",
+      "Marketing"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes Media Assignments Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Case Assignments | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-387-entrepreneurial-sales-spring-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Case Assignments",
+        "url": "https://ocw.mit.edu/courses/15-387-entrepreneurial-sales-spring-2015/pages/readings-and-case-assignments/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-387-entrepreneurial-sales-spring-2015/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-387-entrepreneurial-sales-spring-2015/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-387-entrepreneurial-sales-spring-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Case Assignments",
+      "url": "https://ocw.mit.edu/courses/15-387-entrepreneurial-sales-spring-2015/pages/readings-and-case-assignments/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-387-entrepreneurial-sales-spring-2015/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-387-entrepreneurial-sales-spring-2015/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Entrepreneurial Sales",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

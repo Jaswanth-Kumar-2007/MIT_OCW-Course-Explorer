@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-015-introduction-to-media-studies-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/21l-015-introduction-to-media-studies-fall-2005/",
+  "extracted_at": "2026-11-21T19:45:58.167202+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Introduction to Media Studies",
+    "course_number": "21L.015",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "Introduction to Media Studies is designed for students who have grown up in a rapidly changing global multimedia environment and want to become more literate and critical consumers and producers of media. Through an interdisciplinary comparative and historical lens, the course defines “media” broadly as …Show more Introduction to Media Studies is designed for students who have grown up in a rapidly changing global multimedia environment and want to become more literate and critical consumers and producers of media. Through an interdisciplinary comparative and historical lens, the course defines “media” broadly as including oral, print, performance, photographic, broadcast, cinematic, and digital cultural forms and practices. The course looks at the nature of mediated communication, the functions of media, the history of transformations in media and the institutions that help define media’s place in society. This year’s course will focus on issues of network culture and media convergence, addressing such subjects as Intellectual Property, peer2peer authoring, blogging, and game modification.Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Humanities",
+      "Literature",
+      "Comparative Literature",
+      "Criticism",
+      "Social Science",
+      "Anthropology",
+      "Social Anthropology"
+    ],
+    "learning_resource_types": [
+      "Media Assignments Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-015-introduction-to-media-studies-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-015-introduction-to-media-studies-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-015-introduction-to-media-studies-fall-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-015-introduction-to-media-studies-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-015-introduction-to-media-studies-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-015-introduction-to-media-studies-fall-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Media Studies",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

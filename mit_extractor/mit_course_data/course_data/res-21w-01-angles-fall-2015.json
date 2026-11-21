@@ -1,0 +1,78 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-21w-01-angles-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/res-21w-01-angles-fall-2015/",
+  "extracted_at": "2026-11-21T23:05:46.906173+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Angles",
+    "course_number": "RES.21W",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "NA",
+    "description": "Angles is an annual online magazine of exemplary writing by MIT students. All of the works published in Angles since its first edition in 2008 were written by students in the introductory writing courses. These courses, designated as CI-HW (Communications-Intensive Humanities Writing) subjects, bring together students …Show more Angles is an annual online magazine of exemplary writing by MIT students. All of the works published in Angles since its first edition in 2008 were written by students in the introductory writing courses. These courses, designated as CI-HW (Communications-Intensive Humanities Writing) subjects, bring together students who love to write, students who struggle with writing, students who thrive in seminar-style classes, and students who just want a chance to develop their English skills. These students prosper together and produce some remarkable work. Angles has provided them with a public outlet for that work. It also provides the CI-HW instructors with material that inspires and guides their current students. In these classes, students learn to read more critically, to address specific audiences for particular purposes, to construct effective arguments and narratives, and to use and cite source material properly. Students in these courses write a great deal; they prewrite, write, revise, and edit their work for content, clarity, tone, and grammar and receive detailed feedback from instructors and classmates. Assigned readings are related to the thematic focus of each course, and are used as demonstrations of writing techniques. The pieces in Angles may be used as teaching tools and practical examples for other students and self-learners to emulate. You can find Angles Online. Show less",
+    "instructors": [
+      "Jared David Berezin",
+      "Louise Harrison Lepera",
+      "Lucy Marx",
+      "Karen Boiko",
+      "Dr. Cynthia Taft",
+      "Dr. Andrea Walsh",
+      "Jane Kokernak"
+    ],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Academic Writing",
+      "Creative Writing",
+      "Nonfiction Prose",
+      "Social Science",
+      "Communication"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Angles Archives"
+      }
+    ],
+    "links": [
+      {
+        "title": "Angles Archives",
+        "url": "https://ocw.mit.edu/courses/res-21w-01-angles-fall-2015/pages/angles-archives/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Angles Archives",
+      "url": "https://ocw.mit.edu/courses/res-21w-01-angles-fall-2015/pages/angles-archives/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Angles",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

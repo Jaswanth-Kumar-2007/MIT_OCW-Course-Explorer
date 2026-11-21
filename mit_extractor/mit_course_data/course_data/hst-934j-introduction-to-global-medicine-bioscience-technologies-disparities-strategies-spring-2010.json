@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-934j-introduction-to-global-medicine-bioscience-technologies-disparities-strategies-spring-2010/",
+  "final_url": "https://ocw.mit.edu/courses/hst-934j-introduction-to-global-medicine-bioscience-technologies-disparities-strategies-spring-2010/",
+  "extracted_at": "2026-11-21T22:51:31.323209+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology",
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Introduction to Global Medicine: Bioscience, Technologies, Disparities, Strategies",
+    "course_number": "HST.934J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2010",
+    "level": "Graduate",
+    "description": "This class provides a space for medical students and MD/PhD students, as well as HASTS (History, Anthropology, Science, Technology, and Society) PhD students to discuss social and ethical issues in the biosciences and biotechnologies as they are being developed. Discussions are with course faculty and with leading …Show more This class provides a space for medical students and MD/PhD students, as well as HASTS (History, Anthropology, Science, Technology, and Society) PhD students to discuss social and ethical issues in the biosciences and biotechnologies as they are being developed. Discussions are with course faculty and with leading figures in developing technologies such as George Daley or George Church in stem cell or genomics research, Bruce Walker or Pardis Sabeti in setting up laboratories in Africa, Paul Farmer and Partners in Health colleagues in building local support systems and first world quality care in Haiti, Peru, and Rwanda, and Amy Farber in building patient-centered therapeutic-outcome research for critical but “orphan” diseases. Goals include stimulating students to think about applying their learning in Boston to countries around the world, including using the experiences they have had in their home countries or research experience abroad. Goals also include a mix of patient-doctor care perspectives from medical anthropology, and moving upstream in the research chain to questions of how to move discoveries from basic research through the pipelines into clinical and bedside care.Show less",
+    "instructors": [
+      "Prof. Michael M.J. Fischer",
+      "Prof. Byron Good",
+      "Prof. Mary-Jo DelVecchio Good",
+      "Prof. David Jones"
+    ],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Science_Technology_and_Society",
+      "Health Sciences and Technology",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Biotechnology",
+      "Health and Medicine",
+      "Biomedicine",
+      "Public Health",
+      "Humanities",
+      "Philosophy",
+      "Ethics"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Lectures | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/hst-934j-introduction-to-global-medicine-bioscience-technologies-disparities-strategies-spring-2010/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Lectures",
+        "url": "https://ocw.mit.edu/courses/hst-934j-introduction-to-global-medicine-bioscience-technologies-disparities-strategies-spring-2010/pages/readings-and-lectures/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/hst-934j-introduction-to-global-medicine-bioscience-technologies-disparities-strategies-spring-2010/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/hst-934j-introduction-to-global-medicine-bioscience-technologies-disparities-strategies-spring-2010/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/hst-934j-introduction-to-global-medicine-bioscience-technologies-disparities-strategies-spring-2010/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Lectures",
+      "url": "https://ocw.mit.edu/courses/hst-934j-introduction-to-global-medicine-bioscience-technologies-disparities-strategies-spring-2010/pages/readings-and-lectures/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/hst-934j-introduction-to-global-medicine-bioscience-technologies-disparities-strategies-spring-2010/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/hst-934j-introduction-to-global-medicine-bioscience-technologies-disparities-strategies-spring-2010/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Introduction to Global Medicine: Bioscience, Technologies, Disparities, Strategies",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

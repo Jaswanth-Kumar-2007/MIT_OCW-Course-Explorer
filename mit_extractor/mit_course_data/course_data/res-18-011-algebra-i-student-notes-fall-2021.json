@@ -1,0 +1,68 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-18-011-algebra-i-student-notes-fall-2021/",
+  "final_url": "https://ocw.mit.edu/courses/res-18-011-algebra-i-student-notes-fall-2021/",
+  "extracted_at": "2026-11-21T23:04:42.699051+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Algebra I Student Notes",
+    "course_number": "RES.18-011",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2021",
+    "level": "NA",
+    "description": "Algebra I is the first semester of a year-long introduction to modern algebra. Algebra is a fundamental subject, used in many advanced math courses and with applications in computer science, chemistry, etc. The focus of this class is studying groups, linear algebra, and geometry in different forms. These notes, which …Show more Algebra I is the first semester of a year-long introduction to modern algebra. Algebra is a fundamental subject, used in many advanced math courses and with applications in computer science, chemistry, etc. The focus of this class is studying groups, linear algebra, and geometry in different forms. These notes, which were created by students in a recent on-campus 18.701 Algebra I class, are offered here to supplement the materials included in OCW’s version of 18.701. They have not been checked for accuracy by the instructors of that class or by other MIT faculty members. Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Algebra and Number Theory"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Student Notes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Student Notes",
+        "url": "https://ocw.mit.edu/courses/res-18-011-algebra-i-student-notes-fall-2021/pages/student-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Student Notes",
+      "url": "https://ocw.mit.edu/courses/res-18-011-algebra-i-student-notes-fall-2021/pages/student-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Algebra I Student Notes",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-189-multicore-programming-primer-january-iap-2007/",
+  "final_url": "https://ocw.mit.edu/courses/6-189-multicore-programming-primer-january-iap-2007/",
+  "extracted_at": "2026-11-21T21:22:57.271159+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Multicore Programming Primer",
+    "course_number": "6.189",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "The course serves as an introductory course in parallel programming. It offers a series of lectures on parallel programming concepts as well as a group project providing hands-on experience with parallel programming. The students will have the unique opportunity to use the cutting-edge PLAYSTATION 3 development …Show more The course serves as an introductory course in parallel programming. It offers a series of lectures on parallel programming concepts as well as a group project providing hands-on experience with parallel programming. The students will have the unique opportunity to use the cutting-edge PLAYSTATION 3 development platform as they learn how to design and implement exciting applications for multicore architectures. At the end of the course, students will have an understanding of: Fundamental design philosophies that multicore architectures address. Parallel programming philosophies and emerging best practices. This course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month. The course can be tailored to a normal semester time line. Acknowledgements The course instructors are extremely grateful to Sony, IBM, and Toshiba for their support. Show less",
+    "instructors": [
+      "Dr. Rodric Rabbah",
+      "Prof. Saman Amarasinghe"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Programming Languages",
+      "Software Design and Engineering",
+      "Theory of Computation"
+    ],
+    "learning_resource_types": [
+      "Competition Videos Lecture Notes Lecture Videos Other Video Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes and Video | Recitations | Quizzes | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-189-multicore-programming-primer-january-iap-2007/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes and Video",
+        "url": "https://ocw.mit.edu/courses/6-189-multicore-programming-primer-january-iap-2007/video_galleries/lecture-notes-and-video/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/6-189-multicore-programming-primer-january-iap-2007/video_galleries/recitations/"
+      },
+      {
+        "title": "Quizzes",
+        "url": "https://ocw.mit.edu/courses/6-189-multicore-programming-primer-january-iap-2007/pages/quizzes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/6-189-multicore-programming-primer-january-iap-2007/video_galleries/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-189-multicore-programming-primer-january-iap-2007/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes and Video",
+      "url": "https://ocw.mit.edu/courses/6-189-multicore-programming-primer-january-iap-2007/video_galleries/lecture-notes-and-video/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/6-189-multicore-programming-primer-january-iap-2007/video_galleries/recitations/"
+    },
+    {
+      "title": "Quizzes",
+      "url": "https://ocw.mit.edu/courses/6-189-multicore-programming-primer-january-iap-2007/pages/quizzes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/6-189-multicore-programming-primer-january-iap-2007/video_galleries/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Multicore Programming Primer",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

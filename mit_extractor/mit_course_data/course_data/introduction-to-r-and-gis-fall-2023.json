@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/introduction-to-r-and-gis-fall-2023/",
+  "final_url": "https://ocw.mit.edu/courses/introduction-to-r-and-gis-fall-2023/",
+  "extracted_at": "2026-11-21T23:00:18.607892+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "course_number not found",
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering"
+  ],
+  "course_information": {
+    "title": "Introduction to R and Geographic Information Systems (GIS)",
+    "course_number": "NA",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2023",
+    "level": "NA",
+    "description": "The goal of these videos is to provide students with tools and concepts for working with R, a free software environment for statistical computing and graphics. The students will learn the basics of R, how to navigate the R interface and deal with different data formats, how to run and interpret linear models with R, …Show more The goal of these videos is to provide students with tools and concepts for working with R, a free software environment for statistical computing and graphics. The students will learn the basics of R, how to navigate the R interface and deal with different data formats, how to run and interpret linear models with R, and how to use Geographic Information Systems (GIS) in R. These practical sessions were developed as part of the course 1.845 Terrestrial Carbon Cycle and Ecosystem Ecology but will be useful for anyone looking to learn about R and GIS.Show less",
+    "instructors": [],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Graphics and Visualization",
+      "Programming Languages",
+      "Environmental Engineering"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Programming Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "About the Videos | Introduction to R | Introduction to GIS | Related Files"
+      }
+    ],
+    "links": [
+      {
+        "title": "About the Videos",
+        "url": "https://ocw.mit.edu/courses/introduction-to-r-and-gis-fall-2023/pages/about-the-practical-sessions/"
+      },
+      {
+        "title": "Introduction to R",
+        "url": "https://ocw.mit.edu/courses/introduction-to-r-and-gis-fall-2023/video_galleries/introduction-to-r/"
+      },
+      {
+        "title": "Introduction to GIS",
+        "url": "https://ocw.mit.edu/courses/introduction-to-r-and-gis-fall-2023/video_galleries/introduction-to-gis/"
+      },
+      {
+        "title": "Related Files",
+        "url": "https://ocw.mit.edu/courses/introduction-to-r-and-gis-fall-2023/pages/related-files/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "About the Videos",
+      "url": "https://ocw.mit.edu/courses/introduction-to-r-and-gis-fall-2023/pages/about-the-practical-sessions/"
+    },
+    {
+      "title": "Introduction to R",
+      "url": "https://ocw.mit.edu/courses/introduction-to-r-and-gis-fall-2023/video_galleries/introduction-to-r/"
+    },
+    {
+      "title": "Introduction to GIS",
+      "url": "https://ocw.mit.edu/courses/introduction-to-r-and-gis-fall-2023/video_galleries/introduction-to-gis/"
+    },
+    {
+      "title": "Related Files",
+      "url": "https://ocw.mit.edu/courses/introduction-to-r-and-gis-fall-2023/pages/related-files/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to R and Geographic Information Systems (GIS)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

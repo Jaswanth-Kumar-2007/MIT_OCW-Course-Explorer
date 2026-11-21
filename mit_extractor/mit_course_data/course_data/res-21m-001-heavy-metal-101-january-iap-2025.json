@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-21m-001-heavy-metal-101-january-iap-2025/",
+  "final_url": "https://ocw.mit.edu/courses/res-21m-001-heavy-metal-101-january-iap-2025/",
+  "extracted_at": "2026-11-21T23:05:43.834031+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Heavy Metal 101",
+    "course_number": "RES.21M",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2025",
+    "level": "NA",
+    "description": "This is not a metallurgy class! Learn everything you ever wanted to know about heavy metal music. Topics of this video lecture series include musicology, history, metal culture, music theory, songwriting tropes, harsh vocal techniques, extreme metal, tech-based instruments, and how the genre tackles some of …Show more This is not a metallurgy class! Learn everything you ever wanted to know about heavy metal music. Topics of this video lecture series include musicology, history, metal culture, music theory, songwriting tropes, harsh vocal techniques, extreme metal, tech-based instruments, and how the genre tackles some of today’s biggest sociopolitical challenges. You’ll find out why metal bands exist in every country on Earth, and why you’re probably already a metalhead without even knowing it. This course has been rockin’ MIT’s Independent Activities Period (IAP)* since 2006! 2025 Video Lectures: Heavy Metal 101: Music and Culture The Physics Behind the Shred with Will Lunden Wheels of Steel: The Influence of the New Wave of British Heavy Metal with Martin Popoff Is Heavy Metal Sacred? The Psychological Functions and Desecration of Heavy Metal with Kyle Messick History of Heavy Metal, Part I History of Heavy Metal, Part II Metal Aesthetics: A Rebel at the Core with Clara Wanning Leather and Heavy Metal: More Than Meets the Eye with Haydée Irizarry Neuroscience of Metal with Evgeny Gromovoy All about Harsh Vocals: History, Application, and Technique with Paul Buckley History of Heavy Metal, Part III Understanding Black Metal: History, Sound, and Controversy with Lauren Crosser Life as a Modern Metal Drummer: Tech, Production, and Touring with Matt Zappa History of Heavy Metal, Part IV The class video lectures from 2021 to the present are available on the site. *IAP is a 4-week term at MIT in January that allows members of the MIT community to organize, sponsor, and participate in activities and topics often outside of the regular MIT curriculum. Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Music",
+      "Music History",
+      "Music Performance"
+    ],
+    "learning_resource_types": [
+      "Demonstration Audio Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Heavy Metal 101",
+        "url": "https://ocw.mit.edu/courses/res-21m-001-heavy-metal-101-january-iap-2025/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Heavy Metal 101",
+      "url": "https://ocw.mit.edu/courses/res-21m-001-heavy-metal-101-january-iap-2025/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Heavy Metal 101",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

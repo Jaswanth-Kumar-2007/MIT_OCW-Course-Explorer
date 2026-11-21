@@ -1,0 +1,433 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/",
+  "final_url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/",
+  "extracted_at": "2026-11-21T23:08:09.366699+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Brain and Cognitive Sciences Computational Tutorial Series",
+    "course_number": "RES.9-008",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2025",
+    "level": "NA",
+    "description": "This is a seminar series led by graduate students and postdocs in the MIT Department of Brain and Cognitive Sciences (BCS) from 2015 to the present, featuring tutorials on computational topics relevant to research on intelligence in neuroscience, cognitive science, and artificial intelligence. These tutorials are aimed …Show more This is a seminar series led by graduate students and postdocs in the MIT Department of Brain and Cognitive Sciences (BCS) from 2015 to the present, featuring tutorials on computational topics relevant to research on intelligence in neuroscience, cognitive science, and artificial intelligence. These tutorials are aimed at participants with some computational background but who are not experts in these topics. A computational tutorial can consist of any method, tool, or model that is broadly relevant within neuroscience, cognitive science, and artificial intelligence. The goal is to bring researchers in brain and cognitive sciences closer to researchers developing computational methods. Resources posted here include lecture videos, lecture slides, code and datasets for exercises, background references, and other supplementary material. Typically, each tutorial consists of a short lecture and an interactive part with tutorials or ‘office hours’ to work through practice problems and discuss how the material may be applied to participants’ research. The series was organized by Emily Mackevicius, Jenelle Feather, Nhat Le, Fernanda De La Torre Romo, Greta Tuckute, Ajani Stewart, and Sol Markman, with financial support from BCS. Through 2024, the videos were filmed, edited, and produced by Kris Brewer, Director of Technology at the Center for Brains, Minds, and Machines (CBMM). Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Mathematics",
+      "Computation",
+      "Science",
+      "Biology",
+      "Neuroscience",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Tutorial Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "li.course-nav-list-item",
+        "text": "Seminar Series"
+      }
+    ],
+    "links": [
+      {
+        "title": "Seminar Series",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/seminar-series/"
+      },
+      {
+        "title": "2024–2025",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/20242025/"
+      },
+      {
+        "title": "Normalization Models of Attention",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/normalization-models-of-attention/"
+      },
+      {
+        "title": "Identifying Subgroups in Biomedical Datasets using Data Attribution",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/identifying-subgroups-in-biomedical-datasets-using-data-attribution/"
+      },
+      {
+        "title": "2022–2023",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/20222023/"
+      },
+      {
+        "title": "Building and Training Deep Learning Models in PyTorch",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/building-and-training-deep-learning-models-in-pytorch-page/"
+      },
+      {
+        "title": "FindingFive: An Online, Non-Profit Platform for Behavioral Research",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/findingfive-an-online-non-profit-platform-for-behavioral-research/"
+      },
+      {
+        "title": "Diffusion and Score-Based Generative Models",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/diffusion-and-score-based-generative-models/"
+      },
+      {
+        "title": "Cell-Type Specific Transcriptomics",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/cell-type-specific-transcriptomics/"
+      },
+      {
+        "title": "Tutorial on Statistical Inference on Representational Geometries",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/tutorial-on-statistical-inference-on-representational-geometries/"
+      },
+      {
+        "title": "GLMsingle: A Toolbox for Improving Single-Trial fMRI Response Estimates",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/glmsingle-a-toolbox-for-improving-single-trial-fmri-response-estimates/"
+      },
+      {
+        "title": "ThreeDWorld (TDW) Tutorial",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/threedworld-tdw-tutorial/"
+      },
+      {
+        "title": "Continuous-Time Deconvolutional Regression: A Method for Studying Continuous Dynamics in Naturalistic Data",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/continuous-time-deconvolutional-regression-a-method-for-studying-continuous-dynamics-in-naturalistic-data/"
+      },
+      {
+        "title": "2020–2021",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/2020-2021/"
+      },
+      {
+        "title": "Recurrent Neural Networks for Cognitive Neuroscience",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/recurrent-neural-networks-for-cognitive-neuroscience/"
+      },
+      {
+        "title": "Suite2P: A Fast and Accurate Pipeline for Automatically Processing Functional Imaging Recordings",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/suite2p-a-fast-and-accurate-pipeline-for-automatically-processing-functional-imaging-recordings/"
+      },
+      {
+        "title": "Learning What We Know and Knowing What We Learn: Gaussian Process Priors for Neural Data Analysis",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/learning-what-we-know-and-knowing-what-we-learn-gaussian-process-priors-for-neural-data-analysis/"
+      },
+      {
+        "title": "Exiting Flatland: Measuring, Modeling, and Synthesizing Animal Behavior in 3D",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/exiting-flatland-measuring-modeling-and-synthesizing-animal-behavior-in-3d/"
+      },
+      {
+        "title": "Linear Analysis of RNN Dynamics",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/linear-analysis-of-rnn-dynamics/"
+      },
+      {
+        "title": "Nonlinear Dimensionality Reduction",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/nonlinear-dimensionality-reduction/"
+      },
+      {
+        "title": "Using Lookit to Run Developmental Studies Online",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/using-lookit-to-run-developmental-studies-online/"
+      },
+      {
+        "title": "Adversarial Examples and Human-ML Alignment",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/adversarial-examples-and-human-ml-alignment/"
+      },
+      {
+        "title": "Decoding Animal Behavior Through Pose Tracking",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/decoding-animal-behavior-through-pose-tracking/"
+      },
+      {
+        "title": "2017–2019",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/2017-2019/"
+      },
+      {
+        "title": "Principles and Applications of Relational Inductive Biases in Deep Learning",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/principles-and-applications-of-relational-inductive-biases-in-deep-learning/"
+      },
+      {
+        "title": "Neural Decoding of Spike Trains and Local Field Potentials with Machine Learning in Python",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/neural-decoding-of-spike-trains-and-local-field-potentials-with-machine-learning-in-python/"
+      },
+      {
+        "title": "Bayesian Inference in Generative Models",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/2-bayesian-inference-in-generative-models/"
+      },
+      {
+        "title": "Unsupervised Discovery of Temporal Sequences in High-Dimensional Datasets",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/13-unsupervised-discovery-of-temporal-sequences-in-high-dimensional-datasets/"
+      },
+      {
+        "title": "Dimensionality Reduction for Matrix- and Tensor-Coded Data (1 & 2)",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/8-dimensionality-reduction-for-matrix-and-tensor-coded-data-1-2/"
+      },
+      {
+        "title": "Calcium Imaging Data Cell Extraction",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/17-calcium-imaging-data-cell-extraction/"
+      },
+      {
+        "title": "Reinforcement Learning",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/3-reinforcement-learning/"
+      },
+      {
+        "title": "Better Science Code",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/18-better-science-code/"
+      },
+      {
+        "title": "An Introduction to LSTMs in TensorFlow",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/9-an-introduction-to-lstms-in-tensorflow/"
+      },
+      {
+        "title": "An Introduction to Spike Sorting",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/16-an-introduction-to-spike-sorting/"
+      },
+      {
+        "title": "2015–2016",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/2015-2016/"
+      },
+      {
+        "title": "Linear Network Theory and Sloppy Models",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/14-linear-network-theory-and-sloppy-models/"
+      },
+      {
+        "title": "Functional Connectivity Analysis Methods and Their Interpretational Pitfalls",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/15-functional-connectivity-analysis-methods-and-their-interpretational-pitfalls/"
+      },
+      {
+        "title": "Tensor Methods",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/10-tensor-methods/"
+      },
+      {
+        "title": "Dynamical Systems in Neuroscience",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/12-dynamical-systems-in-neuroscience/"
+      },
+      {
+        "title": "Dimensionality Reduction II",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/7-dimensionality-reduction-ii/"
+      },
+      {
+        "title": "Dimensionality Reduction I",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/6-dimensionality-reduction-i/"
+      },
+      {
+        "title": "Cluster Computing and OpenMind (parts 1 and 2)",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/cluster-computing-and-openmind-parts-1-and-2/"
+      },
+      {
+        "title": "Decoding Analyses to Understand Neural Content and Coding",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/11-decoding-analyses-to-understand-neural-content-and-coding/"
+      },
+      {
+        "title": "Learning in Deep Neural Networks",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/4-learning-in-deep-neural-networks/"
+      },
+      {
+        "title": "Learning in Recurrent Neural Networks",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/5-learning-in-recurrent-neural-networks/"
+      },
+      {
+        "title": "Bayesian Methods: Brain and Cognitive Perspectives",
+        "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/1-bayesian-methods-brain-cognitive-perspectives/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Seminar Series",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/seminar-series/"
+    },
+    {
+      "title": "2024–2025",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/20242025/"
+    },
+    {
+      "title": "Normalization Models of Attention",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/normalization-models-of-attention/"
+    },
+    {
+      "title": "Identifying Subgroups in Biomedical Datasets using Data Attribution",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/identifying-subgroups-in-biomedical-datasets-using-data-attribution/"
+    },
+    {
+      "title": "2022–2023",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/20222023/"
+    },
+    {
+      "title": "Building and Training Deep Learning Models in PyTorch",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/building-and-training-deep-learning-models-in-pytorch-page/"
+    },
+    {
+      "title": "FindingFive: An Online, Non-Profit Platform for Behavioral Research",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/findingfive-an-online-non-profit-platform-for-behavioral-research/"
+    },
+    {
+      "title": "Diffusion and Score-Based Generative Models",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/diffusion-and-score-based-generative-models/"
+    },
+    {
+      "title": "Cell-Type Specific Transcriptomics",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/cell-type-specific-transcriptomics/"
+    },
+    {
+      "title": "Tutorial on Statistical Inference on Representational Geometries",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/tutorial-on-statistical-inference-on-representational-geometries/"
+    },
+    {
+      "title": "GLMsingle: A Toolbox for Improving Single-Trial fMRI Response Estimates",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/glmsingle-a-toolbox-for-improving-single-trial-fmri-response-estimates/"
+    },
+    {
+      "title": "ThreeDWorld (TDW) Tutorial",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/threedworld-tdw-tutorial/"
+    },
+    {
+      "title": "Continuous-Time Deconvolutional Regression: A Method for Studying Continuous Dynamics in Naturalistic Data",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/continuous-time-deconvolutional-regression-a-method-for-studying-continuous-dynamics-in-naturalistic-data/"
+    },
+    {
+      "title": "2020–2021",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/2020-2021/"
+    },
+    {
+      "title": "Recurrent Neural Networks for Cognitive Neuroscience",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/recurrent-neural-networks-for-cognitive-neuroscience/"
+    },
+    {
+      "title": "Suite2P: A Fast and Accurate Pipeline for Automatically Processing Functional Imaging Recordings",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/suite2p-a-fast-and-accurate-pipeline-for-automatically-processing-functional-imaging-recordings/"
+    },
+    {
+      "title": "Learning What We Know and Knowing What We Learn: Gaussian Process Priors for Neural Data Analysis",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/learning-what-we-know-and-knowing-what-we-learn-gaussian-process-priors-for-neural-data-analysis/"
+    },
+    {
+      "title": "Exiting Flatland: Measuring, Modeling, and Synthesizing Animal Behavior in 3D",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/exiting-flatland-measuring-modeling-and-synthesizing-animal-behavior-in-3d/"
+    },
+    {
+      "title": "Linear Analysis of RNN Dynamics",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/linear-analysis-of-rnn-dynamics/"
+    },
+    {
+      "title": "Nonlinear Dimensionality Reduction",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/nonlinear-dimensionality-reduction/"
+    },
+    {
+      "title": "Using Lookit to Run Developmental Studies Online",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/using-lookit-to-run-developmental-studies-online/"
+    },
+    {
+      "title": "Adversarial Examples and Human-ML Alignment",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/adversarial-examples-and-human-ml-alignment/"
+    },
+    {
+      "title": "Decoding Animal Behavior Through Pose Tracking",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/decoding-animal-behavior-through-pose-tracking/"
+    },
+    {
+      "title": "2017–2019",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/2017-2019/"
+    },
+    {
+      "title": "Principles and Applications of Relational Inductive Biases in Deep Learning",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/principles-and-applications-of-relational-inductive-biases-in-deep-learning/"
+    },
+    {
+      "title": "Neural Decoding of Spike Trains and Local Field Potentials with Machine Learning in Python",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/neural-decoding-of-spike-trains-and-local-field-potentials-with-machine-learning-in-python/"
+    },
+    {
+      "title": "Bayesian Inference in Generative Models",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/2-bayesian-inference-in-generative-models/"
+    },
+    {
+      "title": "Unsupervised Discovery of Temporal Sequences in High-Dimensional Datasets",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/13-unsupervised-discovery-of-temporal-sequences-in-high-dimensional-datasets/"
+    },
+    {
+      "title": "Dimensionality Reduction for Matrix- and Tensor-Coded Data (1 & 2)",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/8-dimensionality-reduction-for-matrix-and-tensor-coded-data-1-2/"
+    },
+    {
+      "title": "Calcium Imaging Data Cell Extraction",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/17-calcium-imaging-data-cell-extraction/"
+    },
+    {
+      "title": "Reinforcement Learning",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/3-reinforcement-learning/"
+    },
+    {
+      "title": "Better Science Code",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/18-better-science-code/"
+    },
+    {
+      "title": "An Introduction to LSTMs in TensorFlow",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/9-an-introduction-to-lstms-in-tensorflow/"
+    },
+    {
+      "title": "An Introduction to Spike Sorting",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/16-an-introduction-to-spike-sorting/"
+    },
+    {
+      "title": "2015–2016",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/2015-2016/"
+    },
+    {
+      "title": "Linear Network Theory and Sloppy Models",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/14-linear-network-theory-and-sloppy-models/"
+    },
+    {
+      "title": "Functional Connectivity Analysis Methods and Their Interpretational Pitfalls",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/15-functional-connectivity-analysis-methods-and-their-interpretational-pitfalls/"
+    },
+    {
+      "title": "Tensor Methods",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/10-tensor-methods/"
+    },
+    {
+      "title": "Dynamical Systems in Neuroscience",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/12-dynamical-systems-in-neuroscience/"
+    },
+    {
+      "title": "Dimensionality Reduction II",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/7-dimensionality-reduction-ii/"
+    },
+    {
+      "title": "Dimensionality Reduction I",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/6-dimensionality-reduction-i/"
+    },
+    {
+      "title": "Cluster Computing and OpenMind (parts 1 and 2)",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/cluster-computing-and-openmind-parts-1-and-2/"
+    },
+    {
+      "title": "Decoding Analyses to Understand Neural Content and Coding",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/11-decoding-analyses-to-understand-neural-content-and-coding/"
+    },
+    {
+      "title": "Learning in Deep Neural Networks",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/4-learning-in-deep-neural-networks/"
+    },
+    {
+      "title": "Learning in Recurrent Neural Networks",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/5-learning-in-recurrent-neural-networks/"
+    },
+    {
+      "title": "Bayesian Methods: Brain and Cognitive Perspectives",
+      "url": "https://ocw.mit.edu/courses/res-9-008-brain-and-cognitive-sciences-computational-tutorials/pages/1-bayesian-methods-brain-cognitive-perspectives/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Brain and Cognitive Sciences Computational Tutorial Series",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

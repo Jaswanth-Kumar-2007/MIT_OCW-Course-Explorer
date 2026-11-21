@@ -1,0 +1,130 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/",
+  "final_url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/",
+  "extracted_at": "2026-11-21T22:41:21.640891+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Experimental_Study_Group"
+  ],
+  "course_information": {
+    "title": "Producing Educational Videos",
+    "course_number": "ES.333",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "Production of Educational Videos is an introduction to technical communication that is situated in the production of educational videos; the assignments are all focused on the production of videos that teach some aspect of MIT’s first-year core curriculum. The objective of these assignments is improvement in both …Show more Production of Educational Videos is an introduction to technical communication that is situated in the production of educational videos; the assignments are all focused on the production of videos that teach some aspect of MIT’s first-year core curriculum. The objective of these assignments is improvement in both communication ability and communication habits; these improvements are effected by providing participants with instruction, practice, feedback, and the opportunity for reflection. In addition to improvements in communication skills, improvement is expected in students’ attitude towards writing, oral presentations, and collaboration; as the semester progresses, students should feel confident of their ability to write, present, and collaborate.Show less",
+    "instructors": [
+      "David Custer",
+      "Graham Gordon Ramsay"
+    ],
+    "departments": [
+      "Experimental_Study_Group",
+      "Experimental Study Group"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Visual Arts",
+      "Film and Video",
+      "Teaching and Education",
+      "Educational Technology"
+    ],
+    "learning_resource_types": [
+      "Media Assignments Projects with Examples Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Student Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/assignments/"
+      },
+      {
+        "title": "Lifestream Video",
+        "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/assignments/lifestream-video/"
+      },
+      {
+        "title": "Hairy Arm Video",
+        "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/assignments/hairy-arm-video/"
+      },
+      {
+        "title": "Lie Video",
+        "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/assignments/lie-video/"
+      },
+      {
+        "title": "Final Video",
+        "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/assignments/final-video/"
+      },
+      {
+        "title": "Reflections",
+        "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/assignments/reflections/"
+      },
+      {
+        "title": "Student Projects",
+        "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/student-projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/assignments/"
+    },
+    {
+      "title": "Lifestream Video",
+      "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/assignments/lifestream-video/"
+    },
+    {
+      "title": "Hairy Arm Video",
+      "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/assignments/hairy-arm-video/"
+    },
+    {
+      "title": "Lie Video",
+      "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/assignments/lie-video/"
+    },
+    {
+      "title": "Final Video",
+      "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/assignments/final-video/"
+    },
+    {
+      "title": "Reflections",
+      "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/assignments/reflections/"
+    },
+    {
+      "title": "Student Projects",
+      "url": "https://ocw.mit.edu/courses/es-333-producing-educational-videos-spring-2015/pages/student-projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Producing Educational Videos",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

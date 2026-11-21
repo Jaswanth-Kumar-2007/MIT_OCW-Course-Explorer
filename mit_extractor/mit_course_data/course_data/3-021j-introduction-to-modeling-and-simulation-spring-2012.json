@@ -1,0 +1,120 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-021j-introduction-to-modeling-and-simulation-spring-2012/",
+  "final_url": "https://ocw.mit.edu/courses/3-021j-introduction-to-modeling-and-simulation-spring-2012/",
+  "extracted_at": "2026-11-21T20:39:39.992757+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "CHemical_ENgineering",
+    "Civil_and_Environmental_ENgineering",
+    "Material_Science_and_Engineering",
+    "Mathematics",
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Introduction to Modeling and Simulation",
+    "course_number": "3.021J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "This subject provides an introduction to modeling and simulation, covering continuum methods, atomistic and molecular simulation, and quantum mechanics. Hands-on training is provided in the fundamentals and applications of these methods to key engineering problems. The lectures provide exposure to areas of application …Show more This subject provides an introduction to modeling and simulation, covering continuum methods, atomistic and molecular simulation, and quantum mechanics. Hands-on training is provided in the fundamentals and applications of these methods to key engineering problems. The lectures provide exposure to areas of application based on the scientific exploitation of the power of computation. We use web based applets for simulations, thus extensive programming skills are not required.Show less",
+    "instructors": [
+      "Prof. Markus Buehler",
+      "Prof. Jeffrey Grossman"
+    ],
+    "departments": [
+      "CHemical_ENgineering",
+      "Civil_and_Environmental_ENgineering",
+      "Material_Science_and_Engineering",
+      "Mathematics",
+      "Nuclear_Science_and_ENgineering",
+      "Materials Science and Engineering",
+      "Civil and Environmental Engineering",
+      "Chemical Engineering",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Materials Science and Engineering",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Science",
+      "Physics",
+      "Classical Mechanics",
+      "Quantum Mechanics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Part I: Particle and Continuum Methods | Part II: Quantum Mechanical Methods | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-021j-introduction-to-modeling-and-simulation-spring-2012/pages/syllabus/"
+      },
+      {
+        "title": "Part I: Particle and Continuum Methods",
+        "url": "https://ocw.mit.edu/courses/3-021j-introduction-to-modeling-and-simulation-spring-2012/pages/part-i-lectures-readings/"
+      },
+      {
+        "title": "Part II: Quantum Mechanical Methods",
+        "url": "https://ocw.mit.edu/courses/3-021j-introduction-to-modeling-and-simulation-spring-2012/video_galleries/part-ii-lectures-videos-and-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/3-021j-introduction-to-modeling-and-simulation-spring-2012/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/3-021j-introduction-to-modeling-and-simulation-spring-2012/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-021j-introduction-to-modeling-and-simulation-spring-2012/pages/syllabus/"
+    },
+    {
+      "title": "Part I: Particle and Continuum Methods",
+      "url": "https://ocw.mit.edu/courses/3-021j-introduction-to-modeling-and-simulation-spring-2012/pages/part-i-lectures-readings/"
+    },
+    {
+      "title": "Part II: Quantum Mechanical Methods",
+      "url": "https://ocw.mit.edu/courses/3-021j-introduction-to-modeling-and-simulation-spring-2012/video_galleries/part-ii-lectures-videos-and-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/3-021j-introduction-to-modeling-and-simulation-spring-2012/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/3-021j-introduction-to-modeling-and-simulation-spring-2012/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Modeling and Simulation",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

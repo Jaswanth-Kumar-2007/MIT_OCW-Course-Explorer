@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-250-evolutionary-psychology-spring-1999/",
+  "final_url": "https://ocw.mit.edu/courses/9-250-evolutionary-psychology-spring-1999/",
+  "extracted_at": "2026-11-21T22:20:22.257522+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Evolutionary Psychology",
+    "course_number": "9.250",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "1999",
+    "level": "Graduate",
+    "description": "Current research on the evolution and development of cognition and affect, including intuitive physics, biology, and psychology, language, emotions, sexuality, and social relations.",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Cognitive Science",
+      "Social Science",
+      "Psychology"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-250-evolutionary-psychology-spring-1999/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/9-250-evolutionary-psychology-spring-1999/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-250-evolutionary-psychology-spring-1999/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-250-evolutionary-psychology-spring-1999/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/9-250-evolutionary-psychology-spring-1999/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-250-evolutionary-psychology-spring-1999/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Evolutionary Psychology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

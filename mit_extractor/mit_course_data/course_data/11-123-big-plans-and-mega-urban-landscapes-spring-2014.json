@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-123-big-plans-and-mega-urban-landscapes-spring-2014/",
+  "final_url": "https://ocw.mit.edu/courses/11-123-big-plans-and-mega-urban-landscapes-spring-2014/",
+  "extracted_at": "2026-11-21T17:42:52.177000+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Big Plans and Mega-Urban Landscapes",
+    "course_number": "11.123",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "This course explores the physical, ecological, technological, political, economic, and cultural implications of big plans and mega-urban landscapes in a global context. It uses local and international case studies to understand the process of making major changes to urban landscape and city fabric, and to regional …Show more This course explores the physical, ecological, technological, political, economic, and cultural implications of big plans and mega-urban landscapes in a global context. It uses local and international case studies to understand the process of making major changes to urban landscape and city fabric, and to regional landscape systems. It includes lectures by leading practitioners. The assignments consider planning and design strategies across multiple scales and time frames.Show less",
+    "instructors": [],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Social Science",
+      "Urban Studies",
+      "Regional Planning",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-123-big-plans-and-mega-urban-landscapes-spring-2014/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-123-big-plans-and-mega-urban-landscapes-spring-2014/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-123-big-plans-and-mega-urban-landscapes-spring-2014/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-123-big-plans-and-mega-urban-landscapes-spring-2014/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-123-big-plans-and-mega-urban-landscapes-spring-2014/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-123-big-plans-and-mega-urban-landscapes-spring-2014/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Big Plans and Mega-Urban Landscapes",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

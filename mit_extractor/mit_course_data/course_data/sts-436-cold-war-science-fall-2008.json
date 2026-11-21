@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/sts-436-cold-war-science-fall-2008/",
+  "final_url": "https://ocw.mit.edu/courses/sts-436-cold-war-science-fall-2008/",
+  "extracted_at": "2026-11-21T23:11:05.490625+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Cold War Science",
+    "course_number": "STS.436",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2008",
+    "level": "Graduate",
+    "description": "This seminar examines the history and legacy of the Cold War on American science. It explores scientist’s new political roles after World War II, ranging from elite policy makers in the nuclear age to victims of domestic anti Communism. It also examines the changing institutions in which the physical sciences and …Show more This seminar examines the history and legacy of the Cold War on American science. It explores scientist’s new political roles after World War II, ranging from elite policy makers in the nuclear age to victims of domestic anti Communism. It also examines the changing institutions in which the physical sciences and social sciences were conducted during the postwar decades, investigating possible epistemic effects on forms of knowledge. The subject closes by considering the place of science in the post-Cold War era.Show less",
+    "instructors": [],
+    "departments": [
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "History of Science and Technology",
+      "Military History",
+      "Modern History"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/sts-436-cold-war-science-fall-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/sts-436-cold-war-science-fall-2008/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/sts-436-cold-war-science-fall-2008/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/sts-436-cold-war-science-fall-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/sts-436-cold-war-science-fall-2008/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/sts-436-cold-war-science-fall-2008/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Cold War Science",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

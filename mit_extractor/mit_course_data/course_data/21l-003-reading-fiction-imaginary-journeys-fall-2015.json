@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-003-reading-fiction-imaginary-journeys-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/21l-003-reading-fiction-imaginary-journeys-fall-2015/",
+  "extracted_at": "2026-11-21T19:44:32.791480+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Reading Fiction: Imaginary Journeys",
+    "course_number": "21L.003",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "Great works of fiction often take us to far-off places; they sometimes conduct us on journeys toward a deeper understanding of what’s right next door. We’ll read, discuss, and interpret a range of short and short-ish works: The reading list will be chosen from among such texts as “Gilgamesh,” …Show more Great works of fiction often take us to far-off places; they sometimes conduct us on journeys toward a deeper understanding of what’s right next door. We’ll read, discuss, and interpret a range of short and short-ish works: The reading list will be chosen from among such texts as “Gilgamesh,” Homer’s Odyssey (excerpts), Bunyan’s The Pilgrim’s Progress (excerpts), Swift’s Gulliver’s Travels, Mary Shelley’s Frankenstein, Conrad’s Heart of Darkness, Saleh’s Season of Migration to the North, Woolf’s To the Lighthouse, John Cheever’s “The Swimmer,” Coetzee’s The Life and Times of Michael K, Irving’s “Rip Van Winkle,” Toni Morrison’s Jazz, H. G. Wells’ The Time Machine, Twain’s The Adventures of Huckleberry Finn, Beckett’s How It Is, Calvino’s Invisible Cities, Forster’s A Passage to India. As a CI-H class, this subject will involve substantial practice in argumentative writing and oral communication.Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Comparative Literature",
+      "Fiction"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-003-reading-fiction-imaginary-journeys-fall-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-003-reading-fiction-imaginary-journeys-fall-2015/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-003-reading-fiction-imaginary-journeys-fall-2015/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-003-reading-fiction-imaginary-journeys-fall-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-003-reading-fiction-imaginary-journeys-fall-2015/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-003-reading-fiction-imaginary-journeys-fall-2015/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Reading Fiction: Imaginary Journeys",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

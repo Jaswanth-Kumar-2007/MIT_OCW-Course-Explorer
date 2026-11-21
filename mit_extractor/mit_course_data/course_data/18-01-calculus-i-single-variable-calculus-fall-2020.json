@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-01-calculus-i-single-variable-calculus-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/18-01-calculus-i-single-variable-calculus-fall-2020/",
+  "extracted_at": "2026-11-21T18:38:23.633031+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Calculus I: Single Variable Calculus",
+    "course_number": "18.01",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "Undergraduate",
+    "description": "Master the calculus of derivatives, integrals, coordinate systems, and infinite series. In this three-part series you will learn the mathematical notation, physical meaning, and geometric interpretation of a variety of calculus concepts. Along with the fundamental computational skills required to solve these problems, …Show more Master the calculus of derivatives, integrals, coordinate systems, and infinite series. In this three-part series you will learn the mathematical notation, physical meaning, and geometric interpretation of a variety of calculus concepts. Along with the fundamental computational skills required to solve these problems, you will also gain insight into real-world applications of these mathematical ideas. Part 1: Differentiation Part 2: Integration Part 3: Coordinate Systems & Infinite Series This series of courses is part of the Open Learning Library, which is free to use. You have the option to sign up and enroll in the courses if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [
+      "Prof. David Jerison",
+      "Prof. Gigliola Staffilani",
+      "Dr. Jennifer French Kamrin",
+      "Prof. Stephen Wang"
+    ],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Calculus"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Videos Podcasts"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Instructor Insights"
+      }
+    ],
+    "links": [
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/18-01-calculus-i-single-variable-calculus-fall-2020/pages/instructor-insights/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/18-01-calculus-i-single-variable-calculus-fall-2020/pages/instructor-insights/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Calculus I: Single Variable Calculus",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

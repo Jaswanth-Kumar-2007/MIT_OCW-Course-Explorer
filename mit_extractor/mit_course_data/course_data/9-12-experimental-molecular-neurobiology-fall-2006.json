@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-12-experimental-molecular-neurobiology-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/9-12-experimental-molecular-neurobiology-fall-2006/",
+  "extracted_at": "2026-11-21T22:18:52.509249+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Experimental Molecular Neurobiology",
+    "course_number": "9.12",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "Designed for students without previous experience in techniques of cellular and molecular biology, this class teaches basic experimental techniques in cellular and molecular neurobiology. Experimental approaches covered include tissue culture of neuronal cell lines, dissection and culture of brain cells, DNA …Show more Designed for students without previous experience in techniques of cellular and molecular biology, this class teaches basic experimental techniques in cellular and molecular neurobiology. Experimental approaches covered include tissue culture of neuronal cell lines, dissection and culture of brain cells, DNA manipulation, synaptic protein analysis, immunocytochemistry, and fluorescent microscopy.Show less",
+    "instructors": [
+      "Prof. Carlos Lois",
+      "Prof. Yasunori Hayashi"
+    ],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Molecular Biology",
+      "Neurobiology",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Labs | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-12-experimental-molecular-neurobiology-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/9-12-experimental-molecular-neurobiology-fall-2006/pages/readings/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/9-12-experimental-molecular-neurobiology-fall-2006/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/9-12-experimental-molecular-neurobiology-fall-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-12-experimental-molecular-neurobiology-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/9-12-experimental-molecular-neurobiology-fall-2006/pages/readings/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/9-12-experimental-molecular-neurobiology-fall-2006/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/9-12-experimental-molecular-neurobiology-fall-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Experimental Molecular Neurobiology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

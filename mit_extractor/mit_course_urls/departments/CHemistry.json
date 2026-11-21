@@ -1,0 +1,155 @@
+{
+  "department": "CHemistry",
+  "source_html": "CHemistry.html",
+  "total_courses": 37,
+  "courses": [
+    {
+      "title": "Crystal Structure Refinement",
+      "url": "https://ocw.mit.edu/courses/5-067-crystal-structure-refinement-fall-2009/"
+    },
+    {
+      "title": "Protein Folding and Human Disease",
+      "url": "https://ocw.mit.edu/courses/7-88j-protein-folding-and-human-disease-spring-2015/"
+    },
+    {
+      "title": "ChemLab Boot Camp",
+      "url": "https://ocw.mit.edu/courses/res-hs-003-chemlab-boot-camp/"
+    },
+    {
+      "title": "Biological Chemistry I",
+      "url": "https://ocw.mit.edu/courses/5-07sc-biological-chemistry-i-fall-2013/"
+    },
+    {
+      "title": "Crystal Structure Analysis",
+      "url": "https://ocw.mit.edu/courses/5-069-crystal-structure-analysis-spring-2010/"
+    },
+    {
+      "title": "Biological Chemistry II",
+      "url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/"
+    },
+    {
+      "title": "Laboratory Chemistry",
+      "url": "https://ocw.mit.edu/courses/5-310-laboratory-chemistry-fall-2019/"
+    },
+    {
+      "title": "Organic Chemistry I",
+      "url": "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2005/"
+    },
+    {
+      "title": "Introduction to Organic Synthesis Laboratory",
+      "url": "https://ocw.mit.edu/courses/5-37-introduction-to-organic-synthesis-laboratory-spring-2009/"
+    },
+    {
+      "title": "Principles of Chemical Science",
+      "url": "https://ocw.mit.edu/courses/5-111-principles-of-chemical-science-fall-2008/"
+    },
+    {
+      "title": "Digital Lab Techniques Manual",
+      "url": "https://ocw.mit.edu/courses/res-5-0001-digital-lab-techniques-manual-spring-2007/"
+    },
+    {
+      "title": "Advanced Organic Chemistry",
+      "url": "https://ocw.mit.edu/courses/5-43-advanced-organic-chemistry-spring-2007/"
+    },
+    {
+      "title": "Introduction to Experimental Chemistry",
+      "url": "https://ocw.mit.edu/courses/5-35-introduction-to-experimental-chemistry-fall-2012/"
+    },
+    {
+      "title": "Biochemistry Laboratory",
+      "url": "https://ocw.mit.edu/courses/5-36-biochemistry-laboratory-spring-2009/"
+    },
+    {
+      "title": "Principles of Inorganic Chemistry III",
+      "url": "https://ocw.mit.edu/courses/5-05-principles-of-inorganic-chemistry-iii-spring-2005/"
+    },
+    {
+      "title": "Physical Chemistry",
+      "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/"
+    },
+    {
+      "title": "Chemistry Laboratory Techniques",
+      "url": "https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/"
+    },
+    {
+      "title": "Synthetic Organic Chemistry II",
+      "url": "https://ocw.mit.edu/courses/5-512-synthetic-organic-chemistry-ii-spring-2005/"
+    },
+    {
+      "title": "Teaching College-Level Science and Engineering",
+      "url": "https://ocw.mit.edu/courses/5-95j-teaching-college-level-science-and-engineering-fall-2015/"
+    },
+    {
+      "title": "Computational Quantum Mechanics of Molecular and Extended Systems",
+      "url": "https://ocw.mit.edu/courses/10-675j-computational-quantum-mechanics-of-molecular-and-extended-systems-fall-2004/"
+    },
+    {
+      "title": "Physical Chemistry",
+      "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2007/"
+    },
+    {
+      "title": "Introductory Quantum Mechanics II",
+      "url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2004/"
+    },
+    {
+      "title": "Organic Chemistry I",
+      "url": "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2003/"
+    },
+    {
+      "title": "Organic Chemistry II",
+      "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2003/"
+    },
+    {
+      "title": "Quantum Mechanics I",
+      "url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/"
+    },
+    {
+      "title": "Kitchen Chemistry",
+      "url": "https://ocw.mit.edu/courses/es-287-kitchen-chemistry-spring-2009/"
+    },
+    {
+      "title": "Biological Engineering Design",
+      "url": "https://ocw.mit.edu/courses/20-380j-biological-engineering-design-spring-2010/"
+    },
+    {
+      "title": "Principles of Chemical Science",
+      "url": "https://ocw.mit.edu/courses/5-112-principles-of-chemical-science-fall-2005/"
+    },
+    {
+      "title": "Thermodynamics & Kinetics",
+      "url": "https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/"
+    },
+    {
+      "title": "Non-Equilibrium Statistical Mechanics",
+      "url": "https://ocw.mit.edu/courses/5-72-non-equilibrium-statistical-mechanics-spring-2012/"
+    },
+    {
+      "title": "Organic Chemistry II",
+      "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/"
+    },
+    {
+      "title": "Principles of Chemical Science",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/"
+    },
+    {
+      "title": "Introductory Quantum Mechanics II",
+      "url": "https://ocw.mit.edu/courses/5-74-introductory-quantum-mechanics-ii-spring-2009/"
+    },
+    {
+      "title": "Physical Chemistry II",
+      "url": "https://ocw.mit.edu/courses/5-62-physical-chemistry-ii-spring-2008/"
+    },
+    {
+      "title": "Introductory Quantum Mechanics I",
+      "url": "https://ocw.mit.edu/courses/5-73-introductory-quantum-mechanics-i-fall-2005/"
+    },
+    {
+      "title": "Chemistry Behind the Magic: Chemical Demonstrations for the Classroom",
+      "url": "https://ocw.mit.edu/courses/res-hs-002-chemistry-behind-the-magic-chemical-demonstrations-for-the-classroom/"
+    },
+    {
+      "title": "Small-Molecule Spectroscopy and Dynamics",
+      "url": "https://ocw.mit.edu/courses/5-80-small-molecule-spectroscopy-and-dynamics-fall-2008/"
+    }
+  ]
+}

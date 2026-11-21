@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-511-digital-mock-up-workshop-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/4-511-digital-mock-up-workshop-spring-2006/",
+  "extracted_at": "2026-11-21T20:59:54.093745+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Digital Mock-Up Workshop",
+    "course_number": "4.511",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This is an advanced subject in computer modeling and CAD CAM fabrication, with a focus on building large-scale prototypes and digital mock-ups within a classroom setting. Prototypes and mock-ups are developed with the aid of outside designers, consultants, and fabricators. Field trips and in-depth relationships with …Show more This is an advanced subject in computer modeling and CAD CAM fabrication, with a focus on building large-scale prototypes and digital mock-ups within a classroom setting. Prototypes and mock-ups are developed with the aid of outside designers, consultants, and fabricators. Field trips and in-depth relationships with building fabricators demonstrate new methods for building design. The class analyzes complex shapes, shape relationships, and curved surfaces fabrication at a macro scale leading to new architectural languages, based on methods of construction.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Engineering",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design"
+    ],
+    "learning_resource_types": [
+      "Design Assignments Presentation Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Recitations | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-511-digital-mock-up-workshop-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/4-511-digital-mock-up-workshop-spring-2006/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-511-digital-mock-up-workshop-spring-2006/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-511-digital-mock-up-workshop-spring-2006/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-511-digital-mock-up-workshop-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/4-511-digital-mock-up-workshop-spring-2006/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-511-digital-mock-up-workshop-spring-2006/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-511-digital-mock-up-workshop-spring-2006/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Digital Mock-Up Workshop",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

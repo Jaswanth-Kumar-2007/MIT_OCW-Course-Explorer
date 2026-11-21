@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/pe-210-scuba-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/pe-210-scuba-spring-2007/",
+  "extracted_at": "2026-11-21T23:02:27.747042+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Athletics_Physical_Education_and_Recreation"
+  ],
+  "course_information": {
+    "title": "SCUBA",
+    "course_number": "PE.210",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "This course will thoroughly educate the successful student with the knowledge and skills necessary to be a certified beginning SCUBA diver. The prerequisite for the course is passing the MIT SCUBA swim test and demonstrating a “comfort level” in the water. At the end of the class, students will attempt to …Show more This course will thoroughly educate the successful student with the knowledge and skills necessary to be a certified beginning SCUBA diver. The prerequisite for the course is passing the MIT SCUBA swim test and demonstrating a “comfort level” in the water. At the end of the class, students will attempt to pass the certification exam to become certified divers. The class is taught in two parts each week: a classroom session and a pool session. The classroom sessions along with the reading material will provide the student with the knowledge necessary to pass the written exam. At the pool, the water skills are taught in progressions that build on the previous skills, making the difficult skills seem easy.Show less",
+    "instructors": [],
+    "departments": [
+      "Athletics_Physical_Education_and_Recreation",
+      "Athletics, Physical Education and Recreation"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Physical Education and Recreation"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Video"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/pe-210-scuba-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/pe-210-scuba-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/pe-210-scuba-spring-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/pe-210-scuba-spring-2007/pages/assignments/"
+      },
+      {
+        "title": "Video",
+        "url": "https://ocw.mit.edu/courses/pe-210-scuba-spring-2007/pages/video/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/pe-210-scuba-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/pe-210-scuba-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/pe-210-scuba-spring-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/pe-210-scuba-spring-2007/pages/assignments/"
+    },
+    {
+      "title": "Video",
+      "url": "https://ocw.mit.edu/courses/pe-210-scuba-spring-2007/pages/video/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "SCUBA",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

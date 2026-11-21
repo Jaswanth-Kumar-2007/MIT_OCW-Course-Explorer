@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-742-marine-chemistry-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/12-742-marine-chemistry-fall-2006/",
+  "extracted_at": "2026-11-21T17:59:17.054503+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Marine Chemistry",
+    "course_number": "12.742",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This course is an introduction to chemical oceanography. It describes reservoir models and residence time, major ion composition of seawater, inputs to and outputs from the ocean via rivers, the atmosphere, and the sea floor. Biogeochemical cycling within the oceanic water column and sediments, emphasizing the roles …Show more This course is an introduction to chemical oceanography. It describes reservoir models and residence time, major ion composition of seawater, inputs to and outputs from the ocean via rivers, the atmosphere, and the sea floor. Biogeochemical cycling within the oceanic water column and sediments, emphasizing the roles played by the formation, transport, and alteration of oceanic particles and the effects that these processes have on seawater composition. Cycles of carbon, nitrogen, phosphorus, oxygen, and sulfur. Uptake of anthropogenic carbon dioxide by the ocean. Material presented through lectures and student-led presentation and discussion of recent papers.Show less",
+    "instructors": [
+      "Dr. Dierdre Toole",
+      "Dr. Karen Casciotti",
+      "Dr. Meg Tivey",
+      "Dr. Scott Doney",
+      "Dr. William Martin"
+    ],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Ocean Engineering",
+      "Hydrodynamics",
+      "Science",
+      "Earth Science",
+      "Geobiology",
+      "Geochemistry",
+      "Oceanography"
+    ],
+    "learning_resource_types": [
+      "Lecture Audio Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Audio Lectures"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-742-marine-chemistry-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/12-742-marine-chemistry-fall-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/12-742-marine-chemistry-fall-2006/pages/assignments/"
+      },
+      {
+        "title": "Audio Lectures",
+        "url": "https://ocw.mit.edu/courses/12-742-marine-chemistry-fall-2006/video_galleries/audio-lectures/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-742-marine-chemistry-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/12-742-marine-chemistry-fall-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/12-742-marine-chemistry-fall-2006/pages/assignments/"
+    },
+    {
+      "title": "Audio Lectures",
+      "url": "https://ocw.mit.edu/courses/12-742-marine-chemistry-fall-2006/video_galleries/audio-lectures/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Marine Chemistry",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

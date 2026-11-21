@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-42-environmental-policy-and-economics-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/14-42-environmental-policy-and-economics-spring-2011/",
+  "extracted_at": "2026-11-21T18:03:53.333053+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Environmental Policy and Economics",
+    "course_number": "14.42",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "This course explores the proper role of government in the regulation of the environment. It will help students develop the tools to estimate the costs and benefits of environmental regulations. These tools will be used to evaluate a series of current policy questions, including: Should air and water pollution …Show more This course explores the proper role of government in the regulation of the environment. It will help students develop the tools to estimate the costs and benefits of environmental regulations. These tools will be used to evaluate a series of current policy questions, including: Should air and water pollution regulations be tightened or loosened? What are the costs of climate change in the U.S. and abroad? Is there a “Race to the Bottom” in environmental regulation? What is “sustainable development”? How do environmental problems differ in developing countries? Are we running out of oil and other natural resources? Should we be more energy efficient? To gain real world experience, the course is scheduled to include a visit to the MIT cogeneration plant. We will also do an in-class simulation of an air pollution emissions market.Show less",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Sustainability",
+      "Social Science",
+      "Economics",
+      "Public Administration",
+      "Environmental Policy",
+      "Public Policy"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-42-environmental-policy-and-economics-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-42-environmental-policy-and-economics-spring-2011/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/14-42-environmental-policy-and-economics-spring-2011/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-42-environmental-policy-and-economics-spring-2011/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-42-environmental-policy-and-economics-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-42-environmental-policy-and-economics-spring-2011/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/14-42-environmental-policy-and-economics-spring-2011/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-42-environmental-policy-and-economics-spring-2011/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Environmental Policy and Economics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

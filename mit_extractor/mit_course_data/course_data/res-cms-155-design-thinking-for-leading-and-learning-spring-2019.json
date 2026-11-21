@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-cms-155-design-thinking-for-leading-and-learning-spring-2019/",
+  "final_url": "https://ocw.mit.edu/courses/res-cms-155-design-thinking-for-leading-and-learning-spring-2019/",
+  "extracted_at": "2026-11-21T23:08:24.615744+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Design Thinking for Leading and Learning",
+    "course_number": "RES.CMS-155",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2019",
+    "level": "NA",
+    "description": "How do we prepare K-12 students and learning communities to be as successful as possible? If future jobs require creativity, problem-solving, and communication, how do we teach these skills in meaningful ways? How do we bring together passionate school leaders to create systemic solutions to educational challenges? …Show more How do we prepare K-12 students and learning communities to be as successful as possible? If future jobs require creativity, problem-solving, and communication, how do we teach these skills in meaningful ways? How do we bring together passionate school leaders to create systemic solutions to educational challenges? Come explore these questions and more in Design Thinking for Leading and Learning. The course is organized into three sections that combine design thinking content with real-world education examples, as well as opportunities for learners to apply concepts in their own setting. This course is part of the Open Learning Library, which is free to use. You have the option to sign up and enroll in the course if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [
+      "Prof. Justin Reich",
+      "Elizabeth Huttner-Loan",
+      "Alyssa Napier"
+    ],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Teaching and Education",
+      "Education Policy",
+      "Educational Technology"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Design Thinking for Leading and Learning",
+        "url": "https://ocw.mit.edu/courses/res-cms-155-design-thinking-for-leading-and-learning-spring-2019/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Design Thinking for Leading and Learning",
+      "url": "https://ocw.mit.edu/courses/res-cms-155-design-thinking-for-leading-and-learning-spring-2019/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Design Thinking for Leading and Learning",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

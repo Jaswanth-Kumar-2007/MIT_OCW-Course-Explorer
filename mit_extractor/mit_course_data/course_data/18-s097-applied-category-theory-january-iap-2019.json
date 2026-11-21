@@ -1,0 +1,159 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/",
+  "final_url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/",
+  "extracted_at": "2026-11-21T18:54:16.318538+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Applied Category Theory",
+    "course_number": "18.S097",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2019",
+    "level": "Undergraduate",
+    "description": "Category theory is a relatively new branch of mathematics that has transformed much of pure math research. The technical advance is that category theory provides a framework in which to organize formal systems and by which to translate between them, allowing one to transfer knowledge from one field to another. But this …Show more Category theory is a relatively new branch of mathematics that has transformed much of pure math research. The technical advance is that category theory provides a framework in which to organize formal systems and by which to translate between them, allowing one to transfer knowledge from one field to another. But this same organizational framework also has many compelling examples outside of pure math. In this course, we will give seven sketches on real-world applications of category theory.Show less",
+    "instructors": [
+      "Dr. David I. Spivak",
+      "Dr. Brendan Fong"
+    ],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Applied Mathematics",
+      "Topology and Geometry"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Videos Open Textbooks Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lecture Videos and Readings | Assignments | Open Textbook"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/instructor-insights/"
+      },
+      {
+        "title": "Lecture Videos and Readings",
+        "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/"
+      },
+      {
+        "title": "Chapter 1: Generative Effects: Orders and Adjunctions",
+        "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-1-generative-effects-orders-and-adjunctions/"
+      },
+      {
+        "title": "Chapter 2: Resources: Monoidal Preorders and Enrichment",
+        "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-2-resources-monoidal-preorders-and-enrichment/"
+      },
+      {
+        "title": "Chapter 3: Databases: Categories, Functors, and (Co)Limits",
+        "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-3-databases-categories-functors-and-co-limits/"
+      },
+      {
+        "title": "Chapter 4: Co-design: Profunctors and Monoidal Categories",
+        "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-4-co-design-profunctors-and-monoidal-categories/"
+      },
+      {
+        "title": "Chapter 5: Signal Flow Graphs: Props, Presentations, and Proofs",
+        "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-5-signal-flow-graphs-props-presentations-and-proofs/"
+      },
+      {
+        "title": "Chapter 6: Circuits: Hypergraph Categories and Operads",
+        "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-6-circuits-hypergraph-categories-and-operads/"
+      },
+      {
+        "title": "Chapter 7: Logic of Behavior: Sheaves, Toposes, Languages",
+        "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-7-logic-of-behavior-sheaves-toposes-languages/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/assignments/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/resources/18-s097iap19textbook_pdf/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/instructor-insights/"
+    },
+    {
+      "title": "Lecture Videos and Readings",
+      "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/"
+    },
+    {
+      "title": "Chapter 1: Generative Effects: Orders and Adjunctions",
+      "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-1-generative-effects-orders-and-adjunctions/"
+    },
+    {
+      "title": "Chapter 2: Resources: Monoidal Preorders and Enrichment",
+      "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-2-resources-monoidal-preorders-and-enrichment/"
+    },
+    {
+      "title": "Chapter 3: Databases: Categories, Functors, and (Co)Limits",
+      "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-3-databases-categories-functors-and-co-limits/"
+    },
+    {
+      "title": "Chapter 4: Co-design: Profunctors and Monoidal Categories",
+      "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-4-co-design-profunctors-and-monoidal-categories/"
+    },
+    {
+      "title": "Chapter 5: Signal Flow Graphs: Props, Presentations, and Proofs",
+      "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-5-signal-flow-graphs-props-presentations-and-proofs/"
+    },
+    {
+      "title": "Chapter 6: Circuits: Hypergraph Categories and Operads",
+      "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-6-circuits-hypergraph-categories-and-operads/"
+    },
+    {
+      "title": "Chapter 7: Logic of Behavior: Sheaves, Toposes, Languages",
+      "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/lecture-videos-and-readings/chapter-7-logic-of-behavior-sheaves-toposes-languages/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/pages/assignments/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/18-s097-applied-category-theory-january-iap-2019/resources/18-s097iap19textbook_pdf/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Applied Category Theory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

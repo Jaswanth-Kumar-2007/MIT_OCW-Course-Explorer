@@ -1,0 +1,122 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/",
+  "extracted_at": "2026-11-21T17:38:47.785513+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering"
+  ],
+  "course_information": {
+    "title": "Groundwater Hydrology",
+    "course_number": "1.72",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course covers fundamentals of subsurface flow and transport, emphasizing the role of groundwater in the hydrologic cycle, the relation of groundwater flow to geologic structure, and the management of contaminated groundwater. The class includes laboratory and computer demonstrations.",
+    "instructors": [],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Environmental Engineering",
+      "Hydrology and Water Resource Systems",
+      "Science",
+      "Earth Science",
+      "Geology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Other Video Problem Sets Simulation Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Cape Cod Trip | Bangladesh Study | Solute Transport"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Cape Cod Trip",
+        "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/video_galleries/cape-cod-trip/"
+      },
+      {
+        "title": "Bangladesh Study",
+        "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/video_galleries/bangladesh-study/"
+      },
+      {
+        "title": "Solute Transport",
+        "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/video_galleries/solute-transport/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Cape Cod Trip",
+      "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/video_galleries/cape-cod-trip/"
+    },
+    {
+      "title": "Bangladesh Study",
+      "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/video_galleries/bangladesh-study/"
+    },
+    {
+      "title": "Solute Transport",
+      "url": "https://ocw.mit.edu/courses/1-72-groundwater-hydrology-fall-2005/video_galleries/solute-transport/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Groundwater Hydrology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/",
+  "extracted_at": "2026-11-21T21:21:10.325342+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Software Studio",
+    "course_number": "6.170",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "This course on software engineering covers design and implementation of medium-scale software systems, using web applications as a platform. In the course, students learn the fundamentals of structuring a web application and writing modular code, with an emphasis on conceptual design to achieve clarity, simplicity, and …Show more This course on software engineering covers design and implementation of medium-scale software systems, using web applications as a platform. In the course, students learn the fundamentals of structuring a web application and writing modular code, with an emphasis on conceptual design to achieve clarity, simplicity, and modularity. Topics also include functional programming, relational databases, and security.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures",
+      "Programming Languages",
+      "Software Design and Engineering"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Recitations | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/lecture-notes/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/recitations/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/"
+      },
+      {
+        "title": "Project 0: A Simple \"Hello World\" App",
+        "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/project-0-a-simple-hello-world-app/"
+      },
+      {
+        "title": "Project 1: Web Analytics",
+        "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/project-1-web-analytics/"
+      },
+      {
+        "title": "Project 2: Shopping Cart",
+        "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/project-2-shopping-cart/"
+      },
+      {
+        "title": "Project 3: Network Stickies",
+        "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/project-3-network-stickies/"
+      },
+      {
+        "title": "Final Project Guidelines",
+        "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/final-project-guidelines/"
+      },
+      {
+        "title": "Final Project Ideas",
+        "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/final-project-ideas/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/related-resources/"
+      },
+      {
+        "title": "Ruby on Rails: Hints and Gotcha's",
+        "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/related-resources/ruby-on-rails-hints-and-gotchas/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/lecture-notes/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/recitations/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/"
+    },
+    {
+      "title": "Project 0: A Simple \"Hello World\" App",
+      "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/project-0-a-simple-hello-world-app/"
+    },
+    {
+      "title": "Project 1: Web Analytics",
+      "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/project-1-web-analytics/"
+    },
+    {
+      "title": "Project 2: Shopping Cart",
+      "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/project-2-shopping-cart/"
+    },
+    {
+      "title": "Project 3: Network Stickies",
+      "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/project-3-network-stickies/"
+    },
+    {
+      "title": "Final Project Guidelines",
+      "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/final-project-guidelines/"
+    },
+    {
+      "title": "Final Project Ideas",
+      "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/projects/final-project-ideas/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/related-resources/"
+    },
+    {
+      "title": "Ruby on Rails: Hints and Gotcha's",
+      "url": "https://ocw.mit.edu/courses/6-170-software-studio-spring-2013/pages/related-resources/ruby-on-rails-hints-and-gotchas/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Software Studio",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

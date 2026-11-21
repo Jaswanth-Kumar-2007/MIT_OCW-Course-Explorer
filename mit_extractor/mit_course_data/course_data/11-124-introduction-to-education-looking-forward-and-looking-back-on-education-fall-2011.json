@@ -1,0 +1,267 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/",
+  "final_url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/",
+  "extracted_at": "2026-11-21T17:42:56.472622+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Introduction to Education: Looking Forward and Looking Back on Education",
+    "course_number": "11.124",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "An introductory course on teaching and learning science and mathematics in a variety of K-12 settings. Topics include education and media, education reform, the history of education, simulations, games, and the digital divide.",
+    "instructors": [
+      "Prof. Eric Klopfer",
+      "Wendy Huang",
+      "Jo-Ann Graziano",
+      "Jason Haas"
+    ],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Teaching and Education",
+      "Curriculum and Teaching",
+      "Education Policy",
+      "Educational Technology"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Instructor Insights Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Introduction | Schools & Classrooms | Math & Science Education | Technology in the Classroom | Modes of Teaching | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/instructor-insights/"
+      },
+      {
+        "title": "Applying a Constructivist Approach",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/instructor-insights/applying-a-constructivist-approach/"
+      },
+      {
+        "title": "Building Discussion Through Online and In-Class Activities",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/instructor-insights/building-discussion-through-online-and-in-class-activities/"
+      },
+      {
+        "title": "Guiding Students to See the Big Picture",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/instructor-insights/guiding-students-to-see-the-big-picture/"
+      },
+      {
+        "title": "Engaging Students in Their Writing",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/instructor-insights/engaging-students-in-their-writing/"
+      },
+      {
+        "title": "Teaching Students with Strong Science and Math Backgrounds",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/instructor-insights/teaching-students-with-strong-science-and-math-backgrounds/"
+      },
+      {
+        "title": "Introduction",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/introduction/"
+      },
+      {
+        "title": "Schools & Classrooms",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/schools-classrooms/"
+      },
+      {
+        "title": "Week #2",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/schools-classrooms/week-2/"
+      },
+      {
+        "title": "Week #3",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/schools-classrooms/week-3/"
+      },
+      {
+        "title": "Math & Science Education",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/math-science-education/"
+      },
+      {
+        "title": "Week #4",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/math-science-education/week-4/"
+      },
+      {
+        "title": "Week #5",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/math-science-education/week-5/"
+      },
+      {
+        "title": "Week #6",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/math-science-education/week-6/"
+      },
+      {
+        "title": "Week #7",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/math-science-education/week-7/"
+      },
+      {
+        "title": "Technology in the Classroom",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/technology-in-the-classroom/"
+      },
+      {
+        "title": "Week #8",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/technology-in-the-classroom/week-8/"
+      },
+      {
+        "title": "Week #9",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/technology-in-the-classroom/week-9/"
+      },
+      {
+        "title": "Week #10",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/technology-in-the-classroom/week-10/"
+      },
+      {
+        "title": "Modes of Teaching",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/modes-of-teaching/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/assignments/"
+      },
+      {
+        "title": "Ongoing Assignments",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/assignments/ongoing-assignments/"
+      },
+      {
+        "title": "Major Assignments",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/assignments/major-assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/instructor-insights/"
+    },
+    {
+      "title": "Applying a Constructivist Approach",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/instructor-insights/applying-a-constructivist-approach/"
+    },
+    {
+      "title": "Building Discussion Through Online and In-Class Activities",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/instructor-insights/building-discussion-through-online-and-in-class-activities/"
+    },
+    {
+      "title": "Guiding Students to See the Big Picture",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/instructor-insights/guiding-students-to-see-the-big-picture/"
+    },
+    {
+      "title": "Engaging Students in Their Writing",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/instructor-insights/engaging-students-in-their-writing/"
+    },
+    {
+      "title": "Teaching Students with Strong Science and Math Backgrounds",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/instructor-insights/teaching-students-with-strong-science-and-math-backgrounds/"
+    },
+    {
+      "title": "Introduction",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/introduction/"
+    },
+    {
+      "title": "Schools & Classrooms",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/schools-classrooms/"
+    },
+    {
+      "title": "Week #2",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/schools-classrooms/week-2/"
+    },
+    {
+      "title": "Week #3",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/schools-classrooms/week-3/"
+    },
+    {
+      "title": "Math & Science Education",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/math-science-education/"
+    },
+    {
+      "title": "Week #4",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/math-science-education/week-4/"
+    },
+    {
+      "title": "Week #5",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/math-science-education/week-5/"
+    },
+    {
+      "title": "Week #6",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/math-science-education/week-6/"
+    },
+    {
+      "title": "Week #7",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/math-science-education/week-7/"
+    },
+    {
+      "title": "Technology in the Classroom",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/technology-in-the-classroom/"
+    },
+    {
+      "title": "Week #8",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/technology-in-the-classroom/week-8/"
+    },
+    {
+      "title": "Week #9",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/technology-in-the-classroom/week-9/"
+    },
+    {
+      "title": "Week #10",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/technology-in-the-classroom/week-10/"
+    },
+    {
+      "title": "Modes of Teaching",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/modes-of-teaching/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/assignments/"
+    },
+    {
+      "title": "Ongoing Assignments",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/assignments/ongoing-assignments/"
+    },
+    {
+      "title": "Major Assignments",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/assignments/major-assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Education: Looking Forward and Looking Back on Education",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

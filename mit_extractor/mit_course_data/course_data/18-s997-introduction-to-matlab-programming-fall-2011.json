@@ -1,0 +1,330 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/",
+  "final_url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/",
+  "extracted_at": "2026-11-21T18:55:06.936836+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Introduction To MATLAB Programming",
+    "course_number": "18.S997",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "This course is intended to assist undergraduates with learning the basics of programming in general and programming MATLAB® in particular.",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Programming Languages",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Mathematics",
+      "Applied Mathematics"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Problem Sets Programming Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | The Basics | Root-Finding | Basic Plotting | Vectorization | Fractals and Chaos | Debugging with MATLAB | Conway Game of Life | Library"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/syllabus/"
+      },
+      {
+        "title": "The Basics",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/the-basics/"
+      },
+      {
+        "title": "What is Programming?",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/the-basics/what-is-programming/"
+      },
+      {
+        "title": "Command Prompt and Expressions",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/the-basics/command-prompt-and-expressions/"
+      },
+      {
+        "title": "Lists, Vectors, and Matrices",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/the-basics/lists-vectors-and-matrices/"
+      },
+      {
+        "title": "Variables",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/the-basics/variables/"
+      },
+      {
+        "title": "Root-Finding",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/root-finding/"
+      },
+      {
+        "title": "Warm-up",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/root-finding/warm-up/"
+      },
+      {
+        "title": "Newton's Method",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/root-finding/newtons-method/"
+      },
+      {
+        "title": "The Secant Method",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/root-finding/the-secant-method/"
+      },
+      {
+        "title": "More Sub-Indexing",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/root-finding/more-sub-indexing/"
+      },
+      {
+        "title": "Basic Plotting",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/basic-plotting/"
+      },
+      {
+        "title": "Warm-up",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/basic-plotting/warm-up/"
+      },
+      {
+        "title": "Basins of Attraction",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/basic-plotting/basins-of-attraction/"
+      },
+      {
+        "title": "Vectorization",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/vectorization/"
+      },
+      {
+        "title": "Warm-up",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/vectorization/warm-up/"
+      },
+      {
+        "title": "Complex Numbers",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/vectorization/complex-numbers/"
+      },
+      {
+        "title": "User-Defined Functions",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/vectorization/user-defined-functions/"
+      },
+      {
+        "title": "Scope",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/vectorization/scope/"
+      },
+      {
+        "title": "Fractals and Chaos",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/fractals-and-chaos/"
+      },
+      {
+        "title": "Logistic Equation",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/fractals-and-chaos/logistic-equation/"
+      },
+      {
+        "title": "More on Loops",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/fractals-and-chaos/more-on-loops/"
+      },
+      {
+        "title": "Terminating a Loop Prematurely: Break and Continue",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/fractals-and-chaos/terminating-a-loop-prematurely-break-and-continue/"
+      },
+      {
+        "title": "Truth Statements and Logical Indexing",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/fractals-and-chaos/truth-statements-and-logical-indexing/"
+      },
+      {
+        "title": "Debugging with MATLAB",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/debugging-with-matlab/"
+      },
+      {
+        "title": "Conway Game of Life",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/conway-game-of-life/"
+      },
+      {
+        "title": "Warm-up",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/conway-game-of-life/warm-up/"
+      },
+      {
+        "title": "Conway Game of Life Implementation",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/conway-game-of-life/conway-game-of-life-implementation/"
+      },
+      {
+        "title": "Library",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/library/"
+      },
+      {
+        "title": "Exercises",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/library/exercises/"
+      },
+      {
+        "title": "Homework",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/library/homework/"
+      },
+      {
+        "title": "More Projects",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/library/projects/"
+      },
+      {
+        "title": "Videos",
+        "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/library/videos/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/syllabus/"
+    },
+    {
+      "title": "The Basics",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/the-basics/"
+    },
+    {
+      "title": "What is Programming?",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/the-basics/what-is-programming/"
+    },
+    {
+      "title": "Command Prompt and Expressions",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/the-basics/command-prompt-and-expressions/"
+    },
+    {
+      "title": "Lists, Vectors, and Matrices",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/the-basics/lists-vectors-and-matrices/"
+    },
+    {
+      "title": "Variables",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/the-basics/variables/"
+    },
+    {
+      "title": "Root-Finding",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/root-finding/"
+    },
+    {
+      "title": "Warm-up",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/root-finding/warm-up/"
+    },
+    {
+      "title": "Newton's Method",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/root-finding/newtons-method/"
+    },
+    {
+      "title": "The Secant Method",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/root-finding/the-secant-method/"
+    },
+    {
+      "title": "More Sub-Indexing",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/root-finding/more-sub-indexing/"
+    },
+    {
+      "title": "Basic Plotting",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/basic-plotting/"
+    },
+    {
+      "title": "Warm-up",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/basic-plotting/warm-up/"
+    },
+    {
+      "title": "Basins of Attraction",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/basic-plotting/basins-of-attraction/"
+    },
+    {
+      "title": "Vectorization",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/vectorization/"
+    },
+    {
+      "title": "Warm-up",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/vectorization/warm-up/"
+    },
+    {
+      "title": "Complex Numbers",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/vectorization/complex-numbers/"
+    },
+    {
+      "title": "User-Defined Functions",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/vectorization/user-defined-functions/"
+    },
+    {
+      "title": "Scope",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/vectorization/scope/"
+    },
+    {
+      "title": "Fractals and Chaos",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/fractals-and-chaos/"
+    },
+    {
+      "title": "Logistic Equation",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/fractals-and-chaos/logistic-equation/"
+    },
+    {
+      "title": "More on Loops",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/fractals-and-chaos/more-on-loops/"
+    },
+    {
+      "title": "Terminating a Loop Prematurely: Break and Continue",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/fractals-and-chaos/terminating-a-loop-prematurely-break-and-continue/"
+    },
+    {
+      "title": "Truth Statements and Logical Indexing",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/fractals-and-chaos/truth-statements-and-logical-indexing/"
+    },
+    {
+      "title": "Debugging with MATLAB",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/debugging-with-matlab/"
+    },
+    {
+      "title": "Conway Game of Life",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/conway-game-of-life/"
+    },
+    {
+      "title": "Warm-up",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/conway-game-of-life/warm-up/"
+    },
+    {
+      "title": "Conway Game of Life Implementation",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/conway-game-of-life/conway-game-of-life-implementation/"
+    },
+    {
+      "title": "Library",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/library/"
+    },
+    {
+      "title": "Exercises",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/library/exercises/"
+    },
+    {
+      "title": "Homework",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/library/homework/"
+    },
+    {
+      "title": "More Projects",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/library/projects/"
+    },
+    {
+      "title": "Videos",
+      "url": "https://ocw.mit.edu/courses/18-s997-introduction-to-matlab-programming-fall-2011/pages/library/videos/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction To MATLAB Programming",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

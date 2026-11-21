@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-952-foshan-china-workshop-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/11-952-foshan-china-workshop-spring-2004/",
+  "extracted_at": "2026-11-21T17:52:23.803611+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Foshan China Workshop",
+    "course_number": "11.952",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This practicum focuses on applying the principles of sustainability to improve the quality of life and activity along the Foshan downtown riverfront. The City has recently engaged in several planning efforts that, with the help of consultants and experts, will help to identify strategies to revitalize the City’s …Show more This practicum focuses on applying the principles of sustainability to improve the quality of life and activity along the Foshan downtown riverfront. The City has recently engaged in several planning efforts that, with the help of consultants and experts, will help to identify strategies to revitalize the City’s center and establish a new downtown. This practicum will compliment these efforts by focusing on planning and design options in and around the Pearl River, a now underutilized waterway that runs through the City’s new downtown.Show less",
+    "instructors": [
+      "Prof. Tunney Lee",
+      "Prof. Yu-Hung Hong"
+    ],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Sustainability",
+      "Social Science",
+      "Economics",
+      "Developmental Economics",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Presentation Assignments with Examples Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-952-foshan-china-workshop-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-952-foshan-china-workshop-spring-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/11-952-foshan-china-workshop-spring-2004/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/11-952-foshan-china-workshop-spring-2004/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-952-foshan-china-workshop-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-952-foshan-china-workshop-spring-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/11-952-foshan-china-workshop-spring-2004/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/11-952-foshan-china-workshop-spring-2004/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Foshan China Workshop",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

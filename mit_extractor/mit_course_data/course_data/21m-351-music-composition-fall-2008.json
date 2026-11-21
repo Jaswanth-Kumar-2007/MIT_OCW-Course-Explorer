@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-351-music-composition-fall-2008/",
+  "final_url": "https://ocw.mit.edu/courses/21m-351-music-composition-fall-2008/",
+  "extracted_at": "2026-11-21T20:01:56.410104+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Music Composition",
+    "course_number": "21M.351",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2008",
+    "level": "Undergraduate, Graduate",
+    "description": "This course features directed composition of larger forms of original writing involving voices and/or instruments. It includes a weekly seminar in composition for the presentation and discussion of work in progress. Students are expected to produce at least one substantive work, performed in public, by the end of the …Show more This course features directed composition of larger forms of original writing involving voices and/or instruments. It includes a weekly seminar in composition for the presentation and discussion of work in progress. Students are expected to produce at least one substantive work, performed in public, by the end of the term. Contemporary compositions and major works from 20th-century music literature are studied.Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Music",
+      "Music History",
+      "Music Performance",
+      "Music Theory"
+    ],
+    "learning_resource_types": [
+      "Music Audio Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Listening | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-351-music-composition-fall-2008/pages/syllabus/"
+      },
+      {
+        "title": "Listening",
+        "url": "https://ocw.mit.edu/courses/21m-351-music-composition-fall-2008/pages/listening/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/21m-351-music-composition-fall-2008/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-351-music-composition-fall-2008/pages/syllabus/"
+    },
+    {
+      "title": "Listening",
+      "url": "https://ocw.mit.edu/courses/21m-351-music-composition-fall-2008/pages/listening/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/21m-351-music-composition-fall-2008/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Music Composition",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/",
+  "final_url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/",
+  "extracted_at": "2026-11-21T19:00:44.523002+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Advanced Thermodynamics",
+    "course_number": "2.43",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2024",
+    "level": "Graduate",
+    "description": "This course is a self-contained concise review of general thermodynamics concepts, multicomponent equilibrium properties, chemical equilibrium, electrochemical potentials, and chemical kinetics, as needed to introduce the methods of nonequilibrium thermodynamics and to provide a unified understanding of phase …Show more This course is a self-contained concise review of general thermodynamics concepts, multicomponent equilibrium properties, chemical equilibrium, electrochemical potentials, and chemical kinetics, as needed to introduce the methods of nonequilibrium thermodynamics and to provide a unified understanding of phase equilibria, transport, and nonequilibrium phenomena useful for future energy and climate engineering technologies. Applications include second-law efficiencies and methods to allocate primary energy consumptions and CO₂ emissions in cogeneration and hybrid power systems, minimum work of separation, maximum work of mixing, osmotic pressure and membrane equilibria, metastable states, spinodal decomposition, and Onsager’s near-equilibrium reciprocity in thermodiffusive, thermoelectric, and electrokinetic cross effects.Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Energy",
+      "Combustion",
+      "Fossil Fuels",
+      "Renewables",
+      "Engineering",
+      "Chemical Engineering",
+      "Transport Processes",
+      "Mechanical Engineering",
+      "Fluid Mechanics",
+      "Science",
+      "Chemistry",
+      "Physical Chemistry",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "learning_resource_types": [
+      "Exams Instructor Insights Lecture Notes Lecture Videos Multiple Assignment Types with Solutions"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lecture Slides | Lecture Videos | Homework Assignment | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/pages/instructor-insights/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/lists/lecture-notes/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Homework Assignment",
+        "url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/lists/homework-assignment/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/lists/midterm-quizzes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/pages/instructor-insights/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/lists/lecture-notes/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Homework Assignment",
+      "url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/lists/homework-assignment/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/2-43-advanced-thermodynamics-spring-2024/lists/midterm-quizzes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Advanced Thermodynamics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

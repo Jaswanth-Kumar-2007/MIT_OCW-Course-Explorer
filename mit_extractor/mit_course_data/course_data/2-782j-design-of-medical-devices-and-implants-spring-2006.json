@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2006/",
+  "extracted_at": "2026-11-21T19:03:25.662924+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biological_Engineering",
+    "Health_Sciences_and_Technology",
+    "Material_Science_and_Engineering",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Design of Medical Devices and Implants",
+    "course_number": "2.782J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This design course targets the solution of clinical problems by use of implants and other medical devices. Topics include the systematic use of cell-matrix control volumes; the role of stress analysis in the design process; anatomic fit, shape and size of implants; selection of biomaterials; instrumentation for …Show more This design course targets the solution of clinical problems by use of implants and other medical devices. Topics include the systematic use of cell-matrix control volumes; the role of stress analysis in the design process; anatomic fit, shape and size of implants; selection of biomaterials; instrumentation for surgical implantation procedures; preclinical testing for safety and efficacy, including risk/benefit ratio assessment evaluation of clinical performance and design of clinical trials. Student project materials are drawn from orthopedic devices, soft tissue implants, artificial organs, and dental implants.Show less",
+    "instructors": [
+      "Prof. Ioannis Yannas",
+      "Prof. Myron Spector"
+    ],
+    "departments": [
+      "Biological_Engineering",
+      "Health_Sciences_and_Technology",
+      "Material_Science_and_Engineering",
+      "Mechanical_ENgineering",
+      "Mechanical Engineering",
+      "Materials Science and Engineering",
+      "Biological Engineering",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-782j-design-of-medical-devices-and-implants-spring-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Design of Medical Devices and Implants",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

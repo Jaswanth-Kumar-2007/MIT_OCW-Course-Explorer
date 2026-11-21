@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21w-747-rhetoric-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/21w-747-rhetoric-spring-2005/",
+  "extracted_at": "2026-11-21T20:12:09.067360+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Rhetoric",
+    "course_number": "21W.747",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course uses the study of rhetoric as an opportunity to offer instruction in critical thinking. Through extensive writing and speaking assignments, students will develop their abilities to analyze texts of all kinds and to generate original and incisive ideas of their own. Critical thinking and original analysis as …Show more This course uses the study of rhetoric as an opportunity to offer instruction in critical thinking. Through extensive writing and speaking assignments, students will develop their abilities to analyze texts of all kinds and to generate original and incisive ideas of their own. Critical thinking and original analysis as expressed in writing and in speech are the paramount goals of this class. The course will thus divide its efforts between an examination of the subject matter and an examination of student writing and speaking, in order to encourage in both instances the principal aims of the course.Show less",
+    "instructors": [],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Criticism",
+      "Nonfiction Prose",
+      "Rhetoric",
+      "Philosophy",
+      "Political Philosophy",
+      "Social Science",
+      "Communication"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Projects with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21w-747-rhetoric-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21w-747-rhetoric-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21w-747-rhetoric-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/21w-747-rhetoric-spring-2005/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21w-747-rhetoric-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21w-747-rhetoric-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21w-747-rhetoric-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/21w-747-rhetoric-spring-2005/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Rhetoric",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

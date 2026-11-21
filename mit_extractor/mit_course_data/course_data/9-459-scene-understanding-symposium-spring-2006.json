@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-459-scene-understanding-symposium-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/9-459-scene-understanding-symposium-spring-2006/",
+  "extracted_at": "2026-11-21T22:21:21.111691+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Scene Understanding Symposium",
+    "course_number": "9.459",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "What are the circuits, mechanisms and representations that permit the recognition of a visual scene from just one glance? In this one-day seminar on Scene Understanding, speakers from a variety of disciplines - neurophysiology, cognitive neuroscience, visual cognition, computational neuroscience and computer vision - …Show more What are the circuits, mechanisms and representations that permit the recognition of a visual scene from just one glance? In this one-day seminar on Scene Understanding, speakers from a variety of disciplines - neurophysiology, cognitive neuroscience, visual cognition, computational neuroscience and computer vision - will address a range of topics related to scene recognition, including natural image categorization, contextual effects on object recognition, and the role of attention in scene understanding and visual art. The goal is to encourage exchanges between researchers of all fields of brain sciences in the burgeoning field of scene understanding.Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Neurobiology",
+      "Neuroscience",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-459-scene-understanding-symposium-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/9-459-scene-understanding-symposium-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/9-459-scene-understanding-symposium-spring-2006/pages/lecture-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-459-scene-understanding-symposium-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/9-459-scene-understanding-symposium-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/9-459-scene-understanding-symposium-spring-2006/pages/lecture-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Scene Understanding Symposium",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

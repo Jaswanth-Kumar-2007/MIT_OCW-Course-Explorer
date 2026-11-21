@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-675-dance-theory-and-composition-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/21m-675-dance-theory-and-composition-fall-2003/",
+  "extracted_at": "2026-11-21T20:06:52.973552+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Theater_Arts"
+  ],
+  "course_information": {
+    "title": "Dance Theory and Composition",
+    "course_number": "21T.1003",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Undergraduate",
+    "description": "This course introduces students to the art and formal ideologies of contemporary dance. We explore the aesthetic and technical underpinnings of contemporary dance composition. Basic compositional techniques are discussed and practiced, with an emphasis on principles such as weight, space, time, effort, and shape. …Show more This course introduces students to the art and formal ideologies of contemporary dance. We explore the aesthetic and technical underpinnings of contemporary dance composition. Basic compositional techniques are discussed and practiced, with an emphasis on principles such as weight, space, time, effort, and shape. Principles of musicality are considered and developed by each student. Working with each other as the raw material of the dance, students develop short compositions that reveal their understanding of basic techniques. Hopefully, students come to understand a range of compositional possibilities available to artists who work with the medium of the human body.Show less",
+    "instructors": [],
+    "departments": [
+      "Theater_Arts",
+      "Theater Arts"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Music",
+      "Music Theory",
+      "Performance Arts",
+      "Dance"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments with Examples Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Projects | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-675-dance-theory-and-composition-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-675-dance-theory-and-composition-fall-2003/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/21m-675-dance-theory-and-composition-fall-2003/pages/projects/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/21m-675-dance-theory-and-composition-fall-2003/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-675-dance-theory-and-composition-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-675-dance-theory-and-composition-fall-2003/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/21m-675-dance-theory-and-composition-fall-2003/pages/projects/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/21m-675-dance-theory-and-composition-fall-2003/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Dance Theory and Composition",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

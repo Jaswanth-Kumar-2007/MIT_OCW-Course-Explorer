@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/",
+  "final_url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/",
+  "extracted_at": "2026-11-21T21:12:18.178648+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "CHemistry"
+  ],
+  "course_information": {
+    "title": "Quantum Mechanics I",
+    "course_number": "5.73",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2018",
+    "level": "Graduate",
+    "description": "This course presents the fundamental concepts of quantum mechanics: wave properties, uncertainty principles, the Schrödinger equation, and operator and matrix methods. Key topics include commutation rule definitions of scalar, vector, and spherical tensor operators; the Wigner-Eckart theorem; and 3j (Clebsch-Gordan) …Show more This course presents the fundamental concepts of quantum mechanics: wave properties, uncertainty principles, the Schrödinger equation, and operator and matrix methods. Key topics include commutation rule definitions of scalar, vector, and spherical tensor operators; the Wigner-Eckart theorem; and 3j (Clebsch-Gordan) coefficients. In addition, we deal with many-body systems, exemplified by many-electron atoms (“electronic structure”), anharmonically coupled harmonic oscillators (“intramolecular vibrational redistribution: IVR”), and periodic solids.Show less",
+    "instructors": [],
+    "departments": [
+      "CHemistry",
+      "Chemistry"
+    ],
+    "topics": [
+      "Science",
+      "Chemistry",
+      "Physical Chemistry",
+      "Physics",
+      "Quantum Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams & Quizzes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/pages/assignments/"
+      },
+      {
+        "title": "Exams & Quizzes",
+        "url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/pages/quizzes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/pages/assignments/"
+    },
+    {
+      "title": "Exams & Quizzes",
+      "url": "https://ocw.mit.edu/courses/5-73-quantum-mechanics-i-fall-2018/pages/quizzes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Quantum Mechanics I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

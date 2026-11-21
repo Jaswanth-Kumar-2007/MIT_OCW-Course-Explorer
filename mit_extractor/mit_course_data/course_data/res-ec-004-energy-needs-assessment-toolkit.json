@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-ec-004-energy-needs-assessment-toolkit/",
+  "final_url": "https://ocw.mit.edu/courses/res-ec-004-energy-needs-assessment-toolkit/",
+  "extracted_at": "2026-11-21T23:08:49.387974+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Edgerton_Center"
+  ],
+  "course_information": {
+    "title": "Energy Needs Assessment Toolkit",
+    "course_number": "RES.EC-004",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2017",
+    "level": "NA",
+    "description": "Understanding the energy needs and market opportunities in the specific off-grid community or region is the first step for effectively selecting and implementing the solutions to meet a community’s energy needs. MIT D-Lab has developed the Energy Assessment Toolkit to guide organizations through the process of …Show more Understanding the energy needs and market opportunities in the specific off-grid community or region is the first step for effectively selecting and implementing the solutions to meet a community’s energy needs. MIT D-Lab has developed the Energy Assessment Toolkit to guide organizations through the process of gathering the information needed to make informed decisions about what technologies and business models are best suited to meet the specific needs of their community through market-based initiatives. This toolkit is designed for any organization that has an on­-the­-ground presence in an off­-grid community or region and has the ability to take action based on the opportunities identified. This community-­based assessment approach is not intended to replace studies that track energy access on a national level or to generate market intelligence reports for external organizations looking to expand their business or programs into new markets. Show less",
+    "instructors": [],
+    "departments": [
+      "Edgerton_Center",
+      "Edgerton Center"
+    ],
+    "topics": [
+      "Energy",
+      "Society",
+      "The Developing World"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Energy Needs Assessment Toolkit",
+        "url": "https://ocw.mit.edu/courses/res-ec-004-energy-needs-assessment-toolkit/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Energy Needs Assessment Toolkit",
+      "url": "https://ocw.mit.edu/courses/res-ec-004-energy-needs-assessment-toolkit/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Energy Needs Assessment Toolkit",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

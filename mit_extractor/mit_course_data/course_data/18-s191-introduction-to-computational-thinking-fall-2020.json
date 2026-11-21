@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2020/",
+  "extracted_at": "2026-11-21T18:54:30.014859+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Mathematics",
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Introduction to Computational Thinking",
+    "course_number": "18.S191",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "Undergraduate",
+    "description": "This is an introductory course on computational thinking. We use the Julia programming language to approach real-world problems in varied areas, applying data analysis and computational and mathematical modeling. In this class you will learn computer science, software, algorithms, applications, and mathematics as an …Show more This is an introductory course on computational thinking. We use the Julia programming language to approach real-world problems in varied areas, applying data analysis and computational and mathematical modeling. In this class you will learn computer science, software, algorithms, applications, and mathematics as an integrated whole. Topics include image analysis, particle dynamics and ray tracing, epidemic propagation, and climate modeling.Show less",
+    "instructors": [
+      "Prof. Alan Edelman",
+      "Prof. David P. Sanders",
+      "Grant Sanderson",
+      "Dr. James Schloss",
+      "Henri Drake"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Mathematics",
+      "Nuclear_Science_and_ENgineering",
+      "Electrical Engineering and Computer Science",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Energy",
+      "Climate",
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures",
+      "Computer Design and Engineering",
+      "Computer Networks",
+      "Mathematics",
+      "Applied Mathematics",
+      "Computation"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Course Materials | Assignments | Resources for Working in Julia"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2020/pages/syllabus/"
+      },
+      {
+        "title": "Course Materials",
+        "url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2020/pages/course-materials/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2020/pages/assignments/"
+      },
+      {
+        "title": "Resources for Working in Julia",
+        "url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2020/pages/resources-for-working-in-julia/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2020/pages/syllabus/"
+    },
+    {
+      "title": "Course Materials",
+      "url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2020/pages/course-materials/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2020/pages/assignments/"
+    },
+    {
+      "title": "Resources for Working in Julia",
+      "url": "https://ocw.mit.edu/courses/18-s191-introduction-to-computational-thinking-fall-2020/pages/resources-for-working-in-julia/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Computational Thinking",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

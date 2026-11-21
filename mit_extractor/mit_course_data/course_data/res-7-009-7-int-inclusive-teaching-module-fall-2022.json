@@ -1,0 +1,78 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-7-009-7-int-inclusive-teaching-module-fall-2022/",
+  "final_url": "https://ocw.mit.edu/courses/res-7-009-7-int-inclusive-teaching-module-fall-2022/",
+  "extracted_at": "2026-11-21T23:07:18.348453+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biology"
+  ],
+  "course_information": {
+    "title": "7.InT: Inclusive Teaching Module",
+    "course_number": "RES.7-009",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2022",
+    "level": "NA",
+    "description": "The Inclusive Teaching Module is both a standalone online resource for those looking to explore materials related to inclusive teaching as well as an integral part of a blended workshop available to use at your own institution. If you are looking to facilitate a blended workshop using this material, please download the …Show more The Inclusive Teaching Module is both a standalone online resource for those looking to explore materials related to inclusive teaching as well as an integral part of a blended workshop available to use at your own institution. If you are looking to facilitate a blended workshop using this material, please download the Facilitation Guide and Appendix files to get started! As part of the Open Learning Library (OLL), this course is free to use. You have the option to sign up and enroll if you want to track your progress, or you can view and use all the materials without enrolling. Resources on OLL allow learners to learn at their own pace while receiving immediate feedback through interactive content and exercises. Show less",
+    "instructors": [
+      "Dr. Darcy G. Gordon",
+      "Prof. Catherine Drennan"
+    ],
+    "departments": [
+      "Biology"
+    ],
+    "topics": [
+      "Teaching and Education",
+      "Curriculum and Teaching"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Multiple Assignment Types with Solutions Readings Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "About | Online Module | Instructor Insights"
+      }
+    ],
+    "links": [
+      {
+        "title": "About",
+        "url": "https://ocw.mit.edu/courses/res-7-009-7-int-inclusive-teaching-module-fall-2022/pages/about-the-inclusive-teaching-module/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-7-009-7-int-inclusive-teaching-module-fall-2022/pages/instructor-insights/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "About",
+      "url": "https://ocw.mit.edu/courses/res-7-009-7-int-inclusive-teaching-module-fall-2022/pages/about-the-inclusive-teaching-module/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-7-009-7-int-inclusive-teaching-module-fall-2022/pages/instructor-insights/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "7.InT: Inclusive Teaching Module",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

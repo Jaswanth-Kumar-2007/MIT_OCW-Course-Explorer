@@ -1,0 +1,209 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/",
+  "final_url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/",
+  "extracted_at": "2026-11-21T18:17:42.006889+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Building Serious System Dynamics Models from Scratch",
+    "course_number": "15.879",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2025",
+    "level": "Graduate",
+    "description": "The focus of this advanced research seminar is on building robust system dynamics models from scratch. This class helps students build hands-on modeling skills that allow them to tackle their own modeling projects independently.",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Management",
+      "Operations Management",
+      "Organizational Behavior",
+      "Supply Chain Management"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos Problem Set Solutions Programming Assignments Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Introduction for Independent Learners | Week 1: Overview; Stocks | Week 2: SIRSb with Vaccination | Week 3: Energy Efficiency Co-Flows | Week 4: Predator Prey | Week 5: Drug Pipeline | Week 6: Ponzi | Week 7: Market Growth | Week 8: Endogenous Diffusion | Week 9: Field Growth | Week 10: Student Projects | Week 11: Student Projects (cont'd) | Week 12: Student Projects and Class Reflections | Readings and Resources | Exercises and Student Models | Student Projects | Lecture Video Gallery"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/syllabus/"
+      },
+      {
+        "title": "Introduction for Independent Learners",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/introduction-for-independent-learners/"
+      },
+      {
+        "title": "Week 1: Overview; Stocks",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-1-overview-stocks/"
+      },
+      {
+        "title": "Week 2: SIRSb with Vaccination",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-2-sirsb-with-vaccination/"
+      },
+      {
+        "title": "Week 3: Energy Efficiency Co-Flows",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-3-energy-efficiency-co-flows/"
+      },
+      {
+        "title": "Week 4: Predator Prey",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-4-predator-prey/"
+      },
+      {
+        "title": "Week 5: Drug Pipeline",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-5-drug-pipeline/"
+      },
+      {
+        "title": "Week 6: Ponzi",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-6-ponzi/"
+      },
+      {
+        "title": "Week 7: Market Growth",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-7-market-growth/"
+      },
+      {
+        "title": "Week 8: Endogenous Diffusion",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-8-endogenous-diffusion/"
+      },
+      {
+        "title": "Week 9: Field Growth",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-9-field-growth/"
+      },
+      {
+        "title": "Week 10: Student Projects",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-10-student-projects-guest/"
+      },
+      {
+        "title": "Week 11: Student Projects (cont'd)",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-11-student-projects-contd/"
+      },
+      {
+        "title": "Week 12: Student Projects and Class Reflections",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-12-student-projects-and-class-reflections/"
+      },
+      {
+        "title": "Readings and Resources",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/readings-and-resources/"
+      },
+      {
+        "title": "Exercises and Student Models",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/exercises-and-student-models/"
+      },
+      {
+        "title": "Student Projects",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/student-projects/"
+      },
+      {
+        "title": "Lecture Video Gallery",
+        "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/video_galleries/lecture-videos/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/syllabus/"
+    },
+    {
+      "title": "Introduction for Independent Learners",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/introduction-for-independent-learners/"
+    },
+    {
+      "title": "Week 1: Overview; Stocks",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-1-overview-stocks/"
+    },
+    {
+      "title": "Week 2: SIRSb with Vaccination",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-2-sirsb-with-vaccination/"
+    },
+    {
+      "title": "Week 3: Energy Efficiency Co-Flows",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-3-energy-efficiency-co-flows/"
+    },
+    {
+      "title": "Week 4: Predator Prey",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-4-predator-prey/"
+    },
+    {
+      "title": "Week 5: Drug Pipeline",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-5-drug-pipeline/"
+    },
+    {
+      "title": "Week 6: Ponzi",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-6-ponzi/"
+    },
+    {
+      "title": "Week 7: Market Growth",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-7-market-growth/"
+    },
+    {
+      "title": "Week 8: Endogenous Diffusion",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-8-endogenous-diffusion/"
+    },
+    {
+      "title": "Week 9: Field Growth",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-9-field-growth/"
+    },
+    {
+      "title": "Week 10: Student Projects",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-10-student-projects-guest/"
+    },
+    {
+      "title": "Week 11: Student Projects (cont'd)",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-11-student-projects-contd/"
+    },
+    {
+      "title": "Week 12: Student Projects and Class Reflections",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/week-12-student-projects-and-class-reflections/"
+    },
+    {
+      "title": "Readings and Resources",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/readings-and-resources/"
+    },
+    {
+      "title": "Exercises and Student Models",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/exercises-and-student-models/"
+    },
+    {
+      "title": "Student Projects",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/student-projects/"
+    },
+    {
+      "title": "Lecture Video Gallery",
+      "url": "https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/video_galleries/lecture-videos/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Building Serious System Dynamics Models from Scratch",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/7-00-covid-19-sars-cov-2-and-the-pandemic-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/7-00-covid-19-sars-cov-2-and-the-pandemic-fall-2020/",
+  "extracted_at": "2026-11-21T21:59:04.159884+05:30",
+  "http_status": "200",
+  "extraction_status": "partial",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "section navigation not found"
+  ],
+  "catalogue_departments": [
+    "Biology"
+  ],
+  "course_information": {
+    "title": "COVID-19, SARS-CoV-2 and the Pandemic",
+    "course_number": "7.00",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "Undergraduate",
+    "description": "During Fall 2020, all MIT students and the general public were welcomed to join Professors Richard Young and Facundo Batista as they discussed the science of the pandemic during this new class. The livestream of the lectures was available to the public, but only registered students were able to ask questions during the …Show more During Fall 2020, all MIT students and the general public were welcomed to join Professors Richard Young and Facundo Batista as they discussed the science of the pandemic during this new class. The livestream of the lectures was available to the public, but only registered students were able to ask questions during the Q&A. Special guest speakers included: Drs. Anthony Fauci, David Baltimore, James Bradner, Victoria Clark, Kizzmekia Corbett, Britt Glaunsinger, Akiko Iwasaki, Eric Lander, Michael Mina, Michel Nussenzweig, Shiv Pillai, Arlene Sharpe, Skip Virgin, and Bruce Walker. NOTE: This class ran from September 1, 2020 through December 8, 2020. Show less",
+    "instructors": [],
+    "departments": [
+      "Biology"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Cell Biology",
+      "Microbiology",
+      "Molecular Biology",
+      "Virology"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": []
+  },
+  "section_navigation": [],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "COVID-19, SARS-CoV-2 and the Pandemic",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

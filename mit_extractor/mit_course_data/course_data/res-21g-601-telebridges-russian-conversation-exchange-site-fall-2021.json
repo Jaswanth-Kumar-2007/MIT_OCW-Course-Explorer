@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-21g-601-telebridges-russian-conversation-exchange-site-fall-2021/",
+  "final_url": "https://ocw.mit.edu/courses/res-21g-601-telebridges-russian-conversation-exchange-site-fall-2021/",
+  "extracted_at": "2026-11-21T23:05:37.586712+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "Телемосты (Telebridges) Russian Conversation Exchange Site",
+    "course_number": "RES.21G",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2021",
+    "level": "NA",
+    "description": "This open-access conversation exchange site offers topics and conversation tasks for students learning Russian and English. The goal of this pilot project is to support exchanges between students in English-speaking and Russian-speaking countries. The conversation topics included are aligned with common college-level …Show more This open-access conversation exchange site offers topics and conversation tasks for students learning Russian and English. The goal of this pilot project is to support exchanges between students in English-speaking and Russian-speaking countries. The conversation topics included are aligned with common college-level Russian language curricula, grouped by levels defined by ACTFL proficiency standards, and utilize OPI (Oral Proficiency Interview) practices. Topics include vocabulary, questions, and interactive activities that can be used in conversations as well as in individual practice. Maria Khotimsky (MIT) initiated this project based on conversation exchanges between SkolTech and MIT students, in collaboration with Dr. Marina Alexandrova (UT Austin) and Irina Kogel (Boston University). The Телемосты website is published under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA) International license. Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "Russian"
+    ],
+    "learning_resource_types": [
+      "Other Video"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Телемосты (Telebridges) Russian Conversation Exchange Site",
+        "url": "https://ocw.mit.edu/courses/res-21g-601-telebridges-russian-conversation-exchange-site-fall-2021/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Телемосты (Telebridges) Russian Conversation Exchange Site",
+      "url": "https://ocw.mit.edu/courses/res-21g-601-telebridges-russian-conversation-exchange-site-fall-2021/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Телемосты (Telebridges) Russian Conversation Exchange Site",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

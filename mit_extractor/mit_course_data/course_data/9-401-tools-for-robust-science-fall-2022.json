@@ -1,0 +1,353 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/",
+  "final_url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/",
+  "extracted_at": "2026-11-21T22:21:10.177280+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Tools for Robust Science",
+    "course_number": "9.401",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2022",
+    "level": "Graduate",
+    "description": "This course offers a comprehensive exploration of cutting-edge tools and techniques designed to revitalize and enhance scientific practices in the cognitive and neuro-sciences. Students will identify obstacles to conducting robust scientific research, practice using tools meant to overcome these obstacles, and …Show more This course offers a comprehensive exploration of cutting-edge tools and techniques designed to revitalize and enhance scientific practices in the cognitive and neuro-sciences. Students will identify obstacles to conducting robust scientific research, practice using tools meant to overcome these obstacles, and critically evaluate these tools’ potential and limitations.Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Medical Imaging",
+      "Sensory-Neural Systems",
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Podcasts Readings Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Week 1: What Are We Trying to Do Here? | Week 2: Data Are Wasted, Lost, and Under-Used | Week 3: Experiments Cannot Be Reproduced by Other Labs | Week 4: The Literature Is Biased | Week 5: Mistakes Go Uncaught and Uncorrected | Week 6: Time and Effort Are Wasted by Arbitrary Gatekeeping | Week 7: Results Are Only Accessible to Very Rich Institutions | Week 8: Scientific Papers Are Obsolete | Week 9: \"But, the Incentives\" | Week 10: Who Can Re-Use What? | Week 11: The Voices We Don't Hear | Week 12: Basic Science Does Not Generalize to the Real World"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/instructor-insights/"
+      },
+      {
+        "title": "Week 1: What Are We Trying to Do Here?",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-1-the-challenge/"
+      },
+      {
+        "title": "Week 1: Response Paper",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-1-response-paper2/"
+      },
+      {
+        "title": "Week 2: Data Are Wasted, Lost, and Under-Used",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-1-response-paper/"
+      },
+      {
+        "title": "Week 2 Tool: FAIR Data Sharing",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-2-tool-findable-accessible-interoperable-reusable-fair-data-sharing/"
+      },
+      {
+        "title": "Week 2: Response Paper",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-2-response-paper/"
+      },
+      {
+        "title": "Week 3: Experiments Cannot Be Reproduced by Other Labs",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-3-experiments-cannot-be-reproduced-by-other-labs/"
+      },
+      {
+        "title": "Week 3 Tool: FAIR Protocols; Methodology Reporting Standards",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-3-the-tool/"
+      },
+      {
+        "title": "Week 3: Response Paper",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-3-response-paper/"
+      },
+      {
+        "title": "Week 4: The Literature Is Biased",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-4-the-challenge/"
+      },
+      {
+        "title": "Week 4 Tool: Pre-registered Analysis Plans",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-4-the-tool/"
+      },
+      {
+        "title": "Week 4: Response Paper",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-4-response-paper/"
+      },
+      {
+        "title": "Week 5: Mistakes Go Uncaught and Uncorrected",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-5-the-challenge/"
+      },
+      {
+        "title": "Week 5 Tool: Dynamic Executable Papers and Fair Open-Source Processing Pipelines",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-5-tool-dynamic-executable-papers-and-fair-open-source-processing-pipelines/"
+      },
+      {
+        "title": "Week 5: Response Paper",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-5-response-paper/"
+      },
+      {
+        "title": "Week 6: Time and Effort Are Wasted by Arbitrary Gatekeeping",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-6-the-challenge/"
+      },
+      {
+        "title": "Week 6 Tool: Preprints and Post-publication Review",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-6-tool-preprints-and-post-publication-review/"
+      },
+      {
+        "title": "Week 6: Response Paper",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-6-response-paper/"
+      },
+      {
+        "title": "Week 7: Results Are Only Accessible to Very Rich Institutions",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-7-the-challenge/"
+      },
+      {
+        "title": "Week 7 Tool: Open Access and Alternative Publishing Agreements",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-7-tool-open-access-and-alternative-publishing-agreements/"
+      },
+      {
+        "title": "Week 7: Response Paper",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-7-response-paper/"
+      },
+      {
+        "title": "Week 8: Scientific Papers Are Obsolete",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-8-the-challenge/"
+      },
+      {
+        "title": "Week 8 Tool: Alternative Formats for Scientific Communication",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-8-the-tool/"
+      },
+      {
+        "title": "Week 8: Response Paper",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-8-response-paper/"
+      },
+      {
+        "title": "Week 9: \"But, the Incentives\"",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-9-challenge-researchers-are-incentivized-to-be-first-not-right/"
+      },
+      {
+        "title": "Week 9 Tool: Badges, Transparency Audits, Openness Metrics",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-9-tool-badges-transparency-audits-openness-metrics/"
+      },
+      {
+        "title": "Week 9: Response Paper",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-9-response-paper/"
+      },
+      {
+        "title": "Week 10: Who Can Re-Use What?",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-10-challenge-managing-the-use-of-scientific-products/"
+      },
+      {
+        "title": "Week 10 Tool: Collaboration Agreements and Licenses",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-10-tool-collaboration-agreements-and-licenses/"
+      },
+      {
+        "title": "Week 10: Response Paper",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-10-response-paper/"
+      },
+      {
+        "title": "Week 11: The Voices We Don't Hear",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-11-challenge-the-voices-we-dont-hear/"
+      },
+      {
+        "title": "Week 11 Tool: Citation Audits for Papers and Syllabi",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-11-tool-citation-audits-for-papers-and-syllabi/"
+      },
+      {
+        "title": "Week 11: Response Paper",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-11-response-paper/"
+      },
+      {
+        "title": "Week 12: Basic Science Does Not Generalize to the Real World",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-12-challenge-basic-science-does-not-generalize-to-the-real-world/"
+      },
+      {
+        "title": "Week 12: Final Project",
+        "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-12-final-project/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/instructor-insights/"
+    },
+    {
+      "title": "Week 1: What Are We Trying to Do Here?",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-1-the-challenge/"
+    },
+    {
+      "title": "Week 1: Response Paper",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-1-response-paper2/"
+    },
+    {
+      "title": "Week 2: Data Are Wasted, Lost, and Under-Used",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-1-response-paper/"
+    },
+    {
+      "title": "Week 2 Tool: FAIR Data Sharing",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-2-tool-findable-accessible-interoperable-reusable-fair-data-sharing/"
+    },
+    {
+      "title": "Week 2: Response Paper",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-2-response-paper/"
+    },
+    {
+      "title": "Week 3: Experiments Cannot Be Reproduced by Other Labs",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-3-experiments-cannot-be-reproduced-by-other-labs/"
+    },
+    {
+      "title": "Week 3 Tool: FAIR Protocols; Methodology Reporting Standards",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-3-the-tool/"
+    },
+    {
+      "title": "Week 3: Response Paper",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-3-response-paper/"
+    },
+    {
+      "title": "Week 4: The Literature Is Biased",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-4-the-challenge/"
+    },
+    {
+      "title": "Week 4 Tool: Pre-registered Analysis Plans",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-4-the-tool/"
+    },
+    {
+      "title": "Week 4: Response Paper",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-4-response-paper/"
+    },
+    {
+      "title": "Week 5: Mistakes Go Uncaught and Uncorrected",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-5-the-challenge/"
+    },
+    {
+      "title": "Week 5 Tool: Dynamic Executable Papers and Fair Open-Source Processing Pipelines",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-5-tool-dynamic-executable-papers-and-fair-open-source-processing-pipelines/"
+    },
+    {
+      "title": "Week 5: Response Paper",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-5-response-paper/"
+    },
+    {
+      "title": "Week 6: Time and Effort Are Wasted by Arbitrary Gatekeeping",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-6-the-challenge/"
+    },
+    {
+      "title": "Week 6 Tool: Preprints and Post-publication Review",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-6-tool-preprints-and-post-publication-review/"
+    },
+    {
+      "title": "Week 6: Response Paper",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-6-response-paper/"
+    },
+    {
+      "title": "Week 7: Results Are Only Accessible to Very Rich Institutions",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-7-the-challenge/"
+    },
+    {
+      "title": "Week 7 Tool: Open Access and Alternative Publishing Agreements",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-7-tool-open-access-and-alternative-publishing-agreements/"
+    },
+    {
+      "title": "Week 7: Response Paper",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-7-response-paper/"
+    },
+    {
+      "title": "Week 8: Scientific Papers Are Obsolete",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-8-the-challenge/"
+    },
+    {
+      "title": "Week 8 Tool: Alternative Formats for Scientific Communication",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-8-the-tool/"
+    },
+    {
+      "title": "Week 8: Response Paper",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-8-response-paper/"
+    },
+    {
+      "title": "Week 9: \"But, the Incentives\"",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-9-challenge-researchers-are-incentivized-to-be-first-not-right/"
+    },
+    {
+      "title": "Week 9 Tool: Badges, Transparency Audits, Openness Metrics",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-9-tool-badges-transparency-audits-openness-metrics/"
+    },
+    {
+      "title": "Week 9: Response Paper",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-9-response-paper/"
+    },
+    {
+      "title": "Week 10: Who Can Re-Use What?",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-10-challenge-managing-the-use-of-scientific-products/"
+    },
+    {
+      "title": "Week 10 Tool: Collaboration Agreements and Licenses",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-10-tool-collaboration-agreements-and-licenses/"
+    },
+    {
+      "title": "Week 10: Response Paper",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-10-response-paper/"
+    },
+    {
+      "title": "Week 11: The Voices We Don't Hear",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-11-challenge-the-voices-we-dont-hear/"
+    },
+    {
+      "title": "Week 11 Tool: Citation Audits for Papers and Syllabi",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-11-tool-citation-audits-for-papers-and-syllabi/"
+    },
+    {
+      "title": "Week 11: Response Paper",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-11-response-paper/"
+    },
+    {
+      "title": "Week 12: Basic Science Does Not Generalize to the Real World",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-12-challenge-basic-science-does-not-generalize-to-the-real-world/"
+    },
+    {
+      "title": "Week 12: Final Project",
+      "url": "https://ocw.mit.edu/courses/9-401-tools-for-robust-science-fall-2022/pages/week-12-final-project/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Tools for Robust Science",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

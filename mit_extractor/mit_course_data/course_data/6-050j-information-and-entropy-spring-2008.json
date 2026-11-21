@@ -1,0 +1,191 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/",
+  "extracted_at": "2026-11-21T21:18:33.982811+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Information and Entropy",
+    "course_number": "6.050J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "This course explores the ultimate limits to communication and computation, with an emphasis on the physical nature of information and information processing. Topics include: information and computation, digital signals, codes and compression, applications such as biological representations of information, logic …Show more This course explores the ultimate limits to communication and computation, with an emphasis on the physical nature of information and information processing. Topics include: information and computation, digital signals, codes and compression, applications such as biological representations of information, logic circuits, computer architectures, and algorithmic information, noise, probability, error correction, reversible and irreversible operations, physics of computation, and quantum computation. The concept of entropy is applied to channel capacity and to the second law of thermodynamics.Show less",
+    "instructors": [
+      "Prof. Paul Penfield",
+      "Prof. Seth Lloyd"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Mechanical_ENgineering",
+      "Electrical Engineering and Computer Science",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Theory of Computation",
+      "Electrical Engineering",
+      "Signal Processing",
+      "Mathematics",
+      "Computation"
+    ],
+    "learning_resource_types": [
+      "Open Textbooks Problem Set Solutions Problem Sets Programming Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Open Textbook | Units 1 & 2: Bits and Codes | Unit 3: Compression | Unit 4: Noise and Errors | Unit 5: Probability | Unit 6: Communications | Unit 7: Processes | Unit 8: Inference | Unit 9: Maximum Entropy | Unit 10: Physical Systems | Unit 11: Energy | Unit 12: Temperature | Unit 13: Quantum Information | Resource Index"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/resources/mit6_050j_s08-_coursetextbook_pdf/"
+      },
+      {
+        "title": "Units 1 & 2: Bits and Codes",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/bits-codes/"
+      },
+      {
+        "title": "Unit 3: Compression",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/compression/"
+      },
+      {
+        "title": "Unit 4: Noise and Errors",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/unit-4-noise-and-errors/"
+      },
+      {
+        "title": "Unit 5: Probability",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/probability/"
+      },
+      {
+        "title": "Unit 6: Communications",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/communications/"
+      },
+      {
+        "title": "Unit 7: Processes",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/processes/"
+      },
+      {
+        "title": "Unit 8: Inference",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/inference/"
+      },
+      {
+        "title": "Unit 9: Maximum Entropy",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/maximum-entropy/"
+      },
+      {
+        "title": "Unit 10: Physical Systems",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/physical-systems/"
+      },
+      {
+        "title": "Unit 11: Energy",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/energy/"
+      },
+      {
+        "title": "Unit 12: Temperature",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/temperature/"
+      },
+      {
+        "title": "Unit 13: Quantum Information",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/quantum-information/"
+      },
+      {
+        "title": "Resource Index",
+        "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/resource-index/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/resources/mit6_050j_s08-_coursetextbook_pdf/"
+    },
+    {
+      "title": "Units 1 & 2: Bits and Codes",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/bits-codes/"
+    },
+    {
+      "title": "Unit 3: Compression",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/compression/"
+    },
+    {
+      "title": "Unit 4: Noise and Errors",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/unit-4-noise-and-errors/"
+    },
+    {
+      "title": "Unit 5: Probability",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/probability/"
+    },
+    {
+      "title": "Unit 6: Communications",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/communications/"
+    },
+    {
+      "title": "Unit 7: Processes",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/processes/"
+    },
+    {
+      "title": "Unit 8: Inference",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/inference/"
+    },
+    {
+      "title": "Unit 9: Maximum Entropy",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/maximum-entropy/"
+    },
+    {
+      "title": "Unit 10: Physical Systems",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/physical-systems/"
+    },
+    {
+      "title": "Unit 11: Energy",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/energy/"
+    },
+    {
+      "title": "Unit 12: Temperature",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/temperature/"
+    },
+    {
+      "title": "Unit 13: Quantum Information",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/quantum-information/"
+    },
+    {
+      "title": "Resource Index",
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/pages/resource-index/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Information and Entropy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

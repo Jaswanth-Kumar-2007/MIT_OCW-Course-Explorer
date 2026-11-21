@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-570-seminar-in-geophysics-mantle-convection-spring-1998/",
+  "final_url": "https://ocw.mit.edu/courses/12-570-seminar-in-geophysics-mantle-convection-spring-1998/",
+  "extracted_at": "2026-11-21T17:58:43.902413+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Seminar in Geophysics: Mantle Convection",
+    "course_number": "12.570",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "1998",
+    "level": "Graduate",
+    "description": "This cross-disciplinary course aims to understand the historical development and the current status of ideas and models, to present and question the constraints from the different research fields, and to investigate if and how the different views on mantle flow can be reconciled with the currently available data.",
+    "instructors": [],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Geochemistry",
+      "Geology",
+      "Geophysics",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-570-seminar-in-geophysics-mantle-convection-spring-1998/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/12-570-seminar-in-geophysics-mantle-convection-spring-1998/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/12-570-seminar-in-geophysics-mantle-convection-spring-1998/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/12-570-seminar-in-geophysics-mantle-convection-spring-1998/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-570-seminar-in-geophysics-mantle-convection-spring-1998/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/12-570-seminar-in-geophysics-mantle-convection-spring-1998/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/12-570-seminar-in-geophysics-mantle-convection-spring-1998/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/12-570-seminar-in-geophysics-mantle-convection-spring-1998/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Seminar in Geophysics: Mantle Convection",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

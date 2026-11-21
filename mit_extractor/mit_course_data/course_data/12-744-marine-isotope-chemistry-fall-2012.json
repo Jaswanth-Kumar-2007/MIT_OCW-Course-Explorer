@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/",
+  "extracted_at": "2026-11-21T17:59:21.277915+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Marine Isotope Chemistry",
+    "course_number": "12.744",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Graduate",
+    "description": "The objective of this course is to develop an understanding of principles of marine isotope geochemistry, its systematics, and its application to the study of the behavior and history of the oceans within the earth system. The emphasis is on developing the underlying concepts and theory as well as proficiency in …Show more The objective of this course is to develop an understanding of principles of marine isotope geochemistry, its systematics, and its application to the study of the behavior and history of the oceans within the earth system. The emphasis is on developing the underlying concepts and theory as well as proficiency in working with practical isotope systems. The course is divided into four sections: nuclear systematics, Earth formation and evolution, stable isotopes, and applications to the ocean system.Show less",
+    "instructors": [
+      "Dr. Bernhard Peucker-Ehrenbrink",
+      "Dr. Bill Jenkins",
+      "Kyrstin Fornace"
+    ],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Geochemistry",
+      "Oceanography"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Nuclear Systematics | Earth Formation and Evolution | Stable Isotopes | Ocean Applications | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/pages/syllabus/"
+      },
+      {
+        "title": "Nuclear Systematics",
+        "url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/pages/nuclear-systematics/"
+      },
+      {
+        "title": "Earth Formation and Evolution",
+        "url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/pages/earth-formation-and-evolution/"
+      },
+      {
+        "title": "Stable Isotopes",
+        "url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/pages/stable-isotopes/"
+      },
+      {
+        "title": "Ocean Applications",
+        "url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/pages/ocean-applications/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/pages/syllabus/"
+    },
+    {
+      "title": "Nuclear Systematics",
+      "url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/pages/nuclear-systematics/"
+    },
+    {
+      "title": "Earth Formation and Evolution",
+      "url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/pages/earth-formation-and-evolution/"
+    },
+    {
+      "title": "Stable Isotopes",
+      "url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/pages/stable-isotopes/"
+    },
+    {
+      "title": "Ocean Applications",
+      "url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/pages/ocean-applications/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/12-744-marine-isotope-chemistry-fall-2012/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Marine Isotope Chemistry",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

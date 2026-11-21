@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-8-002-a-wikitextbook-for-introductory-mechanics-fall-2009/",
+  "final_url": "https://ocw.mit.edu/courses/res-8-002-a-wikitextbook-for-introductory-mechanics-fall-2009/",
+  "extracted_at": "2026-11-21T23:07:24.597538+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "A WikiTextBook for Introductory Mechanics",
+    "course_number": "RES.8-002",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "This e-Book is a first step toward a shift in the role of the printed textbook from authoritative serial repository to modular, customizable, linkable, interactive hub. The ideal modern textbook should provide a clear overview of the domain, short summaries of key content, links to more detailed online source material, …Show more This e-Book is a first step toward a shift in the role of the printed textbook from authoritative serial repository to modular, customizable, linkable, interactive hub. The ideal modern textbook should provide a clear overview of the domain, short summaries of key content, links to more detailed online source material, embedded self-assessment, and a vehicle for instant student feedback. This open-source e-Book for introductory mechanics uses ideas from modeling physics to encourage strategic, concept-based problem solving and employs a wiki format to enable multiple parallel organizations of the material, links to resources and student comments. Online Publication Show less",
+    "instructors": [
+      "Analia Barrantes",
+      "Andrew Pawl",
+      "David E. Pritchard",
+      "Stephen E. Wilk"
+    ],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Classical Mechanics"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "A WikiTextBook for Introductory Mechanics",
+        "url": "https://ocw.mit.edu/courses/res-8-002-a-wikitextbook-for-introductory-mechanics-fall-2009/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "A WikiTextBook for Introductory Mechanics",
+      "url": "https://ocw.mit.edu/courses/res-8-002-a-wikitextbook-for-introductory-mechanics-fall-2009/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "A WikiTextBook for Introductory Mechanics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

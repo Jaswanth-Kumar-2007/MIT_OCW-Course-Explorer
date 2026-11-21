@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/es-114-non-violence-as-a-way-of-life-fall-2018/",
+  "final_url": "https://ocw.mit.edu/courses/es-114-non-violence-as-a-way-of-life-fall-2018/",
+  "extracted_at": "2026-11-21T22:38:20.781658+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Experimental_Study_Group"
+  ],
+  "course_information": {
+    "title": "Non-violence as a Way of Life",
+    "course_number": "ES.114",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2018",
+    "level": "Undergraduate",
+    "description": "This course addresses the philosophical question of what a non-violent life entails. It investigates its ethical dimensions and challenges, and considers whether we can derive a comprehensive moral theory from the principle of non-violence. In addition, it discusses the issues of lying, the duty to forgive, non-violent …Show more This course addresses the philosophical question of what a non-violent life entails. It investigates its ethical dimensions and challenges, and considers whether we can derive a comprehensive moral theory from the principle of non-violence. In addition, it discusses the issues of lying, the duty to forgive, non-violent communication, the ethics of our relationship to anger, the possibility of loving enemies, and the ethics of punishment and rehabilitation. Readings are included from primary exponents of non-violence, such as Tolstoy, Gandhi, and King. This course is part of the Experimental Study Group at MIT. Show less",
+    "instructors": [],
+    "departments": [
+      "Experimental_Study_Group",
+      "Experimental Study Group"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Classics",
+      "Philosophy",
+      "Ethics"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus and Calendar | Readings and Videos | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus and Calendar",
+        "url": "https://ocw.mit.edu/courses/es-114-non-violence-as-a-way-of-life-fall-2018/pages/syllabusandcalendar/"
+      },
+      {
+        "title": "Readings and Videos",
+        "url": "https://ocw.mit.edu/courses/es-114-non-violence-as-a-way-of-life-fall-2018/pages/readingsandvideos/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/es-114-non-violence-as-a-way-of-life-fall-2018/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus and Calendar",
+      "url": "https://ocw.mit.edu/courses/es-114-non-violence-as-a-way-of-life-fall-2018/pages/syllabusandcalendar/"
+    },
+    {
+      "title": "Readings and Videos",
+      "url": "https://ocw.mit.edu/courses/es-114-non-violence-as-a-way-of-life-fall-2018/pages/readingsandvideos/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/es-114-non-violence-as-a-way-of-life-fall-2018/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Non-violence as a Way of Life",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

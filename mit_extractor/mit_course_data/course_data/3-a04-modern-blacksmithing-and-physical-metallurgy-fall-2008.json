@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-a04-modern-blacksmithing-and-physical-metallurgy-fall-2008/",
+  "final_url": "https://ocw.mit.edu/courses/3-a04-modern-blacksmithing-and-physical-metallurgy-fall-2008/",
+  "extracted_at": "2026-11-21T20:47:30.730496+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Modern Blacksmithing and Physical Metallurgy",
+    "course_number": "3.A04",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "Physical metallurgy encompasses the relationships between the composition, structure, processing history and properties of metallic materials. In this seminar you’ll be introduced to metallurgy in a particularly “physical” way. We will do blacksmithing, metal casting, machining, and welding, using …Show more Physical metallurgy encompasses the relationships between the composition, structure, processing history and properties of metallic materials. In this seminar you’ll be introduced to metallurgy in a particularly “physical” way. We will do blacksmithing, metal casting, machining, and welding, using both traditional and modern methods. The seminar meets once per week for an evening laboratory session, and once per week for discussion of issues in materials science and engineering that tie in to the laboratory work. Students will begin by completing some specified projects and progress to designing and fabricating one forged and one cast piece.Show less",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Materials Science and Engineering",
+      "Metallurgical Engineering"
+    ],
+    "learning_resource_types": [
+      "Image Gallery"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Forging | Casting | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-a04-modern-blacksmithing-and-physical-metallurgy-fall-2008/pages/syllabus/"
+      },
+      {
+        "title": "Forging",
+        "url": "https://ocw.mit.edu/courses/3-a04-modern-blacksmithing-and-physical-metallurgy-fall-2008/pages/forging/"
+      },
+      {
+        "title": "Casting",
+        "url": "https://ocw.mit.edu/courses/3-a04-modern-blacksmithing-and-physical-metallurgy-fall-2008/pages/casting/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/3-a04-modern-blacksmithing-and-physical-metallurgy-fall-2008/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/3-a04-modern-blacksmithing-and-physical-metallurgy-fall-2008/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-a04-modern-blacksmithing-and-physical-metallurgy-fall-2008/pages/syllabus/"
+    },
+    {
+      "title": "Forging",
+      "url": "https://ocw.mit.edu/courses/3-a04-modern-blacksmithing-and-physical-metallurgy-fall-2008/pages/forging/"
+    },
+    {
+      "title": "Casting",
+      "url": "https://ocw.mit.edu/courses/3-a04-modern-blacksmithing-and-physical-metallurgy-fall-2008/pages/casting/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/3-a04-modern-blacksmithing-and-physical-metallurgy-fall-2008/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/3-a04-modern-blacksmithing-and-physical-metallurgy-fall-2008/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Modern Blacksmithing and Physical Metallurgy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

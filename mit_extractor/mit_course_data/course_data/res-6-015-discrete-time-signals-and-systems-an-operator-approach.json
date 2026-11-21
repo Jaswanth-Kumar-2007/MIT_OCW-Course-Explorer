@@ -1,0 +1,73 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-6-015-discrete-time-signals-and-systems-an-operator-approach/",
+  "final_url": "https://ocw.mit.edu/courses/res-6-015-discrete-time-signals-and-systems-an-operator-approach/",
+  "extracted_at": "2026-11-21T23:06:51.620241+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Discrete-Time Signals and Systems: An Operator Approach",
+    "course_number": "RES.6-015",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2026",
+    "level": "NA",
+    "description": "This online textbook introduces a powerful analytical framework for designing systems across engineering disciplines, from electronics to mechanical and thermal applications. Derived from MIT’s foundational Signals and Systems course (6.003), it takes a modern perspective. While traditional courses emphasize …Show more This online textbook introduces a powerful analytical framework for designing systems across engineering disciplines, from electronics to mechanical and thermal applications. Derived from MIT’s foundational Signals and Systems course (6.003), it takes a modern perspective. While traditional courses emphasize continuous-time analog circuits, today’s engineers rely primarily on digital technology and discrete-time simulation.Show less",
+    "instructors": [
+      "Sanjoy Mahajan",
+      "Prof. Dennis Freeman"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Digital Systems",
+      "Signal Processing"
+    ],
+    "learning_resource_types": [
+      "Open Textbooks"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Open Textbook"
+      }
+    ],
+    "links": [
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/res-6-015-discrete-time-signals-and-systems-an-operator-approach/pages/open-textbook/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/res-6-015-discrete-time-signals-and-systems-an-operator-approach/pages/open-textbook/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Discrete-Time Signals and Systems: An Operator Approach",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

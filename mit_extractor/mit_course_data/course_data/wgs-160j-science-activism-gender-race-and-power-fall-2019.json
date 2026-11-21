@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/wgs-160j-science-activism-gender-race-and-power-fall-2019/",
+  "final_url": "https://ocw.mit.edu/courses/wgs-160j-science-activism-gender-race-and-power-fall-2019/",
+  "extracted_at": "2026-11-21T23:11:47.689199+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Science_Technology_and_Society",
+    "Womens_and_Gender_STudies"
+  ],
+  "course_information": {
+    "title": "Science Activism: Gender, Race, and Power",
+    "course_number": "WGS.160J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2019",
+    "level": "Undergraduate",
+    "description": "This subject examines the role scientists have played as activists in social movements in the U.S. following World War II. Themes include scientific responsibility and social justice, the roles of gender, race, and power, the motivation of individual scientists, strategies for organizing, and scientists’ impact within …Show more This subject examines the role scientists have played as activists in social movements in the U.S. following World War II. Themes include scientific responsibility and social justice, the roles of gender, race, and power, the motivation of individual scientists, strategies for organizing, and scientists’ impact within social movements. Case studies include atmospheric testing of nuclear weapons and the nuclear freeze campaign, climate science and environmental justice, the civil rights movement, Vietnam War protests, the March 4 movement at MIT, concerns about genetic engineering, gender equality, intersectional feminism, and student activism at MIT. Read a profile of the class “Scientists as Engaged Citizens” by the MIT School of Humanities, Arts, and Social Sciences. Show less",
+    "instructors": [],
+    "departments": [
+      "Science_Technology_and_Society",
+      "Womens_and_Gender_STudies",
+      "Women's and Gender Studies",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Climate Studies",
+      "Society",
+      "Gender Studies",
+      "Women's Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus and Calendar | Readings and Videos | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus and Calendar",
+        "url": "https://ocw.mit.edu/courses/wgs-160j-science-activism-gender-race-and-power-fall-2019/pages/syllabus-and-calendar/"
+      },
+      {
+        "title": "Readings and Videos",
+        "url": "https://ocw.mit.edu/courses/wgs-160j-science-activism-gender-race-and-power-fall-2019/pages/readings-and-videos/readings-and-videos/"
+      },
+      {
+        "title": "Reading Guides",
+        "url": "https://ocw.mit.edu/courses/wgs-160j-science-activism-gender-race-and-power-fall-2019/pages/readings-and-videos/reading-guides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/wgs-160j-science-activism-gender-race-and-power-fall-2019/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus and Calendar",
+      "url": "https://ocw.mit.edu/courses/wgs-160j-science-activism-gender-race-and-power-fall-2019/pages/syllabus-and-calendar/"
+    },
+    {
+      "title": "Readings and Videos",
+      "url": "https://ocw.mit.edu/courses/wgs-160j-science-activism-gender-race-and-power-fall-2019/pages/readings-and-videos/readings-and-videos/"
+    },
+    {
+      "title": "Reading Guides",
+      "url": "https://ocw.mit.edu/courses/wgs-160j-science-activism-gender-race-and-power-fall-2019/pages/readings-and-videos/reading-guides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/wgs-160j-science-activism-gender-race-and-power-fall-2019/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Science Activism: Gender, Race, and Power",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

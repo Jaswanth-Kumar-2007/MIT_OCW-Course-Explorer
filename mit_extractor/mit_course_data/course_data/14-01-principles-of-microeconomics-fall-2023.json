@@ -1,0 +1,118 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/",
+  "final_url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/",
+  "extracted_at": "2026-11-21T18:01:21.111139+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Principles of Microeconomics",
+    "course_number": "14.01",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2023",
+    "level": "Undergraduate",
+    "description": "This introductory undergraduate course covers the fundamentals of microeconomics. Topics include supply and demand, market equilibrium, consumer theory, production and the behavior of firms, monopoly, oligopoly, welfare economics, public goods, and externalities.",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Microeconomics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Instructor Insights Lecture Notes Lecture Videos Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Video Lectures | Lecture Handouts | Lecture Summaries | Problem Sets | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/pages/instructor-insights/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Lecture Handouts",
+        "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/lists/lecture-handouts/"
+      },
+      {
+        "title": "Lecture Summaries",
+        "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/lists/lecture-summaries/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/lists/problem-sets/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/lists/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/pages/instructor-insights/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Lecture Handouts",
+      "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/lists/lecture-handouts/"
+    },
+    {
+      "title": "Lecture Summaries",
+      "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/lists/lecture-summaries/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/lists/problem-sets/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/lists/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Principles of Microeconomics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

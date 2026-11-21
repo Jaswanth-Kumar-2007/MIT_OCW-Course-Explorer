@@ -1,0 +1,115 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/",
+  "final_url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/",
+  "extracted_at": "2026-11-21T22:03:36.459120+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biology"
+  ],
+  "course_information": {
+    "title": "General Biochemistry",
+    "course_number": "7.05",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2020",
+    "level": "Undergraduate",
+    "description": "This course focuses on contributions of biochemistry toward an understanding of the structure and functioning of organisms, tissues, and cells. Topics include: Chemistry and functions of constituents of cells and tissues and the chemical and physical-chemical basis for the structures of nucleic acids, proteins, and …Show more This course focuses on contributions of biochemistry toward an understanding of the structure and functioning of organisms, tissues, and cells. Topics include: Chemistry and functions of constituents of cells and tissues and the chemical and physical-chemical basis for the structures of nucleic acids, proteins, and carbohydrates. Basic enzymology and biochemical reaction mechanisms involved in macromolecular synthesis and degradation, signaling, transport, and movement. General metabolism of carbohydrates, fats, and nitrogen-containing materials such as amino acids, proteins, and related compounds. NOTE: The first half of this course, taught by Prof. Yaffe, is available on the MITx platform as 7.05x Biochemistry: Biomolecules, Methods, and Mechanisms. This OCW website provides content primarily from the second half with Prof. Vander Heiden, which focuses on metabolism. Show less",
+    "instructors": [
+      "Prof. Michael Yaffe",
+      "Prof. Matthew Vander Heiden"
+    ],
+    "departments": [
+      "Biology"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Biochemistry",
+      "Chemistry",
+      "Analytical Chemistry",
+      "Organic Chemistry",
+      "Physical Chemistry"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Videos Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Video Lectures | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/readings/"
+      },
+      {
+        "title": "Optional Readings",
+        "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/readings/optional-readings/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/readings/"
+    },
+    {
+      "title": "Optional Readings",
+      "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/readings/optional-readings/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "General Biochemistry",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/",
+  "final_url": "https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/",
+  "extracted_at": "2026-11-21T18:07:04.323546+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Game Theory for Strategic Advantage",
+    "course_number": "15.025",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2015",
+    "level": "Graduate",
+    "description": "This course develops and applies principles of game theory relevant to managers’ strategic decisions. Topics include how to reason about strategies and opponents; strategic commitment, reputation, and “irrational” actions; brinkmanship and negotiation; auctions; and the design of markets and contests. …Show more This course develops and applies principles of game theory relevant to managers’ strategic decisions. Topics include how to reason about strategies and opponents; strategic commitment, reputation, and “irrational” actions; brinkmanship and negotiation; auctions; and the design of markets and contests. Applications to a variety of business decisions that arise in different industries, both within and outside the firm.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Business Ethics",
+      "Management",
+      "Social Science",
+      "Game Theory"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Game Theory for Strategic Advantage",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

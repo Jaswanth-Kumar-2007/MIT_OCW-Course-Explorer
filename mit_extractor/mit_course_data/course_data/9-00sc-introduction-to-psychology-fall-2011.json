@@ -1,0 +1,488 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/",
+  "final_url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/",
+  "extracted_at": "2026-11-21T22:17:24.469926+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Introduction to Psychology",
+    "course_number": "9.00SC",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "This course is a survey of the scientific study of human nature, including how the mind works, and how the brain supports the mind. Topics include the mental and neural bases of perception, emotion, learning, memory, cognition, child development, personality, psychopathology, and social interaction. Students will …Show more This course is a survey of the scientific study of human nature, including how the mind works, and how the brain supports the mind. Topics include the mental and neural bases of perception, emotion, learning, memory, cognition, child development, personality, psychopathology, and social interaction. Students will consider how such knowledge relates to debates about nature and nurture, free will, consciousness, human differences, self, and society. Course Format This course has been designed for independent study. It includes all of the materials you will need to understand the concepts covered in this subject. The materials in this course include: A full set of Lecture Videos by Prof. John Gabrieli. Reading Assignments in several books, including one free online textbook and detailed notes on another book. Assorted multiple choice and short answer questions to Check Yourself on the material in each session. Supporting Discussion content that elaborates on the lectures and reading. A rich collection of online resources for Further Study on each session’s topics. A full set of Exams with solution keys, and extra practice questions for review. Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Cognitive Science",
+      "Social Science",
+      "Psychology"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Instructor Insights Lecture Notes Lecture Videos Open Textbooks"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Open Textbook | Instructor Insights | Introduction | Science & Research | Brain I: Structure and Functions | Brain II: Methods of Research | Vision I | Vision II | Consciousness | Attention | Exam 1 | Memory I | Learning | Memory II: Amnesia and Memory Systems | Language | Thinking | Intelligence | Emotion & Motivation | Exam 2 | Personality | Child Development | Adult Development | Stress | Psychopathology I | Psychopathology II | Social Psychology I | Social Psychology II | Conclusions: Evolutionary Psychology, Happiness | Exam 3"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/syllabus/syllabus/"
+      },
+      {
+        "title": "Meet Professor John Gabrieli",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/syllabus/meet-professor-john-gabrieli/"
+      },
+      {
+        "title": "Meet the TAs",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/syllabus/meet-the-tas/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/resources/mit9_00sc_f11_coursetextbook_pdf/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/instructor-insights/"
+      },
+      {
+        "title": "Structuring a Broad Survey Course",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/instructor-insights/structuring-a-broad-survey-course/"
+      },
+      {
+        "title": "Crafting Lectures That Inspire and Inform",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/instructor-insights/crafting-lectures-that-inspire-and-inform/"
+      },
+      {
+        "title": "Bringing Demonstrations into the Classroom",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/instructor-insights/bringing-demonstrations-into-the-classroom/"
+      },
+      {
+        "title": "Maintaining Currency in a Rapidly Evolving Field",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/instructor-insights/maintaining-currency-in-a-rapidly-evolving-field/"
+      },
+      {
+        "title": "Teaching Students to Evaluate Research",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/instructor-insights/teaching-students-to-evaluate-research/"
+      },
+      {
+        "title": "Introduction",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/introduction/"
+      },
+      {
+        "title": "Science & Research",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/science-research/"
+      },
+      {
+        "title": "Brain I: Structure and Functions",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/brain-i/"
+      },
+      {
+        "title": "Brain II: Methods of Research",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/brain-ii/"
+      },
+      {
+        "title": "Discussion: Brain",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/brain-ii/discussion-brain/"
+      },
+      {
+        "title": "Vision I",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/vision-i/"
+      },
+      {
+        "title": "Vision II",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/vision-ii/"
+      },
+      {
+        "title": "Discussion: Vision",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/vision-ii/discussion-vision/"
+      },
+      {
+        "title": "Writing Assignment 1",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/vision-ii/writing-assignment-1/"
+      },
+      {
+        "title": "Consciousness",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/consciousness/"
+      },
+      {
+        "title": "Attention",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/attention/"
+      },
+      {
+        "title": "Discussion: Attention",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/attention/discussion-attention/"
+      },
+      {
+        "title": "Exam 1",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/exam-1/"
+      },
+      {
+        "title": "Memory I",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-i/"
+      },
+      {
+        "title": "Learning",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/learning/"
+      },
+      {
+        "title": "Discussion: Learning",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/learning/discussion-learning/"
+      },
+      {
+        "title": "Memory II: Amnesia and Memory Systems",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-ii/"
+      },
+      {
+        "title": "Discussion: Memory",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-ii/discussion-memory/"
+      },
+      {
+        "title": "Language",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/language-1/"
+      },
+      {
+        "title": "Discussion: Language",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/language-1/discussion-language/"
+      },
+      {
+        "title": "Thinking",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/thinking/"
+      },
+      {
+        "title": "Intelligence",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/intelligence/"
+      },
+      {
+        "title": "Discussion: Thinking & Intelligence",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/intelligence/discussion-thinking-intelligence/"
+      },
+      {
+        "title": "Emotion & Motivation",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/emotion-motivation/"
+      },
+      {
+        "title": "Discussion: Emotion",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/emotion-motivation/discussion-emotion/"
+      },
+      {
+        "title": "Exam 2",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/exam-2/"
+      },
+      {
+        "title": "Personality",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/personality/"
+      },
+      {
+        "title": "Discussion: Personality",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/personality/discussion-personality/"
+      },
+      {
+        "title": "Child Development",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/child-development/"
+      },
+      {
+        "title": "Writing Assignment 2",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/child-development/writing-assignment-2/"
+      },
+      {
+        "title": "Adult Development",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/adult-development/"
+      },
+      {
+        "title": "Discussion: Development",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/adult-development/discussion-development/"
+      },
+      {
+        "title": "Stress",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/stress/"
+      },
+      {
+        "title": "Discussion: Stress",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/stress/discussion-stress/"
+      },
+      {
+        "title": "Psychopathology I",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-i/"
+      },
+      {
+        "title": "Psychopathology II",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-ii/"
+      },
+      {
+        "title": "Discussion: Psychopathology",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-ii/discussion-psychopathology/"
+      },
+      {
+        "title": "\"Extra Credit\" Writing Assignment",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-ii/extra-credit-writing-assignment/"
+      },
+      {
+        "title": "Social Psychology I",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/social-psychology-i/"
+      },
+      {
+        "title": "Social Psychology II",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/social-psychology-ii/"
+      },
+      {
+        "title": "Discussion: Social Psychology",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/social-psychology-ii/discussion-social-psychology/"
+      },
+      {
+        "title": "Conclusions: Evolutionary Psychology, Happiness",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/conclusions/"
+      },
+      {
+        "title": "Exam 3",
+        "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/final-exam/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/syllabus/syllabus/"
+    },
+    {
+      "title": "Meet Professor John Gabrieli",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/syllabus/meet-professor-john-gabrieli/"
+    },
+    {
+      "title": "Meet the TAs",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/syllabus/meet-the-tas/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/resources/mit9_00sc_f11_coursetextbook_pdf/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/instructor-insights/"
+    },
+    {
+      "title": "Structuring a Broad Survey Course",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/instructor-insights/structuring-a-broad-survey-course/"
+    },
+    {
+      "title": "Crafting Lectures That Inspire and Inform",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/instructor-insights/crafting-lectures-that-inspire-and-inform/"
+    },
+    {
+      "title": "Bringing Demonstrations into the Classroom",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/instructor-insights/bringing-demonstrations-into-the-classroom/"
+    },
+    {
+      "title": "Maintaining Currency in a Rapidly Evolving Field",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/instructor-insights/maintaining-currency-in-a-rapidly-evolving-field/"
+    },
+    {
+      "title": "Teaching Students to Evaluate Research",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/instructor-insights/teaching-students-to-evaluate-research/"
+    },
+    {
+      "title": "Introduction",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/introduction/"
+    },
+    {
+      "title": "Science & Research",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/science-research/"
+    },
+    {
+      "title": "Brain I: Structure and Functions",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/brain-i/"
+    },
+    {
+      "title": "Brain II: Methods of Research",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/brain-ii/"
+    },
+    {
+      "title": "Discussion: Brain",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/brain-ii/discussion-brain/"
+    },
+    {
+      "title": "Vision I",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/vision-i/"
+    },
+    {
+      "title": "Vision II",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/vision-ii/"
+    },
+    {
+      "title": "Discussion: Vision",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/vision-ii/discussion-vision/"
+    },
+    {
+      "title": "Writing Assignment 1",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/vision-ii/writing-assignment-1/"
+    },
+    {
+      "title": "Consciousness",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/consciousness/"
+    },
+    {
+      "title": "Attention",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/attention/"
+    },
+    {
+      "title": "Discussion: Attention",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/attention/discussion-attention/"
+    },
+    {
+      "title": "Exam 1",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/exam-1/"
+    },
+    {
+      "title": "Memory I",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-i/"
+    },
+    {
+      "title": "Learning",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/learning/"
+    },
+    {
+      "title": "Discussion: Learning",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/learning/discussion-learning/"
+    },
+    {
+      "title": "Memory II: Amnesia and Memory Systems",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-ii/"
+    },
+    {
+      "title": "Discussion: Memory",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/memory-ii/discussion-memory/"
+    },
+    {
+      "title": "Language",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/language-1/"
+    },
+    {
+      "title": "Discussion: Language",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/language-1/discussion-language/"
+    },
+    {
+      "title": "Thinking",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/thinking/"
+    },
+    {
+      "title": "Intelligence",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/intelligence/"
+    },
+    {
+      "title": "Discussion: Thinking & Intelligence",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/intelligence/discussion-thinking-intelligence/"
+    },
+    {
+      "title": "Emotion & Motivation",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/emotion-motivation/"
+    },
+    {
+      "title": "Discussion: Emotion",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/emotion-motivation/discussion-emotion/"
+    },
+    {
+      "title": "Exam 2",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/exam-2/"
+    },
+    {
+      "title": "Personality",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/personality/"
+    },
+    {
+      "title": "Discussion: Personality",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/personality/discussion-personality/"
+    },
+    {
+      "title": "Child Development",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/child-development/"
+    },
+    {
+      "title": "Writing Assignment 2",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/child-development/writing-assignment-2/"
+    },
+    {
+      "title": "Adult Development",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/adult-development/"
+    },
+    {
+      "title": "Discussion: Development",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/adult-development/discussion-development/"
+    },
+    {
+      "title": "Stress",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/stress/"
+    },
+    {
+      "title": "Discussion: Stress",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/stress/discussion-stress/"
+    },
+    {
+      "title": "Psychopathology I",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-i/"
+    },
+    {
+      "title": "Psychopathology II",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-ii/"
+    },
+    {
+      "title": "Discussion: Psychopathology",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-ii/discussion-psychopathology/"
+    },
+    {
+      "title": "\"Extra Credit\" Writing Assignment",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/psychopathology-ii/extra-credit-writing-assignment/"
+    },
+    {
+      "title": "Social Psychology I",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/social-psychology-i/"
+    },
+    {
+      "title": "Social Psychology II",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/social-psychology-ii/"
+    },
+    {
+      "title": "Discussion: Social Psychology",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/social-psychology-ii/discussion-social-psychology/"
+    },
+    {
+      "title": "Conclusions: Evolutionary Psychology, Happiness",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/conclusions/"
+    },
+    {
+      "title": "Exam 3",
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/final-exam/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Psychology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

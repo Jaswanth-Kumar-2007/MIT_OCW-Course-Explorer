@@ -1,0 +1,71 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-12-003-fluid-motions-sediment-transport-and-current-generated-sedimentary-structures-fall-2025/",
+  "final_url": "https://ocw.mit.edu/courses/res-12-003-fluid-motions-sediment-transport-and-current-generated-sedimentary-structures-fall-2025/",
+  "extracted_at": "2026-11-21T23:03:37.714262+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Fluid Motions, Sediment Transport, and Current-Generated Sedimentary Structures",
+    "course_number": "RES.12-003",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2025",
+    "level": "Graduate",
+    "description": "This course provides a comprehensive examination of the physical processes governing sediment transport in aqueous and aeolian environments. Through four integrated lectures, students develop a quantitative understanding of fluid flow mechanics, sediment transport dynamics, and the generation of sedimentary structures …Show more This course provides a comprehensive examination of the physical processes governing sediment transport in aqueous and aeolian environments. Through four integrated lectures, students develop a quantitative understanding of fluid flow mechanics, sediment transport dynamics, and the generation of sedimentary structures preserved in the stratigraphic record.Show less",
+    "instructors": [],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Geology"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Lecture Videos"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/res-12-003-fluid-motions-sediment-transport-and-current-generated-sedimentary-structures-fall-2025/video_galleries/lecture-videos/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/res-12-003-fluid-motions-sediment-transport-and-current-generated-sedimentary-structures-fall-2025/video_galleries/lecture-videos/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Fluid Motions, Sediment Transport, and Current-Generated Sedimentary Structures",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/",
+  "final_url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/",
+  "extracted_at": "2026-11-21T23:05:59.305434+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Visualizing Materials Science",
+    "course_number": "RES.3-004",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2017",
+    "level": "Undergraduate",
+    "description": "This resource is a collection of student tutorial videos that explore various materials science and engineering topics using visualizations in the Wolfram Mathematica programming system.",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Materials Science and Engineering",
+      "Mathematics",
+      "Applied Mathematics",
+      "Computation"
+    ],
+    "learning_resource_types": [
+      "Projects with Examples Tutorial Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Overview | Student Projects by Year | Student Projects by Topic"
+      }
+    ],
+    "links": [
+      {
+        "title": "Overview",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/overview/"
+      },
+      {
+        "title": "Student Projects by Year",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-year/"
+      },
+      {
+        "title": "2017 MIT Student Projects",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-year/2017-mit/"
+      },
+      {
+        "title": "2017 EPFL Student Projects",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-year/epfl2017/"
+      },
+      {
+        "title": "2015 MIT Student Projects",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-year/2015-mit/"
+      },
+      {
+        "title": "2012 MIT Student Projects",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-year/2012-mit/"
+      },
+      {
+        "title": "Student Projects by Topic",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/"
+      },
+      {
+        "title": "Crystallography and Structure",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/crystallography-and-structure/"
+      },
+      {
+        "title": "Energetics and Thermodynamics",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/energetics-and-thermodynamics/"
+      },
+      {
+        "title": "Experimental Techniques",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/experimental-techniques/"
+      },
+      {
+        "title": "Heat and Mass Transfer",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/heat-and-mass-transfer/"
+      },
+      {
+        "title": "Mechanical Properties",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/mechanical-properties/"
+      },
+      {
+        "title": "Optical Properties",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/optical-properties/"
+      },
+      {
+        "title": "Quantum, Magnetic, and Electronic Properties",
+        "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/quantum-magnetic-and-electronic-properties/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Overview",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/overview/"
+    },
+    {
+      "title": "Student Projects by Year",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-year/"
+    },
+    {
+      "title": "2017 MIT Student Projects",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-year/2017-mit/"
+    },
+    {
+      "title": "2017 EPFL Student Projects",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-year/epfl2017/"
+    },
+    {
+      "title": "2015 MIT Student Projects",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-year/2015-mit/"
+    },
+    {
+      "title": "2012 MIT Student Projects",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-year/2012-mit/"
+    },
+    {
+      "title": "Student Projects by Topic",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/"
+    },
+    {
+      "title": "Crystallography and Structure",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/crystallography-and-structure/"
+    },
+    {
+      "title": "Energetics and Thermodynamics",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/energetics-and-thermodynamics/"
+    },
+    {
+      "title": "Experimental Techniques",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/experimental-techniques/"
+    },
+    {
+      "title": "Heat and Mass Transfer",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/heat-and-mass-transfer/"
+    },
+    {
+      "title": "Mechanical Properties",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/mechanical-properties/"
+    },
+    {
+      "title": "Optical Properties",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/optical-properties/"
+    },
+    {
+      "title": "Quantum, Magnetic, and Electronic Properties",
+      "url": "https://ocw.mit.edu/courses/res-3-004-visualizing-materials-science-fall-2017/pages/student-projects-by-topic/quantum-magnetic-and-electronic-properties/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Visualizing Materials Science",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

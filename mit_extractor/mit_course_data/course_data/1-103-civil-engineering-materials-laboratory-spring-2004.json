@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/1-103-civil-engineering-materials-laboratory-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/1-103-civil-engineering-materials-laboratory-spring-2004/",
+  "extracted_at": "2026-11-21T17:35:09.089892+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering"
+  ],
+  "course_information": {
+    "title": "Civil Engineering Materials Laboratory",
+    "course_number": "1.103",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This course introduces the concepts, techniques, and devices used to measure engineering properties of materials. There is an emphasis on measurement of load-deformation characteristics and failure modes of both natural and fabricated materials. Weekly experiments include data collection, data analysis, and …Show more This course introduces the concepts, techniques, and devices used to measure engineering properties of materials. There is an emphasis on measurement of load-deformation characteristics and failure modes of both natural and fabricated materials. Weekly experiments include data collection, data analysis, and interpretation and presentation of results.Show less",
+    "instructors": [],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Civil Engineering",
+      "Materials Science and Engineering"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Labs | Video Demonstrations"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/1-103-civil-engineering-materials-laboratory-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/1-103-civil-engineering-materials-laboratory-spring-2004/pages/labs/"
+      },
+      {
+        "title": "Video Demonstrations",
+        "url": "https://ocw.mit.edu/courses/1-103-civil-engineering-materials-laboratory-spring-2004/pages/video-demonstrations/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/1-103-civil-engineering-materials-laboratory-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/1-103-civil-engineering-materials-laboratory-spring-2004/pages/labs/"
+    },
+    {
+      "title": "Video Demonstrations",
+      "url": "https://ocw.mit.edu/courses/1-103-civil-engineering-materials-laboratory-spring-2004/pages/video-demonstrations/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Civil Engineering Materials Laboratory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

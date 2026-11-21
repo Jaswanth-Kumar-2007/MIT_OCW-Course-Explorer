@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/",
+  "final_url": "https://ocw.mit.edu/courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/",
+  "extracted_at": "2026-11-21T18:18:58.625030+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "System Dynamics Self Study",
+    "course_number": "15.988",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "1998",
+    "level": "Graduate",
+    "description": "Many books and thousands of papers cover the field of system dynamics. With all of these resources available, it can be difficult to know where to begin. The System Dynamics in Education Project at MIT put together these resources to help people sort through the vast library of books and papers on system dynamics. This …Show more Many books and thousands of papers cover the field of system dynamics. With all of these resources available, it can be difficult to know where to begin. The System Dynamics in Education Project at MIT put together these resources to help people sort through the vast library of books and papers on system dynamics. This course site includes a collection of papers and computer exercises entitled “Road Maps,” as well as a collection of assignments and solutions that were initially part of a guided study to system dynamics. Note that while the level of the course indicated in the upper right corner of the screen is “Undergraduate / Graduate,” the material is suitable for people ranging from K-12 students to chief executives of corporations.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Management",
+      "Operations Management",
+      "Organizational Behavior",
+      "Engineering",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Systems Optimization"
+    ],
+    "learning_resource_types": [
+      "Open Textbooks Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Open Textbook"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/pages/assignments/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/resources/mit15_988_f98_textbook_pdf/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/pages/assignments/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/15-988-system-dynamics-self-study-fall-1998-spring-1999/resources/mit15_988_f98_textbook_pdf/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "System Dynamics Self Study",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

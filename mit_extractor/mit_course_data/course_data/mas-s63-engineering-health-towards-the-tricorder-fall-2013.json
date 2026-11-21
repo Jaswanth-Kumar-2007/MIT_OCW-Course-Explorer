@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/mas-s63-engineering-health-towards-the-tricorder-fall-2013/",
+  "final_url": "https://ocw.mit.edu/courses/mas-s63-engineering-health-towards-the-tricorder-fall-2013/",
+  "extracted_at": "2026-11-21T23:02:21.797856+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Media_Arts_and_Sciences"
+  ],
+  "course_information": {
+    "title": "Engineering Health: Towards the Tricorder",
+    "course_number": "MAS.S63",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2013",
+    "level": "Graduate",
+    "description": "Students will learn to fabricate, remix, and design detection and monitoring devices for health following the core focus of the Tricorder: a portable, handheld diagnostic device which can brings health solutions to consumers at home or in remote parts of the world. Inspired by the Tricorder X-Prize (with a purse of $10 …Show more Students will learn to fabricate, remix, and design detection and monitoring devices for health following the core focus of the Tricorder: a portable, handheld diagnostic device which can brings health solutions to consumers at home or in remote parts of the world. Inspired by the Tricorder X-Prize (with a purse of $10 million), students will aim to create specific component technologies that integrate into a comprehensive Tricorder mechanism capable of reading vital signs and specific disease biomarker detection. Component areas will include optical, electric, biochemical, and molecular diagnostics.Show less",
+    "instructors": [
+      "Prof. Ramesh Raskar",
+      "Jose Gomez-Marquez",
+      "Anna Young"
+    ],
+    "departments": [
+      "Media_Arts_and_Sciences",
+      "Media Arts and Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Biomedical Enterprise",
+      "Biomedical Instrumentation",
+      "Biomedical Signal and Image Processing"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Calendar and Readings | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/mas-s63-engineering-health-towards-the-tricorder-fall-2013/pages/syllabus/"
+      },
+      {
+        "title": "Calendar and Readings",
+        "url": "https://ocw.mit.edu/courses/mas-s63-engineering-health-towards-the-tricorder-fall-2013/pages/calendar-and-readings/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/mas-s63-engineering-health-towards-the-tricorder-fall-2013/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/mas-s63-engineering-health-towards-the-tricorder-fall-2013/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/mas-s63-engineering-health-towards-the-tricorder-fall-2013/pages/syllabus/"
+    },
+    {
+      "title": "Calendar and Readings",
+      "url": "https://ocw.mit.edu/courses/mas-s63-engineering-health-towards-the-tricorder-fall-2013/pages/calendar-and-readings/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/mas-s63-engineering-health-towards-the-tricorder-fall-2013/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/mas-s63-engineering-health-towards-the-tricorder-fall-2013/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Engineering Health: Towards the Tricorder",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

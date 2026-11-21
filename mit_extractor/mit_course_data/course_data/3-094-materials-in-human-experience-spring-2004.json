@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-094-materials-in-human-experience-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/3-094-materials-in-human-experience-spring-2004/",
+  "extracted_at": "2026-11-21T20:44:02.860936+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Materials in Human Experience",
+    "course_number": "3.094",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This course examines the ways in which people in ancient and contemporary societies have selected, evaluated, and used materials of nature, transforming them to objects of material culture. Some examples are: glass in ancient Egypt and Rome; sounds and colors of powerful metals in Mesoamerica; cloth and fiber …Show more This course examines the ways in which people in ancient and contemporary societies have selected, evaluated, and used materials of nature, transforming them to objects of material culture. Some examples are: glass in ancient Egypt and Rome; sounds and colors of powerful metals in Mesoamerica; cloth and fiber technologies in the Inca empire. It also explores ideological and aesthetic criteria often influential in materials development. Laboratory/workshop sessions provide hands-on experience with materials discussed in class. This course complements 3.091.Show less",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Materials Science and Engineering",
+      "Metallurgical Engineering",
+      "Humanities",
+      "History",
+      "Ancient History",
+      "History of Science and Technology"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Tools | Laboratories | Specimen"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-094-materials-in-human-experience-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/3-094-materials-in-human-experience-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/3-094-materials-in-human-experience-spring-2004/pages/tools/"
+      },
+      {
+        "title": "Laboratories",
+        "url": "https://ocw.mit.edu/courses/3-094-materials-in-human-experience-spring-2004/pages/laboratories/"
+      },
+      {
+        "title": "Specimen",
+        "url": "https://ocw.mit.edu/courses/3-094-materials-in-human-experience-spring-2004/pages/specimens/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-094-materials-in-human-experience-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/3-094-materials-in-human-experience-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/3-094-materials-in-human-experience-spring-2004/pages/tools/"
+    },
+    {
+      "title": "Laboratories",
+      "url": "https://ocw.mit.edu/courses/3-094-materials-in-human-experience-spring-2004/pages/laboratories/"
+    },
+    {
+      "title": "Specimen",
+      "url": "https://ocw.mit.edu/courses/3-094-materials-in-human-experience-spring-2004/pages/specimens/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Materials in Human Experience",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

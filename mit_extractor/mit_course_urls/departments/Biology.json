@@ -1,0 +1,175 @@
+{
+  "department": "Biology",
+  "source_html": "Biology.html",
+  "total_courses": 42,
+  "courses": [
+    {
+      "title": "Protein Folding and Human Disease",
+      "url": "https://ocw.mit.edu/courses/7-88j-protein-folding-and-human-disease-spring-2015/"
+    },
+    {
+      "title": "Fundamentals of Biology",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/"
+    },
+    {
+      "title": "Experimental Molecular Biology: Biotechnology II",
+      "url": "https://ocw.mit.edu/courses/7-16-experimental-molecular-biology-biotechnology-ii-spring-2005/"
+    },
+    {
+      "title": "Cell Biology: Structure and Functions of the Nucleus",
+      "url": "https://ocw.mit.edu/courses/7-60-cell-biology-structure-and-functions-of-the-nucleus-spring-2010/"
+    },
+    {
+      "title": "Topics in Computational and Systems Biology",
+      "url": "https://ocw.mit.edu/courses/7-89j-topics-in-computational-and-systems-biology-fall-2010/"
+    },
+    {
+      "title": "Cellular Neurobiology",
+      "url": "https://ocw.mit.edu/courses/7-29j-cellular-neurobiology-spring-2012/"
+    },
+    {
+      "title": "Biological Chemistry II",
+      "url": "https://ocw.mit.edu/courses/5-08j-biological-chemistry-ii-spring-2016/"
+    },
+    {
+      "title": "Systems Biology",
+      "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2004/"
+    },
+    {
+      "title": "COVID-19, SARS-CoV-2 and the Pandemic",
+      "url": "https://ocw.mit.edu/courses/7-00-covid-19-sars-cov-2-and-the-pandemic-fall-2020/"
+    },
+    {
+      "title": "Introduction to Biology",
+      "url": "https://ocw.mit.edu/courses/7-012-introduction-to-biology-fall-2004/"
+    },
+    {
+      "title": "Principles and Practice of Drug Development",
+      "url": "https://ocw.mit.edu/courses/15-136j-principles-and-practice-of-drug-development-fall-2013/"
+    },
+    {
+      "title": "Ecology I: The Earth System",
+      "url": "https://ocw.mit.edu/courses/1-018j-ecology-i-the-earth-system-fall-2009/"
+    },
+    {
+      "title": "7.28x Molecular Biology",
+      "url": "https://ocw.mit.edu/courses/res-7-008-7-28x-molecular-biology/"
+    },
+    {
+      "title": "Biology Teaching Assistant (TA) Training",
+      "url": "https://ocw.mit.edu/courses/res-7-005-biology-teaching-assistant-ta-training-fall-2021/"
+    },
+    {
+      "title": "Perspectives in Biological Engineering",
+      "url": "https://ocw.mit.edu/courses/20-400j-perspectives-in-biological-engineering-spring-2006/"
+    },
+    {
+      "title": "Applied Molecular Biology Lab",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/"
+    },
+    {
+      "title": "Fundamentals of Experimental Molecular Biology",
+      "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/"
+    },
+    {
+      "title": "Introductory Biology",
+      "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/"
+    },
+    {
+      "title": "Topics in Experimental Biology",
+      "url": "https://ocw.mit.edu/courses/7-18-topics-in-experimental-biology-fall-2005/"
+    },
+    {
+      "title": "Teaching College-Level Science and Engineering",
+      "url": "https://ocw.mit.edu/courses/5-95j-teaching-college-level-science-and-engineering-fall-2015/"
+    },
+    {
+      "title": "BioNook Online Biology Resources",
+      "url": "https://ocw.mit.edu/courses/res-7-004-bionook-online-biology-resources-spring-2021/"
+    },
+    {
+      "title": "COVID-19, SARS-CoV-2, and the Pandemic",
+      "url": "https://ocw.mit.edu/courses/7-00-covid-19-sars-cov-2-and-the-pandemic-fall-2021/"
+    },
+    {
+      "title": "Topics in Biophysics and Physical Biology",
+      "url": "https://ocw.mit.edu/courses/20-416j-topics-in-biophysics-and-physical-biology-fall-2014/"
+    },
+    {
+      "title": "Introductory Biology",
+      "url": "https://ocw.mit.edu/courses/7-014-introductory-biology-spring-2005/"
+    },
+    {
+      "title": "Experimental Molecular Genetics",
+      "url": "https://ocw.mit.edu/courses/7-15-experimental-molecular-genetics-spring-2015/"
+    },
+    {
+      "title": "Experimental Microbial Genetics",
+      "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/"
+    },
+    {
+      "title": "7.06x Cell Biology",
+      "url": "https://ocw.mit.edu/courses/res-7-007-7-06x-cell-biology/"
+    },
+    {
+      "title": "7.03x Genetics",
+      "url": "https://ocw.mit.edu/courses/res-7-006-7-03x-genetics/"
+    },
+    {
+      "title": "Introductory Biology",
+      "url": "https://ocw.mit.edu/courses/7-013-introductory-biology-spring-2013/"
+    },
+    {
+      "title": "General Biochemistry",
+      "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/"
+    },
+    {
+      "title": "Pre-7.01: Getting up to Speed in Biology",
+      "url": "https://ocw.mit.edu/courses/res-7-001-pre-7-01-getting-up-to-speed-in-biology-summer-2019/"
+    },
+    {
+      "title": "Brave New Planet",
+      "url": "https://ocw.mit.edu/courses/res-7-003-brave-new-planet-fall-2020/"
+    },
+    {
+      "title": "Introductory Biology",
+      "url": "https://ocw.mit.edu/courses/7-013-introductory-biology-spring-2018/"
+    },
+    {
+      "title": "Experimental Biology - Communications Intensive",
+      "url": "https://ocw.mit.edu/courses/7-02ci-experimental-biology-communications-intensive-spring-2005/"
+    },
+    {
+      "title": "Freshman Seminar: Structural Basis of Genetic Material: Nucleic Acids",
+      "url": "https://ocw.mit.edu/courses/7-a12-freshman-seminar-structural-basis-of-genetic-material-nucleic-acids-fall-2005/"
+    },
+    {
+      "title": "Foundations of Computational and Systems Biology",
+      "url": "https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/"
+    },
+    {
+      "title": "Principles of Human Disease",
+      "url": "https://ocw.mit.edu/courses/7-27-principles-of-human-disease-spring-2006/"
+    },
+    {
+      "title": "Computational Functional Genomics",
+      "url": "https://ocw.mit.edu/courses/7-90j-computational-functional-genomics-spring-2005/"
+    },
+    {
+      "title": "7.InT: Inclusive Teaching Module",
+      "url": "https://ocw.mit.edu/courses/res-7-009-7-int-inclusive-teaching-module-fall-2022/"
+    },
+    {
+      "title": "Systems Biology",
+      "url": "https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/"
+    },
+    {
+      "title": "Developmental Biology",
+      "url": "https://ocw.mit.edu/courses/7-22-developmental-biology-fall-2005/"
+    },
+    {
+      "title": "Genetics",
+      "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/"
+    }
+  ]
+}

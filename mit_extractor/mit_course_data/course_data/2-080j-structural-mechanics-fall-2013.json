@@ -1,0 +1,115 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/",
+  "final_url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/",
+  "extracted_at": "2026-11-21T18:58:17.014170+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Structural Mechanics",
+    "course_number": "2.080J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2013",
+    "level": "Graduate",
+    "description": "This course covers the fundamental concepts of structural mechanics with applications to marine, civil, and mechanical structures. Topics include analysis of small deflections of beams, moderately large deflections of beams, columns, cables, and shafts; elastic and plastic buckling of columns, thin walled sections and …Show more This course covers the fundamental concepts of structural mechanics with applications to marine, civil, and mechanical structures. Topics include analysis of small deflections of beams, moderately large deflections of beams, columns, cables, and shafts; elastic and plastic buckling of columns, thin walled sections and plates; exact and approximate methods; energy methods; principle of virtual work; introduction to failure analysis of structures. We will include examples from civil, mechanical, offshore, and ship structures such as the collision and grounding of ships.Show less",
+    "instructors": [],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Mechanical_ENgineering",
+      "Mechanical Engineering",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design",
+      "Solid Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Instructor Insights Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lecture Notes | Recitations | Assignments | Quizzes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/instructor-insights/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/assignments/"
+      },
+      {
+        "title": "Quizzes",
+        "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/quizzes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/instructor-insights/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/lecture-notes/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/assignments/"
+    },
+    {
+      "title": "Quizzes",
+      "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/pages/quizzes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Structural Mechanics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

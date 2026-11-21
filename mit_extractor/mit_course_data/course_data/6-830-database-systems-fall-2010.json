@@ -1,0 +1,270 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/",
+  "final_url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/",
+  "extracted_at": "2026-11-21T21:40:03.705945+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Database Systems",
+    "course_number": "6.830",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2010",
+    "level": "Graduate, Undergraduate",
+    "description": "This course relies on primary readings from the database community to introduce graduate students to the foundations of database systems, focusing on basics such as the relational algebra and data model, schema normalization, query optimization, and transactions. It is designed for students who have taken 6.033 (or …Show more This course relies on primary readings from the database community to introduce graduate students to the foundations of database systems, focusing on basics such as the relational algebra and data model, schema normalization, query optimization, and transactions. It is designed for students who have taken 6.033 (or equivalent); no prior database experience is assumed, though students who have taken an undergraduate course in databases are encouraged to attend.Show less",
+    "instructors": [
+      "Prof. Samuel Madden",
+      "Prof. Robert Morris",
+      "Prof. Michael Stonebraker",
+      "Dr. Carlo Curino"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Business",
+      "Information Technology",
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures",
+      "Data Mining",
+      "Software Design and Engineering"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Programming Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/"
+      },
+      {
+        "title": "The Relational Model",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec2/"
+      },
+      {
+        "title": "Schema Design",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec3/"
+      },
+      {
+        "title": "Introduction to Database Internals",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec4/"
+      },
+      {
+        "title": "Database Operators and Query Processing",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec5/"
+      },
+      {
+        "title": "Indexing and Access Methods",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec6/"
+      },
+      {
+        "title": "Buffer Pool Design and Memory Management",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec7/"
+      },
+      {
+        "title": "Join Algorithms",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec8/"
+      },
+      {
+        "title": "Query Optimization",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec9/"
+      },
+      {
+        "title": "Transactions and Locking",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec10/"
+      },
+      {
+        "title": "Optimistic Concurrency Control",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec11/"
+      },
+      {
+        "title": "Recovery",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec12/"
+      },
+      {
+        "title": "Recovery (cont.)",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec13/"
+      },
+      {
+        "title": "Degrees of Consistency",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec14/"
+      },
+      {
+        "title": "C-Store",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec15/"
+      },
+      {
+        "title": "Distributed Transactions",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec16/"
+      },
+      {
+        "title": "Parallel Databases",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec17/"
+      },
+      {
+        "title": "Scientific Databases",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec18/"
+      },
+      {
+        "title": "NOSQL",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec19/"
+      },
+      {
+        "title": "ORM, DryadLINQ",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec20/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/assignments/"
+      },
+      {
+        "title": "Final Project",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/assignments/project/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/"
+    },
+    {
+      "title": "The Relational Model",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec2/"
+    },
+    {
+      "title": "Schema Design",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec3/"
+    },
+    {
+      "title": "Introduction to Database Internals",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec4/"
+    },
+    {
+      "title": "Database Operators and Query Processing",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec5/"
+    },
+    {
+      "title": "Indexing and Access Methods",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec6/"
+    },
+    {
+      "title": "Buffer Pool Design and Memory Management",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec7/"
+    },
+    {
+      "title": "Join Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec8/"
+    },
+    {
+      "title": "Query Optimization",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec9/"
+    },
+    {
+      "title": "Transactions and Locking",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec10/"
+    },
+    {
+      "title": "Optimistic Concurrency Control",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec11/"
+    },
+    {
+      "title": "Recovery",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec12/"
+    },
+    {
+      "title": "Recovery (cont.)",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec13/"
+    },
+    {
+      "title": "Degrees of Consistency",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec14/"
+    },
+    {
+      "title": "C-Store",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec15/"
+    },
+    {
+      "title": "Distributed Transactions",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec16/"
+    },
+    {
+      "title": "Parallel Databases",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec17/"
+    },
+    {
+      "title": "Scientific Databases",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec18/"
+    },
+    {
+      "title": "NOSQL",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec19/"
+    },
+    {
+      "title": "ORM, DryadLINQ",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/readings/lec20/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/assignments/"
+    },
+    {
+      "title": "Final Project",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/assignments/project/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Database Systems",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

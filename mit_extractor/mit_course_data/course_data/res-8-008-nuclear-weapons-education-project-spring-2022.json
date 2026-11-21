@@ -1,0 +1,75 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-8-008-nuclear-weapons-education-project-spring-2022/",
+  "final_url": "https://ocw.mit.edu/courses/res-8-008-nuclear-weapons-education-project-spring-2022/",
+  "extracted_at": "2026-11-21T23:07:40.264128+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Nuclear Weapons Education Project",
+    "course_number": "RES.8-008",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2022",
+    "level": "NA",
+    "description": "The MIT Nuclear Weapons Education Project aims to teach individuals, particularly those who grew up after the end of the Cold War, about what nuclear weapons are and their effects on the world. The project website provides materials for lectures or discussions at introductory course levels.",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Energy",
+      "Nuclear Energy",
+      "Humanities",
+      "History",
+      "History of Science and Technology",
+      "Science",
+      "Physics",
+      "Atomic, Molecular, Optical Physics"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Podcasts"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Instructor Insights"
+      }
+    ],
+    "links": [
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-8-008-nuclear-weapons-education-project-spring-2022/pages/instructor-insights/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-8-008-nuclear-weapons-education-project-spring-2022/pages/instructor-insights/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Nuclear Weapons Education Project",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,698 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/",
+  "final_url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/",
+  "extracted_at": "2026-11-21T21:15:58.510507+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Computer System Engineering",
+    "course_number": "6.033",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2018",
+    "level": "Undergraduate",
+    "description": "This class covers topics on the engineering of computer software and hardware systems. Topics include techniques for controlling complexity; strong modularity using client-server design, operating systems; performance, networks; naming; security and privacy; fault-tolerant systems, atomicity and coordination of …Show more This class covers topics on the engineering of computer software and hardware systems. Topics include techniques for controlling complexity; strong modularity using client-server design, operating systems; performance, networks; naming; security and privacy; fault-tolerant systems, atomicity and coordination of concurrent activities, and recovery; impact of computer systems on society.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Computer Design and Engineering",
+      "Computer Networks",
+      "Operating Systems",
+      "Software Design and Engineering"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Projects with Examples Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Week 1: Operating Systems I | Week 2: Operating Systems II | Week 3: Operating Systems III | Week 4: Operating Systems IV | Week 5: Networking I | Week 6: Networking II | Week 7: Networking III | Week 8: Distributed Systems I | Week 9: Distributed Systems II | Week 10: Distributed Systems III | Week 11: Security I | Week 12: Security II | Week 13: Security III | Week 14: Security IV | Design Project | Resource Index"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/instructor-insights/"
+      },
+      {
+        "title": "Infusing Active Learning into 6.033 Recitations",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/infusing-active-learning-into-6/"
+      },
+      {
+        "title": "What Is Active Learning?",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/what-is-active-learning/"
+      },
+      {
+        "title": "Unique Aspects of the Course",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/unique-aspects-of-the-course/"
+      },
+      {
+        "title": "Why Active Learning?",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/why_infusing-active-learning-into-6/"
+      },
+      {
+        "title": "Getting Everyone on Board",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/getting-everyone-on-board/"
+      },
+      {
+        "title": "The Importance of Extensive Planning",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/importance-of-extensive-planning/"
+      },
+      {
+        "title": "Supporting Staff as Individuals",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/supporting-staff-as-individuals/"
+      },
+      {
+        "title": "Supporting Staff as a Group",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/supporting-staff-as-a-group/"
+      },
+      {
+        "title": "Group Work to Class-Wide Discussion",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/group-work-to-class-wide-discussion/"
+      },
+      {
+        "title": "Debates",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/active-learning-activity-debates/"
+      },
+      {
+        "title": "Drawing Pictures",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/drawing-pictures/"
+      },
+      {
+        "title": "Acting Things Out",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/acting-things-out/"
+      },
+      {
+        "title": "Did Active Learning Work?",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/did-active-learning-work/"
+      },
+      {
+        "title": "Week 1: Operating Systems I",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-1/"
+      },
+      {
+        "title": "Lecture 1 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-1/lecture-1-outline/"
+      },
+      {
+        "title": "We Did Nothing Wrong Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-1/we-did-nothing-wrong/"
+      },
+      {
+        "title": "Critique Assignment 1",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-1/critique-assignment-1/"
+      },
+      {
+        "title": "Week 2: Operating Systems II",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-2/"
+      },
+      {
+        "title": "Lecture 2 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-2/lecture-2-outline/"
+      },
+      {
+        "title": "Domain Name System (DNS) Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-2/domain-name-system-dns-assignment/"
+      },
+      {
+        "title": "Lecture 3 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-2/lecture-3-outline/"
+      },
+      {
+        "title": "UNIX Assignment Part 1",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-2/unix-assignment-part-1/"
+      },
+      {
+        "title": "Week 3: Operating Systems III",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-3/"
+      },
+      {
+        "title": "Lecture 4 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-3/lecture-4-outline/"
+      },
+      {
+        "title": "Lecture 5 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-3/lecture-5-outline/"
+      },
+      {
+        "title": "UNIX Assignment Part 2",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-3/unix-assignment-part-2/"
+      },
+      {
+        "title": "Week 4: Operating Systems IV",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-4/"
+      },
+      {
+        "title": "Lecture 6 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-4/lecture-6-outline/"
+      },
+      {
+        "title": "Eraser Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-4/eraser-assignment/"
+      },
+      {
+        "title": "Lecture 7 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-4/lecture-7-outline/"
+      },
+      {
+        "title": "MapReduce Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-4/mapreduce-assignment/"
+      },
+      {
+        "title": "Critique Assignment 2",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-4/critique-assignment-2/"
+      },
+      {
+        "title": "Week 5: Networking I",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-5/"
+      },
+      {
+        "title": "Lecture 8 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-5/lecture-8-outline/"
+      },
+      {
+        "title": "DARPA Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-5/darpa-assignment/"
+      },
+      {
+        "title": "Lecture 9 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-5/lecture-9-outline/"
+      },
+      {
+        "title": "Landmark Routing Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-5/landmark-routing-assignment/"
+      },
+      {
+        "title": "Week 6: Networking II",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-6/"
+      },
+      {
+        "title": "Lecture 10 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-6/lecture-10-outline/"
+      },
+      {
+        "title": "Lecture 11 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-6/lecture-11-outline/"
+      },
+      {
+        "title": "RON Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-6/ron-assignment/"
+      },
+      {
+        "title": "Week 7: Networking III",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-7/"
+      },
+      {
+        "title": "Lecture 12 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-7/lecture-12-outline/"
+      },
+      {
+        "title": "DCTCP Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-7/dctcp-assignment/"
+      },
+      {
+        "title": "Lecture 13 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-7/lecture-13-outline/"
+      },
+      {
+        "title": "CDN Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-7/cdn-assignment/"
+      },
+      {
+        "title": "Week 8: Distributed Systems I",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-8/"
+      },
+      {
+        "title": "Lecture 14 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-8/lecture-14-outline/"
+      },
+      {
+        "title": "Distributed Storage Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-8/distributed-storage-assignment/"
+      },
+      {
+        "title": "Lecture 15 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-8/lecture-15-outline/"
+      },
+      {
+        "title": "Week 9: Distributed Systems II",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-9/"
+      },
+      {
+        "title": "Lecture 16 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-9/lecture-16-outline/"
+      },
+      {
+        "title": "Log-Structured File System (LFS) Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-9/log-structured-file-system-lfs-assignment/"
+      },
+      {
+        "title": "Lecture 17 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-9/lecture-17-outline/"
+      },
+      {
+        "title": "Week 10: Distributed Systems III",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-10/"
+      },
+      {
+        "title": "Lecture 18 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-10/lecture-18-outline/"
+      },
+      {
+        "title": "Consistency Guarantees Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-10/consistency-guarantees-assignment/"
+      },
+      {
+        "title": "Week 11: Security I",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-11/"
+      },
+      {
+        "title": "Lecture 19 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-11/lecture-19-outline/"
+      },
+      {
+        "title": "Raft Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-11/raft-assignment/"
+      },
+      {
+        "title": "Lecture 20 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-11/lecture-20-outline/"
+      },
+      {
+        "title": "Week 12: Security II",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-12/"
+      },
+      {
+        "title": "Lecture 21 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-12/lecture-21-outline/"
+      },
+      {
+        "title": "Why Cryptosystems Fail Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-12/why-cryptosystems-fail-assignment/"
+      },
+      {
+        "title": "Lecture 22 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-12/lecture-22-outline/"
+      },
+      {
+        "title": "DNSSEC Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-12/dnssec-assignment/"
+      },
+      {
+        "title": "Week 13: Security III",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-13/"
+      },
+      {
+        "title": "Lecture 23 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-13/lecture-23-outline/"
+      },
+      {
+        "title": "Botnets Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-13/botnets-assignment/"
+      },
+      {
+        "title": "Lecture 24 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-13/lecture-24-outline/"
+      },
+      {
+        "title": "Memory Corruption Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-13/memory-corruption-assignment/"
+      },
+      {
+        "title": "Week 14: Security IV",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-14/"
+      },
+      {
+        "title": "Lecture 25 Outline",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-14/lecture-25-outline/"
+      },
+      {
+        "title": "Meltdown Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-14/meltdown-assignment/"
+      },
+      {
+        "title": "Trusting Trust Assignment",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-14/trusting-trust-assignment/"
+      },
+      {
+        "title": "Design Project",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/design-project/"
+      },
+      {
+        "title": "Resource Index",
+        "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/resource-index/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/instructor-insights/"
+    },
+    {
+      "title": "Infusing Active Learning into 6.033 Recitations",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/infusing-active-learning-into-6/"
+    },
+    {
+      "title": "What Is Active Learning?",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/what-is-active-learning/"
+    },
+    {
+      "title": "Unique Aspects of the Course",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/unique-aspects-of-the-course/"
+    },
+    {
+      "title": "Why Active Learning?",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/why_infusing-active-learning-into-6/"
+    },
+    {
+      "title": "Getting Everyone on Board",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/getting-everyone-on-board/"
+    },
+    {
+      "title": "The Importance of Extensive Planning",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/importance-of-extensive-planning/"
+    },
+    {
+      "title": "Supporting Staff as Individuals",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/supporting-staff-as-individuals/"
+    },
+    {
+      "title": "Supporting Staff as a Group",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/supporting-staff-as-a-group/"
+    },
+    {
+      "title": "Group Work to Class-Wide Discussion",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/group-work-to-class-wide-discussion/"
+    },
+    {
+      "title": "Debates",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/active-learning-activity-debates/"
+    },
+    {
+      "title": "Drawing Pictures",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/drawing-pictures/"
+    },
+    {
+      "title": "Acting Things Out",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/acting-things-out/"
+    },
+    {
+      "title": "Did Active Learning Work?",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/resources/did-active-learning-work/"
+    },
+    {
+      "title": "Week 1: Operating Systems I",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-1/"
+    },
+    {
+      "title": "Lecture 1 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-1/lecture-1-outline/"
+    },
+    {
+      "title": "We Did Nothing Wrong Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-1/we-did-nothing-wrong/"
+    },
+    {
+      "title": "Critique Assignment 1",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-1/critique-assignment-1/"
+    },
+    {
+      "title": "Week 2: Operating Systems II",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-2/"
+    },
+    {
+      "title": "Lecture 2 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-2/lecture-2-outline/"
+    },
+    {
+      "title": "Domain Name System (DNS) Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-2/domain-name-system-dns-assignment/"
+    },
+    {
+      "title": "Lecture 3 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-2/lecture-3-outline/"
+    },
+    {
+      "title": "UNIX Assignment Part 1",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-2/unix-assignment-part-1/"
+    },
+    {
+      "title": "Week 3: Operating Systems III",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-3/"
+    },
+    {
+      "title": "Lecture 4 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-3/lecture-4-outline/"
+    },
+    {
+      "title": "Lecture 5 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-3/lecture-5-outline/"
+    },
+    {
+      "title": "UNIX Assignment Part 2",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-3/unix-assignment-part-2/"
+    },
+    {
+      "title": "Week 4: Operating Systems IV",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-4/"
+    },
+    {
+      "title": "Lecture 6 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-4/lecture-6-outline/"
+    },
+    {
+      "title": "Eraser Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-4/eraser-assignment/"
+    },
+    {
+      "title": "Lecture 7 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-4/lecture-7-outline/"
+    },
+    {
+      "title": "MapReduce Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-4/mapreduce-assignment/"
+    },
+    {
+      "title": "Critique Assignment 2",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-4/critique-assignment-2/"
+    },
+    {
+      "title": "Week 5: Networking I",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-5/"
+    },
+    {
+      "title": "Lecture 8 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-5/lecture-8-outline/"
+    },
+    {
+      "title": "DARPA Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-5/darpa-assignment/"
+    },
+    {
+      "title": "Lecture 9 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-5/lecture-9-outline/"
+    },
+    {
+      "title": "Landmark Routing Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-5/landmark-routing-assignment/"
+    },
+    {
+      "title": "Week 6: Networking II",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-6/"
+    },
+    {
+      "title": "Lecture 10 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-6/lecture-10-outline/"
+    },
+    {
+      "title": "Lecture 11 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-6/lecture-11-outline/"
+    },
+    {
+      "title": "RON Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-6/ron-assignment/"
+    },
+    {
+      "title": "Week 7: Networking III",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-7/"
+    },
+    {
+      "title": "Lecture 12 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-7/lecture-12-outline/"
+    },
+    {
+      "title": "DCTCP Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-7/dctcp-assignment/"
+    },
+    {
+      "title": "Lecture 13 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-7/lecture-13-outline/"
+    },
+    {
+      "title": "CDN Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-7/cdn-assignment/"
+    },
+    {
+      "title": "Week 8: Distributed Systems I",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-8/"
+    },
+    {
+      "title": "Lecture 14 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-8/lecture-14-outline/"
+    },
+    {
+      "title": "Distributed Storage Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-8/distributed-storage-assignment/"
+    },
+    {
+      "title": "Lecture 15 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-8/lecture-15-outline/"
+    },
+    {
+      "title": "Week 9: Distributed Systems II",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-9/"
+    },
+    {
+      "title": "Lecture 16 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-9/lecture-16-outline/"
+    },
+    {
+      "title": "Log-Structured File System (LFS) Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-9/log-structured-file-system-lfs-assignment/"
+    },
+    {
+      "title": "Lecture 17 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-9/lecture-17-outline/"
+    },
+    {
+      "title": "Week 10: Distributed Systems III",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-10/"
+    },
+    {
+      "title": "Lecture 18 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-10/lecture-18-outline/"
+    },
+    {
+      "title": "Consistency Guarantees Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-10/consistency-guarantees-assignment/"
+    },
+    {
+      "title": "Week 11: Security I",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-11/"
+    },
+    {
+      "title": "Lecture 19 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-11/lecture-19-outline/"
+    },
+    {
+      "title": "Raft Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-11/raft-assignment/"
+    },
+    {
+      "title": "Lecture 20 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-11/lecture-20-outline/"
+    },
+    {
+      "title": "Week 12: Security II",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-12/"
+    },
+    {
+      "title": "Lecture 21 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-12/lecture-21-outline/"
+    },
+    {
+      "title": "Why Cryptosystems Fail Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-12/why-cryptosystems-fail-assignment/"
+    },
+    {
+      "title": "Lecture 22 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-12/lecture-22-outline/"
+    },
+    {
+      "title": "DNSSEC Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-12/dnssec-assignment/"
+    },
+    {
+      "title": "Week 13: Security III",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-13/"
+    },
+    {
+      "title": "Lecture 23 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-13/lecture-23-outline/"
+    },
+    {
+      "title": "Botnets Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-13/botnets-assignment/"
+    },
+    {
+      "title": "Lecture 24 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-13/lecture-24-outline/"
+    },
+    {
+      "title": "Memory Corruption Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-13/memory-corruption-assignment/"
+    },
+    {
+      "title": "Week 14: Security IV",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-14/"
+    },
+    {
+      "title": "Lecture 25 Outline",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-14/lecture-25-outline/"
+    },
+    {
+      "title": "Meltdown Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-14/meltdown-assignment/"
+    },
+    {
+      "title": "Trusting Trust Assignment",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/week-14/trusting-trust-assignment/"
+    },
+    {
+      "title": "Design Project",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/design-project/"
+    },
+    {
+      "title": "Resource Index",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/resource-index/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Computer System Engineering",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

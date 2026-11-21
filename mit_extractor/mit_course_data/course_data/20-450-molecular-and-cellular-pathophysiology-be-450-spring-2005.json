@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/20-450-molecular-and-cellular-pathophysiology-be-450-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/20-450-molecular-and-cellular-pathophysiology-be-450-spring-2005/",
+  "extracted_at": "2026-11-21T19:07:46.551004+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Biological_Engineering"
+  ],
+  "course_information": {
+    "title": "Molecular and Cellular Pathophysiology (BE.450)",
+    "course_number": "20.450",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course focuses on the fundamentals of tissue and organ response to injury from a molecular and cellular perspective. There is a special emphasis on disease states that bridge infection, inflammation, immunity, and cancer. The systems approach to pathophysiology includes lectures, critical evaluation of recent …Show more This course focuses on the fundamentals of tissue and organ response to injury from a molecular and cellular perspective. There is a special emphasis on disease states that bridge infection, inflammation, immunity, and cancer. The systems approach to pathophysiology includes lectures, critical evaluation of recent scientific papers, and student projects and presentations. This term, we focus on hepatocellular carcinoma (HCC), chronic-active hepatitis, and hepatitis virus infections. In addition to lectures, students work in teams to critically evaluate and present primary scientific papers. Show less",
+    "instructors": [],
+    "departments": [
+      "Biological_Engineering",
+      "Biological Engineering"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Pathology and Pathophysiology",
+      "Science",
+      "Biology",
+      "Cell Biology",
+      "Molecular Biology",
+      "Virology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/20-450-molecular-and-cellular-pathophysiology-be-450-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/20-450-molecular-and-cellular-pathophysiology-be-450-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/20-450-molecular-and-cellular-pathophysiology-be-450-spring-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/20-450-molecular-and-cellular-pathophysiology-be-450-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/20-450-molecular-and-cellular-pathophysiology-be-450-spring-2005/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/20-450-molecular-and-cellular-pathophysiology-be-450-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/20-450-molecular-and-cellular-pathophysiology-be-450-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/20-450-molecular-and-cellular-pathophysiology-be-450-spring-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/20-450-molecular-and-cellular-pathophysiology-be-450-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/20-450-molecular-and-cellular-pathophysiology-be-450-spring-2005/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Molecular and Cellular Pathophysiology (BE.450)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

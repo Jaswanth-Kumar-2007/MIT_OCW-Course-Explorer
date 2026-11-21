@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/ids-720j-tools-for-analysis-design-for-real-estate-and-infrastructure-development-spring-2010/",
+  "final_url": "https://ocw.mit.edu/courses/ids-720j-tools-for-analysis-design-for-real-estate-and-infrastructure-development-spring-2010/",
+  "extracted_at": "2026-11-21T23:00:03.555931+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Institute_for_Data_SYstems_and_SOciety",
+    "SLoan_School_of_Management",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Tools for Analysis: Design for Real Estate and Infrastructure Development",
+    "course_number": "IDS.720J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2010",
+    "level": "Graduate",
+    "description": "This course is an introduction to the analytical tools that support design and decision-making in real estate and infrastructure development. There is a particular focus on identifying and valuing sources of flexibility using “real options”, Monte-Carlo simulation, and other techniques from the field of engineering …Show more This course is an introduction to the analytical tools that support design and decision-making in real estate and infrastructure development. There is a particular focus on identifying and valuing sources of flexibility using “real options”, Monte-Carlo simulation, and other techniques from the field of engineering systems. This course integrates economic and engineering perspectives, and is suitable for students with various backgrounds. It serves to provide useful preparation for thesis work in the area. The course applies the approach to the design and phasing of a mega infrastructure real estate project. Note This MIT OpenCourseWare site is based, in part, on materials on Design for Real Estate and Infrastructure Development from Professor de Neufville’s and Professor Geltner’s Web site. Show less",
+    "instructors": [
+      "Prof. Richard de Neufville",
+      "Prof. David Geltner"
+    ],
+    "departments": [
+      "Institute_for_Data_SYstems_and_SOciety",
+      "SLoan_School_of_Management",
+      "Urban_Studies_and_Planning",
+      "Institute for Data, Systems, and Society",
+      "Urban Studies and Planning",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Real Estate",
+      "Engineering",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Systems Design",
+      "Social Science",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/ids-720j-tools-for-analysis-design-for-real-estate-and-infrastructure-development-spring-2010/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/ids-720j-tools-for-analysis-design-for-real-estate-and-infrastructure-development-spring-2010/pages/readings/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/ids-720j-tools-for-analysis-design-for-real-estate-and-infrastructure-development-spring-2010/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/ids-720j-tools-for-analysis-design-for-real-estate-and-infrastructure-development-spring-2010/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/ids-720j-tools-for-analysis-design-for-real-estate-and-infrastructure-development-spring-2010/pages/readings/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/ids-720j-tools-for-analysis-design-for-real-estate-and-infrastructure-development-spring-2010/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Tools for Analysis: Design for Real Estate and Infrastructure Development",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

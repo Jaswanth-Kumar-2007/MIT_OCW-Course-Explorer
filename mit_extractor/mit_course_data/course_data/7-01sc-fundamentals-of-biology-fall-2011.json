@@ -1,0 +1,331 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/",
+  "final_url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/",
+  "extracted_at": "2026-11-21T22:02:34.863800+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biology"
+  ],
+  "course_information": {
+    "title": "Fundamentals of Biology",
+    "course_number": "7.01SC",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "Fundamentals of Biology focuses on the basic principles of biochemistry, molecular biology, genetics, and recombinant DNA. These principles are necessary to understanding the basic mechanisms of life and anchor the biological knowledge that is required to understand many of the challenges in everyday life, from human …Show more Fundamentals of Biology focuses on the basic principles of biochemistry, molecular biology, genetics, and recombinant DNA. These principles are necessary to understanding the basic mechanisms of life and anchor the biological knowledge that is required to understand many of the challenges in everyday life, from human health and disease to loss of biodiversity and environmental quality. Course Format This course has been designed for independent study. It consists of four units, one for each topic. The units can be used individually or in combination. The materials for each unit include: Lecture Videos by MIT faculty. Learning activities, including Interactive Concept Quizzes, designed to reinforce main concepts from lectures. Problem Sets you do on your own and check your answers against the Solutions when you’re done. Problem Solving Video help sessions taught by experienced MIT Teaching Assistants. Lists of important Terms and Definitions. Suggested Topics and Links for further study. Exams with Solution Keys. Content Development Eric Lander Robert Weinberg Tyler Jacks Hazel Sive Graham Walker Sallie Chisholm Dr. Michelle Mischke Show less",
+    "instructors": [
+      "Prof. Eric Lander",
+      "Prof. Robert Weinberg",
+      "Prof. Tyler Jacks",
+      "Prof. Hazel Sive",
+      "Prof. Graham Walker",
+      "Prof. Sallie Chisholm",
+      "Dr. Michelle Mischke"
+    ],
+    "departments": [
+      "Biology"
+    ],
+    "topics": [
+      "Science",
+      "Biology"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Lecture Videos Problem Set Solutions Problem Sets Tutorial Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Biochemistry | Molecular Biology | Genetics | Recombinant DNA | Resource Index"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/"
+      },
+      {
+        "title": "Meet the Instructors",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/meet-the-instructors/"
+      },
+      {
+        "title": "Meet the TAs",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/meet-the-tas/"
+      },
+      {
+        "title": "Biochemistry",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/"
+      },
+      {
+        "title": "Types of Organisms, Cell Composition",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/types-of-organisms-cell-composition/"
+      },
+      {
+        "title": "Covalent Bonds, Hydrogen Bonds",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/covalent-bonds-hydrogen-bonds/"
+      },
+      {
+        "title": "Macromolecules: Lipids, Carbohydrates, Nucleic Acid",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/macromolecules-lipids-carbohydrates-nucleic-acid/"
+      },
+      {
+        "title": "Proteins, Levels of Structure, Non-Covalent Forces",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/proteins-levels-of-structure-non-covalent-forces/"
+      },
+      {
+        "title": "Biochemical Reactions, Enzymes and ATP",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/biochemical-reactions-enzymes-and-atp/"
+      },
+      {
+        "title": "Respiration and Fermentation",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/respiration-and-fermentation/"
+      },
+      {
+        "title": "Chemiosmotic Principle, Photosynthesis",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/chemiosmotic-principle-photosynthesis/"
+      },
+      {
+        "title": "Exam 1",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/exam-1/"
+      },
+      {
+        "title": "Molecular Biology",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/"
+      },
+      {
+        "title": "DNA Structure, Classic Experiments",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/dna-structure-classic-experiments/"
+      },
+      {
+        "title": "DNA Replication",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/dna-replication/"
+      },
+      {
+        "title": "Transcription, Translation",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/transcription-translation/"
+      },
+      {
+        "title": "Alternative Approaches to Molecular Biology",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/alternative-approaches-to-molecular-biology/"
+      },
+      {
+        "title": "Gene Regulation and the Lac Operon",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/gene-regulation-and-the-lac-operon/"
+      },
+      {
+        "title": "Exam 2",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/exam-2/"
+      },
+      {
+        "title": "Genetics",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/"
+      },
+      {
+        "title": "Mendel's Laws",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/mendels-laws/"
+      },
+      {
+        "title": "Linkage and Recombination, Genetic Maps",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/linkage-and-recombination-genetic-maps/"
+      },
+      {
+        "title": "Pedigrees",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/pedigrees/"
+      },
+      {
+        "title": "Biochemical Genetics",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/biochemical-genetics/"
+      },
+      {
+        "title": "Exam 3",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/exam-3/"
+      },
+      {
+        "title": "Recombinant DNA",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/"
+      },
+      {
+        "title": "Development of Recombinant DNA",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/development-of-recombinant-dna/"
+      },
+      {
+        "title": "Basic Mechanics of Cloning",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/basic-mechanics-of-cloning/"
+      },
+      {
+        "title": "Constructing and Screening a Recombinant DNA Library",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/constructing-and-screening-a-recombinant-dna-library/"
+      },
+      {
+        "title": "cDNA Libraries and Expression Libraries",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/cdna-libraries-and-expression-libraries/"
+      },
+      {
+        "title": "Agarose Gel Electrophoresis, DNA Sequencing, PCR",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/agarose-gel-electrophoresis-dna-sequencing-pcr/"
+      },
+      {
+        "title": "Exam 4",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/exam-4/"
+      },
+      {
+        "title": "Resource Index",
+        "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/resource-index/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/"
+    },
+    {
+      "title": "Meet the Instructors",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/meet-the-instructors/"
+    },
+    {
+      "title": "Meet the TAs",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/syllabus/meet-the-tas/"
+    },
+    {
+      "title": "Biochemistry",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/"
+    },
+    {
+      "title": "Types of Organisms, Cell Composition",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/types-of-organisms-cell-composition/"
+    },
+    {
+      "title": "Covalent Bonds, Hydrogen Bonds",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/covalent-bonds-hydrogen-bonds/"
+    },
+    {
+      "title": "Macromolecules: Lipids, Carbohydrates, Nucleic Acid",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/macromolecules-lipids-carbohydrates-nucleic-acid/"
+    },
+    {
+      "title": "Proteins, Levels of Structure, Non-Covalent Forces",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/proteins-levels-of-structure-non-covalent-forces/"
+    },
+    {
+      "title": "Biochemical Reactions, Enzymes and ATP",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/biochemical-reactions-enzymes-and-atp/"
+    },
+    {
+      "title": "Respiration and Fermentation",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/respiration-and-fermentation/"
+    },
+    {
+      "title": "Chemiosmotic Principle, Photosynthesis",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/chemiosmotic-principle-photosynthesis/"
+    },
+    {
+      "title": "Exam 1",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/biochemistry/exam-1/"
+    },
+    {
+      "title": "Molecular Biology",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/"
+    },
+    {
+      "title": "DNA Structure, Classic Experiments",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/dna-structure-classic-experiments/"
+    },
+    {
+      "title": "DNA Replication",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/dna-replication/"
+    },
+    {
+      "title": "Transcription, Translation",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/transcription-translation/"
+    },
+    {
+      "title": "Alternative Approaches to Molecular Biology",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/alternative-approaches-to-molecular-biology/"
+    },
+    {
+      "title": "Gene Regulation and the Lac Operon",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/gene-regulation-and-the-lac-operon/"
+    },
+    {
+      "title": "Exam 2",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/molecular-biology/exam-2/"
+    },
+    {
+      "title": "Genetics",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/"
+    },
+    {
+      "title": "Mendel's Laws",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/mendels-laws/"
+    },
+    {
+      "title": "Linkage and Recombination, Genetic Maps",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/linkage-and-recombination-genetic-maps/"
+    },
+    {
+      "title": "Pedigrees",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/pedigrees/"
+    },
+    {
+      "title": "Biochemical Genetics",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/biochemical-genetics/"
+    },
+    {
+      "title": "Exam 3",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/genetics/exam-3/"
+    },
+    {
+      "title": "Recombinant DNA",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/"
+    },
+    {
+      "title": "Development of Recombinant DNA",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/development-of-recombinant-dna/"
+    },
+    {
+      "title": "Basic Mechanics of Cloning",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/basic-mechanics-of-cloning/"
+    },
+    {
+      "title": "Constructing and Screening a Recombinant DNA Library",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/constructing-and-screening-a-recombinant-dna-library/"
+    },
+    {
+      "title": "cDNA Libraries and Expression Libraries",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/cdna-libraries-and-expression-libraries/"
+    },
+    {
+      "title": "Agarose Gel Electrophoresis, DNA Sequencing, PCR",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/agarose-gel-electrophoresis-dna-sequencing-pcr/"
+    },
+    {
+      "title": "Exam 4",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/recombinant-dna/exam-4/"
+    },
+    {
+      "title": "Resource Index",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/pages/resource-index/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Fundamentals of Biology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

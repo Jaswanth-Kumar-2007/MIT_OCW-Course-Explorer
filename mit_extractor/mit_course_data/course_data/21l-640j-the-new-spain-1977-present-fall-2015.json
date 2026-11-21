@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/",
+  "extracted_at": "2026-11-21T19:51:18.403731+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages",
+    "Literature"
+  ],
+  "course_information": {
+    "title": "The New Spain:1977-Present",
+    "course_number": "21L.640J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "In this class we will come to understand the vast changes in Spanish life that have taken place since Franco’s death in 1975. We will focus on the new freedom from censorship, the re-emergence of movements for regional autonomy, the new cinema, reforms in education and changes in daily life: Sex roles, work, and …Show more In this class we will come to understand the vast changes in Spanish life that have taken place since Franco’s death in 1975. We will focus on the new freedom from censorship, the re-emergence of movements for regional autonomy, the new cinema, reforms in education and changes in daily life: Sex roles, work, and family that have occurred in the last decade. In so doing, we will examine myths that are often considered commonplaces when describing Spain and its people.Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Literature",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "European History",
+      "Modern History",
+      "Language",
+      "Spanish",
+      "Society",
+      "European and Russian Studies"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Calendar and Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/pages/syllabus/"
+      },
+      {
+        "title": "Calendar and Readings",
+        "url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/pages/calendar-and-readings/"
+      },
+      {
+        "title": "Framing Questions",
+        "url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/pages/calendar-and-readings/framing-questions/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/pages/assignments/"
+      },
+      {
+        "title": "Student Work",
+        "url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/pages/assignments/student-work/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/pages/syllabus/"
+    },
+    {
+      "title": "Calendar and Readings",
+      "url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/pages/calendar-and-readings/"
+    },
+    {
+      "title": "Framing Questions",
+      "url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/pages/calendar-and-readings/framing-questions/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/pages/assignments/"
+    },
+    {
+      "title": "Student Work",
+      "url": "https://ocw.mit.edu/courses/21l-640j-the-new-spain-1977-present-fall-2015/pages/assignments/student-work/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The New Spain:1977-Present",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

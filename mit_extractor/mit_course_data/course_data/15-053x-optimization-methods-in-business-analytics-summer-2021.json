@@ -1,0 +1,68 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-053x-optimization-methods-in-business-analytics-summer-2021/",
+  "final_url": "https://ocw.mit.edu/courses/15-053x-optimization-methods-in-business-analytics-summer-2021/",
+  "extracted_at": "2026-11-21T18:07:22.018144+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Optimization Methods in Business Analytics",
+    "course_number": "15.053X",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2021",
+    "level": "Undergraduate",
+    "description": "This course will examine optimization through a business analytics lens. Students will learn the theoretical aspects of linear programming, basic Julia programming, and proficiency with linear and nonlinear solvers. Theoretical components of the course are made approachable and require no formal background in linear …Show more This course will examine optimization through a business analytics lens. Students will learn the theoretical aspects of linear programming, basic Julia programming, and proficiency with linear and nonlinear solvers. Theoretical components of the course are made approachable and require no formal background in linear algebra or calculus. The primary focus of the course is optimization modeling. As a six-week subject, it covers about half of the material of the MIT OpenCourseWare version, 15.053 Spring 2013. The topics of the 2013 subject were optimization modeling, algorithms, and theory. As part of the Open Learning Library (OLL), this course is free to use. You have the option to sign up and enroll if you want to track your progress, or you can view and use all the materials without enrolling. Resources on OLL allow learners to learn at their own pace while receiving immediate feedback through interactive content and exercises. Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Management",
+      "Mathematics",
+      "Applied Mathematics"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Problem Set Solutions Problem Sets Problem-solving Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Optimization Methods in Business Analytics",
+        "url": "https://ocw.mit.edu/courses/15-053x-optimization-methods-in-business-analytics-summer-2021/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Optimization Methods in Business Analytics",
+      "url": "https://ocw.mit.edu/courses/15-053x-optimization-methods-in-business-analytics-summer-2021/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Optimization Methods in Business Analytics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-89j-space-systems-engineering-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/16-89j-space-systems-engineering-spring-2007/",
+  "extracted_at": "2026-11-21T18:24:33.877411+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics",
+    "Institute_for_Data_SYstems_and_SOciety"
+  ],
+  "course_information": {
+    "title": "Space Systems Engineering",
+    "course_number": "16.89J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "In 16.89 / ESD.352 the students will first be asked to understand the key challenges in designing ground and space telescopes, the stakeholder structure and value flows, and the particular pros and cons of the proposed project. The first half of the class will concentrate on performing a thorough architectural analysis …Show more In 16.89 / ESD.352 the students will first be asked to understand the key challenges in designing ground and space telescopes, the stakeholder structure and value flows, and the particular pros and cons of the proposed project. The first half of the class will concentrate on performing a thorough architectural analysis of the key astrophysical, engineering, human, budgetary and broader policy issues that are involved in this decision. This will require the students to carry out a qualitative and quantitative conceptual study during the first half of the semester and recommend a small set of promising architectures for further study at the Preliminary Design Review (PDR). Both lunar surface telescopes as well as orbital locations should be considered. The second half of the class will then pick 1-2 of the top-rated architectures for a lunar telescope facility and develop the concept in more detail and present the detailed design at the Critical Design Review (CDR). This should not only sketch out the science program, telescope architecture and design, but also the stakeholder relationships, a rough estimate of budget and timeline, and also clarify the role that human explorers could or should play during both deployment and servicing/operations of such a facility (if any). Show less",
+    "instructors": [
+      "Prof. Edward Crawley",
+      "Prof. Olivier de Weck"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Institute_for_Data_SYstems_and_SOciety",
+      "Aeronautics and Astronautics",
+      "Institute for Data, Systems, and Society"
+    ],
+    "topics": [
+      "Business",
+      "Operations Management",
+      "Engineering",
+      "Aerospace Engineering",
+      "Systems Engineering"
+    ],
+    "learning_resource_types": [
+      "Design Assignments Presentation Assignments with Examples Projects with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-89j-space-systems-engineering-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/16-89j-space-systems-engineering-spring-2007/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/16-89j-space-systems-engineering-spring-2007/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-89j-space-systems-engineering-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/16-89j-space-systems-engineering-spring-2007/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/16-89j-space-systems-engineering-spring-2007/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Space Systems Engineering",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

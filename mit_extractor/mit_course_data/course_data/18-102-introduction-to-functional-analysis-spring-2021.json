@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/",
+  "final_url": "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/",
+  "extracted_at": "2026-11-21T18:43:55.171307+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Introduction to Functional Analysis",
+    "course_number": "18.102",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2021",
+    "level": "Undergraduate",
+    "description": "Functional analysis helps us study and solve both linear and nonlinear problems posed on a normed space that is no longer finite-dimensional, a situation that arises very naturally in many concrete problems. Topics include normed spaces, completeness, functionals, the Hahn-Banach Theorem, duality, operators; Lebesgue …Show more Functional analysis helps us study and solve both linear and nonlinear problems posed on a normed space that is no longer finite-dimensional, a situation that arises very naturally in many concrete problems. Topics include normed spaces, completeness, functionals, the Hahn-Banach Theorem, duality, operators; Lebesgue measure, measurable functions, integrability, completeness of Lᵖ spaces; Hilbert spaces; compact and self-adjoint operators; and the Spectral Theorem.Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Linear Algebra",
+      "Mathematical Analysis"
+    ],
+    "learning_resource_types": [
+      "Editable Files Exams Lecture Notes Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Videos | Lecture Notes and Readings | Assignments and Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Lecture Notes and Readings",
+        "url": "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/lecture-notes-and-readings/"
+      },
+      {
+        "title": "Assignments and Exams",
+        "url": "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/assignments-and-exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Lecture Notes and Readings",
+      "url": "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/lecture-notes-and-readings/"
+    },
+    {
+      "title": "Assignments and Exams",
+      "url": "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/assignments-and-exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Functional Analysis",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

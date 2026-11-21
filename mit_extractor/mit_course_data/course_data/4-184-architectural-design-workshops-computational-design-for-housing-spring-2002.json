@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/",
+  "final_url": "https://ocw.mit.edu/courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/",
+  "extracted_at": "2026-11-21T20:55:27.219188+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Architectural Design Workshops: Computational Design for Housing",
+    "course_number": "4.184",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2002",
+    "level": "Graduate",
+    "description": "An intensive nine day remote collaborative workshop involving MIT and Miyagi University in Japan. The objective is to develop a small housing project using shape computation as a design methodology. Students will use and test new interactive software for designing, sharing applications with overseas partners, …Show more An intensive nine day remote collaborative workshop involving MIT and Miyagi University in Japan. The objective is to develop a small housing project using shape computation as a design methodology. Students will use and test new interactive software for designing, sharing applications with overseas partners, presenting projects on an Internet workspace, and critiquing design proposals through the web and other advanced digital technologies. Students will be expected to do most of their work in class.Show less",
+    "instructors": [
+      "Gabriela Celani",
+      "Miranda McGill",
+      "Prof. Terry Knight"
+    ],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Engineering",
+      "Systems Engineering",
+      "Computational Science and Engineering",
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Social Science",
+      "Urban Studies",
+      "Housing Development"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/4-184-architectural-design-workshops-computational-design-for-housing-spring-2002/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Architectural Design Workshops: Computational Design for Housing",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/",
+  "final_url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/",
+  "extracted_at": "2026-11-21T20:24:47.901782+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "Problems of Philosophy",
+    "course_number": "24.00",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2019",
+    "level": "Undergraduate",
+    "description": "This course is an introduction to the problems of philosophy—in particular, to problems in ethics, metaphysics, theory of knowledge, and philosophy of logic, language, and science. It takes a systematic rather than historical approach. Readings come from classical and contemporary sources, but emphasis is on …Show more This course is an introduction to the problems of philosophy—in particular, to problems in ethics, metaphysics, theory of knowledge, and philosophy of logic, language, and science. It takes a systematic rather than historical approach. Readings come from classical and contemporary sources, but emphasis is on examination and evaluation of proposed solutions to the problems.Show less",
+    "instructors": [],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Linguistics and Philosophy"
+    ],
+    "topics": [
+      "Humanities",
+      "Philosophy",
+      "Epistemology",
+      "Ethics",
+      "Logic",
+      "Metaphysics",
+      "Religion"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Handouts | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/readings/"
+      },
+      {
+        "title": "Lecture Handouts",
+        "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/lecture-handouts/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/assignments/"
+      },
+      {
+        "title": "Paper 1",
+        "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/assignments/paper-1/"
+      },
+      {
+        "title": "Paper 2",
+        "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/assignments/paper-2/"
+      },
+      {
+        "title": "Paper 3",
+        "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/assignments/paper-3/"
+      },
+      {
+        "title": "Paper 4",
+        "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/assignments/paper-4/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/readings/"
+    },
+    {
+      "title": "Lecture Handouts",
+      "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/lecture-handouts/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/assignments/"
+    },
+    {
+      "title": "Paper 1",
+      "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/assignments/paper-1/"
+    },
+    {
+      "title": "Paper 2",
+      "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/assignments/paper-2/"
+    },
+    {
+      "title": "Paper 3",
+      "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/assignments/paper-3/"
+    },
+    {
+      "title": "Paper 4",
+      "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/assignments/paper-4/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Problems of Philosophy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

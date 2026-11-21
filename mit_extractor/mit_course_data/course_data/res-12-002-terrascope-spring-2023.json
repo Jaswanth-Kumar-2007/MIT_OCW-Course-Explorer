@@ -1,0 +1,75 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-12-002-terrascope-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/res-12-002-terrascope-spring-2023/",
+  "extracted_at": "2026-11-21T23:03:34.502527+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Terrascope",
+    "course_number": "RES.12-002",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "Undergraduate",
+    "description": "At the core of Terrascope is one basic but important idea: MIT students, even in their first year, are ready to take control of their own education and tackle big, important problems. Every year Terrascope explores a different issue, and it’s the students who take command. You will work in teams to develop solutions, …Show more At the core of Terrascope is one basic but important idea: MIT students, even in their first year, are ready to take control of their own education and tackle big, important problems. Every year Terrascope explores a different issue, and it’s the students who take command. You will work in teams to develop solutions, drawing on diverse perspectives, interdisciplinary research and the resources of the Terrascope community. Along the way, you’ll develop the real-world skills necessary to address sustainability-related challenges, and you will learn about how to organize teams around complex problems of any kind.​ In the fall class, Solving Complex Problems, you will develop solutions and present them to a panel of experts. In the spring semester there are two optional classes: Design for Complex Environmental Issues, in which you will design and prototype specific technologies that address aspects of the year’s Terrascope challenge; and Terrascope Radio, in which you will create a radio program to communicate your ideas to the general public. Show less",
+    "instructors": [
+      "Prof. David McGee",
+      "Dr. Ari Epstein",
+      "Dr. Libby Hsu",
+      "Dr. Joel Grimm"
+    ],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Engineering",
+      "Environmental Engineering",
+      "Science",
+      "Earth Science"
+    ],
+    "learning_resource_types": [
+      "Podcasts"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Instructor Insights"
+      }
+    ],
+    "links": [
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-12-002-terrascope-spring-2023/pages/instructor-insights/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-12-002-terrascope-spring-2023/pages/instructor-insights/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Terrascope",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

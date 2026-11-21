@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-183-sustainable-design-and-technology-research-workshop-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/4-183-sustainable-design-and-technology-research-workshop-spring-2004/",
+  "extracted_at": "2026-11-21T20:52:56.840732+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Sustainable Design and Technology Research Workshop",
+    "course_number": "4.183",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This workshop investigates the current state of sustainability in regards to architecture, from the level of the tectonic detail to the urban environment. Current research and case studies will be investigated, and students will propose their own solutions as part of the final project.",
+    "instructors": [
+      "Prof. Leon Glicksman",
+      "Prof. Andrew Scott"
+    ],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Science",
+      "Earth Science",
+      "Sustainability",
+      "Social Science",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Design Assignments with Examples Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-183-sustainable-design-and-technology-research-workshop-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-183-sustainable-design-and-technology-research-workshop-spring-2004/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-183-sustainable-design-and-technology-research-workshop-spring-2004/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/4-183-sustainable-design-and-technology-research-workshop-spring-2004/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-183-sustainable-design-and-technology-research-workshop-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-183-sustainable-design-and-technology-research-workshop-spring-2004/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-183-sustainable-design-and-technology-research-workshop-spring-2004/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/4-183-sustainable-design-and-technology-research-workshop-spring-2004/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Sustainable Design and Technology Research Workshop",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

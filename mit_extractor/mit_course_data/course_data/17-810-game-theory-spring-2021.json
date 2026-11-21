@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/",
+  "final_url": "https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/",
+  "extracted_at": "2026-11-21T18:36:02.362415+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Game Theory",
+    "course_number": "17.810",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2021",
+    "level": "Undergraduate, Graduate",
+    "description": "This course introduces students to the rudiments of game theory as practiced in political science. It teaches students the basic elements of formal modeling and strategies for solving simple games. Readings draw from introductory texts on game theoretic modeling and applied articles in American politics, international …Show more This course introduces students to the rudiments of game theory as practiced in political science. It teaches students the basic elements of formal modeling and strategies for solving simple games. Readings draw from introductory texts on game theoretic modeling and applied articles in American politics, international relations, and comparative politics.Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science",
+      "Game Theory",
+      "Political Science"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Slides | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/pages/readings/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/pages/lecture-slides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/pages/readings/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/pages/lecture-slides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Game Theory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/",
+  "final_url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/",
+  "extracted_at": "2026-11-21T22:20:37.899545+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Perception",
+    "course_number": "9.35",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2024",
+    "level": "Undergraduate",
+    "description": "This course studies how the senses work and how physical stimuli are transformed into signals in the nervous system. It examines how the brain uses those signals to make inferences about the world and uses illusions and demonstrations to gain insight into those inferences, emphasizing audition and vision, with some …Show more This course studies how the senses work and how physical stimuli are transformed into signals in the nervous system. It examines how the brain uses those signals to make inferences about the world and uses illusions and demonstrations to gain insight into those inferences, emphasizing audition and vision, with some discussion of touch, taste, and smell. Experience with psychophysical methods is provided. This course is supported in part by Dr. Eugene Stark, Jr. SB ‘68, SM ‘69, EE ‘70, SCD ‘72 for the 2026-2027 academic year. Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Sensory-Neural Systems",
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Laboratory Assignments Lecture Videos Problem Sets Readings Supplemental Exam Materials"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Videos | Problem Sets | Illusion Labs | Exam Review"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/pages/readings/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/pages/problem-sets/"
+      },
+      {
+        "title": "Illusion Labs",
+        "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/pages/illusion-labs/"
+      },
+      {
+        "title": "Exam Review",
+        "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/pages/exam-review/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/pages/readings/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/pages/problem-sets/"
+    },
+    {
+      "title": "Illusion Labs",
+      "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/pages/illusion-labs/"
+    },
+    {
+      "title": "Exam Review",
+      "url": "https://ocw.mit.edu/courses/9-35-perception-spring-2024/pages/exam-review/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Perception",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

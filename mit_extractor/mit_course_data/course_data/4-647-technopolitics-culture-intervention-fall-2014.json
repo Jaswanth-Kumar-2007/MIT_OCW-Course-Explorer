@@ -1,0 +1,88 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-647-technopolitics-culture-intervention-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/4-647-technopolitics-culture-intervention-fall-2014/",
+  "extracted_at": "2026-11-21T21:02:44.800356+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Technopolitics, Culture, Intervention",
+    "course_number": "4.647",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Graduate",
+    "description": "Twentieth and twenty-first century architecture is defined by its rhetorical subservience to something called “technology.” Architecture relates to technology in multiple forms, as the organizational basis of society, as production system, as formal inspiration, as mode of temporization, as communicational …Show more Twentieth and twenty-first century architecture is defined by its rhetorical subservience to something called “technology.” Architecture relates to technology in multiple forms, as the organizational basis of society, as production system, as formal inspiration, as mode of temporization, as communicational vehicle, and so on. Managerial or “systems-based” paradigms for societal, industrial and governmental organization have routinely percolated into architecture’s considerations, at its various scales from the urban to the domestic, of the relationships of parts to wholes.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Architectural History and Criticism",
+      "Environmental Design"
+    ],
+    "learning_resource_types": [
+      "Exams Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-647-technopolitics-culture-intervention-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-647-technopolitics-culture-intervention-fall-2014/pages/readings/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/4-647-technopolitics-culture-intervention-fall-2014/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-647-technopolitics-culture-intervention-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-647-technopolitics-culture-intervention-fall-2014/pages/readings/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/4-647-technopolitics-culture-intervention-fall-2014/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Technopolitics, Culture, Intervention",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

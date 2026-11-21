@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-171-the-space-between-workshop-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/4-171-the-space-between-workshop-fall-2004/",
+  "extracted_at": "2026-11-21T20:51:53.744256+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "The Space Between Workshop",
+    "course_number": "4.171",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This workshop explores how designers might become as sensitive to space as they are to objects. Through a number of projects and precedent studies, architectural design is studied in relation to the Space Between. The design process is studied in reverse, considering space first and objects second. This is not to imply …Show more This workshop explores how designers might become as sensitive to space as they are to objects. Through a number of projects and precedent studies, architectural design is studied in relation to the Space Between. The design process is studied in reverse, considering space first and objects second. This is not to imply that objects are not important, but rather that space is equally important.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Environmental Design"
+    ],
+    "learning_resource_types": [
+      "Design Assignments Image Gallery"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Projects | References"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-171-the-space-between-workshop-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-171-the-space-between-workshop-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-171-the-space-between-workshop-fall-2004/pages/projects/"
+      },
+      {
+        "title": "References",
+        "url": "https://ocw.mit.edu/courses/4-171-the-space-between-workshop-fall-2004/pages/references/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-171-the-space-between-workshop-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-171-the-space-between-workshop-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-171-the-space-between-workshop-fall-2004/pages/projects/"
+    },
+    {
+      "title": "References",
+      "url": "https://ocw.mit.edu/courses/4-171-the-space-between-workshop-fall-2004/pages/references/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Space Between Workshop",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

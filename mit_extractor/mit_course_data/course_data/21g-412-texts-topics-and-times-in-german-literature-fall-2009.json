@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-412-texts-topics-and-times-in-german-literature-fall-2009/",
+  "final_url": "https://ocw.mit.edu/courses/21g-412-texts-topics-and-times-in-german-literature-fall-2009/",
+  "extracted_at": "2026-11-21T19:25:46.774190+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "Texts, Topics, and Times in German Literature",
+    "course_number": "21G.412",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "In diesem Kurs erhalten Sie einen Überblick über einige wichtige literarische Texte, Tendenzen und Themen aus der deutschsprachigen Literatur- und Kulturszene. Wir werden literarische Texte, Gedichte, Theaterstücke und Essays untersuchen, sowie andere ästhetische Formen besprechen, wie Film und Architektur. Da alle …Show more In diesem Kurs erhalten Sie einen Überblick über einige wichtige literarische Texte, Tendenzen und Themen aus der deutschsprachigen Literatur- und Kulturszene. Wir werden literarische Texte, Gedichte, Theaterstücke und Essays untersuchen, sowie andere ästhetische Formen besprechen, wie Film und Architektur. Da alle Texte gleichzeitig in ihrem spezifischen kulturellen Kontext gelesen werden, tragen sie zu einem Verständnis von verschiedenen historischen Aspekten bei. Unter anderen werden folgende Themen und Fragestellungen besprochen: Technologie und deren Einfluss auf die Gesellschaft, Fragen der Ethik bei wissenschaftlicher Arbeit, Konstruktion von nationaler Geschichte und kollektivem Gedächtnis.Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "German",
+      "Literature",
+      "International Literature",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Society",
+      "European and Russian Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Study Materials | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-412-texts-topics-and-times-in-german-literature-fall-2009/pages/syllabus/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/21g-412-texts-topics-and-times-in-german-literature-fall-2009/pages/study-materials/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-412-texts-topics-and-times-in-german-literature-fall-2009/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-412-texts-topics-and-times-in-german-literature-fall-2009/pages/syllabus/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/21g-412-texts-topics-and-times-in-german-literature-fall-2009/pages/study-materials/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-412-texts-topics-and-times-in-german-literature-fall-2009/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Texts, Topics, and Times in German Literature",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/",
+  "final_url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/",
+  "extracted_at": "2026-11-21T22:11:01.250233+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Introduction to Special Relativity",
+    "course_number": "8.20",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2021",
+    "level": "Undergraduate",
+    "description": "The theory of special relativity, originally proposed by Albert Einstein in his famous 1905 paper, has had profound consequences on our view of physics, space, and time. This course will introduce you to the concepts behind special relativity including, but not limited to, length contraction, time dilation, the Lorentz …Show more The theory of special relativity, originally proposed by Albert Einstein in his famous 1905 paper, has had profound consequences on our view of physics, space, and time. This course will introduce you to the concepts behind special relativity including, but not limited to, length contraction, time dilation, the Lorentz transformation, relativistic kinematics, Doppler shifts, and even so-called “paradoxes.”Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Relativity"
+    ],
+    "learning_resource_types": [
+      "Editable Files Exam Solutions Exams Lecture Videos Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Video Lectures | Readings | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/syllabus/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/video-lectures/"
+      },
+      {
+        "title": "Week 1: Foundations of Special Relativity",
+        "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/video-lectures/week-1-foundations-of-special-relativity/"
+      },
+      {
+        "title": "Week 2: Spacetime in Special Relativity",
+        "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/video-lectures/week-2-spacetime-in-special-relativity/"
+      },
+      {
+        "title": "Week 3: Kinematics in Special Relativity",
+        "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/video-lectures/week-3-kinematics-in-special-relativity/"
+      },
+      {
+        "title": "Week 4: Beyond Special Relativity",
+        "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/video-lectures/week-4-beyond-special-relativity/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/syllabus/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/video-lectures/"
+    },
+    {
+      "title": "Week 1: Foundations of Special Relativity",
+      "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/video-lectures/week-1-foundations-of-special-relativity/"
+    },
+    {
+      "title": "Week 2: Spacetime in Special Relativity",
+      "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/video-lectures/week-2-spacetime-in-special-relativity/"
+    },
+    {
+      "title": "Week 3: Kinematics in Special Relativity",
+      "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/video-lectures/week-3-kinematics-in-special-relativity/"
+    },
+    {
+      "title": "Week 4: Beyond Special Relativity",
+      "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/video-lectures/week-4-beyond-special-relativity/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/8-20-introduction-to-special-relativity-january-iap-2021/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Special Relativity",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

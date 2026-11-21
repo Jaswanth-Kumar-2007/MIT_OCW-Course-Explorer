@@ -1,0 +1,71 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-11-550-leveraging-urban-mobility-disruptions-to-create-better-cities-spring-2021/",
+  "final_url": "https://ocw.mit.edu/courses/res-11-550-leveraging-urban-mobility-disruptions-to-create-better-cities-spring-2021/",
+  "extracted_at": "2026-11-21T23:03:25.387356+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Leveraging Urban Mobility Disruptions to Create Better Cities",
+    "course_number": "RES.11-550",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2021",
+    "level": "NA",
+    "description": "In this course, we explore how new mobility systems can be leveraged to promote equity, improve health outcomes, and increase accessibility. Lectures by transportation professors from Europe, Asia, Latin America, Africa, and the United States are supplemented with interviews with preeminent entrepreneurs, city …Show more In this course, we explore how new mobility systems can be leveraged to promote equity, improve health outcomes, and increase accessibility. Lectures by transportation professors from Europe, Asia, Latin America, Africa, and the United States are supplemented with interviews with preeminent entrepreneurs, city planners, community development experts, and mobility justice advocates. Topics covered include land use and urban form; new mobility business models, pricing, policy, technology, and data; the importance of designing new mobility systems for equity, health, and the environment; and racial justice within the transportation field. This course is part of the Open Learning Library, which is free to use. You have the option to sign up and enroll in the course if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [
+      "Prof. Pericles (Chris) Zegras",
+      "Robin Chase",
+      "Dr. Natalia Barbour"
+    ],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Business",
+      "Innovation",
+      "Energy",
+      "Transportation",
+      "Social Science",
+      "Urban Studies",
+      "Transportation Planning"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Leveraging Urban Mobility Disruptions to Create Better Cities",
+        "url": "https://ocw.mit.edu/courses/res-11-550-leveraging-urban-mobility-disruptions-to-create-better-cities-spring-2021/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Leveraging Urban Mobility Disruptions to Create Better Cities",
+      "url": "https://ocw.mit.edu/courses/res-11-550-leveraging-urban-mobility-disruptions-to-create-better-cities-spring-2021/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Leveraging Urban Mobility Disruptions to Create Better Cities",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

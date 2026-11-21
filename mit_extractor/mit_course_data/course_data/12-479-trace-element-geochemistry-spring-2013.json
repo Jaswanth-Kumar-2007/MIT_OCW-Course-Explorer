@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-479-trace-element-geochemistry-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/12-479-trace-element-geochemistry-spring-2013/",
+  "extracted_at": "2026-11-21T17:57:12.867427+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Trace-Element Geochemistry",
+    "course_number": "12.479",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Graduate",
+    "description": "The emphasis of this course is to use Trace Element Geochemistry to understand the origin and evolution of igneous rocks. The approach is to discuss the parameters that control partitioning of trace elements between phases and to develop models for the partitioning of trace elements between phases in igneous systems, …Show more The emphasis of this course is to use Trace Element Geochemistry to understand the origin and evolution of igneous rocks. The approach is to discuss the parameters that control partitioning of trace elements between phases and to develop models for the partitioning of trace elements between phases in igneous systems, especially between minerals and melt. Subsequently, published papers that are examples of utilizing Trace Element Geochemistry are read and discussed.Show less",
+    "instructors": [],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Chemistry",
+      "Analytical Chemistry",
+      "Earth Science",
+      "Geochemistry",
+      "Geology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Seminars and Discussions"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-479-trace-element-geochemistry-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/12-479-trace-element-geochemistry-spring-2013/pages/lecture-notes/"
+      },
+      {
+        "title": "Seminars and Discussions",
+        "url": "https://ocw.mit.edu/courses/12-479-trace-element-geochemistry-spring-2013/pages/seminars-discussions/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-479-trace-element-geochemistry-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/12-479-trace-element-geochemistry-spring-2013/pages/lecture-notes/"
+    },
+    {
+      "title": "Seminars and Discussions",
+      "url": "https://ocw.mit.edu/courses/12-479-trace-element-geochemistry-spring-2013/pages/seminars-discussions/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Trace-Element Geochemistry",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

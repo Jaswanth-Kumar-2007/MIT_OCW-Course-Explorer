@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-370-interrogative-design-workshop-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/4-370-interrogative-design-workshop-fall-2005/",
+  "extracted_at": "2026-11-21T20:57:42.002550+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Interrogative Design Workshop",
+    "course_number": "4.370",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "“Parrhesia” was an Athenian right to frank and open speaking, the right that, like the First Amendment, demands a “fearless speaker” who must challenge political powers with criticism and unsolicited advice. Can designer and artist respond today to such a democratic call and demand? Is it …Show more “Parrhesia” was an Athenian right to frank and open speaking, the right that, like the First Amendment, demands a “fearless speaker” who must challenge political powers with criticism and unsolicited advice. Can designer and artist respond today to such a democratic call and demand? Is it possible to do so despite the (increasing) restrictions imposed on our liberties today? Can the designer or public artist operate as a proactive “parrhesiatic” agent and contribute to the protection, development and dissemination of “fearless speaking” in Public Space?Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Art History",
+      "Media Studies",
+      "Visual Arts"
+    ],
+    "learning_resource_types": [
+      "Image Gallery Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects | Image Gallery"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-370-interrogative-design-workshop-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-370-interrogative-design-workshop-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/4-370-interrogative-design-workshop-fall-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-370-interrogative-design-workshop-fall-2005/pages/projects/"
+      },
+      {
+        "title": "Image Gallery",
+        "url": "https://ocw.mit.edu/courses/4-370-interrogative-design-workshop-fall-2005/pages/image-gallery/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-370-interrogative-design-workshop-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-370-interrogative-design-workshop-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/4-370-interrogative-design-workshop-fall-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-370-interrogative-design-workshop-fall-2005/pages/projects/"
+    },
+    {
+      "title": "Image Gallery",
+      "url": "https://ocw.mit.edu/courses/4-370-interrogative-design-workshop-fall-2005/pages/image-gallery/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Interrogative Design Workshop",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

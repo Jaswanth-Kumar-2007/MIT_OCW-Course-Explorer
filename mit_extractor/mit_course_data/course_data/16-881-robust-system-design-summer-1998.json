@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-881-robust-system-design-summer-1998/",
+  "final_url": "https://ocw.mit.edu/courses/16-881-robust-system-design-summer-1998/",
+  "extracted_at": "2026-11-21T18:23:52.232008+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "Robust System Design",
+    "course_number": "16.881",
+    "cross_listed_numbers": [],
+    "semester": "Summer",
+    "year": "1998",
+    "level": "Graduate",
+    "description": "This course was created for the “product development” track of MIT’s System Design and Management Program (SDM) in conjunction with the Center for Innovation in Product Development. After taking this course, a student should be able to: Formulate measures of performance of a system or quality …Show more This course was created for the “product development” track of MIT’s System Design and Management Program (SDM) in conjunction with the Center for Innovation in Product Development. After taking this course, a student should be able to: Formulate measures of performance of a system or quality characteristics. These quality characteristics are to be made robust to noise affecting the system. Sythesize and select design concepts for robustness. Identify noise factors whose variation may affect the quality characteristics. Estimate the robustness of any given design (experimentally and analytically). Formulate and implement methods to reduce the effects of noise (parameter design, active control, adjustment). Select rational tolerances for a design. Explain the role of robust design techniques within the wider context of the product development process. Lead product development activities that include robust design techniques. Show less",
+    "instructors": [],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Systems Design",
+      "Mathematics",
+      "Probability and Statistics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Exams | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-881-robust-system-design-summer-1998/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-881-robust-system-design-summer-1998/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/16-881-robust-system-design-summer-1998/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/16-881-robust-system-design-summer-1998/pages/exams/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/16-881-robust-system-design-summer-1998/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-881-robust-system-design-summer-1998/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-881-robust-system-design-summer-1998/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/16-881-robust-system-design-summer-1998/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/16-881-robust-system-design-summer-1998/pages/exams/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/16-881-robust-system-design-summer-1998/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Robust System Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

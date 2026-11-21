@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/",
+  "final_url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/",
+  "extracted_at": "2026-11-21T20:38:01.434917+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Principles of Engineering Practice",
+    "course_number": "3.003",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2010",
+    "level": "Undergraduate",
+    "description": "This class introduces students to the interdisciplinary nature of 21st-century engineering projects with three threads of learning: a technical toolkit, a social science toolkit, and a methodology for problem-based learning. Students encounter the social, political, economic, and technological challenges of engineering …Show more This class introduces students to the interdisciplinary nature of 21st-century engineering projects with three threads of learning: a technical toolkit, a social science toolkit, and a methodology for problem-based learning. Students encounter the social, political, economic, and technological challenges of engineering practice by participating in real engineering projects with faculty and industry; this semester’s major project focuses on the engineering and economics of solar cells. Student teams will create prototypes and mixed media reports with exercises in project planning, analysis, design, optimization, demonstration, reporting and team building.Show less",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Business",
+      "Management",
+      "Engineering",
+      "Electrical Engineering",
+      "Materials Science and Engineering",
+      "Electronic Materials"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes Presentation Assignments Projects with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Labs | Case Studies | Final Project | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/pages/labs/"
+      },
+      {
+        "title": "Case Studies",
+        "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/pages/case-studies/"
+      },
+      {
+        "title": "Final Project",
+        "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/pages/labs/"
+    },
+    {
+      "title": "Case Studies",
+      "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/pages/case-studies/"
+    },
+    {
+      "title": "Final Project",
+      "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/3-003-principles-of-engineering-practice-spring-2010/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Principles of Engineering Practice",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

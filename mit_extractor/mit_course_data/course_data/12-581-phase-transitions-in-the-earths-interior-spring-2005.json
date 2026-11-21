@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-581-phase-transitions-in-the-earths-interior-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/12-581-phase-transitions-in-the-earths-interior-spring-2005/",
+  "extracted_at": "2026-11-21T17:59:05.253193+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Phase Transitions in the Earth's Interior",
+    "course_number": "12.581",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course discusses phase transitions in Earth’s interior. Phase transitions in Earth materials at high pressures and temperatures cause the seismic discontinuities and affect the convections in the Earth’s interior. On the other hand, they enable us to constrain temperature and chemical compositions in …Show more This course discusses phase transitions in Earth’s interior. Phase transitions in Earth materials at high pressures and temperatures cause the seismic discontinuities and affect the convections in the Earth’s interior. On the other hand, they enable us to constrain temperature and chemical compositions in the Earth’s interior. However, among many known phase transitions in mineral physics, only a few have been investigated in seismology and geodynamics. This course reviews important papers about phase transitions in mantle and core materials.Show less",
+    "instructors": [],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Geochemistry",
+      "Geology",
+      "Geophysics",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-581-phase-transitions-in-the-earths-interior-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/12-581-phase-transitions-in-the-earths-interior-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/12-581-phase-transitions-in-the-earths-interior-spring-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-581-phase-transitions-in-the-earths-interior-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/12-581-phase-transitions-in-the-earths-interior-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/12-581-phase-transitions-in-the-earths-interior-spring-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Phase Transitions in the Earth's Interior",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

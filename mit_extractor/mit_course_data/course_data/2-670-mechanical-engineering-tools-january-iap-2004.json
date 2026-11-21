@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-670-mechanical-engineering-tools-january-iap-2004/",
+  "final_url": "https://ocw.mit.edu/courses/2-670-mechanical-engineering-tools-january-iap-2004/",
+  "extracted_at": "2026-11-21T19:01:45.774330+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Mechanical Engineering Tools",
+    "course_number": "2.670",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This course introduces the fundamentals of machine tool and computer tool use. Students work with a variety of machine tools including the bandsaw, milling machine, and lathe. Instruction given on MATLAB®, MAPLE®, XESS™, and CAD. Emphasis is on problem solving, not programming or algorithmic development. Assignments …Show more This course introduces the fundamentals of machine tool and computer tool use. Students work with a variety of machine tools including the bandsaw, milling machine, and lathe. Instruction given on MATLAB®, MAPLE®, XESS™, and CAD. Emphasis is on problem solving, not programming or algorithmic development. Assignments are project-oriented relating to mechanical engineering topics. It is recommended that students take this subject in the first IAP after declaring the major in Mechanical Engineering. This course was co-created by Prof. Douglas Hart and Dr. Kevin Otto. Show less",
+    "instructors": [
+      "Prof. David Wallace",
+      "Prof. Douglas Hart"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering"
+    ],
+    "learning_resource_types": [
+      "Image Gallery Programming Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Projects | Study Materials | Tutorials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-670-mechanical-engineering-tools-january-iap-2004/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-670-mechanical-engineering-tools-january-iap-2004/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/2-670-mechanical-engineering-tools-january-iap-2004/pages/projects/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/2-670-mechanical-engineering-tools-january-iap-2004/pages/study-materials/"
+      },
+      {
+        "title": "Tutorials",
+        "url": "https://ocw.mit.edu/courses/2-670-mechanical-engineering-tools-january-iap-2004/pages/tutorials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-670-mechanical-engineering-tools-january-iap-2004/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-670-mechanical-engineering-tools-january-iap-2004/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/2-670-mechanical-engineering-tools-january-iap-2004/pages/projects/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/2-670-mechanical-engineering-tools-january-iap-2004/pages/study-materials/"
+    },
+    {
+      "title": "Tutorials",
+      "url": "https://ocw.mit.edu/courses/2-670-mechanical-engineering-tools-january-iap-2004/pages/tutorials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Mechanical Engineering Tools",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

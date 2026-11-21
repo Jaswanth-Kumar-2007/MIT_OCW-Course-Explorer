@@ -1,0 +1,183 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/",
+  "final_url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/",
+  "extracted_at": "2026-11-21T22:10:06.277738+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Quantum Physics III",
+    "course_number": "8.06",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2018",
+    "level": "Undergraduate",
+    "description": "This course is a continuation of 8.05 Quantum Physics II. It introduces some of the important model systems studied in contemporary physics, including two-dimensional electron systems, the fine structure of hydrogen, lasers, and particle scattering. The lectures and lecture notes for this course form the basis of …Show more This course is a continuation of 8.05 Quantum Physics II. It introduces some of the important model systems studied in contemporary physics, including two-dimensional electron systems, the fine structure of hydrogen, lasers, and particle scattering. The lectures and lecture notes for this course form the basis of Zwiebach’s textbook Mastering Quantum Mechanics published by MIT Press in April 2022.Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Quantum Mechanics",
+      "Theoretical Physics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Video Lectures | Assignments | Term Paper"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/lecture-notes/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/video-lectures/"
+      },
+      {
+        "title": "Time Independent Perturbation Theory",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/video-lectures/time-independent-perturbation-theory/"
+      },
+      {
+        "title": "Time Dependent Perturbation Theory",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/video-lectures/time-dependent-perturbation-theory/"
+      },
+      {
+        "title": "Scattering and Identical Particles",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/video-lectures/scattering-and-identical-particles/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/assignments/"
+      },
+      {
+        "title": "Term Paper",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/"
+      },
+      {
+        "title": "Schedule and Due Dates",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/schedule-and-due-dates-for-the-paper/"
+      },
+      {
+        "title": "Nature of the Paper",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/nature-of-the-paper/"
+      },
+      {
+        "title": "Possible Topics",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/possible-topics/"
+      },
+      {
+        "title": "Writing Tips",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/writing-tips/"
+      },
+      {
+        "title": "More on Peer Editing",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/more-on-peer-editing/"
+      },
+      {
+        "title": "The LaTeX Templates",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/the-latex-templates/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/lecture-notes/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/video-lectures/"
+    },
+    {
+      "title": "Time Independent Perturbation Theory",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/video-lectures/time-independent-perturbation-theory/"
+    },
+    {
+      "title": "Time Dependent Perturbation Theory",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/video-lectures/time-dependent-perturbation-theory/"
+    },
+    {
+      "title": "Scattering and Identical Particles",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/video-lectures/scattering-and-identical-particles/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/assignments/"
+    },
+    {
+      "title": "Term Paper",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/"
+    },
+    {
+      "title": "Schedule and Due Dates",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/schedule-and-due-dates-for-the-paper/"
+    },
+    {
+      "title": "Nature of the Paper",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/nature-of-the-paper/"
+    },
+    {
+      "title": "Possible Topics",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/possible-topics/"
+    },
+    {
+      "title": "Writing Tips",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/writing-tips/"
+    },
+    {
+      "title": "More on Peer Editing",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/more-on-peer-editing/"
+    },
+    {
+      "title": "The LaTeX Templates",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/term-paper/the-latex-templates/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Quantum Physics III",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

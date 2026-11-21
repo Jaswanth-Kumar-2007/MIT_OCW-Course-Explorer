@@ -1,0 +1,153 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/",
+  "final_url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/",
+  "extracted_at": "2026-11-21T18:16:38.602682+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Hands-On Deep Learning",
+    "course_number": "15.773",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2024",
+    "level": "Graduate",
+    "description": "This is a fast-paced introduction to deep learning with an emphasis on developing a practical understanding of how to build models to solve complex problems involving unstructured data. Topics include the basics of deep neural networks and how to set up and train them, convolutional networks to process images and …Show more This is a fast-paced introduction to deep learning with an emphasis on developing a practical understanding of how to build models to solve complex problems involving unstructured data. Topics include the basics of deep neural networks and how to set up and train them, convolutional networks to process images and videos, transformers for natural language processing, generative large language models (such as ChatGPT), and text-to-image models (such as Midjourney). Prior familiarity with Python and fundamental machine learning concepts (such as training/validation/testing, overfitting/underfitting, and regularization) is required.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Information Technology",
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Lecture Videos Problem Set Solutions Problem Sets Programming Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Schedule | Lecture Videos | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/instructor-insights/"
+      },
+      {
+        "title": "How the Course Was Created",
+        "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/how-the-course-was-created/"
+      },
+      {
+        "title": "Building Hands-On Confidence",
+        "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/building-hands-on-confidence/"
+      },
+      {
+        "title": "The Student Projects",
+        "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/the-student-projects/"
+      },
+      {
+        "title": "A World Transformed by AI",
+        "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/preparing-students-for-a-world-transformed-by-ai/"
+      },
+      {
+        "title": "Refining the Course from Year to Year",
+        "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/refining-the-course-from-year-to-year/"
+      },
+      {
+        "title": "Schedule",
+        "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/schedule/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/lists/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/instructor-insights/"
+    },
+    {
+      "title": "How the Course Was Created",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/how-the-course-was-created/"
+    },
+    {
+      "title": "Building Hands-On Confidence",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/building-hands-on-confidence/"
+    },
+    {
+      "title": "The Student Projects",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/the-student-projects/"
+    },
+    {
+      "title": "A World Transformed by AI",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/preparing-students-for-a-world-transformed-by-ai/"
+    },
+    {
+      "title": "Refining the Course from Year to Year",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/refining-the-course-from-year-to-year/"
+    },
+    {
+      "title": "Schedule",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/schedule/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/lists/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Hands-On Deep Learning",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

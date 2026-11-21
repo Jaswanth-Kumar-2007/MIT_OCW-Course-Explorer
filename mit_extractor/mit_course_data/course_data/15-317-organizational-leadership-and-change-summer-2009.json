@@ -1,0 +1,183 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/",
+  "final_url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/",
+  "extracted_at": "2026-11-21T18:11:06.706960+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Organizational Leadership and Change",
+    "course_number": "15.317",
+    "cross_listed_numbers": [],
+    "semester": "Summer",
+    "year": "2009",
+    "level": "Graduate",
+    "description": "15.317 Organizational Leadership and Change focuses on practical experience that blends theory and practice. Students reflect on prior leadership experiences and then apply lessons learned to further develop their leadership capabilities. The course requires active participation in all leadership classes and/or …Show more 15.317 Organizational Leadership and Change focuses on practical experience that blends theory and practice. Students reflect on prior leadership experiences and then apply lessons learned to further develop their leadership capabilities. The course requires active participation in all leadership classes and/or activities as well as short deliverables throughout the program.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Leadership",
+      "Operations Management"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Overview | Part I | Internship | Part II"
+      }
+    ],
+    "links": [
+      {
+        "title": "Overview",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/overview/"
+      },
+      {
+        "title": "Part I",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-i/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-i/readings/"
+      },
+      {
+        "title": "Study Questions",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-i/study-questions/"
+      },
+      {
+        "title": "Lectures",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-i/lectures/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-i/assignments/"
+      },
+      {
+        "title": "Internship",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/internship/"
+      },
+      {
+        "title": "Session Schedule and Materials",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/internship/session-schedule-and-materials/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/internship/assignments/"
+      },
+      {
+        "title": "Stakeholder Analysis",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/internship/assignments/stakeholder-analysis/"
+      },
+      {
+        "title": "The Three Perspectives on Organizational Processes",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/internship/assignments/the-three-perspectives-on-organizational-processes/"
+      },
+      {
+        "title": "Part II",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-ii/"
+      },
+      {
+        "title": "Session Overviews",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-ii/session-overviews/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-ii/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-ii/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Overview",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/overview/"
+    },
+    {
+      "title": "Part I",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-i/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-i/readings/"
+    },
+    {
+      "title": "Study Questions",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-i/study-questions/"
+    },
+    {
+      "title": "Lectures",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-i/lectures/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-i/assignments/"
+    },
+    {
+      "title": "Internship",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/internship/"
+    },
+    {
+      "title": "Session Schedule and Materials",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/internship/session-schedule-and-materials/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/internship/assignments/"
+    },
+    {
+      "title": "Stakeholder Analysis",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/internship/assignments/stakeholder-analysis/"
+    },
+    {
+      "title": "The Three Perspectives on Organizational Processes",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/internship/assignments/the-three-perspectives-on-organizational-processes/"
+    },
+    {
+      "title": "Part II",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-ii/"
+    },
+    {
+      "title": "Session Overviews",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-ii/session-overviews/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-ii/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-317-organizational-leadership-and-change-summer-2009/pages/part-ii/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Organizational Leadership and Change",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-385-interactive-music-systems-fall-2016/",
+  "final_url": "https://ocw.mit.edu/courses/21m-385-interactive-music-systems-fall-2016/",
+  "extracted_at": "2026-11-21T20:04:29.953564+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Music"
+  ],
+  "course_information": {
+    "title": "Interactive Music Systems",
+    "course_number": "21M.385",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "This course explores audio synthesis, musical structure, human computer interaction (HCI), and visual presentation for the creation of interactive musical experiences. Topics include audio synthesis; mixing and looping; MIDI sequencing; generative composition; motion sensors; music games; and graphics for UI, …Show more This course explores audio synthesis, musical structure, human computer interaction (HCI), and visual presentation for the creation of interactive musical experiences. Topics include audio synthesis; mixing and looping; MIDI sequencing; generative composition; motion sensors; music games; and graphics for UI, visualization, and aesthetics. Weekly programming assignments in python are included. Student teams build an original, dynamic, and engaging interactive music system for their final project.Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Music",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Human-Computer Interfaces",
+      "Software Design and Engineering",
+      "Fine Arts",
+      "Music"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Presentation Assignments Problem Sets Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes and Files | Assignments | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-385-interactive-music-systems-fall-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21m-385-interactive-music-systems-fall-2016/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes and Files",
+        "url": "https://ocw.mit.edu/courses/21m-385-interactive-music-systems-fall-2016/pages/lecture-notes-and-files/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-385-interactive-music-systems-fall-2016/pages/assignments/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/21m-385-interactive-music-systems-fall-2016/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-385-interactive-music-systems-fall-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21m-385-interactive-music-systems-fall-2016/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes and Files",
+      "url": "https://ocw.mit.edu/courses/21m-385-interactive-music-systems-fall-2016/pages/lecture-notes-and-files/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-385-interactive-music-systems-fall-2016/pages/assignments/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/21m-385-interactive-music-systems-fall-2016/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Interactive Music Systems",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

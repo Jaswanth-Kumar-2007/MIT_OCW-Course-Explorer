@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2007/",
+  "final_url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2007/",
+  "extracted_at": "2026-11-21T23:12:49.403408+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "CHemistry"
+  ],
+  "course_information": {
+    "title": "Physical Chemistry",
+    "course_number": "5.61",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "This course presents an introduction to quantum mechanics. It begins with an examination of the historical development of quantum theory, properties of particles and waves, wave mechanics and applications to simple systems — the particle in a box, the harmonic oscillator, the rigid rotor and the hydrogen atom. The …Show more This course presents an introduction to quantum mechanics. It begins with an examination of the historical development of quantum theory, properties of particles and waves, wave mechanics and applications to simple systems — the particle in a box, the harmonic oscillator, the rigid rotor and the hydrogen atom. The lectures continue with a discussion of atomic structure and the Periodic Table. The final lectures cover applications to chemical bonding including valence bond and molecular orbital theory, molecular structure, spectroscopy. Acknowledgements The material for 5.61 has evolved over a period of many years, and, accordingly, several faculty members have contributed to the development of the course contents. The original version of the lecture notes that are available on OCW was prepared in the early 1990’s by Prof. Sylvia T. Ceyer. These were revised and transcribed to electronic form primarily by Prof. Keith A. Nelson. The current version includes additional contributions by Professors Moungi G. Bawendi, Robert W. Field, Robert G. Griffin, Robert J. Silbey and John S. Waugh, all of whom have taught the course in the recent past. Show less",
+    "instructors": [
+      "Prof. Robert Guy Griffin",
+      "Prof. Troy Van Voorhis"
+    ],
+    "departments": [
+      "CHemistry",
+      "Chemistry"
+    ],
+    "topics": [
+      "Science",
+      "Chemistry",
+      "Physical Chemistry",
+      "Physics",
+      "Quantum Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2007/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2007/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2007/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2007/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2007/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2007/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Physical Chemistry",
+    "Course Description",
+    "Acknowledgements",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

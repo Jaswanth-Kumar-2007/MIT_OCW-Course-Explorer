@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-672-project-laboratory-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/2-672-project-laboratory-spring-2009/",
+  "extracted_at": "2026-11-21T19:01:54.731124+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Project Laboratory",
+    "course_number": "2.672",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "This is an engineering laboratory subject for mechanical engineering juniors and seniors. Major emphasis is on interplay between analytical and experimental methods in solution of research and development problems. Communication (written and oral) of results is also a strong component of the course. Groups of two or …Show more This is an engineering laboratory subject for mechanical engineering juniors and seniors. Major emphasis is on interplay between analytical and experimental methods in solution of research and development problems. Communication (written and oral) of results is also a strong component of the course. Groups of two or three students work together on three projects during the term.Show less",
+    "instructors": [
+      "Prof. Douglas Hart",
+      "Prof. Wai Cheng"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering"
+    ],
+    "learning_resource_types": [
+      "Image Gallery"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Labs | Tools | Reports"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-672-project-laboratory-spring-2009/pages/syllabus/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/2-672-project-laboratory-spring-2009/pages/labs/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/2-672-project-laboratory-spring-2009/pages/tools/"
+      },
+      {
+        "title": "Reports",
+        "url": "https://ocw.mit.edu/courses/2-672-project-laboratory-spring-2009/pages/reports/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-672-project-laboratory-spring-2009/pages/syllabus/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/2-672-project-laboratory-spring-2009/pages/labs/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/2-672-project-laboratory-spring-2009/pages/tools/"
+    },
+    {
+      "title": "Reports",
+      "url": "https://ocw.mit.edu/courses/2-672-project-laboratory-spring-2009/pages/reports/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Project Laboratory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

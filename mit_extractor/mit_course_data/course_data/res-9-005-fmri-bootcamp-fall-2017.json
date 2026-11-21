@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-9-005-fmri-bootcamp-fall-2017/",
+  "final_url": "https://ocw.mit.edu/courses/res-9-005-fmri-bootcamp-fall-2017/",
+  "extracted_at": "2026-11-21T23:08:00.352228+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "fMRI Bootcamp",
+    "course_number": "RES.9-005",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2017",
+    "level": "Graduate",
+    "description": "This video lecture series begins with an introduction to the basics of anatomical and functional MRI and the time course of the fMRI signal, then delves into several methods for analyzing fMRI data. The series emphasizes how to think about fMRI data and the steps of analysis rather than the technical execution of each …Show more This video lecture series begins with an introduction to the basics of anatomical and functional MRI and the time course of the fMRI signal, then delves into several methods for analyzing fMRI data. The series emphasizes how to think about fMRI data and the steps of analysis rather than the technical execution of each step. Lecture Topics: fMRI Bootcamp Part 1 - Basics of fMRI fMRI Bootcamp Part 2 - fMRI timecourse fMRI Bootcamp Part 3 - Univariate analysis fMRI Bootcamp Part 4 - Multivariate analysis fMRI Bootcamp Part 5 - Multivoxel pattern analysis (MVPA) fMRI Bootcamp Part 6 - Classification fMRI Bootcamp Part 7 - Representational similarity fMRI Bootcamp Part 8 - fMRI & multiple comparisons fMRI Bootcamp Part 9 - Hyperalignment Additional Resources: Rebecca Saxe’s Lab website Analyzing fMRI Data page in Modeling and Data Analysis Tools and Datasets Poldrack R. A., Mumford J. A., Nichols T. E. (2011) Handbook of Functional MRI Data Analysis, Cambridge University Press. ISBN: 9780521517669 [hardcover, eBook, Google Books preview] Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Medical Imaging",
+      "Sensory-Neural Systems",
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "fMRI Bootcamp",
+        "url": "https://ocw.mit.edu/courses/res-9-005-fmri-bootcamp-fall-2017/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "fMRI Bootcamp",
+      "url": "https://ocw.mit.edu/courses/res-9-005-fmri-bootcamp-fall-2017/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "fMRI Bootcamp",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

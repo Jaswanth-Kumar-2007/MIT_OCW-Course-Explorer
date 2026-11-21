@@ -1,0 +1,120 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/",
+  "final_url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/",
+  "extracted_at": "2026-11-21T21:41:51.019997+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Advanced Data Structures",
+    "course_number": "6.851",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2012",
+    "level": "Graduate",
+    "description": "Data structures play a central role in modern computer science. You interact with data structures even more often than with algorithms (think Google, your mail server, and even your network routers). In addition, data structures are essential building blocks in obtaining efficient algorithms. This course covers major …Show more Data structures play a central role in modern computer science. You interact with data structures even more often than with algorithms (think Google, your mail server, and even your network routers). In addition, data structures are essential building blocks in obtaining efficient algorithms. This course covers major results and current directions of research in data structure. Acknowledgments Thanks to videographers Martin Demaine and Justin Zhang. Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Lecture Videos Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Calendar and Notes | Lecture Videos | Assignments | Final Project"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/pages/instructor-insights/"
+      },
+      {
+        "title": "Inverted Lecture Format in Spring 2014",
+        "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/pages/instructor-insights/inverted-lecture-format-in-spring-2014/"
+      },
+      {
+        "title": "Calendar and Notes",
+        "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/pages/calendar-and-notes/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/pages/assignments/"
+      },
+      {
+        "title": "Final Project",
+        "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/pages/final-project/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/pages/instructor-insights/"
+    },
+    {
+      "title": "Inverted Lecture Format in Spring 2014",
+      "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/pages/instructor-insights/inverted-lecture-format-in-spring-2014/"
+    },
+    {
+      "title": "Calendar and Notes",
+      "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/pages/calendar-and-notes/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/pages/assignments/"
+    },
+    {
+      "title": "Final Project",
+      "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/pages/final-project/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Advanced Data Structures",
+    "Course Description",
+    "Acknowledgments",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

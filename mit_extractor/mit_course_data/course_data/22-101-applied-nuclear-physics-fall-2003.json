@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-101-applied-nuclear-physics-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/22-101-applied-nuclear-physics-fall-2003/",
+  "extracted_at": "2026-11-21T20:17:30.026545+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Applied Nuclear Physics",
+    "course_number": "22.101",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "The topics covered under this course include elements of nuclear physics for engineering students, basic properties of the nucleus and nuclear radiations, quantum mechanical calculations of deuteron bound-state wave function and energy, n-p scattering cross-section, transition probability per unit time and barrier …Show more The topics covered under this course include elements of nuclear physics for engineering students, basic properties of the nucleus and nuclear radiations, quantum mechanical calculations of deuteron bound-state wave function and energy, n-p scattering cross-section, transition probability per unit time and barrier transmission probability. Also explored are binding energy and nuclear stability, interactions of charged particles, neutrons, and gamma rays with matter, radioactive decays, energetics and general cross-section behavior in nuclear reactions.Show less",
+    "instructors": [],
+    "departments": [
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Nuclear Engineering",
+      "Science",
+      "Physics",
+      "Nuclear Physics"
+    ],
+    "learning_resource_types": [
+      "Exams Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-101-applied-nuclear-physics-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/22-101-applied-nuclear-physics-fall-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/22-101-applied-nuclear-physics-fall-2003/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/22-101-applied-nuclear-physics-fall-2003/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-101-applied-nuclear-physics-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/22-101-applied-nuclear-physics-fall-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/22-101-applied-nuclear-physics-fall-2003/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/22-101-applied-nuclear-physics-fall-2003/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Applied Nuclear Physics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

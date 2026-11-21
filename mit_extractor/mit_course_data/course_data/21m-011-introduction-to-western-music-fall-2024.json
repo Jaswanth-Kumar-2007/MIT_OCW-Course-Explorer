@@ -1,0 +1,690 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/",
+  "final_url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/",
+  "extracted_at": "2026-11-21T19:55:08.749763+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Introduction to Western Music",
+    "course_number": "21M.011",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2024",
+    "level": "Undergraduate",
+    "description": "This class will convey a broad overview of the history, culture, styles, and repertoires of what is generally considered to be the core canon of Western classical music. It will begin with the earliest notated music in Western Europe (e.g., sacred plainchant) and end with recent pieces of concert music and opera …Show more This class will convey a broad overview of the history, culture, styles, and repertoires of what is generally considered to be the core canon of Western classical music. It will begin with the earliest notated music in Western Europe (e.g., sacred plainchant) and end with recent pieces of concert music and opera written by contemporary composers.Show less",
+    "instructors": [
+      "Teresa M. Neff",
+      "Michael Goetjen"
+    ],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Music",
+      "Music History",
+      "Humanities",
+      "History",
+      "European History"
+    ],
+    "learning_resource_types": [
+      "Editable Files Media Assignments Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Week 1: Music from Continental Europe in the Middle Ages | Week 2: More Music from the Middle Ages | Week 3: Music from Continental Europe in the Renaissance | Week 4: More Music from the Renaissance | Week 5: Music from Continental Europe in the Baroque: Vocal Genres | Week 6: More Music from the Baroque: Instrumental Genres | Week 7: Codifying and Pushing the Boundaries of the Classical Style | Week 8: Late 18th-Century Music for the Church and Court | Week 9: Music from the 19th Century: Music and Story-Telling | Week 10: More Music from the 19th Century: Music for and Inspired by the Voice | Week 11: The Early 20th Century and Modernism | Week 12: More 20th-Century Music: Inspirations | Week 13: Thanksgiving Break and Team Presentations | Week 14: Music in the Early 21st Century | Week 15: Where Do We Go from Here? | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/instructor-insights/"
+      },
+      {
+        "title": "Week 1: Music from Continental Europe in the Middle Ages",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-1-intro-music-from-continental-europe-in-the-middle-ages/"
+      },
+      {
+        "title": "Lecture 1 Listening & Reading",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-1-lecture-1-listening-and-reading/"
+      },
+      {
+        "title": "Recitation 1A (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-1-recitation-1a-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 1B (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-1-recitation-1b-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 1A (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-1-recitation-1a-listening-reading-goetjen/"
+      },
+      {
+        "title": "Recitation 1B (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-1-recitation-1b-listening-reading-goetjen/"
+      },
+      {
+        "title": "Week 2: More Music from the Middle Ages",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-2-more-music-from-the-middle-ages-court-and-complexity/"
+      },
+      {
+        "title": "Lecture 2 Listening & Reading",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-2-lecture-2-listening-reading/"
+      },
+      {
+        "title": "Recitation 2A Listening & Reading (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-2-recitation-2a-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 2B Listening & Reading (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-2-recitation-2b-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 2A Listening & Reading (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-2-recitation-2a-listening-reading-goetjen/"
+      },
+      {
+        "title": "Recitation 2B Listening & Reading (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-2-recitation-2b-listening-reading-goetjen/"
+      },
+      {
+        "title": "Week 3: Music from Continental Europe in the Renaissance",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-3-music-from-continental-europe-in-the-renaissance/"
+      },
+      {
+        "title": "Lecture 3 Listening & Reading",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-3-lecture-3-music-from-the-renaissance2/"
+      },
+      {
+        "title": "Recitation 3B Listening & Reading (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-3-recitation-3b-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 3B Listening & Reading (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-3-recitation-3b-listening-reading-goetjen/"
+      },
+      {
+        "title": "Week 4: More Music from the Renaissance",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-4-more-music-from-continental-europe-in-the-renaissance/"
+      },
+      {
+        "title": "Lecture 4 Listening & Reading",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-4-lecture-4-more-music-from-the-renaissance/"
+      },
+      {
+        "title": "Recitation 4B Listening & Reading (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-4-recitation-4b-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 4B Listening & Reading (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-4-recitation-4b-listening-readinggoetjen/"
+      },
+      {
+        "title": "Week 5: Music from Continental Europe in the Baroque: Vocal Genres",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-5-music-from-continental-europe-in-the-baroque-vocal-genres/"
+      },
+      {
+        "title": "Lecture 5 Listening & Reading",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-5-lecture-5-vocal-genres-in-the-baroque/"
+      },
+      {
+        "title": "Recitation 5A Listening & Reading (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-5-recitation-5a-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 5A Listening & Reading (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-5-recitation-5a-listening-reading-goetjen/"
+      },
+      {
+        "title": "Week 6: More Music from the Baroque: Instrumental Genres",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-6-more-music-from-the-baroque-instrumental-genres/"
+      },
+      {
+        "title": "Lecture 6 Listening & Reading",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-6-lecture-6-instrumental-genres-in-the-baroque/"
+      },
+      {
+        "title": "Recitation 6A Listening & Reading (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-6-recitation-6a-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 6B Listening & Reading (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-6-recitation-6b-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 6A Listening & Reading (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-6-recitation-6a-listening-reading-goetjen/"
+      },
+      {
+        "title": "Recitation 6B Listening & Reading (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-6-recitation-6b-listening-reading-goetjen/"
+      },
+      {
+        "title": "Week 7: Codifying and Pushing the Boundaries of the Classical Style",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-7-codifying-and-pushing-the-boundaries-of-the-classical-style/"
+      },
+      {
+        "title": "Lecture 7 Listening & Reading",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-7-lecture-7-codifying-and-pushing-boundaries-of-the-classical-style/"
+      },
+      {
+        "title": "Recitation 7A Listening & Reading (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-7-recitation-7a-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 7A Listening & Reading (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-7-recitation-7a-listening-reading-goetjen/"
+      },
+      {
+        "title": "Week 8: Late 18th-Century Music for the Church and Court",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-8-late-18th-century-music-for-the-church-and-concert-hall/"
+      },
+      {
+        "title": "Lecture 8 Listening & Reading",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-8-lecture-8-late-18th-century-music-for-the-church-and-concert-hall/"
+      },
+      {
+        "title": "Recitation 8A Listening & Reading (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-8-recitation-8a-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 8B Listening & Reading (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-8-recitation-8b-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 8A Listening & Reading (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-8-recitation-8a-listening-reading-goetjen/"
+      },
+      {
+        "title": "Recitation 8B Listening & Reading (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-8-recitation-8b-listening-reading-goetjen/"
+      },
+      {
+        "title": "Week 9: Music from the 19th Century: Music and Story-Telling",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-9-music-from-the-19th-century-music-and-story-telling/"
+      },
+      {
+        "title": "Lecture 9 Listening & Reading",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-9-lecture-9-continental-europe-in-the-19th-century-music-and-storytelling/"
+      },
+      {
+        "title": "Recitation 9A Listening & Reading (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-9-recitation-9a-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 9A Listening & Reading (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-9-recitation-9a-listening-reading-goetjen/"
+      },
+      {
+        "title": "Week 10: More Music from the 19th Century: Music for and Inspired by the Voice",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-10-more-music-from-the-19th-century-music-for-and-inspired-by-the-voice/"
+      },
+      {
+        "title": "Lecture 10 Listening & Reading",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/lecture-10-19th-century-music-inspired-by-the-voice/"
+      },
+      {
+        "title": "Recitation 10B Listening & Reading (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-10-recitation-10b-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 10B Listening & Reading (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-10-recitation-10b-listening-reading-goetjen/"
+      },
+      {
+        "title": "Week 11: The Early 20th Century and Modernism",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-11-the-early-20th-century-and-modernism/"
+      },
+      {
+        "title": "Lecture 11 Listening & Reading",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-11-lecture-11-the-early-20th-century-and-modernism/"
+      },
+      {
+        "title": "Recitation 11A Listening & Reading (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-11-recitation-11a-listening-reading-neff/"
+      },
+      {
+        "title": "Recitation 11A Listening & Reading (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/recitation-11a-listening-reading-goetjen/"
+      },
+      {
+        "title": "Week 12: More 20th-Century Music: Inspirations",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-12-more-20th-century-music-inspirations/"
+      },
+      {
+        "title": "Lecture 12 Listening & Reading",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-12-lecture-12-20th-century-music-inspirations/"
+      },
+      {
+        "title": "Week 13: Thanksgiving Break and Team Presentations",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-13-thanksgiving-break-and-team-presentations/"
+      },
+      {
+        "title": "Week 14: Music in the Early 21st Century",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-14-the-early-21st-century/"
+      },
+      {
+        "title": "Lecture 14 Listening & Reading",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-14-lecture-14-music-in-the-early-21st-century/"
+      },
+      {
+        "title": "Recitation 14B Listen to This! (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-14-recitation-14b-listen-to-this-neff/"
+      },
+      {
+        "title": "Recitation 14B Listen to This! (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-14-recitation-14b-listen-to-this-goetjen/"
+      },
+      {
+        "title": "Week 15: Where Do We Go from Here?",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-15-where-do-we-go-from-here/"
+      },
+      {
+        "title": "Lecture 15: Where Do We Go from Here?",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-15-lecture-15-where-do-we-go-from-here/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/assignments/"
+      },
+      {
+        "title": "Paper Project and Written Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/paper-project-and-written-assignments/"
+      },
+      {
+        "title": "Paper - First Version",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/paper-first-version/"
+      },
+      {
+        "title": "Self Assessment Assignment",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/paper-first-version-self-assessment-assignment/"
+      },
+      {
+        "title": "Paper Revision and Expansion Assignment",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/paper-revision-and-expansion-assignment/"
+      },
+      {
+        "title": "Repertoire for Paper Revision and Expansion",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/paper-revision-and-expansion-repertoire/"
+      },
+      {
+        "title": "Repertoire: 19th Century",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/music-from-the-late-19th-century-2-worksmovements/"
+      },
+      {
+        "title": "Repertoire: 20th Century",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/music-from-the-20th-century-2-works-movements/"
+      },
+      {
+        "title": "Repertoire: 21st Century",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/music-from-the-21st-century-2-works-movements/"
+      },
+      {
+        "title": "Concert Reflection Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/concert-reflection-assignments/"
+      },
+      {
+        "title": "Concert Reflection 1",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/concert-reflection-1-assignment/"
+      },
+      {
+        "title": "Concert Reflection 2",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/concert-reflection-2-assignment/"
+      },
+      {
+        "title": "Concert Reflection 3",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/concert-reflection-3-assginment/"
+      },
+      {
+        "title": "Team Presentation Assignment (Neff)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/team-presentation-assignment-neff/"
+      },
+      {
+        "title": "Team Presentation Assignment (Goetjen)",
+        "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/team-presentation-assignment-goetjen/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/instructor-insights/"
+    },
+    {
+      "title": "Week 1: Music from Continental Europe in the Middle Ages",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-1-intro-music-from-continental-europe-in-the-middle-ages/"
+    },
+    {
+      "title": "Lecture 1 Listening & Reading",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-1-lecture-1-listening-and-reading/"
+    },
+    {
+      "title": "Recitation 1A (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-1-recitation-1a-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 1B (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-1-recitation-1b-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 1A (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-1-recitation-1a-listening-reading-goetjen/"
+    },
+    {
+      "title": "Recitation 1B (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-1-recitation-1b-listening-reading-goetjen/"
+    },
+    {
+      "title": "Week 2: More Music from the Middle Ages",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-2-more-music-from-the-middle-ages-court-and-complexity/"
+    },
+    {
+      "title": "Lecture 2 Listening & Reading",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-2-lecture-2-listening-reading/"
+    },
+    {
+      "title": "Recitation 2A Listening & Reading (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-2-recitation-2a-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 2B Listening & Reading (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-2-recitation-2b-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 2A Listening & Reading (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-2-recitation-2a-listening-reading-goetjen/"
+    },
+    {
+      "title": "Recitation 2B Listening & Reading (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-2-recitation-2b-listening-reading-goetjen/"
+    },
+    {
+      "title": "Week 3: Music from Continental Europe in the Renaissance",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-3-music-from-continental-europe-in-the-renaissance/"
+    },
+    {
+      "title": "Lecture 3 Listening & Reading",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-3-lecture-3-music-from-the-renaissance2/"
+    },
+    {
+      "title": "Recitation 3B Listening & Reading (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-3-recitation-3b-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 3B Listening & Reading (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-3-recitation-3b-listening-reading-goetjen/"
+    },
+    {
+      "title": "Week 4: More Music from the Renaissance",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-4-more-music-from-continental-europe-in-the-renaissance/"
+    },
+    {
+      "title": "Lecture 4 Listening & Reading",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-4-lecture-4-more-music-from-the-renaissance/"
+    },
+    {
+      "title": "Recitation 4B Listening & Reading (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-4-recitation-4b-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 4B Listening & Reading (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-4-recitation-4b-listening-readinggoetjen/"
+    },
+    {
+      "title": "Week 5: Music from Continental Europe in the Baroque: Vocal Genres",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-5-music-from-continental-europe-in-the-baroque-vocal-genres/"
+    },
+    {
+      "title": "Lecture 5 Listening & Reading",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-5-lecture-5-vocal-genres-in-the-baroque/"
+    },
+    {
+      "title": "Recitation 5A Listening & Reading (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-5-recitation-5a-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 5A Listening & Reading (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-5-recitation-5a-listening-reading-goetjen/"
+    },
+    {
+      "title": "Week 6: More Music from the Baroque: Instrumental Genres",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-6-more-music-from-the-baroque-instrumental-genres/"
+    },
+    {
+      "title": "Lecture 6 Listening & Reading",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-6-lecture-6-instrumental-genres-in-the-baroque/"
+    },
+    {
+      "title": "Recitation 6A Listening & Reading (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-6-recitation-6a-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 6B Listening & Reading (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-6-recitation-6b-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 6A Listening & Reading (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-6-recitation-6a-listening-reading-goetjen/"
+    },
+    {
+      "title": "Recitation 6B Listening & Reading (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-6-recitation-6b-listening-reading-goetjen/"
+    },
+    {
+      "title": "Week 7: Codifying and Pushing the Boundaries of the Classical Style",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-7-codifying-and-pushing-the-boundaries-of-the-classical-style/"
+    },
+    {
+      "title": "Lecture 7 Listening & Reading",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-7-lecture-7-codifying-and-pushing-boundaries-of-the-classical-style/"
+    },
+    {
+      "title": "Recitation 7A Listening & Reading (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-7-recitation-7a-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 7A Listening & Reading (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-7-recitation-7a-listening-reading-goetjen/"
+    },
+    {
+      "title": "Week 8: Late 18th-Century Music for the Church and Court",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-8-late-18th-century-music-for-the-church-and-concert-hall/"
+    },
+    {
+      "title": "Lecture 8 Listening & Reading",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-8-lecture-8-late-18th-century-music-for-the-church-and-concert-hall/"
+    },
+    {
+      "title": "Recitation 8A Listening & Reading (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-8-recitation-8a-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 8B Listening & Reading (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-8-recitation-8b-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 8A Listening & Reading (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-8-recitation-8a-listening-reading-goetjen/"
+    },
+    {
+      "title": "Recitation 8B Listening & Reading (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-8-recitation-8b-listening-reading-goetjen/"
+    },
+    {
+      "title": "Week 9: Music from the 19th Century: Music and Story-Telling",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-9-music-from-the-19th-century-music-and-story-telling/"
+    },
+    {
+      "title": "Lecture 9 Listening & Reading",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-9-lecture-9-continental-europe-in-the-19th-century-music-and-storytelling/"
+    },
+    {
+      "title": "Recitation 9A Listening & Reading (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-9-recitation-9a-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 9A Listening & Reading (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-9-recitation-9a-listening-reading-goetjen/"
+    },
+    {
+      "title": "Week 10: More Music from the 19th Century: Music for and Inspired by the Voice",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-10-more-music-from-the-19th-century-music-for-and-inspired-by-the-voice/"
+    },
+    {
+      "title": "Lecture 10 Listening & Reading",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/lecture-10-19th-century-music-inspired-by-the-voice/"
+    },
+    {
+      "title": "Recitation 10B Listening & Reading (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-10-recitation-10b-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 10B Listening & Reading (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-10-recitation-10b-listening-reading-goetjen/"
+    },
+    {
+      "title": "Week 11: The Early 20th Century and Modernism",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-11-the-early-20th-century-and-modernism/"
+    },
+    {
+      "title": "Lecture 11 Listening & Reading",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-11-lecture-11-the-early-20th-century-and-modernism/"
+    },
+    {
+      "title": "Recitation 11A Listening & Reading (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-11-recitation-11a-listening-reading-neff/"
+    },
+    {
+      "title": "Recitation 11A Listening & Reading (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/recitation-11a-listening-reading-goetjen/"
+    },
+    {
+      "title": "Week 12: More 20th-Century Music: Inspirations",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-12-more-20th-century-music-inspirations/"
+    },
+    {
+      "title": "Lecture 12 Listening & Reading",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-12-lecture-12-20th-century-music-inspirations/"
+    },
+    {
+      "title": "Week 13: Thanksgiving Break and Team Presentations",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-13-thanksgiving-break-and-team-presentations/"
+    },
+    {
+      "title": "Week 14: Music in the Early 21st Century",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-14-the-early-21st-century/"
+    },
+    {
+      "title": "Lecture 14 Listening & Reading",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-14-lecture-14-music-in-the-early-21st-century/"
+    },
+    {
+      "title": "Recitation 14B Listen to This! (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-14-recitation-14b-listen-to-this-neff/"
+    },
+    {
+      "title": "Recitation 14B Listen to This! (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-14-recitation-14b-listen-to-this-goetjen/"
+    },
+    {
+      "title": "Week 15: Where Do We Go from Here?",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-15-where-do-we-go-from-here/"
+    },
+    {
+      "title": "Lecture 15: Where Do We Go from Here?",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/week-15-lecture-15-where-do-we-go-from-here/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/assignments/"
+    },
+    {
+      "title": "Paper Project and Written Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/paper-project-and-written-assignments/"
+    },
+    {
+      "title": "Paper - First Version",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/paper-first-version/"
+    },
+    {
+      "title": "Self Assessment Assignment",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/paper-first-version-self-assessment-assignment/"
+    },
+    {
+      "title": "Paper Revision and Expansion Assignment",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/paper-revision-and-expansion-assignment/"
+    },
+    {
+      "title": "Repertoire for Paper Revision and Expansion",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/paper-revision-and-expansion-repertoire/"
+    },
+    {
+      "title": "Repertoire: 19th Century",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/music-from-the-late-19th-century-2-worksmovements/"
+    },
+    {
+      "title": "Repertoire: 20th Century",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/music-from-the-20th-century-2-works-movements/"
+    },
+    {
+      "title": "Repertoire: 21st Century",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/music-from-the-21st-century-2-works-movements/"
+    },
+    {
+      "title": "Concert Reflection Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/concert-reflection-assignments/"
+    },
+    {
+      "title": "Concert Reflection 1",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/concert-reflection-1-assignment/"
+    },
+    {
+      "title": "Concert Reflection 2",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/concert-reflection-2-assignment/"
+    },
+    {
+      "title": "Concert Reflection 3",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/concert-reflection-3-assginment/"
+    },
+    {
+      "title": "Team Presentation Assignment (Neff)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/team-presentation-assignment-neff/"
+    },
+    {
+      "title": "Team Presentation Assignment (Goetjen)",
+      "url": "https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-fall-2024/pages/team-presentation-assignment-goetjen/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Western Music",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

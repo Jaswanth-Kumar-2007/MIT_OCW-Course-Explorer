@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-18-biomolecular-feedback-systems-spring-2015/",
+  "final_url": "https://ocw.mit.edu/courses/2-18-biomolecular-feedback-systems-spring-2015/",
+  "extracted_at": "2026-11-21T18:59:39.703974+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Biomolecular Feedback Systems",
+    "course_number": "2.18",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "This course focuses on feedback control mechanisms that living organisms implement at the molecular level to execute their functions, with emphasis on techniques to design novel systems with prescribed behaviors. Students will learn how biological functions can be understood and designed using notions from feedback …Show more This course focuses on feedback control mechanisms that living organisms implement at the molecular level to execute their functions, with emphasis on techniques to design novel systems with prescribed behaviors. Students will learn how biological functions can be understood and designed using notions from feedback control.Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Computational Biology",
+      "Synthetic Biology",
+      "Mechanical Engineering",
+      "Dynamics and Control",
+      "Systems Engineering",
+      "Systems Design",
+      "Science",
+      "Biology",
+      "Computation and Systems Biology",
+      "Molecular Biology"
+    ],
+    "learning_resource_types": [
+      "Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Project"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-18-biomolecular-feedback-systems-spring-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-18-biomolecular-feedback-systems-spring-2015/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-18-biomolecular-feedback-systems-spring-2015/pages/assignments/"
+      },
+      {
+        "title": "Project",
+        "url": "https://ocw.mit.edu/courses/2-18-biomolecular-feedback-systems-spring-2015/pages/project/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-18-biomolecular-feedback-systems-spring-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-18-biomolecular-feedback-systems-spring-2015/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-18-biomolecular-feedback-systems-spring-2015/pages/assignments/"
+    },
+    {
+      "title": "Project",
+      "url": "https://ocw.mit.edu/courses/2-18-biomolecular-feedback-systems-spring-2015/pages/project/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Biomolecular Feedback Systems",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

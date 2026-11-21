@@ -1,0 +1,159 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/",
+  "final_url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/",
+  "extracted_at": "2026-11-21T23:04:02.067175+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "How to CAD Almost Anything",
+    "course_number": "RES.16-002",
+    "cross_listed_numbers": [],
+    "semester": "Summer",
+    "year": "2026",
+    "level": "NA",
+    "description": "Have you ever wondered how objects from our daily lives are designed? How can we generate a computer 3D model of a mug, a bottle of Diet Coke, or a Saturn V rocket? What about designing the blades of a jet engine? A test dummy? How about making an animation of a LEGO house building itself? Or making a realistic render …Show more Have you ever wondered how objects from our daily lives are designed? How can we generate a computer 3D model of a mug, a bottle of Diet Coke, or a Saturn V rocket? What about designing the blades of a jet engine? A test dummy? How about making an animation of a LEGO house building itself? Or making a realistic render of a bowl of fruit? In this workshop, you will learn skills to design all these and much more! How to CAD Almost Anything introduces students to CAD (Computer-Aided Design) through various fun examples focused on reverse engineering. In contrast to traditional mechanical design courses, this workshop emphasizes the design process itself, understanding how to plan and best leverage our available tools to arrive at our desired result. Thus, the sessions are less about following the instructions on an engineering drawing and more about independent thinking and strategizing, such as reverse engineering an object into a 3D model. Come and learn how to CAD almost anything! This supplemental resource offers links to the class’s Solidworks, Creo, Fusion, Inventor, Onshape, and NX website materials, as well as companion playlists of the Solidworks, Creo, Fusion, Inventor, Onshape, and NX session recordings on YouTube. Show less",
+    "instructors": [],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Mechanical Engineering"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "SolidWorks | Creo | Fusion | Inventor | Onshape | NX | Instructor Insights"
+      }
+    ],
+    "links": [
+      {
+        "title": "SolidWorks",
+        "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/solidworks/"
+      },
+      {
+        "title": "Creo",
+        "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/creo/"
+      },
+      {
+        "title": "Fusion",
+        "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/fusion/"
+      },
+      {
+        "title": "Inventor",
+        "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/inventor/"
+      },
+      {
+        "title": "Onshape",
+        "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/onshape/"
+      },
+      {
+        "title": "NX",
+        "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/nx/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/instructor-insights/"
+      },
+      {
+        "title": "Students' Reasons for Enrolling in the Workshop",
+        "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/students-reasons-for-enrolling-in-the-workshop/"
+      },
+      {
+        "title": "Reverse Engineering as a Design Technique",
+        "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/reverse-engineering-as-a-design-technique/"
+      },
+      {
+        "title": "Learning to Use CAD Software",
+        "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/learning-to-use-cad-software/"
+      },
+      {
+        "title": "Free Alternatives to Proprietary Software",
+        "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/free-alternatives-to-proprietary-cad-software/"
+      },
+      {
+        "title": "Parting Thoughts",
+        "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/parting-thoughts/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "SolidWorks",
+      "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/solidworks/"
+    },
+    {
+      "title": "Creo",
+      "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/creo/"
+    },
+    {
+      "title": "Fusion",
+      "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/fusion/"
+    },
+    {
+      "title": "Inventor",
+      "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/inventor/"
+    },
+    {
+      "title": "Onshape",
+      "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/onshape/"
+    },
+    {
+      "title": "NX",
+      "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/nx/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/instructor-insights/"
+    },
+    {
+      "title": "Students' Reasons for Enrolling in the Workshop",
+      "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/students-reasons-for-enrolling-in-the-workshop/"
+    },
+    {
+      "title": "Reverse Engineering as a Design Technique",
+      "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/reverse-engineering-as-a-design-technique/"
+    },
+    {
+      "title": "Learning to Use CAD Software",
+      "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/learning-to-use-cad-software/"
+    },
+    {
+      "title": "Free Alternatives to Proprietary Software",
+      "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/free-alternatives-to-proprietary-cad-software/"
+    },
+    {
+      "title": "Parting Thoughts",
+      "url": "https://ocw.mit.edu/courses/res-16-002-how-to-cad-almost-anything-january-iap-2024/pages/parting-thoughts/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "How to CAD Almost Anything",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

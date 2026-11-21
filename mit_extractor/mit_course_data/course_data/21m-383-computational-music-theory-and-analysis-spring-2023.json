@@ -1,0 +1,851 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/",
+  "extracted_at": "2026-11-21T20:04:24.505858+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Music"
+  ],
+  "course_information": {
+    "title": "Computational Music Theory and Analysis",
+    "course_number": "21M.383",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "Undergraduate, Graduate",
+    "description": "This course presents major approaches to computational music theory and musicology in the symbolic (score-based) domain. It covers algorithms for music theory, encoding, corpus studies, musical search and similarity, feature extraction and machine learning, music generation, and computational music perception. Other …Show more This course presents major approaches to computational music theory and musicology in the symbolic (score-based) domain. It covers algorithms for music theory, encoding, corpus studies, musical search and similarity, feature extraction and machine learning, music generation, and computational music perception. Other topics include repertory access and computational bias. Programming assignments are in Python using the MIT-created music21 toolkit.Show less",
+    "instructors": [],
+    "departments": [
+      "Music"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Music",
+      "Music History",
+      "Music Theory",
+      "Mathematics",
+      "Computation",
+      "Mathematical Analysis",
+      "Probability and Statistics"
+    ],
+    "learning_resource_types": [
+      "Editable Files Exams Lecture Notes Lecture Videos Multiple Assignment Types Other Video"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | About the Course and music21 | Class 1: Welcome / Introduction | Class 2: Representation of Notes, Pitches, and Durations | Class 3: Asynchronous Material on Pitch Representation and Their Stakeholders | Problem Set 1: Pitch Representation and Manipulation | Class 4: Introduction to Scores and Music Representation | Class 5: Music Representation (II) | Class 6: Asynchronous Material Asynchronous Material on Representation of Scores (Ontologies) | Problem Set 2: Computational Ontology + Representation System | Class 7: Music Representation and Hierarchies | Class 8: Hierarchies (II): Streams and Recursions | Class 9: Asynchronous Material on Music Representation, Streams, Music Information Retrieval, and MusicXML | Problem Set 3: Stream Encoding and Bach Chorales | Class 10: Equivalence and Intervals (I); Hierarchies (IV) | Problem Set 4: Equivalence, Representation, and Intervals | Class 11: Equivalence and Intervals (II) and Filters in music21 | Class 12: Asynchronous Material on Corpus Studies and Statistics | Problem Set 5: Corpus Research | Class 13: Corpus Studies and Statistics | Class 14: Corpus Studies and Statistics (II) | Class 15: Encoding Corpora and Voice Leading | Class 16: Asynchronous Material on Intervals and Chords | Problem Set 6: Introduction to Voice Leading | Quiz 1: In-Class Midterm Examination | Class 17: Introduction to Music Cognition | Classes 18-21: Synopsis of Guest Sessions on Music Cognition | Problem Sets 7-8: Working and Composing with Scales, Chords, and Roman Numerals | Class 22: Asynchronous Material on Composing with Scales, Chords, and RomanNumerals + Algorithmic Composition | Class 23: Algorithmic Composition | Class 24: Algorithmic Composition (II) | Class 25: Algorithmic Composition (III) | Class 26: Asynchronous Material on Vocabulary Reduction and Roman Numerals | Problem Set 9: Vocabulary Reduction Key Analysis | Class 27: Feature Extraction and Machine Learning | Class 28: Feature Extraction and Machine Learning (cont.) | Class 29: Asynchronous Material on Feature Extraction, Machine Learning, and Artificial Intelligence | Class 30: Mathematical and Statistical Musicology | Class 31: Music Visualization and Optical Music Recognition | Quiz 2: Optional Second Midterm Exam | Class 32: Asynchronous Material on Computational Music Theory and Music History | Video Gallery | Problem Sets | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/syllabus/"
+      },
+      {
+        "title": "About the Course and music21",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/about-the-course-and-music21/"
+      },
+      {
+        "title": "About This Class and Your Instructor",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/about-this-class-and-your-instructor/"
+      },
+      {
+        "title": "Video 0: Overview of the Course for OCW Users",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-video_0_intro_mp4/"
+      },
+      {
+        "title": "Setting Up Your Own Dev Environment",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/setting-up-your-own-dev-environment/"
+      },
+      {
+        "title": "About Asynchronous Materials",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/about-asynchronous-materials/"
+      },
+      {
+        "title": "Class 1: Welcome / Introduction",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-1-welcome-introduction/"
+      },
+      {
+        "title": "Class 1 Video: How Do Computers \"Hear\" Music?",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-1-feb-8-version3_mp4/"
+      },
+      {
+        "title": "Video 1a: Coding Tutorial for OCW Learners",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-video1a_tutorial_mp4/"
+      },
+      {
+        "title": "Class 2: Representation of Notes, Pitches, and Durations",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-2-representation-of-notes-pitches-and-durations/"
+      },
+      {
+        "title": "Class 2 Video: Representation of Notes, Pitches, and Durations",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-2-feb-10_mp4/"
+      },
+      {
+        "title": "Class 3: Asynchronous Material on Pitch Representation and Their Stakeholders",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-3-asynchronous-material-on-pitch-representation-and-their-stakeholders/"
+      },
+      {
+        "title": "Video 3a: Introduction to Pitch Representation",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_3a_mp4/"
+      },
+      {
+        "title": "Video 3b: Pitch Representation: Pros, Cons, and Stakeholders",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_3b_mp4/"
+      },
+      {
+        "title": "Some Simple Pitch Representations",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-3-some-simple-pitch-representations/"
+      },
+      {
+        "title": "How Problem Sets Will Work",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/how-problem-sets-will-work/"
+      },
+      {
+        "title": "Video 3c: How to Approach the Problem Sets",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_3c_mp4/"
+      },
+      {
+        "title": "Problem Set 1: Pitch Representation and Manipulation",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-1-pitch-representation-and-manipulation/"
+      },
+      {
+        "title": "Class 4: Introduction to Scores and Music Representation",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-4-introduction-to-scores-and-music-representation/"
+      },
+      {
+        "title": "Class 4 Video: Intro to Scores and Music Representation",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-4-feb-15_mp4/"
+      },
+      {
+        "title": "Video 4a: How to Read an Academic Article",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_4a_mp4/"
+      },
+      {
+        "title": "Video 4b: Music Representation in General",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_4b_mp4/"
+      },
+      {
+        "title": "Class 5: Music Representation (II)",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-5-music-representation-ii/"
+      },
+      {
+        "title": "Class 5 Video: Music Representation (II)",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-5-feb-17-version3_mp4/"
+      },
+      {
+        "title": "Class 6: Asynchronous Material Asynchronous Material on Representation of Scores (Ontologies)",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-6-asynchronous-material-on-representation-of-scores-ontologies-and-problem-set-1-review/"
+      },
+      {
+        "title": "Video 6a: Unlocking Pitch in music21",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_6a_mp4/"
+      },
+      {
+        "title": "Video 6b: Representations of Ontologies: Craig Sapp’s Rosetta Stone",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_6b_mp4/"
+      },
+      {
+        "title": "Problem Set 2: Computational Ontology + Representation System",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-2-design-a-computational-ontology-and-representation-system/"
+      },
+      {
+        "title": "Class 7: Music Representation and Hierarchies",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-7-music-representation-and-hierarchies/"
+      },
+      {
+        "title": "Class 7 Video: Music Representation & Hierarchies",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-7-feb-22-version3_mp4/"
+      },
+      {
+        "title": "Video 7a: Unlocking Duration and Note Objects",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_7a_mp4/"
+      },
+      {
+        "title": "Video 7b: Streams as Hierarchies: Types of Containers",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_7b_mp4/"
+      },
+      {
+        "title": "Video 7c: Streams, Corpus, and Meter Features",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_7c_mp4/"
+      },
+      {
+        "title": "Video 7d: Partwise vs. Timewise Polyphonic Representations",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_7d_mp4/"
+      },
+      {
+        "title": "Class 8: Hierarchies (II): Streams and Recursions",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-8-hierarchies-ii-streams-and-recursions/"
+      },
+      {
+        "title": "Class 8 Video: Hierarchies: Streams and Recursions",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-8-feb-24_mp4/"
+      },
+      {
+        "title": "Class 9: Asynchronous Material on Music Representation, Streams, Music Information Retrieval, and MusicXML",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-9-asynchronous-material-on-music-representation-streams-music-information-retrieval-and-musicxml/"
+      },
+      {
+        "title": "Video 9a: Sound to Score and Music Theory",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_9a_mp4/"
+      },
+      {
+        "title": "Video 9b: Introduction to MusicXML",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_9b_mp4/"
+      },
+      {
+        "title": "Video 9c: Interview with Michael Good on MusicXML",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_9c_mp4/"
+      },
+      {
+        "title": "Problem Set 3: Stream Encoding and Bach Chorales",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-3-stream-encoding-and-bach-chorales/"
+      },
+      {
+        "title": "Class 10: Equivalence and Intervals (I); Hierarchies (IV)",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-10-equivalence-and-intervals-i-hierarchies-iv/"
+      },
+      {
+        "title": "Class 10 Video: Equivalence, Intervals, Hierarchies",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-10-mar-1_mp4/"
+      },
+      {
+        "title": "Video 10a: Review: Equivalence Classes and OPTIC",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_10a_mp4/"
+      },
+      {
+        "title": "Problem Set 4: Equivalence, Representation, and Intervals",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-4-equivalence-representation-and-intervals/"
+      },
+      {
+        "title": "Class 11: Equivalence and Intervals (II) and Filters in music21",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-11-equivalence-and-intervals-ii-and-filters-in-music21/"
+      },
+      {
+        "title": "Class 11 Video: Equivalence, Intervals, and Filters",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-11-mar-3_mp4/"
+      },
+      {
+        "title": "Class 12: Asynchronous Material on Corpus Studies and Statistics",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-12-asynchronous-material-on-corpus-studies-and-statistics/"
+      },
+      {
+        "title": "Video 12a: Painting Emotions in Music and Text",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_12a_mp4/"
+      },
+      {
+        "title": "Video 12b: Chorales as a Corpus",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_12b_mp4/"
+      },
+      {
+        "title": "Video 12c: Graphing and Plotting",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_12c_mp4/"
+      },
+      {
+        "title": "Video 12d: How to Work with Ties",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_12d_mp4/"
+      },
+      {
+        "title": "Problem Set 5: Corpus Research",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-5-research-on-your-own-corpus/"
+      },
+      {
+        "title": "Class 13: Corpus Studies and Statistics",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-13-corpus-studies-and-statistics/"
+      },
+      {
+        "title": "Class 13 Video: Corpus Studies and Statistics",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-13-mar-8_mp4/"
+      },
+      {
+        "title": "Class 14: Corpus Studies and Statistics (II)",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-14-corpus-studies-and-statistics-ii/"
+      },
+      {
+        "title": "Class 14 Video: Corpus Studies and Statistics",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-14-mar-10_mp4/"
+      },
+      {
+        "title": "Class 15: Encoding Corpora and Voice Leading",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-15-encoding-corpora-and-voice-leading/"
+      },
+      {
+        "title": "Pre-Intro to Voice Leading: Counterpoint from David Lewin",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/pre-intro-to-voice-leading-counterpoint-from-david-lewin/"
+      },
+      {
+        "title": "Class 15 Video: Encoding Corpora and Voice Leading",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-15-mar-17_mp4/"
+      },
+      {
+        "title": "Class 16: Asynchronous Material on Intervals and Chords",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-16-asynchronous-materials-on-intervals-and-chords/"
+      },
+      {
+        "title": "Problem Set 6: Introduction to Voice Leading",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-6-introduction-to-voice-leading/"
+      },
+      {
+        "title": "Quiz 1: In-Class Midterm Examination",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/quiz-1-in-class-midterm-examination/"
+      },
+      {
+        "title": "Class 17: Introduction to Music Cognition",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-17-introduction-to-music-cognition/"
+      },
+      {
+        "title": "Class 17 Video: Introduction to Music Cognition",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-17-mar-22_mp4/"
+      },
+      {
+        "title": "Classes 18-21: Synopsis of Guest Sessions on Music Cognition",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/classes-18-21-synopsis-of-guest-sessions-on-music-cognition/"
+      },
+      {
+        "title": "Classes 18-21 Video: Synopsis of Guest Sessions",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-18-21_mp4/"
+      },
+      {
+        "title": "Problem Sets 7-8: Working and Composing with Scales, Chords, and Roman Numerals",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-sets-7-8-working-and-composing-with-scales-chords-and-roman-numerals/"
+      },
+      {
+        "title": "Class 22: Asynchronous Material on Composing with Scales, Chords, and RomanNumerals + Algorithmic Composition",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-22-asynchronous-material-on-composing-with-scales-chords-and-romannumerals-algorithmic-composition/"
+      },
+      {
+        "title": "Video 22a: Chord Review and 13th Chords",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_22a_mp4/"
+      },
+      {
+        "title": "Video 22b: Problem Sets 7-8",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_22b_mp4/"
+      },
+      {
+        "title": "Video 22c: Algorithmic Improvisation: Intro to George Lewis",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_22c_mp4/"
+      },
+      {
+        "title": "Class 23: Algorithmic Composition",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-23-algorithmic-composition/"
+      },
+      {
+        "title": "Class 23 Video: Algorithmic Composition",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-23-apr-12_mp4/"
+      },
+      {
+        "title": "Class 24: Algorithmic Composition (II)",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-24-algorithmic-composition-ii/"
+      },
+      {
+        "title": "Class 24 Video: Algorithmic Composition (II)",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-24-apr-14_mp4/"
+      },
+      {
+        "title": "Class 25: Algorithmic Composition (III)",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-25-algorithmic-composition-iii/"
+      },
+      {
+        "title": "Class 25 Video: Algorithmic Composition (III)",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-25-apr-21_mp4/"
+      },
+      {
+        "title": "Class 26: Asynchronous Material on Vocabulary Reduction and Roman Numerals",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-26-asynchronous-material-on-vocabulary-reduction-and-roman-numerals/"
+      },
+      {
+        "title": "Video 26a: Vocabulary Reduction",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_26a_mp4/"
+      },
+      {
+        "title": "Corpora and Parsers for Roman Numerals",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-26-reading-corpora-and-parsers-for-roman-numerals/"
+      },
+      {
+        "title": "Problem Set 9: Vocabulary Reduction Key Analysis",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-9-vocabulary-reduction-key-analysis/"
+      },
+      {
+        "title": "Class 27: Feature Extraction and Machine Learning",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-27-feature-extraction-and-machine-learning/"
+      },
+      {
+        "title": "Class 27 Video: Feature Extraction and Machine Learning",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-27-apr-26_mp4/"
+      },
+      {
+        "title": "Class 28: Feature Extraction and Machine Learning (cont.)",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-28-feature-extraction-and-machine-learning-cont/"
+      },
+      {
+        "title": "Class 28 Video: Feature Extraction and Machine Learning (II)",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-28-apr-28-v3_mp4/"
+      },
+      {
+        "title": "Class 29: Asynchronous Material on Feature Extraction, Machine Learning, and Artificial Intelligence",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-29-asynchronous-material-on-feature-extraction-machine-learning-and-artificial-intelligence/"
+      },
+      {
+        "title": "Video 29a: Feature Extraction, Machine Learning, Artificial Intelligence",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_29a_mp4/"
+      },
+      {
+        "title": "Class 30: Mathematical and Statistical Musicology",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-30-mathematical-and-statistical-musicology/"
+      },
+      {
+        "title": "Class 30 Video: Mathematical and Statistical Musicology",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-30-may-3_mp4/"
+      },
+      {
+        "title": "Class 31: Music Visualization and Optical Music Recognition",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-31-music-visualization-and-optical-music-recognition/"
+      },
+      {
+        "title": "Class 31 Video: Music Visualization and Optical Music Recognition",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-31-may-5_mp4/"
+      },
+      {
+        "title": "Quiz 2: Optional Second Midterm Exam",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/quiz-2-optional-second-midterm-exam/"
+      },
+      {
+        "title": "Class 32: Asynchronous Material on Computational Music Theory and Music History",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-32-asynchronous-material-on-computational-music-theory-and-music-history/"
+      },
+      {
+        "title": "Video 32a: Tipping the Iceberg",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_32a_mp4/"
+      },
+      {
+        "title": "Video Gallery",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/video_galleries/videos/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-sets/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/syllabus/"
+    },
+    {
+      "title": "About the Course and music21",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/about-the-course-and-music21/"
+    },
+    {
+      "title": "About This Class and Your Instructor",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/about-this-class-and-your-instructor/"
+    },
+    {
+      "title": "Video 0: Overview of the Course for OCW Users",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-video_0_intro_mp4/"
+    },
+    {
+      "title": "Setting Up Your Own Dev Environment",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/setting-up-your-own-dev-environment/"
+    },
+    {
+      "title": "About Asynchronous Materials",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/about-asynchronous-materials/"
+    },
+    {
+      "title": "Class 1: Welcome / Introduction",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-1-welcome-introduction/"
+    },
+    {
+      "title": "Class 1 Video: How Do Computers \"Hear\" Music?",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-1-feb-8-version3_mp4/"
+    },
+    {
+      "title": "Video 1a: Coding Tutorial for OCW Learners",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-video1a_tutorial_mp4/"
+    },
+    {
+      "title": "Class 2: Representation of Notes, Pitches, and Durations",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-2-representation-of-notes-pitches-and-durations/"
+    },
+    {
+      "title": "Class 2 Video: Representation of Notes, Pitches, and Durations",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-2-feb-10_mp4/"
+    },
+    {
+      "title": "Class 3: Asynchronous Material on Pitch Representation and Their Stakeholders",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-3-asynchronous-material-on-pitch-representation-and-their-stakeholders/"
+    },
+    {
+      "title": "Video 3a: Introduction to Pitch Representation",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_3a_mp4/"
+    },
+    {
+      "title": "Video 3b: Pitch Representation: Pros, Cons, and Stakeholders",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_3b_mp4/"
+    },
+    {
+      "title": "Some Simple Pitch Representations",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-3-some-simple-pitch-representations/"
+    },
+    {
+      "title": "How Problem Sets Will Work",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/how-problem-sets-will-work/"
+    },
+    {
+      "title": "Video 3c: How to Approach the Problem Sets",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_3c_mp4/"
+    },
+    {
+      "title": "Problem Set 1: Pitch Representation and Manipulation",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-1-pitch-representation-and-manipulation/"
+    },
+    {
+      "title": "Class 4: Introduction to Scores and Music Representation",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-4-introduction-to-scores-and-music-representation/"
+    },
+    {
+      "title": "Class 4 Video: Intro to Scores and Music Representation",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-4-feb-15_mp4/"
+    },
+    {
+      "title": "Video 4a: How to Read an Academic Article",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_4a_mp4/"
+    },
+    {
+      "title": "Video 4b: Music Representation in General",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_4b_mp4/"
+    },
+    {
+      "title": "Class 5: Music Representation (II)",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-5-music-representation-ii/"
+    },
+    {
+      "title": "Class 5 Video: Music Representation (II)",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-5-feb-17-version3_mp4/"
+    },
+    {
+      "title": "Class 6: Asynchronous Material Asynchronous Material on Representation of Scores (Ontologies)",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-6-asynchronous-material-on-representation-of-scores-ontologies-and-problem-set-1-review/"
+    },
+    {
+      "title": "Video 6a: Unlocking Pitch in music21",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_6a_mp4/"
+    },
+    {
+      "title": "Video 6b: Representations of Ontologies: Craig Sapp’s Rosetta Stone",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_6b_mp4/"
+    },
+    {
+      "title": "Problem Set 2: Computational Ontology + Representation System",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-2-design-a-computational-ontology-and-representation-system/"
+    },
+    {
+      "title": "Class 7: Music Representation and Hierarchies",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-7-music-representation-and-hierarchies/"
+    },
+    {
+      "title": "Class 7 Video: Music Representation & Hierarchies",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-7-feb-22-version3_mp4/"
+    },
+    {
+      "title": "Video 7a: Unlocking Duration and Note Objects",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_7a_mp4/"
+    },
+    {
+      "title": "Video 7b: Streams as Hierarchies: Types of Containers",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_7b_mp4/"
+    },
+    {
+      "title": "Video 7c: Streams, Corpus, and Meter Features",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_7c_mp4/"
+    },
+    {
+      "title": "Video 7d: Partwise vs. Timewise Polyphonic Representations",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_7d_mp4/"
+    },
+    {
+      "title": "Class 8: Hierarchies (II): Streams and Recursions",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-8-hierarchies-ii-streams-and-recursions/"
+    },
+    {
+      "title": "Class 8 Video: Hierarchies: Streams and Recursions",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-8-feb-24_mp4/"
+    },
+    {
+      "title": "Class 9: Asynchronous Material on Music Representation, Streams, Music Information Retrieval, and MusicXML",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-9-asynchronous-material-on-music-representation-streams-music-information-retrieval-and-musicxml/"
+    },
+    {
+      "title": "Video 9a: Sound to Score and Music Theory",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_9a_mp4/"
+    },
+    {
+      "title": "Video 9b: Introduction to MusicXML",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_9b_mp4/"
+    },
+    {
+      "title": "Video 9c: Interview with Michael Good on MusicXML",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_9c_mp4/"
+    },
+    {
+      "title": "Problem Set 3: Stream Encoding and Bach Chorales",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-3-stream-encoding-and-bach-chorales/"
+    },
+    {
+      "title": "Class 10: Equivalence and Intervals (I); Hierarchies (IV)",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-10-equivalence-and-intervals-i-hierarchies-iv/"
+    },
+    {
+      "title": "Class 10 Video: Equivalence, Intervals, Hierarchies",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-10-mar-1_mp4/"
+    },
+    {
+      "title": "Video 10a: Review: Equivalence Classes and OPTIC",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_10a_mp4/"
+    },
+    {
+      "title": "Problem Set 4: Equivalence, Representation, and Intervals",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-4-equivalence-representation-and-intervals/"
+    },
+    {
+      "title": "Class 11: Equivalence and Intervals (II) and Filters in music21",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-11-equivalence-and-intervals-ii-and-filters-in-music21/"
+    },
+    {
+      "title": "Class 11 Video: Equivalence, Intervals, and Filters",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-11-mar-3_mp4/"
+    },
+    {
+      "title": "Class 12: Asynchronous Material on Corpus Studies and Statistics",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-12-asynchronous-material-on-corpus-studies-and-statistics/"
+    },
+    {
+      "title": "Video 12a: Painting Emotions in Music and Text",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_12a_mp4/"
+    },
+    {
+      "title": "Video 12b: Chorales as a Corpus",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_12b_mp4/"
+    },
+    {
+      "title": "Video 12c: Graphing and Plotting",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_12c_mp4/"
+    },
+    {
+      "title": "Video 12d: How to Work with Ties",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_12d_mp4/"
+    },
+    {
+      "title": "Problem Set 5: Corpus Research",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-5-research-on-your-own-corpus/"
+    },
+    {
+      "title": "Class 13: Corpus Studies and Statistics",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-13-corpus-studies-and-statistics/"
+    },
+    {
+      "title": "Class 13 Video: Corpus Studies and Statistics",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-13-mar-8_mp4/"
+    },
+    {
+      "title": "Class 14: Corpus Studies and Statistics (II)",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-14-corpus-studies-and-statistics-ii/"
+    },
+    {
+      "title": "Class 14 Video: Corpus Studies and Statistics",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-14-mar-10_mp4/"
+    },
+    {
+      "title": "Class 15: Encoding Corpora and Voice Leading",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-15-encoding-corpora-and-voice-leading/"
+    },
+    {
+      "title": "Pre-Intro to Voice Leading: Counterpoint from David Lewin",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/pre-intro-to-voice-leading-counterpoint-from-david-lewin/"
+    },
+    {
+      "title": "Class 15 Video: Encoding Corpora and Voice Leading",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-15-mar-17_mp4/"
+    },
+    {
+      "title": "Class 16: Asynchronous Material on Intervals and Chords",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-16-asynchronous-materials-on-intervals-and-chords/"
+    },
+    {
+      "title": "Problem Set 6: Introduction to Voice Leading",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-6-introduction-to-voice-leading/"
+    },
+    {
+      "title": "Quiz 1: In-Class Midterm Examination",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/quiz-1-in-class-midterm-examination/"
+    },
+    {
+      "title": "Class 17: Introduction to Music Cognition",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-17-introduction-to-music-cognition/"
+    },
+    {
+      "title": "Class 17 Video: Introduction to Music Cognition",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-17-mar-22_mp4/"
+    },
+    {
+      "title": "Classes 18-21: Synopsis of Guest Sessions on Music Cognition",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/classes-18-21-synopsis-of-guest-sessions-on-music-cognition/"
+    },
+    {
+      "title": "Classes 18-21 Video: Synopsis of Guest Sessions",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-18-21_mp4/"
+    },
+    {
+      "title": "Problem Sets 7-8: Working and Composing with Scales, Chords, and Roman Numerals",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-sets-7-8-working-and-composing-with-scales-chords-and-roman-numerals/"
+    },
+    {
+      "title": "Class 22: Asynchronous Material on Composing with Scales, Chords, and RomanNumerals + Algorithmic Composition",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-22-asynchronous-material-on-composing-with-scales-chords-and-romannumerals-algorithmic-composition/"
+    },
+    {
+      "title": "Video 22a: Chord Review and 13th Chords",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_22a_mp4/"
+    },
+    {
+      "title": "Video 22b: Problem Sets 7-8",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_22b_mp4/"
+    },
+    {
+      "title": "Video 22c: Algorithmic Improvisation: Intro to George Lewis",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_22c_mp4/"
+    },
+    {
+      "title": "Class 23: Algorithmic Composition",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-23-algorithmic-composition/"
+    },
+    {
+      "title": "Class 23 Video: Algorithmic Composition",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-23-apr-12_mp4/"
+    },
+    {
+      "title": "Class 24: Algorithmic Composition (II)",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-24-algorithmic-composition-ii/"
+    },
+    {
+      "title": "Class 24 Video: Algorithmic Composition (II)",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-24-apr-14_mp4/"
+    },
+    {
+      "title": "Class 25: Algorithmic Composition (III)",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-25-algorithmic-composition-iii/"
+    },
+    {
+      "title": "Class 25 Video: Algorithmic Composition (III)",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-25-apr-21_mp4/"
+    },
+    {
+      "title": "Class 26: Asynchronous Material on Vocabulary Reduction and Roman Numerals",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-26-asynchronous-material-on-vocabulary-reduction-and-roman-numerals/"
+    },
+    {
+      "title": "Video 26a: Vocabulary Reduction",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_26a_mp4/"
+    },
+    {
+      "title": "Corpora and Parsers for Roman Numerals",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-26-reading-corpora-and-parsers-for-roman-numerals/"
+    },
+    {
+      "title": "Problem Set 9: Vocabulary Reduction Key Analysis",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-set-9-vocabulary-reduction-key-analysis/"
+    },
+    {
+      "title": "Class 27: Feature Extraction and Machine Learning",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-27-feature-extraction-and-machine-learning/"
+    },
+    {
+      "title": "Class 27 Video: Feature Extraction and Machine Learning",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-27-apr-26_mp4/"
+    },
+    {
+      "title": "Class 28: Feature Extraction and Machine Learning (cont.)",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-28-feature-extraction-and-machine-learning-cont/"
+    },
+    {
+      "title": "Class 28 Video: Feature Extraction and Machine Learning (II)",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-28-apr-28-v3_mp4/"
+    },
+    {
+      "title": "Class 29: Asynchronous Material on Feature Extraction, Machine Learning, and Artificial Intelligence",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-29-asynchronous-material-on-feature-extraction-machine-learning-and-artificial-intelligence/"
+    },
+    {
+      "title": "Video 29a: Feature Extraction, Machine Learning, Artificial Intelligence",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_29a_mp4/"
+    },
+    {
+      "title": "Class 30: Mathematical and Statistical Musicology",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-30-mathematical-and-statistical-musicology/"
+    },
+    {
+      "title": "Class 30 Video: Mathematical and Statistical Musicology",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-30-may-3_mp4/"
+    },
+    {
+      "title": "Class 31: Music Visualization and Optical Music Recognition",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-31-music-visualization-and-optical-music-recognition/"
+    },
+    {
+      "title": "Class 31 Video: Music Visualization and Optical Music Recognition",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m383-s23-lecture-31-may-5_mp4/"
+    },
+    {
+      "title": "Quiz 2: Optional Second Midterm Exam",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/quiz-2-optional-second-midterm-exam/"
+    },
+    {
+      "title": "Class 32: Asynchronous Material on Computational Music Theory and Music History",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/class-32-asynchronous-material-on-computational-music-theory-and-music-history/"
+    },
+    {
+      "title": "Video 32a: Tipping the Iceberg",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/resources/21m283_video_32a_mp4/"
+    },
+    {
+      "title": "Video Gallery",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/video_galleries/videos/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/problem-sets/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/21m-383-computational-music-theory-and-analysis-spring-2023/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Computational Music Theory and Analysis",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

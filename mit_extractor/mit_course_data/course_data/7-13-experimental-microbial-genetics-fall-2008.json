@@ -1,0 +1,122 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/",
+  "final_url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/",
+  "extracted_at": "2026-11-21T22:03:41.838877+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biology"
+  ],
+  "course_information": {
+    "title": "Experimental Microbial Genetics",
+    "course_number": "7.13",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "In this class, students engage in independent research projects to probe various aspects of the physiology of the bacterium Pseudomonas aeruginosa PA14, an opportunistic pathogen isolated from the lungs of cystic fibrosis patients. Students use molecular genetics to examine survival in stationary phase, antibiotic …Show more In this class, students engage in independent research projects to probe various aspects of the physiology of the bacterium Pseudomonas aeruginosa PA14, an opportunistic pathogen isolated from the lungs of cystic fibrosis patients. Students use molecular genetics to examine survival in stationary phase, antibiotic resistance, phase variation, toxin production, and secondary metabolite production. Projects aim to discover the molecular basis for these processes using both classical and cutting-edge techniques. These include plasmid manipulation, genetic complementation, mutagenesis, PCR, DNA sequencing, enzyme assays, and gene expression studies. Instruction and practice in written and oral communication are also emphasized. WARNING NOTICE The experiments described in these materials are potentially hazardous and require a high level of safety training, special facilities and equipment, and supervision by appropriate individuals. You bear the sole responsibility, liability, and risk for the implementation of such safety procedures and measures. MIT shall have no responsibility, liability, or risk for the content or implementation of any of the material presented. Legal Notice Show less",
+    "instructors": [
+      "Prof. Dianne Newman",
+      "Dr. Janis Melvold",
+      "Dr. Laura Croal",
+      "Prof. Michael Laub"
+    ],
+    "departments": [
+      "Biology"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Genetics",
+      "Microbiology"
+    ],
+    "learning_resource_types": [
+      "Problem Sets Projects Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Molecular Biology Boot Camp | Labs | Presentations | Assignments | Readings | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/syllabus/"
+      },
+      {
+        "title": "Molecular Biology Boot Camp",
+        "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/molecular-biology-boot-camp/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/labs/"
+      },
+      {
+        "title": "Presentations",
+        "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/presentations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/assignments/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/readings/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/syllabus/"
+    },
+    {
+      "title": "Molecular Biology Boot Camp",
+      "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/molecular-biology-boot-camp/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/labs/"
+    },
+    {
+      "title": "Presentations",
+      "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/presentations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/assignments/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/readings/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/7-13-experimental-microbial-genetics-fall-2008/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Experimental Microbial Genetics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

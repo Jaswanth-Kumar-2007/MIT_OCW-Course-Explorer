@@ -1,0 +1,121 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/",
+  "extracted_at": "2026-11-21T18:18:36.580001+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Leadership Lab",
+    "course_number": "15.974",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "This five-day interactive and experiential workshop focuses on how leaders lead innovations that both promote social responsibility and produce business success. The workshop is organized around three main parts: observation, sense-making, and creating. During the observation phase, students spend a full day inside the …Show more This five-day interactive and experiential workshop focuses on how leaders lead innovations that both promote social responsibility and produce business success. The workshop is organized around three main parts: observation, sense-making, and creating. During the observation phase, students spend a full day inside the Boston office of the design company IDEO and visit some of the most interesting proven innovators in corporate social responsibility such as Ben & Jerry’s, KLD, MBDC, Plug Power (fuel cell technology), PwC, Schlumberger, or core team members of the UN Global Compact. After returning from their company visits, students describe to one another what they saw and learned. In the final part of the Lab, students conceive and implement innovation projects that serve the needs of a local community. Each team presents its practical accomplishments on the final day of the Lab. Starting in 2004 this course will be renumbered as 15.975.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Business Ethics",
+      "Innovation",
+      "Leadership",
+      "Organizational Behavior"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes Presentation Assignments Projects with Examples Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects | Study Materials | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/projects/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/study-materials/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/projects/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/study-materials/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/15-974-leadership-lab-spring-2003/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Leadership Lab",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

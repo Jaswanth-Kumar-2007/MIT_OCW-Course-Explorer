@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2008/",
+  "final_url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2008/",
+  "extracted_at": "2026-11-21T17:45:28.337726+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Beijing Urban Design Studio",
+    "course_number": "11.307",
+    "cross_listed_numbers": [],
+    "semester": "Summer",
+    "year": "2008",
+    "level": "Graduate",
+    "description": "In 2008, the Beijing Urban Design Studio will focus on the issue of Beijing’s urban transformation under the theme of de-industrialization, by preparing an urban design and development plan for the Shougang (Capital Steel Factory) site. This studio will address whether portions of the old massive factory …Show more In 2008, the Beijing Urban Design Studio will focus on the issue of Beijing’s urban transformation under the theme of de-industrialization, by preparing an urban design and development plan for the Shougang (Capital Steel Factory) site. This studio will address whether portions of the old massive factory infrastructure can be preserved as a national industrial heritage site embedded into future new development; how to balance the cultural and recreational value of the site with environmental challenges; as well as how to use the site for urban development. A special focus of the studio will be to consider development approaches that minimize energy utilization. To research these questions, students will be asked to interact with clients from the factory, local residents, city officials and experts on transportation, environment, energy and real estate. They will assess strategic options for the steel factory and propose comprehensive plans for the design and development of the brownfield site. Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Environmental Design",
+      "Social Science",
+      "Economics",
+      "International Development",
+      "Political Science",
+      "International Relations",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments with Examples Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects | Image Gallery"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2008/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2008/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2008/pages/projects/"
+      },
+      {
+        "title": "Image Gallery",
+        "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2008/pages/image-gallery/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2008/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2008/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2008/pages/projects/"
+    },
+    {
+      "title": "Image Gallery",
+      "url": "https://ocw.mit.edu/courses/11-307-beijing-urban-design-studio-summer-2008/pages/image-gallery/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Beijing Urban Design Studio",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

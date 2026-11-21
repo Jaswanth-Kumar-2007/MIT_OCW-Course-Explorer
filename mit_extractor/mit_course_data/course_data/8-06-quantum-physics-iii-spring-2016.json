@@ -1,0 +1,143 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/",
+  "final_url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/",
+  "extracted_at": "2026-11-21T22:09:58.804760+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Quantum Physics III",
+    "course_number": "8.06",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "8.06 is the third course in the three-sequence physics undergraduate Quantum Mechanics curriculum. By the end of this course, you will be able to interpret and analyze a wide range of quantum mechanical systems using both exact analytic techniques and various approximation methods. This course will introduce some of …Show more 8.06 is the third course in the three-sequence physics undergraduate Quantum Mechanics curriculum. By the end of this course, you will be able to interpret and analyze a wide range of quantum mechanical systems using both exact analytic techniques and various approximation methods. This course will introduce some of the important model systems studied in contemporary physics, including two-dimensional electron systems, the fine structure of Hydrogen, lasers, and particle scattering.Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Quantum Mechanics",
+      "Theoretical Physics"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Problem Sets Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/instructor-insights/"
+      },
+      {
+        "title": "Goals of the Term Paper Assignment",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/instructor-insights/goals-of-the-term-paper-assignment/"
+      },
+      {
+        "title": "Providing Feedback on Student Writing",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/instructor-insights/providing-feedback-on-student-writing/"
+      },
+      {
+        "title": "Supporting Students During Problem Solving",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/instructor-insights/supporting-students-during-problem-solving/"
+      },
+      {
+        "title": "Selecting Lecture Material",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/instructor-insights/selecting-lecture-material/"
+      },
+      {
+        "title": "Teaching Recitations",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/instructor-insights/teaching-recitations/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/instructor-insights/"
+    },
+    {
+      "title": "Goals of the Term Paper Assignment",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/instructor-insights/goals-of-the-term-paper-assignment/"
+    },
+    {
+      "title": "Providing Feedback on Student Writing",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/instructor-insights/providing-feedback-on-student-writing/"
+    },
+    {
+      "title": "Supporting Students During Problem Solving",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/instructor-insights/supporting-students-during-problem-solving/"
+    },
+    {
+      "title": "Selecting Lecture Material",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/instructor-insights/selecting-lecture-material/"
+    },
+    {
+      "title": "Teaching Recitations",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/instructor-insights/teaching-recitations/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2016/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Quantum Physics III",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

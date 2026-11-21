@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21a-453-anthropology-of-the-middle-east-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/21a-453-anthropology-of-the-middle-east-spring-2004/",
+  "extracted_at": "2026-11-21T19:14:10.752592+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology"
+  ],
+  "course_information": {
+    "title": "Anthropology of the Middle East",
+    "course_number": "21A.453",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This course examines traditional performances of the Arabic-speaking populations of the Middle East and North Africa. Starting with the history of the ways in which the West has discovered, translated and written about the Orient, we will consider how power and politics play roles in the production of culture, …Show more This course examines traditional performances of the Arabic-speaking populations of the Middle East and North Africa. Starting with the history of the ways in which the West has discovered, translated and written about the Orient, we will consider how power and politics play roles in the production of culture, narrative and performance. This approach assumes that performance, verbal art, and oral literature lend themselves to spontaneous adaptation and to oblique expression of ideas and opinions whose utterance would otherwise be censorable or disruptive. In particular we will be concerned with the way traditional performance practices are affected by and respond to the consequences of modernization. Topics include oral epic performance, sacred narrative, Koranic chant performance, the folktale, solo performance, cultural production and resistance. Show less",
+    "instructors": [],
+    "departments": [
+      "Anthropology"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Performance Arts",
+      "Humanities",
+      "History",
+      "Middle Eastern History",
+      "Literature",
+      "International Literature",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Society",
+      "Middle Eastern Studies"
+    ],
+    "learning_resource_types": [
+      "Image Gallery Other Video"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Study Materials | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21a-453-anthropology-of-the-middle-east-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21a-453-anthropology-of-the-middle-east-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/21a-453-anthropology-of-the-middle-east-spring-2004/video_galleries/study-materials/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21a-453-anthropology-of-the-middle-east-spring-2004/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21a-453-anthropology-of-the-middle-east-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21a-453-anthropology-of-the-middle-east-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/21a-453-anthropology-of-the-middle-east-spring-2004/video_galleries/study-materials/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21a-453-anthropology-of-the-middle-east-spring-2004/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Anthropology of the Middle East",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

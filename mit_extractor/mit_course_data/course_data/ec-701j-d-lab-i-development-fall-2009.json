@@ -1,0 +1,130 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/",
+  "final_url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/",
+  "extracted_at": "2026-11-21T22:34:30.582709+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Edgerton_Center",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "D-Lab I: Development",
+    "course_number": "EC.701J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "D-Lab Development addresses issues of technological improvements at the micro level for developing countries—in particular, how the quality of life of low-income households can be improved by adaptation of low cost and sustainable technologies. Discussion of development issues as well as project implementation …Show more D-Lab Development addresses issues of technological improvements at the micro level for developing countries—in particular, how the quality of life of low-income households can be improved by adaptation of low cost and sustainable technologies. Discussion of development issues as well as project implementation challenges are addressed through lectures, case studies, guest speakers and laboratory exercises. Students form project teams to partner with mostly local level organizations in developing countries, and formulate plans for an IAP site visit. (Previous field sites include Ghana, Brazil, Honduras and India.) Project team meetings focus on developing specific projects and include cultural, social, political, environmental and economic overviews of the countries and localities to be visited as well as an introduction to the local languages.Show less",
+    "instructors": [
+      "Amy J. Smith",
+      "Prof. Bishwapriya Sanyal",
+      "Victor Grau Serrat"
+    ],
+    "departments": [
+      "Edgerton_Center",
+      "Urban_Studies_and_Planning",
+      "Edgerton Center",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Engineering",
+      "Science",
+      "Earth Science",
+      "Sustainability",
+      "Social Science",
+      "Economics",
+      "Developmental Economics",
+      "Society",
+      "The Developing World"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes Projects with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Course Notes | Readings | Assignments | Projects | Exams | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/syllabus/"
+      },
+      {
+        "title": "Course Notes",
+        "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/course-notes/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/projects/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/exams/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/syllabus/"
+    },
+    {
+      "title": "Course Notes",
+      "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/course-notes/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/projects/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/exams/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/ec-701j-d-lab-i-development-fall-2009/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "D-Lab I: Development",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

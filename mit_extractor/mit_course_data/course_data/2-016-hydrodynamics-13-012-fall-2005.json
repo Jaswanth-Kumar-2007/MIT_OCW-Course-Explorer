@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/",
+  "extracted_at": "2026-11-21T18:56:38.476221+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Hydrodynamics (13.012)",
+    "course_number": "2.016",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course covers the development of the fundamental equations of fluid mechanics and their simplifications for several areas of marine hydrodynamics and the application of these principles to the solution of engineering problems. Topics include the principles of conservation of mass, momentum and energy, lift and …Show more This course covers the development of the fundamental equations of fluid mechanics and their simplifications for several areas of marine hydrodynamics and the application of these principles to the solution of engineering problems. Topics include the principles of conservation of mass, momentum and energy, lift and drag forces, laminar and turbulent flows, dimensional analysis, added mass, and linear surface waves, including wave velocities, propagation phenomena, and descriptions of real sea waves. Wave forces on structures are treated in the context of design and basic seakeeping analysis of ships and offshore platforms. Geophysical fluid dynamics will also be addressed including distributions of salinity, temperature, and density; heat balance in the ocean; major ocean circulations and geostrophic flows; and the influence of wind stress. Experimental projects conducted in ocean engineering laboratories illustrating concepts taught in class, including ship resistance and model testing, lift and drag forces on submerged bodies, and vehicle propulsion.Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Fluid Mechanics",
+      "Ocean Engineering",
+      "Hydrodynamics"
+    ],
+    "learning_resource_types": [
+      "Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Labs | Assignments | Study Materials | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/pages/study-materials/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/pages/study-materials/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/2-016-hydrodynamics-13-012-fall-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Hydrodynamics (13.012)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

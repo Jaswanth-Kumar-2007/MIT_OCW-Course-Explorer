@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-17-001-mit-election-data-science-lab-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/res-17-001-mit-election-data-science-lab-fall-2020/",
+  "extracted_at": "2026-11-21T23:04:07.786698+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "MIT Election Data + Science Lab",
+    "course_number": "RES.17-001",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "NA",
+    "description": "The MIT Election Data and Science Lab (MEDSL) supports advances in election science by collecting, analyzing, and sharing core data and findings. The lab also aims to build relationships with election officials and others to help apply new scientific research to the practice of democracy in the United States. By …Show more The MIT Election Data and Science Lab (MEDSL) supports advances in election science by collecting, analyzing, and sharing core data and findings. The lab also aims to build relationships with election officials and others to help apply new scientific research to the practice of democracy in the United States. By applying scientific principles to how elections are studied and administered, MEDSL aims to improve the democratic experience for all U.S. voters. The MIT Election Lab is a founding partner in the Stanford-MIT Healthy Elections Project, which was developed to ensure that the 2020 election can proceed with integrity, safety, and equal access. The project aims to do this by bringing together academics, civic organizations, election administrators, and election administration experts to assess and promote best practices. Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science",
+      "Political Science",
+      "American Politics"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "MIT Election Data + Science Lab",
+        "url": "https://ocw.mit.edu/courses/res-17-001-mit-election-data-science-lab-fall-2020/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "MIT Election Data + Science Lab",
+      "url": "https://ocw.mit.edu/courses/res-17-001-mit-election-data-science-lab-fall-2020/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "MIT Election Data + Science Lab",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

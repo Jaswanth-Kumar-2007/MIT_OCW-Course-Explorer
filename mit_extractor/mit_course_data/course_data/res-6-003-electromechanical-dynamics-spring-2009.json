@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/",
+  "extracted_at": "2026-11-21T23:06:17.234615+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Electromechanical Dynamics",
+    "course_number": "RES.6-003",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "First published in 1968 by John Wiley and Sons, Inc., Electromechanical Dynamics discusses the interaction of electromagnetic fields with media in motion. The subject combines classical mechanics and electromagnetic theory and provides opportunities to develop physical intuition. The book uses examples that emphasize …Show more First published in 1968 by John Wiley and Sons, Inc., Electromechanical Dynamics discusses the interaction of electromagnetic fields with media in motion. The subject combines classical mechanics and electromagnetic theory and provides opportunities to develop physical intuition. The book uses examples that emphasize the connections between physical reality and analytical models. Types of electromechanical interactions covered include rotating machinery, plasma dynamics, the electromechanics of biological systems, and magnetoelasticity. An accompanying solutions manual for the problems in the text is provided. Show less",
+    "instructors": [
+      "Herbert H. Woodson",
+      "James R. Melcher"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Science",
+      "Physics",
+      "Classical Mechanics",
+      "Electromagnetism"
+    ],
+    "learning_resource_types": [
+      "Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Front-End Matter | Part I | Part II | Part III | Solutions Manual"
+      }
+    ],
+    "links": [
+      {
+        "title": "Front-End Matter",
+        "url": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/pages/front-end-matter/"
+      },
+      {
+        "title": "Part I",
+        "url": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/pages/part-i/"
+      },
+      {
+        "title": "Part II",
+        "url": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/pages/part-ii/"
+      },
+      {
+        "title": "Part III",
+        "url": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/pages/part-iii/"
+      },
+      {
+        "title": "Solutions Manual",
+        "url": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/pages/solutions-manual/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Front-End Matter",
+      "url": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/pages/front-end-matter/"
+    },
+    {
+      "title": "Part I",
+      "url": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/pages/part-i/"
+    },
+    {
+      "title": "Part II",
+      "url": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/pages/part-ii/"
+    },
+    {
+      "title": "Part III",
+      "url": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/pages/part-iii/"
+    },
+    {
+      "title": "Solutions Manual",
+      "url": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/pages/solutions-manual/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Electromechanical Dynamics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

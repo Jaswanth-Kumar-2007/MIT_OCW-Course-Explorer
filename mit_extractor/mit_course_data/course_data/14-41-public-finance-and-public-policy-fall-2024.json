@@ -1,0 +1,295 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/",
+  "final_url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/",
+  "extracted_at": "2026-11-21T18:03:49.968250+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Public Finance and Public Policy",
+    "course_number": "14.41",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2024",
+    "level": "Undergraduate",
+    "description": "This course explores the role of government in the economy, applying tools of basic microeconomics to answer important policy questions. Topics include the government response to global warming, school choice by K-12 students, Social Security versus private retirement savings accounts, government versus private health …Show more This course explores the role of government in the economy, applying tools of basic microeconomics to answer important policy questions. Topics include the government response to global warming, school choice by K-12 students, Social Security versus private retirement savings accounts, government versus private health insurance, setting income tax rates for individuals and corporations. The course aims to provide an understanding of the reasons for government intervention in the economy, the extent of that intervention, and the response of private agents to the government’s actions. Show less",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Financial Economics",
+      "Public Economics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Videos Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture 1: Why Study Public Finance? | Lecture 2: Externalities in Theory | Lecture 3: Externalities in Theory and Practice | Lecture 4: Externalities in Practice II | Lecture 5: Public Goods Theory, Optimality and Pricing | Lecture 6: Cost/Benefit Analysis | Lecture 7: Political Economy | Lecture 8: Local Public Goods and Fiscal Federalism | Lecture 9: Public Provision of Private Goods: Education | Lecture 10: Social Insurance Theory | Lecture 11: Social Security | Lecture 12: Other Social Insurance Programs | Lecture 13: Health Care I | Lecture 14: Health Care II | Lecture 15: Health Care III | Lecture 16: Redistribution and Welfare Policy | Lecture 17: Redistribution and Welfare, Taxation | Lecture 18: Overview of Taxation and Tax Base, Tax Incidence | Lecture 19: Tax Incidence and Tax Efficiency | Lecture 20: Taxation and Labor Supply | Lecture 21: Taxation and Savings | Lecture 22: Wealth Taxation | Lecture 23: Corporate Taxation | Lecture 24: Corporate Taxation and Tax Reform | Problem Sets With Solutions | Exams | Complete Set of Handouts | Complete Lecture Videos"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/syllabus/"
+      },
+      {
+        "title": "Lecture 1: Why Study Public Finance?",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-1-why-study-public-finance/"
+      },
+      {
+        "title": "Lecture 2: Externalities in Theory",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-2-externalities-in-theory/"
+      },
+      {
+        "title": "Lecture 3: Externalities in Theory and Practice",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-3-externalities-in-theory-and-practice/"
+      },
+      {
+        "title": "Lecture 4: Externalities in Practice II",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-4-externalities-in-practice-ii/"
+      },
+      {
+        "title": "Lecture 5: Public Goods Theory, Optimality and Pricing",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-5-public-goods-theory-optimality-and-pricing/"
+      },
+      {
+        "title": "Lecture 6: Cost/Benefit Analysis",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-6-costbenefit-analysis/"
+      },
+      {
+        "title": "Lecture 7: Political Economy",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-7-political-economy/"
+      },
+      {
+        "title": "Lecture 8: Local Public Goods and Fiscal Federalism",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-8-local-public-goods-and-fiscal-federalism/"
+      },
+      {
+        "title": "Lecture 9: Public Provision of Private Goods: Education",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-9-public-provision-of-private-goods-education/"
+      },
+      {
+        "title": "Lecture 10: Social Insurance Theory",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-10-social-insurance-theory/"
+      },
+      {
+        "title": "Lecture 11: Social Security",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-11-social-security/"
+      },
+      {
+        "title": "Lecture 12: Other Social Insurance Programs",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-12-other-social-insurance-programs/"
+      },
+      {
+        "title": "Lecture 13: Health Care I",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-13-health-care-i/"
+      },
+      {
+        "title": "Lecture 14: Health Care II",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-14-health-care-ii/"
+      },
+      {
+        "title": "Lecture 15: Health Care III",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-15-health-care-iii/"
+      },
+      {
+        "title": "Lecture 16: Redistribution and Welfare Policy",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-16-redistribution-and-welfare-policy/"
+      },
+      {
+        "title": "Lecture 17: Redistribution and Welfare, Taxation",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-17-redistribution-and-welfare-taxation/"
+      },
+      {
+        "title": "Lecture 18: Overview of Taxation and Tax Base, Tax Incidence",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-18-overview-of-taxation-and-tax-base-tax-incidence/"
+      },
+      {
+        "title": "Lecture 19: Tax Incidence and Tax Efficiency",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-19-tax-incidence-and-tax-efficiency/"
+      },
+      {
+        "title": "Lecture 20: Taxation and Labor Supply",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-20-taxation-and-labor-supply/"
+      },
+      {
+        "title": "Lecture 21: Taxation and Savings",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-21-taxation-and-savings/"
+      },
+      {
+        "title": "Lecture 22: Wealth Taxation",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-22-wealth-taxation/"
+      },
+      {
+        "title": "Lecture 23: Corporate Taxation",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-23-corporate-taxation/"
+      },
+      {
+        "title": "Lecture 24: Corporate Taxation and Tax Reform",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-24-corporate-taxation-and-tax-reform/"
+      },
+      {
+        "title": "Problem Sets With Solutions",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/lists/problem-sets-with-solutions/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/lists/exams/"
+      },
+      {
+        "title": "Complete Set of Handouts",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/lists/handouts/"
+      },
+      {
+        "title": "Complete Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/video_galleries/lecture-videos/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/syllabus/"
+    },
+    {
+      "title": "Lecture 1: Why Study Public Finance?",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-1-why-study-public-finance/"
+    },
+    {
+      "title": "Lecture 2: Externalities in Theory",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-2-externalities-in-theory/"
+    },
+    {
+      "title": "Lecture 3: Externalities in Theory and Practice",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-3-externalities-in-theory-and-practice/"
+    },
+    {
+      "title": "Lecture 4: Externalities in Practice II",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-4-externalities-in-practice-ii/"
+    },
+    {
+      "title": "Lecture 5: Public Goods Theory, Optimality and Pricing",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-5-public-goods-theory-optimality-and-pricing/"
+    },
+    {
+      "title": "Lecture 6: Cost/Benefit Analysis",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-6-costbenefit-analysis/"
+    },
+    {
+      "title": "Lecture 7: Political Economy",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-7-political-economy/"
+    },
+    {
+      "title": "Lecture 8: Local Public Goods and Fiscal Federalism",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-8-local-public-goods-and-fiscal-federalism/"
+    },
+    {
+      "title": "Lecture 9: Public Provision of Private Goods: Education",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-9-public-provision-of-private-goods-education/"
+    },
+    {
+      "title": "Lecture 10: Social Insurance Theory",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-10-social-insurance-theory/"
+    },
+    {
+      "title": "Lecture 11: Social Security",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-11-social-security/"
+    },
+    {
+      "title": "Lecture 12: Other Social Insurance Programs",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-12-other-social-insurance-programs/"
+    },
+    {
+      "title": "Lecture 13: Health Care I",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-13-health-care-i/"
+    },
+    {
+      "title": "Lecture 14: Health Care II",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-14-health-care-ii/"
+    },
+    {
+      "title": "Lecture 15: Health Care III",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-15-health-care-iii/"
+    },
+    {
+      "title": "Lecture 16: Redistribution and Welfare Policy",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-16-redistribution-and-welfare-policy/"
+    },
+    {
+      "title": "Lecture 17: Redistribution and Welfare, Taxation",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-17-redistribution-and-welfare-taxation/"
+    },
+    {
+      "title": "Lecture 18: Overview of Taxation and Tax Base, Tax Incidence",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-18-overview-of-taxation-and-tax-base-tax-incidence/"
+    },
+    {
+      "title": "Lecture 19: Tax Incidence and Tax Efficiency",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-19-tax-incidence-and-tax-efficiency/"
+    },
+    {
+      "title": "Lecture 20: Taxation and Labor Supply",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-20-taxation-and-labor-supply/"
+    },
+    {
+      "title": "Lecture 21: Taxation and Savings",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-21-taxation-and-savings/"
+    },
+    {
+      "title": "Lecture 22: Wealth Taxation",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-22-wealth-taxation/"
+    },
+    {
+      "title": "Lecture 23: Corporate Taxation",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-23-corporate-taxation/"
+    },
+    {
+      "title": "Lecture 24: Corporate Taxation and Tax Reform",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/pages/lecture-24-corporate-taxation-and-tax-reform/"
+    },
+    {
+      "title": "Problem Sets With Solutions",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/lists/problem-sets-with-solutions/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/lists/exams/"
+    },
+    {
+      "title": "Complete Set of Handouts",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/lists/handouts/"
+    },
+    {
+      "title": "Complete Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/video_galleries/lecture-videos/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Public Finance and Public Policy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

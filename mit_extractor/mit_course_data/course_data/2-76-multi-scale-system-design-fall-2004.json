@@ -1,0 +1,116 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/",
+  "extracted_at": "2026-11-21T19:03:19.998335+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Multi-Scale System Design",
+    "course_number": "2.76",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "Multi-scale systems (MuSS) consist of components from two or more length scales (nano, micro, meso, or macro-scales). In MuSS, the engineering modeling, design principles, and fabrication processes of the components are fundamentally different. The challenge is to make these components so they are conceptually and …Show more Multi-scale systems (MuSS) consist of components from two or more length scales (nano, micro, meso, or macro-scales). In MuSS, the engineering modeling, design principles, and fabrication processes of the components are fundamentally different. The challenge is to make these components so they are conceptually and model-wise compatible with other-scale components with which they interface. This course covers the fundamental properties of scales, design theories, modeling methods and manufacturing issues which must be addressed in these systems. Examples of MuSS include precision instruments, nanomanipulators, fiber optics, micro/nano-photonics, nanorobotics, MEMS (piezoelectric driven manipulators and optics), X-Ray telescopes and carbon nano-tube assemblies. Students master the materials through problem sets and a project literature critique.Show less",
+    "instructors": [
+      "Prof. Martin Culpepper",
+      "Prof. Sang-Gook Kim"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design",
+      "Microtechnology",
+      "Nanotechnology",
+      "Systems Engineering",
+      "Systems Design"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Projects Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/pages/projects/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/pages/projects/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/2-76-multi-scale-system-design-fall-2004/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Multi-Scale System Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

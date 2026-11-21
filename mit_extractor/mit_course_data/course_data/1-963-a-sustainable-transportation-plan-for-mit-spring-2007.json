@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/1-963-a-sustainable-transportation-plan-for-mit-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/1-963-a-sustainable-transportation-plan-for-mit-spring-2007/",
+  "extracted_at": "2026-11-21T17:39:43.738376+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering"
+  ],
+  "course_information": {
+    "title": "A Sustainable Transportation Plan for MIT",
+    "course_number": "1.963",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "This seminar-style class will focus on evaluating and recommending alternative commuter and business-related transportation policies for the MIT campus. Emphasis will be placed on reducing transportation-related energy usage in a sustainable manner in response to President Hockfield’s “Walk the Talk” …Show more This seminar-style class will focus on evaluating and recommending alternative commuter and business-related transportation policies for the MIT campus. Emphasis will be placed on reducing transportation-related energy usage in a sustainable manner in response to President Hockfield’s “Walk the Talk” energy initiative. Students will explore the relative roles of MIT and the MBTA as transportation providers, as well as the efficiency and effectiveness of related subsidy policies currently in place for all modes of transportation.Show less",
+    "instructors": [
+      "Frederick Salvucci",
+      "John Attanucci",
+      "Lawrence Brutti"
+    ],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Science",
+      "Earth Science",
+      "Sustainability",
+      "Social Science",
+      "Public Administration",
+      "Public Policy",
+      "Urban Studies",
+      "Transportation Planning"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/1-963-a-sustainable-transportation-plan-for-mit-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/1-963-a-sustainable-transportation-plan-for-mit-spring-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/1-963-a-sustainable-transportation-plan-for-mit-spring-2007/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/1-963-a-sustainable-transportation-plan-for-mit-spring-2007/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/1-963-a-sustainable-transportation-plan-for-mit-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/1-963-a-sustainable-transportation-plan-for-mit-spring-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/1-963-a-sustainable-transportation-plan-for-mit-spring-2007/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/1-963-a-sustainable-transportation-plan-for-mit-spring-2007/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "A Sustainable Transportation Plan for MIT",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "total_department_json_files": 38,
+  "total_course_records_checked": 2554,
+  "total_unique_urls": 2554,
+  "total_courses_before_deduplication": 3097,
+  "duplicate_url_count": 543,
+  "invalid_url_count": 0,
+  "missing_title_count": 0,
+  "missing_department_association_count": 0,
+  "cross_listed_course_count": 399,
+  "txt_vs_json_consistency": {
+    "txt_unique_urls": 2554,
+    "json_unique_urls": 2554,
+    "urls_only_in_txt": 0,
+    "urls_only_in_json": 0,
+    "consistent": true
+  },
+  "url_formatting_issues": {
+    "total_issue_urls": 0,
+    "issue_types": [],
+    "details": []
+  },
+  "department_wise_counts": {
+    "Aeronautics_and_Astronautics": 87,
+    "Anthropology": 67,
+    "Architecture": 115,
+    "Athletics_Physical_Education_and_Recreation": 10,
+    "Biological_Engineering": 38,
+    "Biology": 42,
+    "Brain_and_Cognitive_Science": 93,
+    "CHemical_ENgineering": 45,
+    "CHemistry": 37,
+    "Civil_and_Environmental_ENgineering": 105,
+    "Comparative_Media_Studies_Writing": 75,
+    "Concourse": 5,
+    "Earth_Atmospheric_and_Planetary_Science": 110,
+    "Economics": 75,
+    "Edgerton_Center": 27,
+    "Electrical_Engineering_and_Computer_Science": 284,
+    "Engineering_System_and_Divison": 66,
+    "Experimental_Study_Group": 30,
+    "Gloabl_STudies_and_Languages": 118,
+    "Health_Sciences_and_Technology": 69,
+    "History": 92,
+    "Institute_for_Data_SYstems_and_SOciety": 21,
+    "Linguisitics_and_Philosophy": 78,
+    "Literature": 127,
+    "Material_Science_and_Engineering": 67,
+    "Mathematics": 198,
+    "Mechanical_ENgineering": 146,
+    "Media_Arts_and_Sciences": 47,
+    "Music": 46,
+    "Nuclear_Science_and_ENgineering": 51,
+    "Physics": 87,
+    "Political_Science": 97,
+    "SLoan_School_of_Management": 193,
+    "SPecial_Programs": 2,
+    "Science_Technology_and_Society": 71,
+    "Theater_Arts": 19,
+    "Urban_Studies_and_Planning": 200,
+    "Womens_and_Gender_STudies": 57
+  },
+  "duplicate_url_samples": {
+    "https://ocw.mit.edu/courses/1-018j-ecology-i-the-earth-system-fall-2009/": [
+      "Biology",
+      "Civil_and_Environmental_ENgineering"
+    ],
+    "https://ocw.mit.edu/courses/1-040-project-management-spring-2004/": [
+      "Civil_and_Environmental_ENgineering",
+      "Engineering_System_and_Divison"
+    ],
+    "https://ocw.mit.edu/courses/1-040-project-management-spring-2009/": [
+      "Civil_and_Environmental_ENgineering",
+      "Engineering_System_and_Divison"
+    ],
+    "https://ocw.mit.edu/courses/1-124j-foundations-of-software-engineering-fall-2000/": [
+      "Civil_and_Environmental_ENgineering",
+      "Mechanical_ENgineering"
+    ],
+    "https://ocw.mit.edu/courses/1-201j-introduction-to-transportation-systems-fall-2006/": [
+      "Civil_and_Environmental_ENgineering",
+      "Engineering_System_and_Divison",
+      "Urban_Studies_and_Planning"
+    ],
+    "https://ocw.mit.edu/courses/1-201j-transportation-systems-analysis-demand-and-economics-fall-2008/": [
+      "Civil_and_Environmental_ENgineering",
+      "Engineering_System_and_Divison",
+      "Urban_Studies_and_Planning"
+    ],
+    "https://ocw.mit.edu/courses/1-203j-logistical-and-transportation-planning-methods-fall-2006/": [
+      "Aeronautics_and_Astronautics",
+      "Civil_and_Environmental_ENgineering",
+      "Electrical_Engineering_and_Computer_Science",
+      "Engineering_System_and_Divison",
+      "SLoan_School_of_Management"
+    ],
+    "https://ocw.mit.edu/courses/1-206j-airline-schedule-planning-spring-2003/": [
+      "Aeronautics_and_Astronautics",
+      "Civil_and_Environmental_ENgineering",
+      "Engineering_System_and_Divison"
+    ],
+    "https://ocw.mit.edu/courses/1-212j-an-introduction-to-intelligent-transportation-systems-spring-2005/": [
+      "Civil_and_Environmental_ENgineering",
+      "Engineering_System_and_Divison"
+    ],
+    "https://ocw.mit.edu/courses/1-221j-transportation-systems-fall-2004/": [
+      "Civil_and_Environmental_ENgineering",
+      "Engineering_System_and_Divison",
+      "Urban_Studies_and_Planning"
+    ]
+  },
+  "missing_title_samples": [],
+  "missing_department_samples": []
+}

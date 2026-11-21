@@ -1,0 +1,130 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/",
+  "final_url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/",
+  "extracted_at": "2026-11-21T21:37:36.247283+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Deep Learning",
+    "course_number": "6.7960",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2024",
+    "level": "Undergraduate, Graduate",
+    "description": "This course covers the fundamentals of deep learning, including both theory and applications. Topics include neural net architectures (MLPs, CNNs, RNNs, graph nets, transformers), geometry and invariances in deep learning, backpropagation and automatic differentiation, learning theory and generalization in high …Show more This course covers the fundamentals of deep learning, including both theory and applications. Topics include neural net architectures (MLPs, CNNs, RNNs, graph nets, transformers), geometry and invariances in deep learning, backpropagation and automatic differentiation, learning theory and generalization in high dimensions, and applications to computer vision, natural language processing, and robotics. This course is supported for the 2026-2027 academic year in part by: Dr. Michael Borowitz SB ’71 Steven R. Weiss SB ‘66 Show less",
+    "instructors": [
+      "Prof. Phillip Isola",
+      "Prof. Sara Beery",
+      "Dr. Jeremy Bernstein"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Graphics and Visualization"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos Problem Sets Projects with Examples Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Lecture Videos | Homework | Final Project"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/lists/lecture-notes/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Homework",
+        "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/lists/homework/"
+      },
+      {
+        "title": "Final Project",
+        "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/pages/final-project/"
+      },
+      {
+        "title": "Final Project Ideas",
+        "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/pages/project-ideas/"
+      },
+      {
+        "title": "Final Project Grading Rubric",
+        "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/pages/final-project-grading-rubric/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/lists/lecture-notes/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Homework",
+      "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/lists/homework/"
+    },
+    {
+      "title": "Final Project",
+      "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/pages/final-project/"
+    },
+    {
+      "title": "Final Project Ideas",
+      "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/pages/project-ideas/"
+    },
+    {
+      "title": "Final Project Grading Rubric",
+      "url": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/pages/final-project-grading-rubric/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Deep Learning",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

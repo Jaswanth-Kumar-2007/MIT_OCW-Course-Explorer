@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/esd-290-special-topics-in-supply-chain-management-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/esd-290-special-topics-in-supply-chain-management-spring-2005/",
+  "extracted_at": "2026-11-21T22:43:28.400020+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Engineering_System_and_Divison"
+  ],
+  "course_information": {
+    "title": "Special Topics in Supply Chain Management",
+    "course_number": "ESD.290",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This subject presents a range of advanced topics in integrated logistics and supply chain management. The course was conducted in a lecture-discussion format, with participation of corporate executives as guest lecturers. Students prepare industry assessment analyses and make formal classroom presentations. Specific …Show more This subject presents a range of advanced topics in integrated logistics and supply chain management. The course was conducted in a lecture-discussion format, with participation of corporate executives as guest lecturers. Students prepare industry assessment analyses and make formal classroom presentations. Specific topics alternate from year to year, but basic content includes procurement strategies and strategic sourcing, dynamic pricing and revenue management tactics, mitigation of supply chain risk through supply contracts, strategic outsourcing of supply chain functions and operations, management and operation of third party logistics providers, and management of supply chain security.Show less",
+    "instructors": [
+      "Prof. Brian Subirana",
+      "Prof. John Williams",
+      "Prof. Sanjay Sarma"
+    ],
+    "departments": [
+      "Engineering_System_and_Divison",
+      "Engineering Systems Division"
+    ],
+    "topics": [
+      "Business",
+      "Operations Management",
+      "Supply Chain Management",
+      "Engineering",
+      "Systems Engineering"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes Workshop Videos Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Tools | Conference Videos"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/esd-290-special-topics-in-supply-chain-management-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/esd-290-special-topics-in-supply-chain-management-spring-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/esd-290-special-topics-in-supply-chain-management-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/esd-290-special-topics-in-supply-chain-management-spring-2005/pages/tools/"
+      },
+      {
+        "title": "Conference Videos",
+        "url": "https://ocw.mit.edu/courses/esd-290-special-topics-in-supply-chain-management-spring-2005/pages/conference-videos/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/esd-290-special-topics-in-supply-chain-management-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/esd-290-special-topics-in-supply-chain-management-spring-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/esd-290-special-topics-in-supply-chain-management-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/esd-290-special-topics-in-supply-chain-management-spring-2005/pages/tools/"
+    },
+    {
+      "title": "Conference Videos",
+      "url": "https://ocw.mit.edu/courses/esd-290-special-topics-in-supply-chain-management-spring-2005/pages/conference-videos/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Special Topics in Supply Chain Management",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

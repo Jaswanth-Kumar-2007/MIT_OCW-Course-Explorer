@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2005/",
+  "extracted_at": "2026-11-21T20:10:40.262736+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Writing and Reading the Essay",
+    "course_number": "21W.735",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This is a course focused on the literary genre of the essay, that wide-ranging, elastic, and currently very popular form that attracts not only nonfiction writers but also fiction writers, poets, scientists, physicians, and others to write in the form, and readers of every stripe to read it. Some say we are living in …Show more This is a course focused on the literary genre of the essay, that wide-ranging, elastic, and currently very popular form that attracts not only nonfiction writers but also fiction writers, poets, scientists, physicians, and others to write in the form, and readers of every stripe to read it. Some say we are living in era in which the essay is enjoying a renaissance; certainly essays, both short and long, are at present easier to get published than are short stories or novels, and essays are featured regularly and prominently in the mainstream press (both magazines and newspapers) and on the New York Times bestseller books list. But the essay has a history, too, a long one, which goes back at least to the sixteenth-century French writer Montaigne, generally considered the progenitor of the form. It will be our task, and I hope our pleasure, to investigate the possibilities of the essay together this semester, both by reading and by writing.Show less",
+    "instructors": [],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Academic Writing",
+      "Creative Writing",
+      "Nonfiction Prose"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21w-735-writing-and-reading-the-essay-fall-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Writing and Reading the Essay",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

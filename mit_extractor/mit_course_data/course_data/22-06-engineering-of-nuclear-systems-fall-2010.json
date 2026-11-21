@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-06-engineering-of-nuclear-systems-fall-2010/",
+  "final_url": "https://ocw.mit.edu/courses/22-06-engineering-of-nuclear-systems-fall-2010/",
+  "extracted_at": "2026-11-21T20:17:10.806844+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Engineering of Nuclear Systems",
+    "course_number": "22.06",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2010",
+    "level": "Undergraduate",
+    "description": "In this course, students explore the engineering design of nuclear power plants using the basic principles of reactor physics, thermodynamics, fluid flow and heat transfer. Topics include reactor designs, thermal analysis of nuclear fuel, reactor coolant flow and heat transfer, power conversion cycles, nuclear safety, …Show more In this course, students explore the engineering design of nuclear power plants using the basic principles of reactor physics, thermodynamics, fluid flow and heat transfer. Topics include reactor designs, thermal analysis of nuclear fuel, reactor coolant flow and heat transfer, power conversion cycles, nuclear safety, and reactor dynamic behavior.Show less",
+    "instructors": [],
+    "departments": [
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Nuclear Engineering",
+      "Nuclear Systems, Policy, and Economics",
+      "Science",
+      "Physics",
+      "Nuclear Physics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lectures and Readings | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-06-engineering-of-nuclear-systems-fall-2010/pages/syllabus/"
+      },
+      {
+        "title": "Lectures and Readings",
+        "url": "https://ocw.mit.edu/courses/22-06-engineering-of-nuclear-systems-fall-2010/pages/lectures-and-readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/22-06-engineering-of-nuclear-systems-fall-2010/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/22-06-engineering-of-nuclear-systems-fall-2010/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-06-engineering-of-nuclear-systems-fall-2010/pages/syllabus/"
+    },
+    {
+      "title": "Lectures and Readings",
+      "url": "https://ocw.mit.edu/courses/22-06-engineering-of-nuclear-systems-fall-2010/pages/lectures-and-readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/22-06-engineering-of-nuclear-systems-fall-2010/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/22-06-engineering-of-nuclear-systems-fall-2010/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Engineering of Nuclear Systems",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

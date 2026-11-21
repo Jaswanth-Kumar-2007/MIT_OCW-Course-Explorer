@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-23-hydrofoils-and-propellers-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/2-23-hydrofoils-and-propellers-spring-2007/",
+  "extracted_at": "2026-11-21T19:00:04.381390+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Hydrofoils and Propellers",
+    "course_number": "2.23",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "This course develops the theory and design of hydrofoil sections, including lifting and thickness problems for sub-cavitating sections, unsteady flow problems, and computer-aided design of low drag cavitation-free sections. It also covers lifting line and lifting surface theory with applications to hydrofoil craft, …Show more This course develops the theory and design of hydrofoil sections, including lifting and thickness problems for sub-cavitating sections, unsteady flow problems, and computer-aided design of low drag cavitation-free sections. It also covers lifting line and lifting surface theory with applications to hydrofoil craft, rudder, control surface, propeller and wind turbine rotor design. Other topics include computer-aided design of wake adapted propellers; steady and unsteady propeller thrust and torque; performance analysis and design of wind turbine rotors in steady and stochastic wind; and numerical principles of vortex lattice and lifting surface panel methods. Projects illustrate the development of computational methods for lifting, propeller and wind turbine flows, and use of state-of-the-art simulation methods for lifting, propulsion and wind turbine applications.Show less",
+    "instructors": [
+      "Prof. Paul D. Sclavounos",
+      "Prof. Richard Kimball"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Propulsion Systems",
+      "Mechanical Engineering",
+      "Mechanical Design",
+      "Ocean Engineering",
+      "Hydrodynamics",
+      "Ocean Structures"
+    ],
+    "learning_resource_types": [
+      "Exams Problem Set Solutions Problem Sets Programming Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Course Notes | Assignments | Exams | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-23-hydrofoils-and-propellers-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Course Notes",
+        "url": "https://ocw.mit.edu/courses/2-23-hydrofoils-and-propellers-spring-2007/pages/course-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-23-hydrofoils-and-propellers-spring-2007/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/2-23-hydrofoils-and-propellers-spring-2007/pages/exams/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/2-23-hydrofoils-and-propellers-spring-2007/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-23-hydrofoils-and-propellers-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Course Notes",
+      "url": "https://ocw.mit.edu/courses/2-23-hydrofoils-and-propellers-spring-2007/pages/course-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-23-hydrofoils-and-propellers-spring-2007/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/2-23-hydrofoils-and-propellers-spring-2007/pages/exams/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/2-23-hydrofoils-and-propellers-spring-2007/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Hydrofoils and Propellers",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

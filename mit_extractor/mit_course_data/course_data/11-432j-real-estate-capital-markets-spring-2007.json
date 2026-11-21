@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-432j-real-estate-capital-markets-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/11-432j-real-estate-capital-markets-spring-2007/",
+  "extracted_at": "2026-11-21T17:48:29.689005+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "SLoan_School_of_Management",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Real Estate Capital Markets",
+    "course_number": "11.432J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "This half-semester course introduces and surveys the major public capital market real estate vehicles, REITs and MBS (with primary emphasis on CMBS). Some background is also included in basic modern portfolio theory and equilibrium asset pricing. This course is primarily designed to provide MSRED students with a basic …Show more This half-semester course introduces and surveys the major public capital market real estate vehicles, REITs and MBS (with primary emphasis on CMBS). Some background is also included in basic modern portfolio theory and equilibrium asset pricing. This course is primarily designed to provide MSRED students with a basic introduction to the public capital market sources of financial capital for real estate, and how those markets value such capital investments.Show less",
+    "instructors": [
+      "Prof. David Geltner",
+      "Prof. Tod McGrath"
+    ],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Finance",
+      "Real Estate"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-432j-real-estate-capital-markets-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-432j-real-estate-capital-markets-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-432j-real-estate-capital-markets-spring-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-432j-real-estate-capital-markets-spring-2007/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/11-432j-real-estate-capital-markets-spring-2007/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-432j-real-estate-capital-markets-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-432j-real-estate-capital-markets-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-432j-real-estate-capital-markets-spring-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-432j-real-estate-capital-markets-spring-2007/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/11-432j-real-estate-capital-markets-spring-2007/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Real Estate Capital Markets",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

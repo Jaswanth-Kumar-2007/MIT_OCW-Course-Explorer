@@ -1,0 +1,172 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/",
+  "final_url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/",
+  "extracted_at": "2026-11-21T18:02:46.047524+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Economics",
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Networks",
+    "course_number": "14.15J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2018",
+    "level": "Undergraduate",
+    "description": "This course will highlight common principles that permeate the functioning of networks and how the same issues related to robustness, fragility and interlinkages arise in several different types of networks. It will both introduce conceptual tools from dynamical systems, random graph models, optimization and game …Show more This course will highlight common principles that permeate the functioning of networks and how the same issues related to robustness, fragility and interlinkages arise in several different types of networks. It will both introduce conceptual tools from dynamical systems, random graph models, optimization and game theory, and cover a wide variety of applications.Show less",
+    "instructors": [
+      "Dr. Mardavij Roozbehani",
+      "Dr. Evan Sadler"
+    ],
+    "departments": [
+      "Economics",
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Computer Networks",
+      "Social Science",
+      "Economics"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture and Recitation Notes | Assignments | Project Ideas | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/readings/"
+      },
+      {
+        "title": "Recommended Readings",
+        "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/readings/recommended-readings/"
+      },
+      {
+        "title": "Lecture and Recitation Notes",
+        "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/"
+      },
+      {
+        "title": "Recitation 7 Notes",
+        "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/recitation-7-notes/"
+      },
+      {
+        "title": "Recitation 8 Notes",
+        "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/recitation-8-notes/"
+      },
+      {
+        "title": "Recitation 9 Notes",
+        "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/recitation-9-notes/"
+      },
+      {
+        "title": "Recitation 10 Notes",
+        "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/recitation-10-notes/"
+      },
+      {
+        "title": "Recitation 11 Notes",
+        "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/recitation-11-notes/"
+      },
+      {
+        "title": "Recitation 12 Notes",
+        "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/recitation-12-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/assignments/"
+      },
+      {
+        "title": "Project Ideas",
+        "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/project-ideas/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/readings/"
+    },
+    {
+      "title": "Recommended Readings",
+      "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/readings/recommended-readings/"
+    },
+    {
+      "title": "Lecture and Recitation Notes",
+      "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/"
+    },
+    {
+      "title": "Recitation 7 Notes",
+      "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/recitation-7-notes/"
+    },
+    {
+      "title": "Recitation 8 Notes",
+      "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/recitation-8-notes/"
+    },
+    {
+      "title": "Recitation 9 Notes",
+      "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/recitation-9-notes/"
+    },
+    {
+      "title": "Recitation 10 Notes",
+      "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/recitation-10-notes/"
+    },
+    {
+      "title": "Recitation 11 Notes",
+      "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/recitation-11-notes/"
+    },
+    {
+      "title": "Recitation 12 Notes",
+      "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/lecture-and-recitation-notes/recitation-12-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/assignments/"
+    },
+    {
+      "title": "Project Ideas",
+      "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/project-ideas/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-15j-networks-spring-2018/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Networks",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

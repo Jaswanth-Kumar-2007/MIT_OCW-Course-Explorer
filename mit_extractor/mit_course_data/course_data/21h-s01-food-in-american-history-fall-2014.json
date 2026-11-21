@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-s01-food-in-american-history-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/21h-s01-food-in-american-history-fall-2014/",
+  "extracted_at": "2026-11-21T19:42:56.379060+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "Food in American History",
+    "course_number": "21H.S01",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "This course will explore food in modern American history as a story of industrialization and globalization. Lectures, readings, and discussions will emphasize the historical dimensions of—and debates about—slave plantations and factory farm labor; industrial processing and technologies of food preservation; the …Show more This course will explore food in modern American history as a story of industrialization and globalization. Lectures, readings, and discussions will emphasize the historical dimensions of—and debates about—slave plantations and factory farm labor; industrial processing and technologies of food preservation; the political economy and ecology of global commodity chains; the vagaries of nutritional science; food restrictions and reform movements; food surpluses and famines; cooking traditions and innovations; the emergence of restaurants, supermarkets, fast food, and slow food. The core concern of the course will be to understand the increasingly pervasive influence of the American model of food production and consumption patterns.Show less",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Business",
+      "Globalization",
+      "Energy",
+      "Climate",
+      "Technology",
+      "Health and Medicine",
+      "Health and Exercise Science",
+      "Humanities",
+      "History",
+      "American History",
+      "Science",
+      "Earth Science",
+      "Sustainability"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-s01-food-in-american-history-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-s01-food-in-american-history-fall-2014/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-s01-food-in-american-history-fall-2014/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21h-s01-food-in-american-history-fall-2014/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-s01-food-in-american-history-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-s01-food-in-american-history-fall-2014/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-s01-food-in-american-history-fall-2014/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21h-s01-food-in-american-history-fall-2014/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Food in American History",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

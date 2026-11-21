@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/7-02ci-experimental-biology-communications-intensive-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/7-02ci-experimental-biology-communications-intensive-spring-2005/",
+  "extracted_at": "2026-11-21T22:02:42.956674+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biology",
+    "CHemical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Experimental Biology - Communications Intensive",
+    "course_number": "7.02CI",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course is the scientific communications portion of course 7.02, Experimental Biology and Communication. Students develop their skills as writers of scientific research, skills that also contribute to the learning of the 7.02 course materials. Through in class and out of class writing exercises, students explore …Show more This course is the scientific communications portion of course 7.02, Experimental Biology and Communication. Students develop their skills as writers of scientific research, skills that also contribute to the learning of the 7.02 course materials. Through in class and out of class writing exercises, students explore the genre of the research article and its components while developing an understanding of the materials covered in the 7.02 laboratory.Show less",
+    "instructors": [
+      "Dr. Marilee Ogren-Balkema",
+      "Dr. Neal Lerner"
+    ],
+    "departments": [
+      "Biology",
+      "CHemical_ENgineering",
+      "Chemical Engineering"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Academic Writing",
+      "Science",
+      "Biology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/7-02ci-experimental-biology-communications-intensive-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/7-02ci-experimental-biology-communications-intensive-spring-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/7-02ci-experimental-biology-communications-intensive-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/7-02ci-experimental-biology-communications-intensive-spring-2005/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/7-02ci-experimental-biology-communications-intensive-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/7-02ci-experimental-biology-communications-intensive-spring-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/7-02ci-experimental-biology-communications-intensive-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/7-02ci-experimental-biology-communications-intensive-spring-2005/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Experimental Biology - Communications Intensive",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

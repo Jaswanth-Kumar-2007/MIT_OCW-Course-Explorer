@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-715-media-in-cultural-context-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/21l-715-media-in-cultural-context-spring-2007/",
+  "extracted_at": "2026-11-21T19:54:55.666437+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing",
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Media in Cultural Context",
+    "course_number": "21L.715",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "This course explores the international trade in television text, considering the ways in which ‘foreign’ programs find places within ‘domestic’ schedules. Looking at the life television texts maintain outside of their home market, this course examines questions of globalization and national …Show more This course explores the international trade in television text, considering the ways in which ‘foreign’ programs find places within ‘domestic’ schedules. Looking at the life television texts maintain outside of their home market, this course examines questions of globalization and national cultures of production and reception. Students will be introduced to a range of positions about the nature of international textual trade, including economic arguments about the structuring of international markets and ethnographic studies about the role imported content plays in the formation of hybrid national identities. Students will be encouraged to consider the role American content is made to play in non-American markets.Show less",
+    "instructors": [],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Literature",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Business",
+      "Globalization",
+      "Fine Arts",
+      "Media Studies",
+      "Humanities",
+      "Literature",
+      "Criticism",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-715-media-in-cultural-context-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-715-media-in-cultural-context-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-715-media-in-cultural-context-spring-2007/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-715-media-in-cultural-context-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-715-media-in-cultural-context-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-715-media-in-cultural-context-spring-2007/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Media in Cultural Context",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

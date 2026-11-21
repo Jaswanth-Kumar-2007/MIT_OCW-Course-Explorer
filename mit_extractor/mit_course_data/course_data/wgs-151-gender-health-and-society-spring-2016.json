@@ -1,0 +1,138 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/",
+  "final_url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/",
+  "extracted_at": "2026-11-21T23:11:44.805269+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Womens_and_Gender_STudies"
+  ],
+  "course_information": {
+    "title": "Gender, Health, and Society",
+    "course_number": "WGS.151",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "This course draws on different disciplines, conceptual frameworks, and methodological approaches to examine gender in relation to health, including public health practice, epidemiologic research, health policy, and clinical application. It discusses a variety of health-related issues that illustrate global, …Show more This course draws on different disciplines, conceptual frameworks, and methodological approaches to examine gender in relation to health, including public health practice, epidemiologic research, health policy, and clinical application. It discusses a variety of health-related issues that illustrate global, international, domestic, and historical perspectives, while considering other social determinants of health as well, including social class and race.Show less",
+    "instructors": [],
+    "departments": [
+      "Womens_and_Gender_STudies",
+      "Women's and Gender Studies"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Cancer",
+      "Epidemiology",
+      "Mental Health",
+      "Society",
+      "Women's Studies"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Slides | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/instructor-insights/"
+      },
+      {
+        "title": "Using Teaching Techniques to Engage Students",
+        "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/instructor-insights/using-teaching-techniques-to-engage-students/"
+      },
+      {
+        "title": "Teaching Content Rooted in Real-World Contexts",
+        "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/instructor-insights/teaching-content-rooted-in-real-world-contexts/"
+      },
+      {
+        "title": "Teaching Students with a Broad Range of Experiences",
+        "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/instructor-insights/teaching-students-with-a-broad-range-of-experiences/"
+      },
+      {
+        "title": "Students’ Final Projects",
+        "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/instructor-insights/students2019-final-projects/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/readings/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/lecture-slides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/instructor-insights/"
+    },
+    {
+      "title": "Using Teaching Techniques to Engage Students",
+      "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/instructor-insights/using-teaching-techniques-to-engage-students/"
+    },
+    {
+      "title": "Teaching Content Rooted in Real-World Contexts",
+      "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/instructor-insights/teaching-content-rooted-in-real-world-contexts/"
+    },
+    {
+      "title": "Teaching Students with a Broad Range of Experiences",
+      "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/instructor-insights/teaching-students-with-a-broad-range-of-experiences/"
+    },
+    {
+      "title": "Students’ Final Projects",
+      "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/instructor-insights/students2019-final-projects/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/readings/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/lecture-slides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/wgs-151-gender-health-and-society-spring-2016/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Gender, Health, and Society",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

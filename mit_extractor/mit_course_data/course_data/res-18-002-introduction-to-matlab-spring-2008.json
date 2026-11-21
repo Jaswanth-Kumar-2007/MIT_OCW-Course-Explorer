@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-18-002-introduction-to-matlab-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/res-18-002-introduction-to-matlab-spring-2008/",
+  "extracted_at": "2026-11-21T23:04:16.398410+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Introduction to MATLAB",
+    "course_number": "RES.18-002",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "This course was offered as a non-credit program during the Independent Activities Period (IAP), January 2008. A more recent version is available as course 18.S997 Introduction To MATLAB Programming, including video lectures. The course, intended for students with no programming experience, provides the foundations of …Show more This course was offered as a non-credit program during the Independent Activities Period (IAP), January 2008. A more recent version is available as course 18.S997 Introduction To MATLAB Programming, including video lectures. The course, intended for students with no programming experience, provides the foundations of programming in MATLAB®. Variables, arrays, conditional statements, loops, functions, and plots are explained. At the end of the course, students should be able to use MATLAB in their own work, and be prepared to deepen their MATLAB programming skills and tackle other languages for computing, such as Java, C++, or Python. The course mostly follows the official MATLAB Manual, available from The MathWorks. We will cover material from chapters 2-5. Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Programming Languages",
+      "Systems Engineering",
+      "Computational Modeling and Simulation",
+      "Mathematics",
+      "Applied Mathematics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Programming Assignments Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Lecture Notes | Questions and Answers | Introduction to MATLAB® Project Ideas | Other MATLAB® Resources at MIT"
+      }
+    ],
+    "links": [
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/res-18-002-introduction-to-matlab-spring-2008/pages/lecture-notes/"
+      },
+      {
+        "title": "Questions and Answers",
+        "url": "https://ocw.mit.edu/courses/res-18-002-introduction-to-matlab-spring-2008/pages/questions-and-answers/"
+      },
+      {
+        "title": "Introduction to MATLAB® Project Ideas",
+        "url": "https://ocw.mit.edu/courses/res-18-002-introduction-to-matlab-spring-2008/pages/introduction-to-matlab-project-ideas/"
+      },
+      {
+        "title": "Other MATLAB® Resources at MIT",
+        "url": "https://ocw.mit.edu/courses/res-18-002-introduction-to-matlab-spring-2008/pages/other-matlab-resources-at-mit/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/res-18-002-introduction-to-matlab-spring-2008/pages/lecture-notes/"
+    },
+    {
+      "title": "Questions and Answers",
+      "url": "https://ocw.mit.edu/courses/res-18-002-introduction-to-matlab-spring-2008/pages/questions-and-answers/"
+    },
+    {
+      "title": "Introduction to MATLAB® Project Ideas",
+      "url": "https://ocw.mit.edu/courses/res-18-002-introduction-to-matlab-spring-2008/pages/introduction-to-matlab-project-ideas/"
+    },
+    {
+      "title": "Other MATLAB® Resources at MIT",
+      "url": "https://ocw.mit.edu/courses/res-18-002-introduction-to-matlab-spring-2008/pages/other-matlab-resources-at-mit/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to MATLAB",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

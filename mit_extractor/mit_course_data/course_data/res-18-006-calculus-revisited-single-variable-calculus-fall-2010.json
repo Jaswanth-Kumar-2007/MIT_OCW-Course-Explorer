@@ -1,0 +1,135 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/",
+  "final_url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/",
+  "extracted_at": "2026-11-21T23:04:27.563698+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Calculus Revisited: Single Variable Calculus",
+    "course_number": "RES.18-006",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2010",
+    "level": "Undergraduate",
+    "description": "Calculus Revisited is a series of videos and related resources that covers the materials normally found in a freshman-level introductory calculus course. The series was first released in 1970 as a way for people to review the essentials of calculus. It is equally valuable for students who are learning calculus for the …Show more Calculus Revisited is a series of videos and related resources that covers the materials normally found in a freshman-level introductory calculus course. The series was first released in 1970 as a way for people to review the essentials of calculus. It is equally valuable for students who are learning calculus for the first time. About the Instructor Herb Gross has taught math as senior lecturer at MIT and was the founding math department chair at Bunker Hill Community College. He is the developer of the Mathematics As A Second Language website, providing arithmetic and algebra materials to elementary and middle school teachers. Acknowledgements Funding for this resource was provided by the Gabriella and Paul Rosenbaum Foundation. Other Resources by Herb Gross Calculus Revisited: Multivariable Calculus Calculus Revisited: Complex Variables, Differential Equations, and Linear Algebra Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Calculus",
+      "Differential Equations"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "COURSE INTRODUCTION | Part I: Sets, Functions, and Limits | Part II: Differentiation | Part III: The Circular Functions | Part IV: The Definite Integral | Part V: Transcendental Functions | Part VI: More Integration Techniques | Part VII: Infinite Series | Study Materials | IN MEMORY OF HERB GROSS"
+      }
+    ],
+    "links": [
+      {
+        "title": "COURSE INTRODUCTION",
+        "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/resources/course-introduction/"
+      },
+      {
+        "title": "Part I: Sets, Functions, and Limits",
+        "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-i-sets-functions-and-limits/"
+      },
+      {
+        "title": "Part II: Differentiation",
+        "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-ii-differentiation/"
+      },
+      {
+        "title": "Part III: The Circular Functions",
+        "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-iii-the-circular-function/"
+      },
+      {
+        "title": "Part IV: The Definite Integral",
+        "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-iv-the-definite-integral/"
+      },
+      {
+        "title": "Part V: Transcendental Functions",
+        "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-v-transcendental-functions/"
+      },
+      {
+        "title": "Part VI: More Integration Techniques",
+        "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-vi-more-integration-techniques/"
+      },
+      {
+        "title": "Part VII: Infinite Series",
+        "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-vii-infinite-series/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "COURSE INTRODUCTION",
+      "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/resources/course-introduction/"
+    },
+    {
+      "title": "Part I: Sets, Functions, and Limits",
+      "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-i-sets-functions-and-limits/"
+    },
+    {
+      "title": "Part II: Differentiation",
+      "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-ii-differentiation/"
+    },
+    {
+      "title": "Part III: The Circular Functions",
+      "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-iii-the-circular-function/"
+    },
+    {
+      "title": "Part IV: The Definite Integral",
+      "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-iv-the-definite-integral/"
+    },
+    {
+      "title": "Part V: Transcendental Functions",
+      "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-v-transcendental-functions/"
+    },
+    {
+      "title": "Part VI: More Integration Techniques",
+      "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-vi-more-integration-techniques/"
+    },
+    {
+      "title": "Part VII: Infinite Series",
+      "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/video_galleries/part-vii-infinite-series/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Calculus Revisited: Single Variable Calculus",
+    "Course Description",
+    "Other Resources by Herb Gross",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

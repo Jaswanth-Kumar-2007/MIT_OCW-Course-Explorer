@@ -1,0 +1,73 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-370x-quantum-information-science-i-spring-2018/",
+  "final_url": "https://ocw.mit.edu/courses/8-370x-quantum-information-science-i-spring-2018/",
+  "extracted_at": "2026-11-21T22:13:47.401274+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Quantum Information Science I",
+    "course_number": "8.370X",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2018",
+    "level": "Graduate",
+    "description": "This course is a three-course series that provides an introduction to the theory and practice of quantum computation. The three-course series comprises: 8.370.1x: Foundations of Quantum and Classical computing—quantum mechanics, reversible computation, and quantum measurement 8.370.2x: Simple Quantum Protocols and …Show more This course is a three-course series that provides an introduction to the theory and practice of quantum computation. The three-course series comprises: 8.370.1x: Foundations of Quantum and Classical computing—quantum mechanics, reversible computation, and quantum measurement 8.370.2x: Simple Quantum Protocols and Algorithms—teleportation and superdense coding, the Deutsch-Jozsa and Simon’s algorithm, Grover’s quantum search algorithm, and Shor’s quantum factoring algorithm 8.370.3x: Foundations of Quantum communication—noise and quantum channels, and quantum key distribution Prior knowledge of quantum mechanics is helpful but not required. It is best if you know some linear algebra. This course was organized as a three-part series on MITx by MIT’s Department of Physics and is now archived on the Open Learning Library, which is free to use. You have the option to sign up and enroll in each module if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [
+      "Prof. Isaac Chuang",
+      "Prof. Peter Shor"
+    ],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures",
+      "Cryptography",
+      "Theory of Computation",
+      "Mathematics",
+      "Computation",
+      "Discrete Mathematics",
+      "Science",
+      "Physics",
+      "Quantum Mechanics"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Quantum Information Science I",
+        "url": "https://ocw.mit.edu/courses/8-370x-quantum-information-science-i-spring-2018/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Quantum Information Science I",
+      "url": "https://ocw.mit.edu/courses/8-370x-quantum-information-science-i-spring-2018/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Quantum Information Science I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

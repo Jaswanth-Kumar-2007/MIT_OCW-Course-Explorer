@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-s271-nuclear-weapons-history-and-future-prospects-spring-2022/",
+  "final_url": "https://ocw.mit.edu/courses/8-s271-nuclear-weapons-history-and-future-prospects-spring-2022/",
+  "extracted_at": "2026-11-21T22:17:15.030948+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Nuclear Weapons – History and Future Prospects",
+    "course_number": "8.S271",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2022",
+    "level": "Undergraduate",
+    "description": "This course was designed to educate students about how nuclear weapons came into being, the physics of these weapons, how they are structured, how they have evolved over the past several decades, efforts to control them and limit the threats that they represent, and what the possibilities for the future are. Many …Show more This course was designed to educate students about how nuclear weapons came into being, the physics of these weapons, how they are structured, how they have evolved over the past several decades, efforts to control them and limit the threats that they represent, and what the possibilities for the future are. Many people in our country and other countries are not aware of what an existential threat nuclear weapons represent, and this lack of awareness is an important part of the overall threat. The course was taught by an MIT Iterdisciplinary team coordinated by Robert P. Redwine, Professor of Physics Emeritus. The full list of instructors is listed on the course page. Show less",
+    "instructors": [],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Energy",
+      "Nuclear Energy",
+      "Humanities",
+      "History",
+      "History of Science and Technology",
+      "Science",
+      "Physics",
+      "Atomic, Molecular, Optical Physics",
+      "Social Science",
+      "Public Administration",
+      "Military Studies",
+      "Public Policy"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Nuclear Weapons – History and Future Prospects",
+        "url": "https://ocw.mit.edu/courses/8-s271-nuclear-weapons-history-and-future-prospects-spring-2022/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Nuclear Weapons – History and Future Prospects",
+      "url": "https://ocw.mit.edu/courses/8-s271-nuclear-weapons-history-and-future-prospects-spring-2022/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Nuclear Weapons – History and Future Prospects",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-spring-2025/",
+  "final_url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-spring-2025/",
+  "extracted_at": "2026-11-21T20:42:53.829965+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Amorphous Materials",
+    "course_number": "3.071",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2025",
+    "level": "Undergraduate",
+    "description": "This course examines the science and engineering of amorphous materials, with emphasis on the nature of the amorphous state, glass formation, structure, processing, properties, and applications. Topics include fundamentals of the amorphous state, classes of amorphous materials, glass-forming theories, phase-change …Show more This course examines the science and engineering of amorphous materials, with emphasis on the nature of the amorphous state, glass formation, structure, processing, properties, and applications. Topics include fundamentals of the amorphous state, classes of amorphous materials, glass-forming theories, phase-change materials, viscosity, shaping, relaxation, mechanical behavior, strengthening, metallic glasses, electrical transport, amorphous silicon, optical properties, optical fibers and waveguides, characterization methods, and a student-selected special-topic lecture.Show less",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Materials Science and Engineering"
+    ],
+    "learning_resource_types": [
+      "Editable Files Lecture Notes Lecture Videos Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Lecture Videos | Student Project"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-spring-2025/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-spring-2025/pages/lecture-notes/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-spring-2025/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Student Project",
+        "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-spring-2025/pages/student-project/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-spring-2025/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-spring-2025/pages/lecture-notes/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-spring-2025/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Student Project",
+      "url": "https://ocw.mit.edu/courses/3-071-amorphous-materials-spring-2025/pages/student-project/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Amorphous Materials",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

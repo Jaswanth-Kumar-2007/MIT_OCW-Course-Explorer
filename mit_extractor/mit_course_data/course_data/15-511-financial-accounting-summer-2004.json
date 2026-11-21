@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/",
+  "final_url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/",
+  "extracted_at": "2026-11-21T18:14:04.177749+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Financial Accounting",
+    "course_number": "15.511",
+    "cross_listed_numbers": [],
+    "semester": "Summer",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This six-week summer course teaches basic concepts of corporate financial accounting and reporting. This information is widely used in making investment decisions, corporate and managerial performance assessment, and valuation of firms. Students perform economics-based analysis of accounting information from the …Show more This six-week summer course teaches basic concepts of corporate financial accounting and reporting. This information is widely used in making investment decisions, corporate and managerial performance assessment, and valuation of firms. Students perform economics-based analysis of accounting information from the viewpoint of the users of accounting information (especially senior managers) rather than the preparer (the accountant). This course is restricted to MIT Sloan Fellows in Innovation and Global Leadership.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Accounting",
+      "Finance",
+      "Management"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Recitations | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/15-511-financial-accounting-summer-2004/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Financial Accounting",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

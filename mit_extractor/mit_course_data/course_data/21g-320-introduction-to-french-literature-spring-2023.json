@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-320-introduction-to-french-literature-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/21g-320-introduction-to-french-literature-spring-2023/",
+  "extracted_at": "2026-11-21T19:24:31.884449+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "Introduction to French Literature",
+    "course_number": "21G.320",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "Undergraduate",
+    "description": "This course is a study of major French literary genres and an introduction to methods of literary analysis. This semester, students will serve on the jury for the Goncourt Prize USA. “Le Goncourt” is the most prestigious literary prize in France. Students will study and rank books on the Goncourt shortlist. …Show more This course is a study of major French literary genres and an introduction to methods of literary analysis. This semester, students will serve on the jury for the Goncourt Prize USA. “Le Goncourt” is the most prestigious literary prize in France. Students will study and rank books on the Goncourt shortlist. They will elect a representative to present their selection at the Villa Albertine in New York and choose the winner along with students from Princeton, Duke, Yale, Harvard, Columbia, and the University of Virginia. Meanwhile, the other students will prepare a press article to present their experience as a jury! Special attention is devoted to the improvement of French language skills. The course is taught in French. About the instructor: Bruno Perreau is the Cynthia L. Reed Professor of French Studies at MIT and Director of MIT’s Center of Excellence in French Studies. He is also an Affiliate Faculty at the Center for European Studies, Harvard University. Perreau recently published The Politics of Adoption: Gender and the Making of French Citizenship (MIT Press, 2014), Queer Theory: The French Response (Stanford University Press, 2016), Les Défis de la République (ed. with Joan W. Scott, Presses de Sciences Po, 2017), Qui a peur de la théorie queer ? (Presses de Sciences Po, 2018), and Sphères d’injustice. Pour un universalisme minoritaire (La Découverte, 2023). Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "French",
+      "Literature",
+      "International Literature"
+    ],
+    "learning_resource_types": [
+      "Readings Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Topics, Readings, Media | Assignments | Additional Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-320-introduction-to-french-literature-spring-2023/pages/syllabus/"
+      },
+      {
+        "title": "Topics, Readings, Media",
+        "url": "https://ocw.mit.edu/courses/21g-320-introduction-to-french-literature-spring-2023/pages/topics-readings-media/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-320-introduction-to-french-literature-spring-2023/pages/assignments/"
+      },
+      {
+        "title": "Additional Resources",
+        "url": "https://ocw.mit.edu/courses/21g-320-introduction-to-french-literature-spring-2023/pages/ressources-additionnelles/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-320-introduction-to-french-literature-spring-2023/pages/syllabus/"
+    },
+    {
+      "title": "Topics, Readings, Media",
+      "url": "https://ocw.mit.edu/courses/21g-320-introduction-to-french-literature-spring-2023/pages/topics-readings-media/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-320-introduction-to-french-literature-spring-2023/pages/assignments/"
+    },
+    {
+      "title": "Additional Resources",
+      "url": "https://ocw.mit.edu/courses/21g-320-introduction-to-french-literature-spring-2023/pages/ressources-additionnelles/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to French Literature",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

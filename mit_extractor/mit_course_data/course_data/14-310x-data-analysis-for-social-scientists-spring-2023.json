@@ -1,0 +1,177 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/",
+  "extracted_at": "2026-11-21T18:03:19.354102+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Data Analysis for Social Scientists",
+    "course_number": "14.310X",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "Graduate",
+    "description": "This course introduces methods for harnessing data to answer questions of cultural, social, economic, and policy interest. We will start with essential notions of probability and statistics. We will proceed to cover techniques in modern data analysis: regression and econometrics, design of experiments, randomized …Show more This course introduces methods for harnessing data to answer questions of cultural, social, economic, and policy interest. We will start with essential notions of probability and statistics. We will proceed to cover techniques in modern data analysis: regression and econometrics, design of experiments, randomized control trials (and A/B testing), machine learning, and data visualization. We will illustrate these concepts with applications drawn from real-world examples and frontier research. Finally, we will provide instruction on the use of the statistical package R, and opportunities for students to perform self-directed empirical analyses. MITx Online This course draws materials from 14.310x Data Analysis for Social Scientists, which is part of the MicroMasters Program in Data, Economics, and Design of Policy offered by MITx Online. The MITx Online course is entirely free to audit, though learners have the option to pay a fee, which is based on the learner’s ability to pay, to take the proctored exam and earn a course certificate. To access that course, create an MITx Online account and enroll in the course 14.310x Data Analysis for Social Scientists. Show less",
+    "instructors": [
+      "Prof. Esther Duflo",
+      "Dr. Sara Ellison"
+    ],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Probability and Statistics",
+      "Social Science",
+      "Economics",
+      "Econometrics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos Podcasts Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Week 1 | Week 2 | Week 3 | Week 4 | Week 5 | Week 6 | Week 7 | Week 8 | Week 9 | Week 10 | Comprehensive Review | Lecture Videos"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/instructor-insights/"
+      },
+      {
+        "title": "Week 1",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-1/"
+      },
+      {
+        "title": "Week 2",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-2/"
+      },
+      {
+        "title": "Week 3",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-3/"
+      },
+      {
+        "title": "Week 4",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-4/"
+      },
+      {
+        "title": "Week 5",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-5/"
+      },
+      {
+        "title": "Week 6",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-6/"
+      },
+      {
+        "title": "Week 7",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-7/"
+      },
+      {
+        "title": "Week 8",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-8/"
+      },
+      {
+        "title": "Week 9",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-9/"
+      },
+      {
+        "title": "Week 10",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-10/"
+      },
+      {
+        "title": "Comprehensive Review",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/comprehensive-review/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/video_galleries/lecture-videos/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/instructor-insights/"
+    },
+    {
+      "title": "Week 1",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-1/"
+    },
+    {
+      "title": "Week 2",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-2/"
+    },
+    {
+      "title": "Week 3",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-3/"
+    },
+    {
+      "title": "Week 4",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-4/"
+    },
+    {
+      "title": "Week 5",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-5/"
+    },
+    {
+      "title": "Week 6",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-6/"
+    },
+    {
+      "title": "Week 7",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-7/"
+    },
+    {
+      "title": "Week 8",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-8/"
+    },
+    {
+      "title": "Week 9",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-9/"
+    },
+    {
+      "title": "Week 10",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/week-10/"
+    },
+    {
+      "title": "Comprehensive Review",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/pages/comprehensive-review/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/14-310x-data-analysis-for-social-scientists-spring-2023/video_galleries/lecture-videos/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Data Analysis for Social Scientists",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

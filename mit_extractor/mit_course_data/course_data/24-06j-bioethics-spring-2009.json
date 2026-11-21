@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/",
+  "extracted_at": "2026-11-21T20:25:26.298422+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy",
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Bioethics",
+    "course_number": "24.06J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "This course does not seek to provide answers to ethical questions. Instead, the course hopes to teach students two things. First, how do you recognize ethical or moral problems in science and medicine? When something does not feel right (whether cloning, or failing to clone) — what exactly is the nature of the …Show more This course does not seek to provide answers to ethical questions. Instead, the course hopes to teach students two things. First, how do you recognize ethical or moral problems in science and medicine? When something does not feel right (whether cloning, or failing to clone) — what exactly is the nature of the discomfort? What kind of tensions and conflicts exist within biomedicine? Second, how can you think productively about ethical and moral problems? What processes create them? Why do people disagree about them? How can an understanding of philosophy or history help resolve them? By the end of the course students will hopefully have sophisticated and nuanced ideas about problems in bioethics, even if they do not have comfortable answers.Show less",
+    "instructors": [
+      "Prof. Caspar Hare",
+      "Prof. David Jones"
+    ],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Science_Technology_and_Society",
+      "Linguistics and Philosophy",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Business",
+      "Business Ethics",
+      "Health and Medicine",
+      "Public Health",
+      "Humanities",
+      "Philosophy",
+      "Ethics"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Study Materials | Recitations | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/pages/readings/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/pages/study-materials/"
+      },
+      {
+        "title": "Recitations",
+        "url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/pages/recitations/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/pages/readings/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/pages/study-materials/"
+    },
+    {
+      "title": "Recitations",
+      "url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/pages/recitations/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Bioethics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

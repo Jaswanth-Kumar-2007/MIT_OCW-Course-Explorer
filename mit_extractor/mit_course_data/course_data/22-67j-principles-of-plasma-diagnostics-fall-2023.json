@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-67j-principles-of-plasma-diagnostics-fall-2023/",
+  "final_url": "https://ocw.mit.edu/courses/22-67j-principles-of-plasma-diagnostics-fall-2023/",
+  "extracted_at": "2026-11-21T20:23:04.606420+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Nuclear_Science_and_ENgineering",
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Principles of Plasma Diagnostics",
+    "course_number": "22.67J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2023",
+    "level": "Graduate",
+    "description": "This course is an introduction to the physical processes used to measure the properties of plasmas. It will cover diagnostics suitable for a wide range of plasmas, including magnetically confined fusion plasmas and high-energy-density plasmas. Techniques include the measurements of magnetic and electric fields, …Show more This course is an introduction to the physical processes used to measure the properties of plasmas. It will cover diagnostics suitable for a wide range of plasmas, including magnetically confined fusion plasmas and high-energy-density plasmas. Techniques include the measurements of magnetic and electric fields, particle flux, refractive index, emission and scattering of electromagnetic waves, and nuclear diagnostics.Show less",
+    "instructors": [],
+    "departments": [
+      "Nuclear_Science_and_ENgineering",
+      "Physics",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Nuclear Physics"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Problem Sets Supplemental Exam Materials"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Videos | Problem Sets | Final Exam"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-67j-principles-of-plasma-diagnostics-fall-2023/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/22-67j-principles-of-plasma-diagnostics-fall-2023/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/22-67j-principles-of-plasma-diagnostics-fall-2023/lists/problem-sets/"
+      },
+      {
+        "title": "Final Exam",
+        "url": "https://ocw.mit.edu/courses/22-67j-principles-of-plasma-diagnostics-fall-2023/lists/final-exam/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-67j-principles-of-plasma-diagnostics-fall-2023/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/22-67j-principles-of-plasma-diagnostics-fall-2023/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/22-67j-principles-of-plasma-diagnostics-fall-2023/lists/problem-sets/"
+    },
+    {
+      "title": "Final Exam",
+      "url": "https://ocw.mit.edu/courses/22-67j-principles-of-plasma-diagnostics-fall-2023/lists/final-exam/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Principles of Plasma Diagnostics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

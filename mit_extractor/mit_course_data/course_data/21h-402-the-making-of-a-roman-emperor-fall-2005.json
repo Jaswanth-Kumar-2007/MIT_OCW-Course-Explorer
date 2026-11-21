@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-402-the-making-of-a-roman-emperor-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/21h-402-the-making-of-a-roman-emperor-fall-2005/",
+  "extracted_at": "2026-11-21T19:36:52.402055+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "The Making of a Roman Emperor",
+    "course_number": "21H.402",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "Focusing on the emperors Augustus and Nero, this course investigates the ways in which Roman emperors used art, architecture, coinage and other media to create and project an image of themselves, the ways in which the surviving literary sources from the Roman period reinforced or subverted that image, and the ways in …Show more Focusing on the emperors Augustus and Nero, this course investigates the ways in which Roman emperors used art, architecture, coinage and other media to create and project an image of themselves, the ways in which the surviving literary sources from the Roman period reinforced or subverted that image, and the ways in which both phenomena have contributed to post-classical perceptions of Roman emperors. Material studied will include the art, architecture, and coinage of Augustan and Neronian Rome, the works of Suetonius and Tacitus, and modern representations of the emperors such as those found in I, Claudius and Quo Vadis.Show less",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Art History",
+      "Media Studies",
+      "Humanities",
+      "History",
+      "European History"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-402-the-making-of-a-roman-emperor-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-402-the-making-of-a-roman-emperor-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-402-the-making-of-a-roman-emperor-fall-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-402-the-making-of-a-roman-emperor-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-402-the-making-of-a-roman-emperor-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-402-the-making-of-a-roman-emperor-fall-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Making of a Roman Emperor",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

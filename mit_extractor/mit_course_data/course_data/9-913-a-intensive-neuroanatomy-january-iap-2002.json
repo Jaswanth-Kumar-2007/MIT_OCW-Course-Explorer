@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-913-a-intensive-neuroanatomy-january-iap-2002/",
+  "final_url": "https://ocw.mit.edu/courses/9-913-a-intensive-neuroanatomy-january-iap-2002/",
+  "extracted_at": "2026-11-21T22:25:41.631162+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Intensive Neuroanatomy",
+    "course_number": "9.913-A",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2002",
+    "level": "Graduate",
+    "description": "The course will start with an overview of the central and peripheral nervous systems (CNS and PNS), the development of their structure and major divisions. The major functional components of the CNS will then be reviewed individually. Topography, functional distribution of nerve cell bodies, ascending and descending …Show more The course will start with an overview of the central and peripheral nervous systems (CNS and PNS), the development of their structure and major divisions. The major functional components of the CNS will then be reviewed individually. Topography, functional distribution of nerve cell bodies, ascending and descending tracts in the spinal cord. Brainstem organization and functional components, including cranial nerve nuclei, ascending / descending pathways, amine-containing cells, structure and information flow in the cerebellar and vestibular systems. Distribution of the cranial nerves, resolution of their skeletal and branchial arch components. Functional divisions of the Diencephalon and Telencephalon. The course will then continue with how these various CNS pieces and parts work together. Motor systems, motor neurons and motor units, medial and lateral pathways, cortical versus cerebellar systems and their functional integration. The sensory systems, visual, auditory and somatosensory. Olfaction will be covered in the context of the limbic system, which will also include autonomic control and the Papez circuit. To conclude, functional organization and information flow in the neocortex will be discussed.Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Anatomy and Physiology",
+      "Science",
+      "Biology",
+      "Neurobiology",
+      "Neuroscience"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Exams | Study Materials | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-913-a-intensive-neuroanatomy-january-iap-2002/pages/syllabus/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/9-913-a-intensive-neuroanatomy-january-iap-2002/pages/exams/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/9-913-a-intensive-neuroanatomy-january-iap-2002/pages/study-materials/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/9-913-a-intensive-neuroanatomy-january-iap-2002/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-913-a-intensive-neuroanatomy-january-iap-2002/pages/syllabus/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/9-913-a-intensive-neuroanatomy-january-iap-2002/pages/exams/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/9-913-a-intensive-neuroanatomy-january-iap-2002/pages/study-materials/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/9-913-a-intensive-neuroanatomy-january-iap-2002/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Intensive Neuroanatomy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

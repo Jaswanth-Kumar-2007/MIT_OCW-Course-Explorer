@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/9-95-a-research-topics-in-neuroscience-january-iap-2003/",
+  "final_url": "https://ocw.mit.edu/courses/9-95-a-research-topics-in-neuroscience-january-iap-2003/",
+  "extracted_at": "2026-11-21T22:26:41.632631+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "Research Topics in Neuroscience",
+    "course_number": "9.95-A",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "This series of research talks by members of the Department of Brain and Cognitive Sciences introduces students to different approaches to the study of the brain and mind. Topics include: From Neurons to Neural Networks Prefrontal Cortex and the Neural Basis of Cognitive Control Hippocampal Memory Formation and the …Show more This series of research talks by members of the Department of Brain and Cognitive Sciences introduces students to different approaches to the study of the brain and mind. Topics include: From Neurons to Neural Networks Prefrontal Cortex and the Neural Basis of Cognitive Control Hippocampal Memory Formation and the Role of Sleep The Formation of Internal Modes for Learning Motor Skills Look and See: How the Brain Selects Objects and Directs the Eyes How the Brain Wires Itself Show less",
+    "instructors": [],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Neuroscience",
+      "Cognitive Science",
+      "Social Science",
+      "Psychology"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/9-95-a-research-topics-in-neuroscience-january-iap-2003/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/9-95-a-research-topics-in-neuroscience-january-iap-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/9-95-a-research-topics-in-neuroscience-january-iap-2003/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/9-95-a-research-topics-in-neuroscience-january-iap-2003/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/9-95-a-research-topics-in-neuroscience-january-iap-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/9-95-a-research-topics-in-neuroscience-january-iap-2003/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Research Topics in Neuroscience",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

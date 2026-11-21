@@ -1,0 +1,147 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/",
+  "final_url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/",
+  "extracted_at": "2026-11-21T21:15:02.726502+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Signals, Systems and Inference",
+    "course_number": "6.011",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2018",
+    "level": "Undergraduate",
+    "description": "This course covers signals, systems and inference in communication, control and signal processing. Topics include input-output and state-space models of linear systems driven by deterministic and random signals; time- and transform-domain representations in discrete and continuous time; and group delay. State feedback …Show more This course covers signals, systems and inference in communication, control and signal processing. Topics include input-output and state-space models of linear systems driven by deterministic and random signals; time- and transform-domain representations in discrete and continuous time; and group delay. State feedback and observers. Probabilistic models; stochastic processes, correlation functions, power spectra, spectral factorization. Least-mean square error estimation; Wiener filtering. Hypothesis testing; detection; matched filters.Show less",
+    "instructors": [
+      "Prof. George Verghese",
+      "Prof. Alan V. Oppenheim",
+      "Prof. Peter Hagelstein"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Robotics and Control Systems",
+      "Signal Processing",
+      "Telecommunications"
+    ],
+    "learning_resource_types": [
+      "Exams Instructor Insights Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Slides | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/instructor-insights/"
+      },
+      {
+        "title": "Meet the Educator",
+        "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/instructor-insights/meet-the-educator/"
+      },
+      {
+        "title": "What Makes this Subject Distinctive?",
+        "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/instructor-insights/what-makes-this-subject-distinctive/"
+      },
+      {
+        "title": "Supporting Students with Supplementary Opportunities",
+        "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/instructor-insights/supporting-students-with-supplementary-opportunities/"
+      },
+      {
+        "title": "How Would You Like Your Grade?",
+        "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/instructor-insights/how-would-you-like-your-grade/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/readings/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/lecture-slides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/instructor-insights/"
+    },
+    {
+      "title": "Meet the Educator",
+      "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/instructor-insights/meet-the-educator/"
+    },
+    {
+      "title": "What Makes this Subject Distinctive?",
+      "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/instructor-insights/what-makes-this-subject-distinctive/"
+    },
+    {
+      "title": "Supporting Students with Supplementary Opportunities",
+      "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/instructor-insights/supporting-students-with-supplementary-opportunities/"
+    },
+    {
+      "title": "How Would You Like Your Grade?",
+      "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/instructor-insights/how-would-you-like-your-grade/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/readings/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/lecture-slides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Signals, Systems and Inference",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

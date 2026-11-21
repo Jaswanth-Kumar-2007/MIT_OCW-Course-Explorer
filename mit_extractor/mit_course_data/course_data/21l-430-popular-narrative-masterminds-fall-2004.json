@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-430-popular-narrative-masterminds-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/21l-430-popular-narrative-masterminds-fall-2004/",
+  "extracted_at": "2026-11-21T19:47:54.577184+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Popular Narrative: Masterminds",
+    "course_number": "21L.430",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "Our purpose is to consider some of the most elaborate and thoughtful efforts to define and delineate “all-mastering,” and to consider some of the delineations of “all-mastering the intellect” in various guises - from magicians to master spies to detectives to scientists (mad and otherwise). The …Show more Our purpose is to consider some of the most elaborate and thoughtful efforts to define and delineate “all-mastering,” and to consider some of the delineations of “all-mastering the intellect” in various guises - from magicians to master spies to detectives to scientists (mad and otherwise). The major written work of the term will be an ongoing reading journal, which you will circulate to your classmates using an e-mail mailing list. The use of that list is fundamental - it is my intention to generate a sort of ongoing cyberconversation.Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Humanities",
+      "Literature",
+      "Criticism",
+      "Fiction"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments with Examples Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-430-popular-narrative-masterminds-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-430-popular-narrative-masterminds-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-430-popular-narrative-masterminds-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/21l-430-popular-narrative-masterminds-fall-2004/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-430-popular-narrative-masterminds-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-430-popular-narrative-masterminds-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-430-popular-narrative-masterminds-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/21l-430-popular-narrative-masterminds-fall-2004/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Popular Narrative: Masterminds",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

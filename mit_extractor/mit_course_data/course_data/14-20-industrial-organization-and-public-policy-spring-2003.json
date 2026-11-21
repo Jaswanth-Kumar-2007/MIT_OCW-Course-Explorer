@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-20-industrial-organization-and-public-policy-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/14-20-industrial-organization-and-public-policy-spring-2003/",
+  "extracted_at": "2026-11-21T18:02:52.955332+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Industrial Organization and Public Policy",
+    "course_number": "14.20",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Undergraduate",
+    "description": "This is a course in industrial organization, the study of firms in markets. Industrial organization focuses on firm behavior in imperfectly competitive markets, which appear to be far more common than the perfectly competitive markets that were the focus of your basic microeconomics course. This field analyzes the …Show more This is a course in industrial organization, the study of firms in markets. Industrial organization focuses on firm behavior in imperfectly competitive markets, which appear to be far more common than the perfectly competitive markets that were the focus of your basic microeconomics course. This field analyzes the acquisition and use of market power by firms, strategic interactions among firms, and the role of government competition policy. We will approach this subject from both theoretical and applied perspectives.Show less",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Industrial Organization",
+      "Microeconomics",
+      "Public Administration",
+      "Public Policy"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-20-industrial-organization-and-public-policy-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-20-industrial-organization-and-public-policy-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-20-industrial-organization-and-public-policy-spring-2003/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-20-industrial-organization-and-public-policy-spring-2003/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-20-industrial-organization-and-public-policy-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-20-industrial-organization-and-public-policy-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-20-industrial-organization-and-public-policy-spring-2003/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-20-industrial-organization-and-public-policy-spring-2003/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Industrial Organization and Public Policy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

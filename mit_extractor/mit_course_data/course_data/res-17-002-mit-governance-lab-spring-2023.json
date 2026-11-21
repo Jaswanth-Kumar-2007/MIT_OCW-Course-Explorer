@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-17-002-mit-governance-lab-spring-2023/",
+  "final_url": "https://ocw.mit.edu/courses/res-17-002-mit-governance-lab-spring-2023/",
+  "extracted_at": "2026-11-21T23:04:10.571018+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "MIT Governance Lab",
+    "course_number": "RES.17-002",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2023",
+    "level": "NA",
+    "description": "The MIT Governance Lab (MIT GOV/LAB) is an applied research group and ideas incubator that aims to improve democracy and governance by changing practice around corruption, government accountability, and citizen voice. Our model combines behavioral political science, experimental social science, design thinking, and …Show more The MIT Governance Lab (MIT GOV/LAB) is an applied research group and ideas incubator that aims to improve democracy and governance by changing practice around corruption, government accountability, and citizen voice. Our model combines behavioral political science, experimental social science, design thinking, and evaluation to iterate on governance solutions that support people’s ability to hold the government to account. We partner with in-country practitioners, including government, civil society, and social enterprises, at every stage of the research and learning process, from theory building to theory testing, to critical reflections and adaptations in real time, with the goal of contributing to a solid evidence base to strengthen the overall field of practice for participatory governance. To learn more about our work, check out our latest updates, tools, guides, and other resources, as well as published research, or be in touch mitgovlab@mit.edu. Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science",
+      "Political Science"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "MIT Governance Lab",
+        "url": "https://ocw.mit.edu/courses/res-17-002-mit-governance-lab-spring-2023/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "MIT Governance Lab",
+      "url": "https://ocw.mit.edu/courses/res-17-002-mit-governance-lab-spring-2023/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "MIT Governance Lab",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

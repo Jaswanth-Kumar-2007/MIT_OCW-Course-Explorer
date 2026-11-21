@@ -1,0 +1,227 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/",
+  "final_url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/",
+  "extracted_at": "2026-11-21T18:19:33.186980+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "FinTech: Shaping the Financial World",
+    "course_number": "15.S08",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2020",
+    "level": "Graduate",
+    "description": "This course about financial technology, or FinTech, is for students wishing to explore the ways in which new technologies are disrupting the financial services industry—driving material change in business models, products, applications and customer user interface. Amongst the significant technological trends affecting …Show more This course about financial technology, or FinTech, is for students wishing to explore the ways in which new technologies are disrupting the financial services industry—driving material change in business models, products, applications and customer user interface. Amongst the significant technological trends affecting financial services into the 2020’s, the class will explore AI, deep learning, blockchain technology and open APIs. Students will gain an understanding of the key technologies, market structure, participants, regulation and the dynamics of change being brought about by FinTech.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Finance",
+      "Information Technology",
+      "Innovation",
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Lecture Videos Podcasts Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus & Calendar | Instructor Insights | Assignments | Class 1: Intro & Key Technological Trends | Class 2: Artificial Intelligence and Machine Learning | Class 3: Artificial Intelligence in Finance | Class 4: Open API & Marketing Channels | Class 5: Blockchain Technology & Cryptocurrencies | Class 6: Payments | Class 7: Credit & Lending | Class 8: Challenger Banks | Class 9: Trading & Capital Markets | Class 10: Insurance | Class 11: Coronavirus Crisis & Finance | Class 12: Conclusion"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus & Calendar",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/instructor-insights-1/"
+      },
+      {
+        "title": "What is FinTech?",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/instructor-insights-1/what-is-fintech/"
+      },
+      {
+        "title": "The Role of AI in FinTech",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/instructor-insights-1/the-role-of-ai-in-fintech/"
+      },
+      {
+        "title": "Writing a Chief Executive Memo",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/instructor-insights-1/writing-a-chief-executive-memo/"
+      },
+      {
+        "title": "Teaching Remotely",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/instructor-insights-1/teaching-remotely/"
+      },
+      {
+        "title": "Cultivating Professionalism",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/instructor-insights-1/cultivating-professionalism/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/assignments/"
+      },
+      {
+        "title": "Class 1: Intro & Key Technological Trends",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/intro-and-key-trends/"
+      },
+      {
+        "title": "Class 2: Artificial Intelligence and Machine Learning",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/ai-machine-learning/"
+      },
+      {
+        "title": "Class 3: Artificial Intelligence in Finance",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-3-artificial-intelligence-in-finance/"
+      },
+      {
+        "title": "Class 4: Open API & Marketing Channels",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-4-open-apis-marketing-channels/"
+      },
+      {
+        "title": "Class 5: Blockchain Technology & Cryptocurrencies",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-5-blockchain-technology-cryptocurrencies/"
+      },
+      {
+        "title": "Class 6: Payments",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-6-payments/"
+      },
+      {
+        "title": "Class 7: Credit & Lending",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-7-credit-lending/"
+      },
+      {
+        "title": "Class 8: Challenger Banks",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-8-challenger-banks/"
+      },
+      {
+        "title": "Class 9: Trading & Capital Markets",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-9-trading-capital-markets/"
+      },
+      {
+        "title": "Class 10: Insurance",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-10-insurance/"
+      },
+      {
+        "title": "Class 11: Coronavirus Crisis & Finance",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-11-coronavirus-crisis-finance/"
+      },
+      {
+        "title": "Class 12: Conclusion",
+        "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-12-conclusion/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus & Calendar",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/instructor-insights-1/"
+    },
+    {
+      "title": "What is FinTech?",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/instructor-insights-1/what-is-fintech/"
+    },
+    {
+      "title": "The Role of AI in FinTech",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/instructor-insights-1/the-role-of-ai-in-fintech/"
+    },
+    {
+      "title": "Writing a Chief Executive Memo",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/instructor-insights-1/writing-a-chief-executive-memo/"
+    },
+    {
+      "title": "Teaching Remotely",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/instructor-insights-1/teaching-remotely/"
+    },
+    {
+      "title": "Cultivating Professionalism",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/instructor-insights-1/cultivating-professionalism/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/assignments/"
+    },
+    {
+      "title": "Class 1: Intro & Key Technological Trends",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/intro-and-key-trends/"
+    },
+    {
+      "title": "Class 2: Artificial Intelligence and Machine Learning",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/ai-machine-learning/"
+    },
+    {
+      "title": "Class 3: Artificial Intelligence in Finance",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-3-artificial-intelligence-in-finance/"
+    },
+    {
+      "title": "Class 4: Open API & Marketing Channels",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-4-open-apis-marketing-channels/"
+    },
+    {
+      "title": "Class 5: Blockchain Technology & Cryptocurrencies",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-5-blockchain-technology-cryptocurrencies/"
+    },
+    {
+      "title": "Class 6: Payments",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-6-payments/"
+    },
+    {
+      "title": "Class 7: Credit & Lending",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-7-credit-lending/"
+    },
+    {
+      "title": "Class 8: Challenger Banks",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-8-challenger-banks/"
+    },
+    {
+      "title": "Class 9: Trading & Capital Markets",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-9-trading-capital-markets/"
+    },
+    {
+      "title": "Class 10: Insurance",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-10-insurance/"
+    },
+    {
+      "title": "Class 11: Coronavirus Crisis & Finance",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-11-coronavirus-crisis-finance/"
+    },
+    {
+      "title": "Class 12: Conclusion",
+      "url": "https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/pages/class-12-conclusion/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "FinTech: Shaping the Financial World",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

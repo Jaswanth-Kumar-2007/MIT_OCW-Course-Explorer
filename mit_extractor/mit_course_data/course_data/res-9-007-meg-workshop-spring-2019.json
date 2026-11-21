@@ -1,0 +1,75 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-9-007-meg-workshop-spring-2019/",
+  "final_url": "https://ocw.mit.edu/courses/res-9-007-meg-workshop-spring-2019/",
+  "extracted_at": "2026-11-21T23:08:06.377384+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Brain_and_Cognitive_Science"
+  ],
+  "course_information": {
+    "title": "MEG Workshop",
+    "course_number": "RES.9-007",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2019",
+    "level": "NA",
+    "description": "This series helps learners understand magnetoencephalography (MEG) signals through the lens of source estimation, decoding, and connectivity: principles, pitfalls, and perspectives. MEG methodological approaches have grown remarkably during the 50-year history of MEG. A breadth of source estimation tools can localize …Show more This series helps learners understand magnetoencephalography (MEG) signals through the lens of source estimation, decoding, and connectivity: principles, pitfalls, and perspectives. MEG methodological approaches have grown remarkably during the 50-year history of MEG. A breadth of source estimation tools can localize brain activity even in challenging situations. Pattern analysis of brain activity can perform feats of mind reading by revealing what a person is seeing, perceiving, attending to, or remembering. Functional connectivity approaches can assess the role of large-scale brain networks in cognitive function. The aim of this workshop is to deconstruct these tools, overview the challenges and limitations, and demonstrate MEG data analysis procedures to a novice researcher. This workshop was sponsored by the Center for Brains, Minds, and Machines (CBMM), a multi-institutional NSF Science and Technology Center headquartered at MIT that is dedicated to the study of intelligence—how the brain produces intelligent behavior and how we may be able to replicate intelligence in machines. Show less",
+    "instructors": [
+      "Matti Hämäläinen",
+      "Dimitrios Pantazis",
+      "Dr. David Gow"
+    ],
+    "departments": [
+      "Brain_and_Cognitive_Science",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Biomedical Signal and Image Processing",
+      "Medical Imaging",
+      "Science",
+      "Cognitive Science"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Workshop Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Workshop Content"
+      }
+    ],
+    "links": [
+      {
+        "title": "Workshop Content",
+        "url": "https://ocw.mit.edu/courses/res-9-007-meg-workshop-spring-2019/pages/workshop-content/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Workshop Content",
+      "url": "https://ocw.mit.edu/courses/res-9-007-meg-workshop-spring-2019/pages/workshop-content/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "MEG Workshop",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

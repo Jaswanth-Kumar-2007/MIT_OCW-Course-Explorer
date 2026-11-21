@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-304j-site-and-infrastructure-systems-planning-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/11-304j-site-and-infrastructure-systems-planning-spring-2009/",
+  "extracted_at": "2026-11-21T17:45:18.099072+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Site and Infrastructure Systems Planning",
+    "course_number": "11.304J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Graduate",
+    "description": "This course is a client-based land analysis and site planning project. The primary focus of the course changes from year to year. This year the focus is on Japan’s New Towns. Students will review land inventory, analysis, and planning of sites and the infrastructure systems that serve them. They will also examine …Show more This course is a client-based land analysis and site planning project. The primary focus of the course changes from year to year. This year the focus is on Japan’s New Towns. Students will review land inventory, analysis, and planning of sites and the infrastructure systems that serve them. They will also examine spatial organization of uses, parcelization, design of roadways, grading, utility systems, stormwater runoff, parking, traffic and off-site impacts, as well as landscaping. Lectures will cover analytical techniques and examples of good site-planning practice. Requirements include a series of assignments and a client-based project. Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Engineering",
+      "Civil Engineering",
+      "Fine Arts",
+      "Architecture",
+      "Environmental Design",
+      "Social Science",
+      "Urban Studies",
+      "Housing Development",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Projects with Examples Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-304j-site-and-infrastructure-systems-planning-spring-2009/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-304j-site-and-infrastructure-systems-planning-spring-2009/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-304j-site-and-infrastructure-systems-planning-spring-2009/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/11-304j-site-and-infrastructure-systems-planning-spring-2009/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/11-304j-site-and-infrastructure-systems-planning-spring-2009/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-304j-site-and-infrastructure-systems-planning-spring-2009/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-304j-site-and-infrastructure-systems-planning-spring-2009/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-304j-site-and-infrastructure-systems-planning-spring-2009/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/11-304j-site-and-infrastructure-systems-planning-spring-2009/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/11-304j-site-and-infrastructure-systems-planning-spring-2009/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Site and Infrastructure Systems Planning",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

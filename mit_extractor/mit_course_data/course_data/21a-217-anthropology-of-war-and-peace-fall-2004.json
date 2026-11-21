@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21a-217-anthropology-of-war-and-peace-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/21a-217-anthropology-of-war-and-peace-fall-2004/",
+  "extracted_at": "2026-11-21T19:10:07.196032+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology"
+  ],
+  "course_information": {
+    "title": "Anthropology of War and Peace",
+    "course_number": "21A.217",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "This class has been reorganized to focus primarily on the War in Iraq. As in previous years, the class still examines war in cross-cultural perspective, asking whether war is intrinsic to human nature, what causes war, how particular cultural experiences of war differ, and how war has affected American culture.",
+    "instructors": [],
+    "departments": [
+      "Anthropology"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "Military History",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Public Administration",
+      "Military Studies"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Lecture Notes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21a-217-anthropology-of-war-and-peace-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21a-217-anthropology-of-war-and-peace-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21a-217-anthropology-of-war-and-peace-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/21a-217-anthropology-of-war-and-peace-fall-2004/pages/lecture-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21a-217-anthropology-of-war-and-peace-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21a-217-anthropology-of-war-and-peace-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21a-217-anthropology-of-war-and-peace-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/21a-217-anthropology-of-war-and-peace-fall-2004/pages/lecture-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Anthropology of War and Peace",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-787j-tissue-engineering-and-organ-regeneration-fall-2024/",
+  "final_url": "https://ocw.mit.edu/courses/2-787j-tissue-engineering-and-organ-regeneration-fall-2024/",
+  "extracted_at": "2026-11-21T19:03:45.776073+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Tissue Engineering and Organ Regeneration",
+    "course_number": "2.787J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2024",
+    "level": "Graduate",
+    "description": "This course presents the fundamentals of tissue engineering (TE) and organ regeneration (OR). Emphasis is on clinical translation and the development of workable medical devices. Topics include factors that prevent the spontaneous regeneration of tissues/organs in the adult (following traumatic injury, surgical …Show more This course presents the fundamentals of tissue engineering (TE) and organ regeneration (OR). Emphasis is on clinical translation and the development of workable medical devices. Topics include factors that prevent the spontaneous regeneration of tissues/organs in the adult (following traumatic injury, surgical excision, disease, and aging), and the cellular and molecular mechanisms that can identify the agents to employ therapeutically to enable induced regeneration. A principal focus is the assessment of the criteria that need to be met by biomaterials to deliver these agents and to fill defects. The course presents the principles underlying strategies for employing select biomaterial scaffolds, exogenous cells, and soluble regulators for the formation of tissue in vitro (TE) and regeneration of tissues/organs in vivo (regenerative medicine / OR). The course describes the methodologies for producing biomaterial scaffolds to accommodate the infiltration of endogenous cells (e.g., for the treatment of stroke) and for delivering cells and regulatory molecules (e.g., for the treatment of blindness). Examples of clinical successes and failures of regenerative devices are analyzed as case studies.Show less",
+    "instructors": [
+      "Prof. Myron Spector",
+      "Prof. Ioannis Yannas"
+    ],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Mechanical_ENgineering",
+      "Mechanical Engineering",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Biomaterials",
+      "Biomechanics",
+      "Cell and Tissue Engineering",
+      "Materials Science and Engineering",
+      "Mechanical Engineering",
+      "Health and Medicine",
+      "Anatomy and Physiology",
+      "Science",
+      "Biology",
+      "Biophysics",
+      "Cell Biology",
+      "Developmental Biology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Lecture Videos Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Videos | Lecture Notes and Readings | Supplementary Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-787j-tissue-engineering-and-organ-regeneration-fall-2024/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/2-787j-tissue-engineering-and-organ-regeneration-fall-2024/pages/lecture-videos/"
+      },
+      {
+        "title": "Lecture Notes and Readings",
+        "url": "https://ocw.mit.edu/courses/2-787j-tissue-engineering-and-organ-regeneration-fall-2024/pages/lecture-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-787j-tissue-engineering-and-organ-regeneration-fall-2024/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/2-787j-tissue-engineering-and-organ-regeneration-fall-2024/pages/lecture-videos/"
+    },
+    {
+      "title": "Lecture Notes and Readings",
+      "url": "https://ocw.mit.edu/courses/2-787j-tissue-engineering-and-organ-regeneration-fall-2024/pages/lecture-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Tissue Engineering and Organ Regeneration",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

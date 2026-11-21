@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-021-musculoskeletal-pathophysiology-january-iap-2006/",
+  "final_url": "https://ocw.mit.edu/courses/hst-021-musculoskeletal-pathophysiology-january-iap-2006/",
+  "extracted_at": "2026-11-21T22:48:50.171476+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Musculoskeletal Pathophysiology",
+    "course_number": "HST.021",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This course covers the growth, development and structure of normal bone and joints, the biomechanics of bone connective tissues, and their response to stress, calcium and phosphate homeostasis. Additional topics include regulation by parathyroid hormone and vitamin D, the pathogenesis of metabolic bone diseases and …Show more This course covers the growth, development and structure of normal bone and joints, the biomechanics of bone connective tissues, and their response to stress, calcium and phosphate homeostasis. Additional topics include regulation by parathyroid hormone and vitamin D, the pathogenesis of metabolic bone diseases and diseases of connective tissues, joints and muscle with consideration of possible mechanisms and underlying metabolic derangements.Show less",
+    "instructors": [],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Biomechanics",
+      "Health and Medicine",
+      "Anatomy and Physiology",
+      "Pathology and Pathophysiology"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Exams | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/hst-021-musculoskeletal-pathophysiology-january-iap-2006/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/hst-021-musculoskeletal-pathophysiology-january-iap-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/hst-021-musculoskeletal-pathophysiology-january-iap-2006/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/hst-021-musculoskeletal-pathophysiology-january-iap-2006/pages/exams/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/hst-021-musculoskeletal-pathophysiology-january-iap-2006/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/hst-021-musculoskeletal-pathophysiology-january-iap-2006/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/hst-021-musculoskeletal-pathophysiology-january-iap-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/hst-021-musculoskeletal-pathophysiology-january-iap-2006/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/hst-021-musculoskeletal-pathophysiology-january-iap-2006/pages/exams/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/hst-021-musculoskeletal-pathophysiology-january-iap-2006/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Musculoskeletal Pathophysiology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

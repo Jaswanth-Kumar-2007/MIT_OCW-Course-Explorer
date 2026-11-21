@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/20-102-macroepidemiology-be-102-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/20-102-macroepidemiology-be-102-spring-2005/",
+  "extracted_at": "2026-11-21T19:06:03.525819+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Biological_Engineering"
+  ],
+  "course_information": {
+    "title": "Macroepidemiology (BE.102)",
+    "course_number": "20.102",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course presents a challenging multi-dimensional perspective on the causes of human disease and mortality. The course focuses on analyses of major causes of mortality in the US since 1900: cancer, cardiovascular and cerebrovascular diseases, diabetes, and infectious diseases. Students create analytical models to …Show more This course presents a challenging multi-dimensional perspective on the causes of human disease and mortality. The course focuses on analyses of major causes of mortality in the US since 1900: cancer, cardiovascular and cerebrovascular diseases, diabetes, and infectious diseases. Students create analytical models to derive estimates for historically variant population risk factors and physiological rate parameters, and conduct analyses of familial data to separately estimate inherited and environmental risks. The course evaluates the basic population genetics of dominant, recessive and non-deleterious inherited risk factors.Show less",
+    "instructors": [],
+    "departments": [
+      "Biological_Engineering",
+      "Biological Engineering"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Epidemiology",
+      "Public Health",
+      "Social Medicine",
+      "Science",
+      "Biology",
+      "Genetics"
+    ],
+    "learning_resource_types": [
+      "Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/20-102-macroepidemiology-be-102-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/20-102-macroepidemiology-be-102-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/20-102-macroepidemiology-be-102-spring-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/20-102-macroepidemiology-be-102-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/20-102-macroepidemiology-be-102-spring-2005/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/20-102-macroepidemiology-be-102-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/20-102-macroepidemiology-be-102-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/20-102-macroepidemiology-be-102-spring-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/20-102-macroepidemiology-be-102-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/20-102-macroepidemiology-be-102-spring-2005/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Macroepidemiology (BE.102)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

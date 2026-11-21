@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-hs-003-chemlab-boot-camp/",
+  "final_url": "https://ocw.mit.edu/courses/res-hs-003-chemlab-boot-camp/",
+  "extracted_at": "2026-11-21T23:09:00.856741+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "CHemistry"
+  ],
+  "course_information": {
+    "title": "ChemLab Boot Camp",
+    "course_number": "RES.HS-003",
+    "cross_listed_numbers": [],
+    "semester": "NA",
+    "year": "NA",
+    "level": "NA",
+    "description": "Each year, groups of MIT freshmen are introduced to MIT’s laboratory environment through a four-week intensive January course called 5.301 Chemistry Lab Techniques. The stakes are high—students who pass the class are guaranteed a job in an MIT research lab. OpenCourseWare documented the experience of 14 students …Show more Each year, groups of MIT freshmen are introduced to MIT’s laboratory environment through a four-week intensive January course called 5.301 Chemistry Lab Techniques. The stakes are high—students who pass the class are guaranteed a job in an MIT research lab. OpenCourseWare documented the experience of 14 students who took this course in January 2012. Follow their journey over 11 episodes and watch as they struggled with, but ultimately mastered, the techniques needed to be successful in an MIT chemistry lab. WARNING NOTICE The experiments described in these materials are potentially hazardous. Among other things, the experiments should include the following safety measures: a high level of safety training, special facilities and equipment, the use of proper personal protective equipment, and supervision by appropriate individuals. You bear the sole responsibility, liability, and risk for the implementation of such safety procedures and measures. MIT and Dow shall have no responsibility, liability, or risk for the content or implementation of any of the material presented. Legal Notice Show less",
+    "instructors": [],
+    "departments": [
+      "CHemistry",
+      "Chemistry"
+    ],
+    "topics": [
+      "Science",
+      "Chemistry"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Episodes | Related Resources | Credits"
+      }
+    ],
+    "links": [
+      {
+        "title": "Episodes",
+        "url": "https://ocw.mit.edu/courses/res-hs-003-chemlab-boot-camp/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/res-hs-003-chemlab-boot-camp/pages/related-resources/"
+      },
+      {
+        "title": "Credits",
+        "url": "https://ocw.mit.edu/courses/res-hs-003-chemlab-boot-camp/pages/credits/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Episodes",
+      "url": "https://ocw.mit.edu/courses/res-hs-003-chemlab-boot-camp/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/res-hs-003-chemlab-boot-camp/pages/related-resources/"
+    },
+    {
+      "title": "Credits",
+      "url": "https://ocw.mit.edu/courses/res-hs-003-chemlab-boot-camp/pages/credits/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "ChemLab Boot Camp",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

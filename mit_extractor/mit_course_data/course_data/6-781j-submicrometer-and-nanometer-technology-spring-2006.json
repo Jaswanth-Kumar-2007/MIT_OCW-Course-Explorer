@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-781j-submicrometer-and-nanometer-technology-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/6-781j-submicrometer-and-nanometer-technology-spring-2006/",
+  "extracted_at": "2026-11-21T21:37:11.985795+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Submicrometer and Nanometer Technology",
+    "course_number": "6.781J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This course surveys techniques to fabricate and analyze submicron and nanometer structures, with applications. Optical and electron microscopy is reviewed. Additional topics that are covered include: surface characterization, preparation, and measurement techniques, resist technology, optical projection, …Show more This course surveys techniques to fabricate and analyze submicron and nanometer structures, with applications. Optical and electron microscopy is reviewed. Additional topics that are covered include: surface characterization, preparation, and measurement techniques, resist technology, optical projection, interferometric, X-ray, ion, and electron lithography; Aqueous, ion, and plasma etching techniques; lift-off and electroplating; and ion implantation. Applications in microelectronics, microphotonics, information storage, and nanotechnology will also be explored. Acknowledgements The Instructors would like to thank Bob Barsotti, Bryan Cord, and Ben Wunsch for their work on the Atomic Force Microscope video. They would also like to thank Bryan Cord for creating each video. Show less",
+    "instructors": [
+      "Prof. George Barbastathis",
+      "Prof. Henry Smith",
+      "Prof. Karl Berggren"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Mechanical_ENgineering",
+      "Electrical Engineering and Computer Science",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Microtechnology",
+      "Nanotechnology"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Videos"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-781j-submicrometer-and-nanometer-technology-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/6-781j-submicrometer-and-nanometer-technology-spring-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-781j-submicrometer-and-nanometer-technology-spring-2006/pages/assignments/"
+      },
+      {
+        "title": "Videos",
+        "url": "https://ocw.mit.edu/courses/6-781j-submicrometer-and-nanometer-technology-spring-2006/pages/videos/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-781j-submicrometer-and-nanometer-technology-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/6-781j-submicrometer-and-nanometer-technology-spring-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-781j-submicrometer-and-nanometer-technology-spring-2006/pages/assignments/"
+    },
+    {
+      "title": "Videos",
+      "url": "https://ocw.mit.edu/courses/6-781j-submicrometer-and-nanometer-technology-spring-2006/pages/videos/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Submicrometer and Nanometer Technology",
+    "Course Description",
+    "Acknowledgements",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

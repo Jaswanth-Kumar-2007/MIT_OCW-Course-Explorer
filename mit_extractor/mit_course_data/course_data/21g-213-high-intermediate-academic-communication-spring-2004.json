@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21g-213-high-intermediate-academic-communication-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/21g-213-high-intermediate-academic-communication-spring-2004/",
+  "extracted_at": "2026-11-21T19:23:21.543707+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "High-Intermediate Academic Communication",
+    "course_number": "21G.213",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "The goal of this course is to review grammar and develop vocabulary building strategies to refine oral and written expression. Speaking and writing assignments are designed to expand communicative competence. Assignments are based on models and materials drawn from contemporary media (newspapers and magazines, …Show more The goal of this course is to review grammar and develop vocabulary building strategies to refine oral and written expression. Speaking and writing assignments are designed to expand communicative competence. Assignments are based on models and materials drawn from contemporary media (newspapers and magazines, television, Web). The models, materials, topics and assignments vary from semester to semester.Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Humanities",
+      "Literature",
+      "Academic Writing",
+      "Social Science",
+      "Communication"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21g-213-high-intermediate-academic-communication-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21g-213-high-intermediate-academic-communication-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21g-213-high-intermediate-academic-communication-spring-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21g-213-high-intermediate-academic-communication-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21g-213-high-intermediate-academic-communication-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21g-213-high-intermediate-academic-communication-spring-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "High-Intermediate Academic Communication",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

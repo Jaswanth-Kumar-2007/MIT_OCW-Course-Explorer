@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/esd-60-lean-six-sigma-processes-summer-2004/",
+  "final_url": "https://ocw.mit.edu/courses/esd-60-lean-six-sigma-processes-summer-2004/",
+  "extracted_at": "2026-11-21T22:46:49.953053+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Engineering_System_and_Divison"
+  ],
+  "course_information": {
+    "title": "Lean/Six Sigma Processes",
+    "course_number": "ESD.60",
+    "cross_listed_numbers": [],
+    "semester": "Summer",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "Students of this course will develop a broad understanding of Lean/Six Sigma principles and practices, build capability to implement Lean/Six Sigma initiatives in manufacturing operations, and learn to operate with awareness of Lean/Six Sigma at the enterprise level. All course materials are organized around a common …Show more Students of this course will develop a broad understanding of Lean/Six Sigma principles and practices, build capability to implement Lean/Six Sigma initiatives in manufacturing operations, and learn to operate with awareness of Lean/Six Sigma at the enterprise level. All course materials are organized around a common “single-point lesson” (SPL) format, with some of the SPLs provided by the instructor and guests and with some developed and delivered by student teams.Show less",
+    "instructors": [],
+    "departments": [
+      "Engineering_System_and_Divison",
+      "Engineering Systems Division"
+    ],
+    "topics": [
+      "Business",
+      "Operations Management",
+      "Project Management",
+      "Engineering",
+      "Systems Engineering",
+      "Systems Optimization"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/esd-60-lean-six-sigma-processes-summer-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/esd-60-lean-six-sigma-processes-summer-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/esd-60-lean-six-sigma-processes-summer-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/esd-60-lean-six-sigma-processes-summer-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/esd-60-lean-six-sigma-processes-summer-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/esd-60-lean-six-sigma-processes-summer-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/esd-60-lean-six-sigma-processes-summer-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/esd-60-lean-six-sigma-processes-summer-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Lean/Six Sigma Processes",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

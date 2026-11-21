@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/mas-111-introduction-to-doing-research-in-media-arts-and-sciences-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/mas-111-introduction-to-doing-research-in-media-arts-and-sciences-spring-2011/",
+  "extracted_at": "2026-11-21T23:00:24.461038+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Media_Arts_and_Sciences"
+  ],
+  "course_information": {
+    "title": "Introduction to Doing Research in Media Arts and Sciences",
+    "course_number": "MAS.111",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "This course is intended for students pursuing research projects at the Media Laboratory. Topics include Media Lab research areas, documenting research progress, ethical issues in research; patents, copyrights, intellectual property, and giving oral, written, and online presentations of results. A final oral …Show more This course is intended for students pursuing research projects at the Media Laboratory. Topics include Media Lab research areas, documenting research progress, ethical issues in research; patents, copyrights, intellectual property, and giving oral, written, and online presentations of results. A final oral presentation is required. Enrollment limited with preference given to students in the Media Arts and Sciences freshman program.Show less",
+    "instructors": [],
+    "departments": [
+      "Media_Arts_and_Sciences",
+      "Media Arts and Sciences"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Digital Media"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/mas-111-introduction-to-doing-research-in-media-arts-and-sciences-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/mas-111-introduction-to-doing-research-in-media-arts-and-sciences-spring-2011/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/mas-111-introduction-to-doing-research-in-media-arts-and-sciences-spring-2011/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/mas-111-introduction-to-doing-research-in-media-arts-and-sciences-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/mas-111-introduction-to-doing-research-in-media-arts-and-sciences-spring-2011/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/mas-111-introduction-to-doing-research-in-media-arts-and-sciences-spring-2011/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Doing Research in Media Arts and Sciences",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

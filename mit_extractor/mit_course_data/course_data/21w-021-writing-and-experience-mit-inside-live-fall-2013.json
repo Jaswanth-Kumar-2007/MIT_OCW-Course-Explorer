@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21w-021-writing-and-experience-mit-inside-live-fall-2013/",
+  "final_url": "https://ocw.mit.edu/courses/21w-021-writing-and-experience-mit-inside-live-fall-2013/",
+  "extracted_at": "2026-11-21T20:09:21.172356+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Writing and Experience: MIT: Inside, Live",
+    "course_number": "21W.021",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "During this seminar, students will chronicle their MIT experiences and investigate MIT history and culture. Visits to the MIT archives and museum, along with relevant readings, will supplement students’ experiences as source material for discussion and writing.",
+    "instructors": [],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Humanities",
+      "Literature",
+      "Creative Writing"
+    ],
+    "learning_resource_types": [
+      "Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Calendar and Homework | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21w-021-writing-and-experience-mit-inside-live-fall-2013/pages/syllabus/"
+      },
+      {
+        "title": "Calendar and Homework",
+        "url": "https://ocw.mit.edu/courses/21w-021-writing-and-experience-mit-inside-live-fall-2013/pages/calendar-and-homework/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21w-021-writing-and-experience-mit-inside-live-fall-2013/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/21w-021-writing-and-experience-mit-inside-live-fall-2013/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21w-021-writing-and-experience-mit-inside-live-fall-2013/pages/syllabus/"
+    },
+    {
+      "title": "Calendar and Homework",
+      "url": "https://ocw.mit.edu/courses/21w-021-writing-and-experience-mit-inside-live-fall-2013/pages/calendar-and-homework/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21w-021-writing-and-experience-mit-inside-live-fall-2013/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/21w-021-writing-and-experience-mit-inside-live-fall-2013/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Writing and Experience: MIT: Inside, Live",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

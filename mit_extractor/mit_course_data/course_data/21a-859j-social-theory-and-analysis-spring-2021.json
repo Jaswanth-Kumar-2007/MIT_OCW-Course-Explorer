@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/",
+  "final_url": "https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/",
+  "extracted_at": "2026-11-21T19:15:27.618429+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology",
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Social Theory and Analysis",
+    "course_number": "21A.859J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2021",
+    "level": "Graduate",
+    "description": "This subject presents a survey of social theory from the 17th century to the present. It focuses on the historical contexts out of which theory arises, the utility and limitations of older theories for present conditions, and the creation of new theory out of contemporary circumstances.",
+    "instructors": [],
+    "departments": [
+      "Anthropology",
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "Intellectual History",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Ethnography",
+      "Economics",
+      "Political Economy",
+      "Sociology",
+      "Social Justice"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus and Calendar | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus and Calendar",
+        "url": "https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/readings/"
+      },
+      {
+        "title": "Additional Readings",
+        "url": "https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/readings/additional-readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus and Calendar",
+      "url": "https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/readings/"
+    },
+    {
+      "title": "Additional Readings",
+      "url": "https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/readings/additional-readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Social Theory and Analysis",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

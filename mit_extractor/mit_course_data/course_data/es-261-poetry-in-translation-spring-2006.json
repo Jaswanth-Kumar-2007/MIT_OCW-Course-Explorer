@@ -1,0 +1,80 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/es-261-poetry-in-translation-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/es-261-poetry-in-translation-spring-2006/",
+  "extracted_at": "2026-11-21T22:40:13.861914+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Experimental_Study_Group"
+  ],
+  "course_information": {
+    "title": "Poetry in Translation",
+    "course_number": "ES.261",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This seminar addresses the inherent challenges of translating poetry from different languages, cultures, and eras. Students do some translation of their own, though accommodations are made if a student lacks even a basic knowledge of any foreign language.",
+    "instructors": [
+      "David Custer",
+      "Alevtina Asarina"
+    ],
+    "departments": [
+      "Experimental_Study_Group",
+      "Experimental Study Group"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Comparative Literature",
+      "Criticism",
+      "International Literature",
+      "Poetry"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/es-261-poetry-in-translation-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/es-261-poetry-in-translation-spring-2006/pages/readings/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/es-261-poetry-in-translation-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/es-261-poetry-in-translation-spring-2006/pages/readings/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Poetry in Translation",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

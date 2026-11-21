@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/",
+  "final_url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/",
+  "extracted_at": "2026-11-21T21:28:46.030876+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Quantum Optical Communication",
+    "course_number": "6.453",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2016",
+    "level": "Graduate",
+    "description": "6.453 Quantum Optical Communication is one of a collection of MIT classes that deals with aspects of an emerging field known as quantum information science. This course covers Quantum Optics, Single-Mode and Two-Mode Quantum Systems, Multi-Mode Quantum Systems, Nonlinear Optics, and Quantum System Theory.",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Electrical Engineering",
+      "Digital Systems",
+      "Telecommunications",
+      "Science",
+      "Physics",
+      "Atomic, Molecular, Optical Physics",
+      "Quantum Mechanics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Lecture Slides | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/pages/readings-and-lecture-slides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/pages/readings-and-lecture-slides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/6-453-quantum-optical-communication-fall-2016/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Quantum Optical Communication",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-56j-noninvasive-imaging-in-biology-and-medicine-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/22-56j-noninvasive-imaging-in-biology-and-medicine-fall-2005/",
+  "extracted_at": "2026-11-21T20:21:59.733711+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Biological_Engineering",
+    "Brain_and_Cognitive_Science",
+    "Health_Sciences_and_Technology",
+    "Mechanical_ENgineering",
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Noninvasive Imaging in Biology and Medicine",
+    "course_number": "22.56J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "22.56J aims to give graduate students and advanced undergraduates background in the theory and application of noninvasive imaging methods to biology and medicine, with emphasis on neuroimaging. The course focuses on the modalities most frequently used in scientific research (X-ray CT, PET/SPECT, MRI, and optical …Show more 22.56J aims to give graduate students and advanced undergraduates background in the theory and application of noninvasive imaging methods to biology and medicine, with emphasis on neuroimaging. The course focuses on the modalities most frequently used in scientific research (X-ray CT, PET/SPECT, MRI, and optical imaging), and includes discussion of molecular imaging approaches used in conjunction with these scanning methods. Lectures by the professor will be supplemented by in-class discussions of problems in research, and hands-on demonstrations of imaging systems.Show less",
+    "instructors": [],
+    "departments": [
+      "Biological_Engineering",
+      "Brain_and_Cognitive_Science",
+      "Health_Sciences_and_Technology",
+      "Mechanical_ENgineering",
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering",
+      "Mechanical Engineering",
+      "Biological Engineering",
+      "Health Sciences and Technology",
+      "Brain and Cognitive Sciences"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Biomedical Instrumentation",
+      "Biomedical Signal and Image Processing",
+      "Medical Imaging",
+      "Science",
+      "Physics",
+      "Nuclear Physics"
+    ],
+    "learning_resource_types": [
+      "Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-56j-noninvasive-imaging-in-biology-and-medicine-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/22-56j-noninvasive-imaging-in-biology-and-medicine-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/22-56j-noninvasive-imaging-in-biology-and-medicine-fall-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-56j-noninvasive-imaging-in-biology-and-medicine-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/22-56j-noninvasive-imaging-in-biology-and-medicine-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/22-56j-noninvasive-imaging-in-biology-and-medicine-fall-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Noninvasive Imaging in Biology and Medicine",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

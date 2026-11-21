@@ -1,0 +1,169 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/",
+  "extracted_at": "2026-11-21T18:07:32.327237+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Data, Models, and Decisions",
+    "course_number": "15.060",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Graduate",
+    "description": "This course is designed to introduce first-year Sloan MBA students to the fundamental techniques of using data. In particular, the course focuses on various ways of modeling, or thinking structurally about decision problems in order to make informed management decisions.",
+    "instructors": [
+      "Prof. Robert Freund",
+      "Prof. Cynthia Rudin",
+      "Juan Pablo Vielma Centeno"
+    ],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Management",
+      "Operations Management",
+      "Supply Chain Management",
+      "Engineering",
+      "Computer Science",
+      "Data Mining",
+      "Systems Engineering",
+      "Systems Optimization",
+      "Mathematics",
+      "Probability and Statistics"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Summaries | Assignments | Case Learning Modules"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/"
+      },
+      {
+        "title": "Factors Influencing the Design of the Course",
+        "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/factors-influencing-the-design-of-the-course/"
+      },
+      {
+        "title": "Different Audiences, Different Learning Goals",
+        "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/different-audiences-different-learning-goals/"
+      },
+      {
+        "title": "Offering a Menu of Ways to Learn",
+        "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/offering-a-menu-of-ways-to-learn/"
+      },
+      {
+        "title": "Using Case Learning Modules",
+        "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/using-case-studies/"
+      },
+      {
+        "title": "Developing Cases with Students",
+        "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/developing-case-studies-with-students/"
+      },
+      {
+        "title": "Collaborating and Iterating From Year to Year",
+        "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/collaborating-and-iterating-from-year-to-year/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/readings/"
+      },
+      {
+        "title": "Lecture Summaries",
+        "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/lecture-summaries/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/assignments/"
+      },
+      {
+        "title": "Case Learning Modules",
+        "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/case-learning-modules/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/"
+    },
+    {
+      "title": "Factors Influencing the Design of the Course",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/factors-influencing-the-design-of-the-course/"
+    },
+    {
+      "title": "Different Audiences, Different Learning Goals",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/different-audiences-different-learning-goals/"
+    },
+    {
+      "title": "Offering a Menu of Ways to Learn",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/offering-a-menu-of-ways-to-learn/"
+    },
+    {
+      "title": "Using Case Learning Modules",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/using-case-studies/"
+    },
+    {
+      "title": "Developing Cases with Students",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/developing-case-studies-with-students/"
+    },
+    {
+      "title": "Collaborating and Iterating From Year to Year",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/instructor-insights/collaborating-and-iterating-from-year-to-year/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/readings/"
+    },
+    {
+      "title": "Lecture Summaries",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/lecture-summaries/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/assignments/"
+    },
+    {
+      "title": "Case Learning Modules",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/pages/case-learning-modules/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Data, Models, and Decisions",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-68j-superconducting-magnets-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/22-68j-superconducting-magnets-spring-2003/",
+  "extracted_at": "2026-11-21T20:23:11.716396+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering",
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Superconducting Magnets",
+    "course_number": "22.68J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "This course focuses on one important engineering application of superconductors – the generation of large-scale and intense magnetic fields. It includes a review of electromagnetic theory; detailed treatment of magnet design and operational issues, including “usable” superconductors, field and stress …Show more This course focuses on one important engineering application of superconductors – the generation of large-scale and intense magnetic fields. It includes a review of electromagnetic theory; detailed treatment of magnet design and operational issues, including “usable” superconductors, field and stress analyses, magnet instabilities, ac losses and mechanical disturbances, quench and protection, experimental techniques, and cryogenics. The course also examines new high-temperature superconductors for magnets, as well as design and operational issues at high temperatures.Show less",
+    "instructors": [
+      "Dr. Joseph Minervini",
+      "Res. Prof. Yukikazu Iwasa"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Condensed Matter Physics",
+      "Electromagnetism",
+      "Quantum Mechanics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-68j-superconducting-magnets-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/22-68j-superconducting-magnets-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/22-68j-superconducting-magnets-spring-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/22-68j-superconducting-magnets-spring-2003/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-68j-superconducting-magnets-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/22-68j-superconducting-magnets-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/22-68j-superconducting-magnets-spring-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/22-68j-superconducting-magnets-spring-2003/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Superconducting Magnets",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

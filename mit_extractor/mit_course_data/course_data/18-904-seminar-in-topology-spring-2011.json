@@ -1,0 +1,149 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/",
+  "extracted_at": "2026-11-21T18:52:53.625876+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Seminar in Topology",
+    "course_number": "18.904",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "This course is a seminar in topology. The main mathematical goal is to learn about the fundamental group, homology and cohomology. The main non-mathematical goal is to obtain experience giving math talks.",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Topology and Geometry"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Problem Set Solutions Problem Sets Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lecture Summaries | Assignments | Final Paper | Teaching Notes"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/instructor-insights/"
+      },
+      {
+        "title": "Helping Students Learn to Present Mathematics",
+        "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/instructor-insights/present-mathematics/"
+      },
+      {
+        "title": "Helping Students Learn to Write Mathematics Papers",
+        "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/instructor-insights/write-mathematics-papers/"
+      },
+      {
+        "title": "Conveying Mathematical Content Through Student Lectures",
+        "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/instructor-insights/conveying-mathematical-content/"
+      },
+      {
+        "title": "Customizing a Prescribed Course Structure",
+        "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/instructor-insights/customizing/"
+      },
+      {
+        "title": "Adapting the Course in Response to Student Feedback",
+        "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/instructor-insights/student-feedback/"
+      },
+      {
+        "title": "Lecture Summaries",
+        "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/lecture-summaries/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/assignments/"
+      },
+      {
+        "title": "Final Paper",
+        "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/final-paper/"
+      },
+      {
+        "title": "Teaching Notes",
+        "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/teaching-notes/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/instructor-insights/"
+    },
+    {
+      "title": "Helping Students Learn to Present Mathematics",
+      "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/instructor-insights/present-mathematics/"
+    },
+    {
+      "title": "Helping Students Learn to Write Mathematics Papers",
+      "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/instructor-insights/write-mathematics-papers/"
+    },
+    {
+      "title": "Conveying Mathematical Content Through Student Lectures",
+      "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/instructor-insights/conveying-mathematical-content/"
+    },
+    {
+      "title": "Customizing a Prescribed Course Structure",
+      "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/instructor-insights/customizing/"
+    },
+    {
+      "title": "Adapting the Course in Response to Student Feedback",
+      "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/instructor-insights/student-feedback/"
+    },
+    {
+      "title": "Lecture Summaries",
+      "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/lecture-summaries/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/assignments/"
+    },
+    {
+      "title": "Final Paper",
+      "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/final-paper/"
+    },
+    {
+      "title": "Teaching Notes",
+      "url": "https://ocw.mit.edu/courses/18-904-seminar-in-topology-spring-2011/pages/teaching-notes/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Seminar in Topology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

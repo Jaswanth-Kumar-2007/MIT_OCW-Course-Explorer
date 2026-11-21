@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-hs-002-chemistry-behind-the-magic-chemical-demonstrations-for-the-classroom/",
+  "final_url": "https://ocw.mit.edu/courses/res-hs-002-chemistry-behind-the-magic-chemical-demonstrations-for-the-classroom/",
+  "extracted_at": "2026-11-21T23:08:58.089805+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "CHemistry"
+  ],
+  "course_information": {
+    "title": "Chemistry Behind the Magic: Chemical Demonstrations for the Classroom",
+    "course_number": "RES.HS-002",
+    "cross_listed_numbers": [],
+    "semester": "NA",
+    "year": "NA",
+    "level": "NA",
+    "description": "Chemistry Behind the Magic features videos of exciting live chemistry demonstrations. The videos are enhanced by explanations of the science behind the demonstration, in a fun and easy-to-understand format. This set of videos showcases exciting live chemistry demonstrations held at MIT. Through the magic of chemistry, …Show more Chemistry Behind the Magic features videos of exciting live chemistry demonstrations. The videos are enhanced by explanations of the science behind the demonstration, in a fun and easy-to-understand format. This set of videos showcases exciting live chemistry demonstrations held at MIT. Through the magic of chemistry, Dr. John Dolhun and Dr. Bassam Shakhashiri create things that steam, fizzle, and glow. Each video also provides a deeper look into the chemistry that makes it all possible. For teachers, we have provided supporting materials to help you understand and replicate the experiments in your own classrooms. These videos can be watched in any order. WARNING NOTICE The experiments described in these materials are potentially hazardous. Among other things, the experiments should include the following safety measures: a high level of safety training, special facilities and equipment, the use of proper personal protective equipment, and supervision by appropriate individuals. You bear the sole responsibility, liability, and risk for the implementation of such safety procedures and measures. MIT and Dow shall have no responsibility, liability, or risk for the content or implementation of any of the material presented. Legal Notice Show less",
+    "instructors": [
+      "Dr. John J. Dolhun",
+      "Bassam Shakhashiri"
+    ],
+    "departments": [
+      "CHemistry",
+      "Chemistry"
+    ],
+    "topics": [
+      "Science",
+      "Chemistry"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos Instructor Insights Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Demonstration Videos | Related Resources | Instructor Bios"
+      }
+    ],
+    "links": [
+      {
+        "title": "Demonstration Videos",
+        "url": "https://ocw.mit.edu/courses/res-hs-002-chemistry-behind-the-magic-chemical-demonstrations-for-the-classroom/video_galleries/demonstration-videos/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/res-hs-002-chemistry-behind-the-magic-chemical-demonstrations-for-the-classroom/pages/related-resources/"
+      },
+      {
+        "title": "Instructor Bios",
+        "url": "https://ocw.mit.edu/courses/res-hs-002-chemistry-behind-the-magic-chemical-demonstrations-for-the-classroom/pages/instructor-bios/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Demonstration Videos",
+      "url": "https://ocw.mit.edu/courses/res-hs-002-chemistry-behind-the-magic-chemical-demonstrations-for-the-classroom/video_galleries/demonstration-videos/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/res-hs-002-chemistry-behind-the-magic-chemical-demonstrations-for-the-classroom/pages/related-resources/"
+    },
+    {
+      "title": "Instructor Bios",
+      "url": "https://ocw.mit.edu/courses/res-hs-002-chemistry-behind-the-magic-chemical-demonstrations-for-the-classroom/pages/instructor-bios/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Chemistry Behind the Magic: Chemical Demonstrations for the Classroom",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

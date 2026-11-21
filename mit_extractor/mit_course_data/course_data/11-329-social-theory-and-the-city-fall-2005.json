@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-329-social-theory-and-the-city-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/11-329-social-theory-and-the-city-fall-2005/",
+  "extracted_at": "2026-11-21T17:46:31.301129+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Social Theory and the City",
+    "course_number": "11.329",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "This course explores how social theories of urban life can be related to the city’s architecture and spaces. It is grounded in classic or foundational writings about the city addressing such topics as the public realm and public space, impersonality, crowds and density, surveillance and civility, imprinting time …Show more This course explores how social theories of urban life can be related to the city’s architecture and spaces. It is grounded in classic or foundational writings about the city addressing such topics as the public realm and public space, impersonality, crowds and density, surveillance and civility, imprinting time on space, spatial justice, and the segregation of difference. The aim of the course is to generate new ideas about the city by connecting the social and the physical, using Boston as a visual laboratory. Students are required to present a term paper mediating what is read with what has been observed.Show less",
+    "instructors": [],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Social Science",
+      "Anthropology",
+      "Social Anthropology",
+      "Sociology",
+      "Urban Studies"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-329-social-theory-and-the-city-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-329-social-theory-and-the-city-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/11-329-social-theory-and-the-city-fall-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-329-social-theory-and-the-city-fall-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-329-social-theory-and-the-city-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-329-social-theory-and-the-city-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/11-329-social-theory-and-the-city-fall-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-329-social-theory-and-the-city-fall-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Social Theory and the City",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

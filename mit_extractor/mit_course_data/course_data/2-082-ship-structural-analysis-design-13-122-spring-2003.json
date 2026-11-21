@@ -1,0 +1,115 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/",
+  "extracted_at": "2026-11-21T18:58:36.218043+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Ship Structural Analysis & Design (13.122)",
+    "course_number": "2.082",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "This course is intended for first year graduate students and advanced undergraduates with an interest in design of ships or offshore structures. It requires a sufficient background in structural mechanics. Computer applications are utilized, with emphasis on the theory underlying the analysis. Hydrostatic loading, …Show more This course is intended for first year graduate students and advanced undergraduates with an interest in design of ships or offshore structures. It requires a sufficient background in structural mechanics. Computer applications are utilized, with emphasis on the theory underlying the analysis. Hydrostatic loading, shear load and bending moment, and resulting primary hull primary stresses will be developed. Topics will include; ship structural design concepts, effect of superstructures and dissimilar materials on primary strength, transverse shear stresses in the hull girder, and torsional strength among others. Failure mechanisms and design limit states will be developed for plate bending, column and panel buckling, panel ultimate strength, and plastic analysis. Matrix stiffness, grillage, and finite element analysis will be introduced. Design of a ship structure will be analyzed by “hand” with desktop computer tools and a final design project using current applications for structural design of a section will be accomplished. This course was originally offered in Course 13 (Department of Ocean Engineering) as 13.122. In 2005, ocean engineering subjects became part of Course 2 (Department of Mechanical Engineering), and this course was renumbered 2.082. Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Structural Mechanics",
+      "Civil Engineering",
+      "Structural Engineering",
+      "Ocean Engineering",
+      "Ocean Structures"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Projects | Study Materials | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/projects/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/study-materials/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/projects/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/study-materials/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/2-082-ship-structural-analysis-design-13-122-spring-2003/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Ship Structural Analysis & Design (13.122)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

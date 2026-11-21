@@ -1,0 +1,152 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/",
+  "final_url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/",
+  "extracted_at": "2026-11-21T18:01:32.438596+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "Microeconomic Theory and Public Policy",
+    "course_number": "14.03",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2025",
+    "level": "Undergraduate, Graduate",
+    "description": "14.03/003 is a fast-paced, interactive introduction to modern applied economics as it is lived, breathed, and practiced by academic researchers and policy analysts. You will master core tools of applied theory while learning how to frame and test causal relationships using research design, experimentation, and data …Show more 14.03/003 is a fast-paced, interactive introduction to modern applied economics as it is lived, breathed, and practiced by academic researchers and policy analysts. You will master core tools of applied theory while learning how to frame and test causal relationships using research design, experimentation, and data analysis. In class and in the problem sets, you will read and we will discuss classic and contemporary research studies that put these pieces together.Show less",
+    "instructors": [],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "Microeconomics",
+      "Public Administration",
+      "Public Policy"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Problem Set Solutions Problem Sets Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lecture Slides | Problem Sets | Exams | Readings | Class Polls (Plickers)"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/instructor-insights/"
+      },
+      {
+        "title": "Learning to Think Like an Economist",
+        "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/learning-to-think-like-an-economist/"
+      },
+      {
+        "title": "Offering Multiple Tools for Mastery",
+        "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/offering-multiple-tools-for-mastery/"
+      },
+      {
+        "title": "Common Misconceptions About Economics",
+        "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/common-misconceptions-about-economics/"
+      },
+      {
+        "title": "A Roundabout Path to Labor Economics",
+        "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/a-roundabout-path-to-labor-economics/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/lists/lecture-slides/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/lists/problem-sets/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/lists/exams/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/readings/"
+      },
+      {
+        "title": "Class Polls (Plickers)",
+        "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/lists/plicker-questions/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/instructor-insights/"
+    },
+    {
+      "title": "Learning to Think Like an Economist",
+      "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/learning-to-think-like-an-economist/"
+    },
+    {
+      "title": "Offering Multiple Tools for Mastery",
+      "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/offering-multiple-tools-for-mastery/"
+    },
+    {
+      "title": "Common Misconceptions About Economics",
+      "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/common-misconceptions-about-economics/"
+    },
+    {
+      "title": "A Roundabout Path to Labor Economics",
+      "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/a-roundabout-path-to-labor-economics/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/lists/lecture-slides/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/lists/problem-sets/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/lists/exams/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/pages/readings/"
+    },
+    {
+      "title": "Class Polls (Plickers)",
+      "url": "https://ocw.mit.edu/courses/14-03-microeconomic-theory-and-public-policy-fall-2025/lists/plicker-questions/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Microeconomic Theory and Public Policy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

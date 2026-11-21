@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-357-south-asian-migrations-spring-2018/",
+  "final_url": "https://ocw.mit.edu/courses/21h-357-south-asian-migrations-spring-2018/",
+  "extracted_at": "2026-11-21T19:35:05.266997+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "South Asian Migrations",
+    "course_number": "21H.357",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2018",
+    "level": "Undergraduate",
+    "description": "This course provides a global history of South Asians and introduces students to the cultural, social, economic, and political experiences of immigrants who traveled across the world. It studies how and why South Asians, who have migrated to America, Europe, Africa, the Caribbean and the Middle East, are considered a …Show more This course provides a global history of South Asians and introduces students to the cultural, social, economic, and political experiences of immigrants who traveled across the world. It studies how and why South Asians, who have migrated to America, Europe, Africa, the Caribbean and the Middle East, are considered a model minority in some countries and unwanted strangers in others. Through literature, memoirs, films, music, and historical writing, it follows South Asian migrants as they discovered the world beyond India, Pakistan, and Bangladesh.Show less",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "American History",
+      "Asian History",
+      "Modern History",
+      "World History"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Videos | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-357-south-asian-migrations-spring-2018/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Videos",
+        "url": "https://ocw.mit.edu/courses/21h-357-south-asian-migrations-spring-2018/pages/readings-and-videos/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-357-south-asian-migrations-spring-2018/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-357-south-asian-migrations-spring-2018/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Videos",
+      "url": "https://ocw.mit.edu/courses/21h-357-south-asian-migrations-spring-2018/pages/readings-and-videos/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-357-south-asian-migrations-spring-2018/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "South Asian Migrations",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

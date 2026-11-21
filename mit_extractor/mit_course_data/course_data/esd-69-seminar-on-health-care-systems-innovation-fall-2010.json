@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/esd-69-seminar-on-health-care-systems-innovation-fall-2010/",
+  "final_url": "https://ocw.mit.edu/courses/esd-69-seminar-on-health-care-systems-innovation-fall-2010/",
+  "extracted_at": "2026-11-21T22:47:24.541267+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Engineering_System_and_Divison",
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Seminar on Health Care Systems Innovation",
+    "course_number": "ESD.69",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2010",
+    "level": "Graduate",
+    "description": "This seminar applies a systems perspective to understand health care delivery today, its stakeholders and problems as well as opportunities. Students are introduced to the ‘systems perspective’ that has been used successfully in other industries, and will address the introduction of new processes, …Show more This seminar applies a systems perspective to understand health care delivery today, its stakeholders and problems as well as opportunities. Students are introduced to the ‘systems perspective’ that has been used successfully in other industries, and will address the introduction of new processes, technologies and strategies to improve overall health outcomes. Students are assigned to teams to work on a semester‐long group project, in collaboration with staff of a nearby Boston hospital.Show less",
+    "instructors": [
+      "Stan Finkelstein, MD",
+      "Prof. Joseph Coughlin",
+      "Prof. Joel Moses"
+    ],
+    "departments": [
+      "Engineering_System_and_Divison",
+      "Health_Sciences_and_Technology",
+      "Engineering Systems Division",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Business",
+      "Health Care Management",
+      "Innovation",
+      "Engineering",
+      "Systems Engineering",
+      "Health and Medicine",
+      "Biomedical Enterprise"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lectures and Readings | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/esd-69-seminar-on-health-care-systems-innovation-fall-2010/pages/syllabus/"
+      },
+      {
+        "title": "Lectures and Readings",
+        "url": "https://ocw.mit.edu/courses/esd-69-seminar-on-health-care-systems-innovation-fall-2010/pages/lecture-slides-and-reading-assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/esd-69-seminar-on-health-care-systems-innovation-fall-2010/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/esd-69-seminar-on-health-care-systems-innovation-fall-2010/pages/syllabus/"
+    },
+    {
+      "title": "Lectures and Readings",
+      "url": "https://ocw.mit.edu/courses/esd-69-seminar-on-health-care-systems-innovation-fall-2010/pages/lecture-slides-and-reading-assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/esd-69-seminar-on-health-care-systems-innovation-fall-2010/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Seminar on Health Care Systems Innovation",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

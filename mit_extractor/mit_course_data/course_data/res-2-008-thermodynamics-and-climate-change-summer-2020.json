@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/",
+  "final_url": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/",
+  "extracted_at": "2026-11-21T23:05:03.898016+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Thermodynamics and Climate Change",
+    "course_number": "RES.2-008",
+    "cross_listed_numbers": [],
+    "semester": "Summer",
+    "year": "2022",
+    "level": "NA",
+    "description": "In this course you will learn the three laws of thermodynamics, explore concepts like entropy and enthalpy, and investigate the causes and effects of global warming from a thermodynamics perspective. We will also apply these concepts to learning about state-of-the-art energy conversion and storage technologies, for …Show more In this course you will learn the three laws of thermodynamics, explore concepts like entropy and enthalpy, and investigate the causes and effects of global warming from a thermodynamics perspective. We will also apply these concepts to learning about state-of-the-art energy conversion and storage technologies, for example heat pumps, hydrogen fuel cells, metal-air batteries, artificial photosynthesis, molten salt storage, and concentrated solar power. This course was offered as part of MITES Semester (formerly MOSTEC) in Summer 2022. MITES Semester is a 6-month online program for rising high-school seniors. The program offers students an opportunity to learn about diverse science and engineering fields, strengthen their academic STEM foundation, build 21st-century skills in networking, interviewing, collaboration and presentation delivery, prepare for college, and build a strong community of peers and mentors. MITES Semester is part of MIT Introduction to Technology, Engineering, and Science (MITES), which provides transformative experiences that bolster confidence, create lifelong community, and build an exciting, challenging foundation in STEM for highly motivated 7th–12th grade students from diverse and underrepresented backgrounds. Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Energy",
+      "Fuel Cells",
+      "Hydrogen and Alternatives",
+      "Technology",
+      "Science",
+      "Earth Science",
+      "Climate Studies",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Open Textbooks Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Open Textbook | Coding Labs | Problem Sets"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/pages/instructor-insights/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/resources/mitres-2-008su22_book/"
+      },
+      {
+        "title": "Coding Labs",
+        "url": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/pages/coding-labs/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/pages/problem-sets/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/pages/instructor-insights/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/resources/mitres-2-008su22_book/"
+    },
+    {
+      "title": "Coding Labs",
+      "url": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/pages/coding-labs/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/res-2-008-thermodynamics-and-climate-change-summer-2020/pages/problem-sets/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Thermodynamics and Climate Change",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

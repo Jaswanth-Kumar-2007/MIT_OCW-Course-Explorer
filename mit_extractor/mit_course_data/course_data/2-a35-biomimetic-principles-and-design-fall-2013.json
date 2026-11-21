@@ -1,0 +1,118 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/",
+  "final_url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/",
+  "extracted_at": "2026-11-21T19:05:37.354141+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Biomimetic Principles and Design",
+    "course_number": "2.A35",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "Biomimetics is based on the belief that nature, at least at times, is a good engineer. Biomimesis is the scientific method of learning new principles and processes based on systematic study, observation and experimentation with live animals and organisms. This Freshman Advising Seminar on the topic is a way for …Show more Biomimetics is based on the belief that nature, at least at times, is a good engineer. Biomimesis is the scientific method of learning new principles and processes based on systematic study, observation and experimentation with live animals and organisms. This Freshman Advising Seminar on the topic is a way for freshmen to explore some of MIT’s richness and learn more about what they may want to study in later years.Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering",
+      "Biomechanics",
+      "Mechanical Engineering",
+      "Fluid Mechanics",
+      "Mechanical Design",
+      "Ocean Engineering",
+      "Science",
+      "Biology",
+      "Biophysics"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Calendar and Readings | Biomimetic Principles | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/pages/instructor-insights/"
+      },
+      {
+        "title": "Calendar and Readings",
+        "url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/pages/calendar-and-readings/"
+      },
+      {
+        "title": "Biomimetic Principles",
+        "url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/pages/biomimetic-principles/"
+      },
+      {
+        "title": "Steps in the Biomimetic Method",
+        "url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/pages/biomimetic-principles/steps-in-the-biomimetic-method/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/pages/instructor-insights/"
+    },
+    {
+      "title": "Calendar and Readings",
+      "url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/pages/calendar-and-readings/"
+    },
+    {
+      "title": "Biomimetic Principles",
+      "url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/pages/biomimetic-principles/"
+    },
+    {
+      "title": "Steps in the Biomimetic Method",
+      "url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/pages/biomimetic-principles/steps-in-the-biomimetic-method/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-a35-biomimetic-principles-and-design-fall-2013/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Biomimetic Principles and Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

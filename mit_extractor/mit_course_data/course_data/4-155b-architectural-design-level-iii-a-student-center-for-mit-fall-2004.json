@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-155b-architectural-design-level-iii-a-student-center-for-mit-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/4-155b-architectural-design-level-iii-a-student-center-for-mit-fall-2004/",
+  "extracted_at": "2026-11-21T20:50:47.804203+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Architectural Design, Level III: A Student Center for MIT",
+    "course_number": "4.155B",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This studio will investigate the social, programmatic, tectonic and phenomenological performance and character of a student gathering place on the MIT campus. Whether it is simply for socializing or for more specific events, the student gathering place will serve as a refuge from the vigorous educational environment of …Show more This studio will investigate the social, programmatic, tectonic and phenomenological performance and character of a student gathering place on the MIT campus. Whether it is simply for socializing or for more specific events, the student gathering place will serve as a refuge from the vigorous educational environment of the Institute, and it will reinforce a critical sense of “place” through the almost logical organization of its program. The place will foster a casual discovery of “being”: a reflection upon the student’s own existence based upon participation in group events and an intellectual attitude toward acting. To create a space that inspires, rather than imposes: such a discovery is the foremost challenge of this studio.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Environmental Design"
+    ],
+    "learning_resource_types": [
+      "Design Assignments Image Gallery Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Projects | References"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-155b-architectural-design-level-iii-a-student-center-for-mit-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-155b-architectural-design-level-iii-a-student-center-for-mit-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-155b-architectural-design-level-iii-a-student-center-for-mit-fall-2004/pages/projects/"
+      },
+      {
+        "title": "References",
+        "url": "https://ocw.mit.edu/courses/4-155b-architectural-design-level-iii-a-student-center-for-mit-fall-2004/pages/references/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-155b-architectural-design-level-iii-a-student-center-for-mit-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-155b-architectural-design-level-iii-a-student-center-for-mit-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-155b-architectural-design-level-iii-a-student-center-for-mit-fall-2004/pages/projects/"
+    },
+    {
+      "title": "References",
+      "url": "https://ocw.mit.edu/courses/4-155b-architectural-design-level-iii-a-student-center-for-mit-fall-2004/pages/references/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Architectural Design, Level III: A Student Center for MIT",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

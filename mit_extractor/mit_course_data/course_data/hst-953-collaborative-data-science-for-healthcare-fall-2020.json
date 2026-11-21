@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-953-collaborative-data-science-for-healthcare-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/hst-953-collaborative-data-science-for-healthcare-fall-2020/",
+  "extracted_at": "2026-11-21T22:59:45.137064+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Collaborative Data Science for Healthcare",
+    "course_number": "HST.953",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "Graduate",
+    "description": "This course provides an introductory survey of data science tools in healthcare. It was created by members of MIT Critical Data, a global consortium consisting of healthcare practitioners, computer scientists, and engineers from academia, industry, and government, that seeks to place data and research at the front and …Show more This course provides an introductory survey of data science tools in healthcare. It was created by members of MIT Critical Data, a global consortium consisting of healthcare practitioners, computer scientists, and engineers from academia, industry, and government, that seeks to place data and research at the front and center of healthcare operations. The most daunting global health issues right now are the result of interconnected crises. In this course, we highlight the importance of a multidisciplinary approach to health data science. It is intended for front-line clinicians and public health practitioners, as well as computer scientists, engineers, and social scientists, whose goal is to understand health and disease better using digital data captured in the process of care. What you’ll learn: Principles of data science as applied to health Analysis of electronic health records Artificial intelligence and machine learning in healthcare This course is part of the Open Learning Library, which is free to use. You have the option to sign up and enroll in the course if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [
+      "Leo A. Celi",
+      "Dr. Louis Agha-Mir-Salim",
+      "Marie-Laure Charpignon"
+    ],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Business",
+      "Health Care Management",
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence",
+      "Data Mining",
+      "Health and Medicine",
+      "Public Health"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Collaborative Data Science for Healthcare",
+        "url": "https://ocw.mit.edu/courses/hst-953-collaborative-data-science-for-healthcare-fall-2020/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Collaborative Data Science for Healthcare",
+      "url": "https://ocw.mit.edu/courses/hst-953-collaborative-data-science-for-healthcare-fall-2020/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Collaborative Data Science for Healthcare",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-949-language-acquisition-i-fall-2020/",
+  "final_url": "https://ocw.mit.edu/courses/24-949-language-acquisition-i-fall-2020/",
+  "extracted_at": "2026-11-21T20:33:25.544921+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "Language Acquisition I",
+    "course_number": "24.949",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2020",
+    "level": "Graduate",
+    "description": "This course focuses on the process by which native speakers of a language acquire the ability to speak and understand that language. It covers some of the major results in the study of first-language acquisition, concentrating on morpho-syntax, semantics, and pragmatics. The findings primarily come from English, but …Show more This course focuses on the process by which native speakers of a language acquire the ability to speak and understand that language. It covers some of the major results in the study of first-language acquisition, concentrating on morpho-syntax, semantics, and pragmatics. The findings primarily come from English, but cross-linguistic differences in the phenomena of interest and corresponding differences in acquisition patterns are considered where appropriate. Of interest throughout is how these developmental data inform linguistic theory and/or learnability theory.Show less",
+    "instructors": [],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Linguistics and Philosophy"
+    ],
+    "topics": [
+      "Humanities",
+      "Linguistics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Slides | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-949-language-acquisition-i-fall-2020/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/24-949-language-acquisition-i-fall-2020/pages/readings/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/24-949-language-acquisition-i-fall-2020/pages/lecture-slides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/24-949-language-acquisition-i-fall-2020/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-949-language-acquisition-i-fall-2020/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/24-949-language-acquisition-i-fall-2020/pages/readings/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/24-949-language-acquisition-i-fall-2020/pages/lecture-slides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/24-949-language-acquisition-i-fall-2020/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Language Acquisition I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

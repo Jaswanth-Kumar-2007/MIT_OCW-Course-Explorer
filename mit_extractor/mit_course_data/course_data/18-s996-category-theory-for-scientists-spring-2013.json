@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/18-s996-category-theory-for-scientists-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/18-s996-category-theory-for-scientists-spring-2013/",
+  "extracted_at": "2026-11-21T18:54:51.666265+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "Category Theory for Scientists",
+    "course_number": "18.S996",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Graduate",
+    "description": "The goal of this class is to prove that category theory is a powerful language for understanding and formalizing common scientific models. The power of the language will be tested by its ability to penetrate into taken-for-granted ideas, either by exposing existing weaknesses or flaws in our understanding, or by …Show more The goal of this class is to prove that category theory is a powerful language for understanding and formalizing common scientific models. The power of the language will be tested by its ability to penetrate into taken-for-granted ideas, either by exposing existing weaknesses or flaws in our understanding, or by highlighting hidden commonalities across scientific fields.Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Mathematics",
+      "Discrete Mathematics",
+      "Mathematical Logic",
+      "Science"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Open Textbooks Projects with Examples Student Work"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings and Assignments | Open Textbook | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/18-s996-category-theory-for-scientists-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/18-s996-category-theory-for-scientists-spring-2013/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings and Assignments",
+        "url": "https://ocw.mit.edu/courses/18-s996-category-theory-for-scientists-spring-2013/pages/readings-and-assignments/"
+      },
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/18-s996-category-theory-for-scientists-spring-2013/pages/open-textbook/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/18-s996-category-theory-for-scientists-spring-2013/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/18-s996-category-theory-for-scientists-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/18-s996-category-theory-for-scientists-spring-2013/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings and Assignments",
+      "url": "https://ocw.mit.edu/courses/18-s996-category-theory-for-scientists-spring-2013/pages/readings-and-assignments/"
+    },
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/18-s996-category-theory-for-scientists-spring-2013/pages/open-textbook/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/18-s996-category-theory-for-scientists-spring-2013/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Category Theory for Scientists",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

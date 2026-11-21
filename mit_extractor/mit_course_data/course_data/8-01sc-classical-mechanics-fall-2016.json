@@ -1,0 +1,778 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+  "final_url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+  "extracted_at": "2026-11-21T22:07:52.043135+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Physics"
+  ],
+  "course_information": {
+    "title": "Classical Mechanics",
+    "course_number": "8.01SC",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "This first course in the physics curriculum introduces classical mechanics. Historically, a set of core concepts—space, time, mass, force, momentum, torque, and angular momentum—were introduced in classical mechanics in order to solve the most famous physics problem, the motion of the planets. The principles of …Show more This first course in the physics curriculum introduces classical mechanics. Historically, a set of core concepts—space, time, mass, force, momentum, torque, and angular momentum—were introduced in classical mechanics in order to solve the most famous physics problem, the motion of the planets. The principles of mechanics successfully described many other phenomena encountered in the world. Conservation laws involving energy, momentum and angular momentum provided a second parallel approach to solving many of the same problems. In this course, we will investigate both approaches: Force and conservation laws. Our goal is to develop a conceptual understanding of the core concepts, a familiarity with the experimental verification of our theoretical laws, and an ability to apply the theoretical framework to describe and predict the motions of bodies. Show less",
+    "instructors": [
+      "Prof. Deepto Chakrabarty",
+      "Dr. Peter Dourmashkin",
+      "Dr. Michelle Tomasik",
+      "Prof. Anna Frebel",
+      "Prof. Vladan Vuletic"
+    ],
+    "departments": [
+      "Physics"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Classical Mechanics"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Online Textbook | Readings | Assignments | Review: Vectors | Week 1: Kinematics | Week 2: Newton's Laws | Week 3: Circular Motion | Week 4: Drag Forces, Constraints and Continuous Systems | Week 5: Momentum and Impulse | Week 6: Continuous Mass Transfer | Week 7: Kinetic Energy and Work | Week 8: Potential Energy and Energy Conservation | Week 9: Collision Theory | Week 10: Rotational Motion | Week 11: Angular Momentum | Week 12: Rotations and Translation - Rolling"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/syllabus/"
+      },
+      {
+        "title": "About the Team",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/syllabus/about-the-team/"
+      },
+      {
+        "title": "Online Textbook",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/online-textbook/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/assignments/"
+      },
+      {
+        "title": "Review: Vectors",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/review-vectors/"
+      },
+      {
+        "title": "Lesson 0: Vectors [0.1 - 0.6]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/review-vectors/0-1-vectors-vs--scalars/"
+      },
+      {
+        "title": "Week 1: Kinematics",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/"
+      },
+      {
+        "title": "Week 1 Introduction",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/week-1-introduction/"
+      },
+      {
+        "title": "Lesson 1: 1D Kinematics - Position and Velocity [1.1-1.7]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/1-1-coordinate-systems-and-unit-vectors-in-1d-position-vector-in-1d/"
+      },
+      {
+        "title": "Lesson 2: 1D Kinematics - Acceleration [2.1-2.5]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/2-1-introduction-to-acceleration/"
+      },
+      {
+        "title": "Lesson 3: 2D Kinematics [3.1-3.5]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/3-1-coordinate-system-and-position-vector-in-2d/"
+      },
+      {
+        "title": "Week 1 Worked Examples [PS.1.1-PS.1.5]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/ps.1.1-three-questions-before-starting/"
+      },
+      {
+        "title": "Problem Set 1",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/problem-set-1/"
+      },
+      {
+        "title": "Week 2: Newton's Laws",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/"
+      },
+      {
+        "title": "Week 2 Introduction",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/week-2-introduction/"
+      },
+      {
+        "title": "Lesson 4: Newton's Laws of Motion [4.1-4.4]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/4-1-newtons-first-and-second-laws/"
+      },
+      {
+        "title": "Lesson 5: Gravity [5.1-5.3]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/5-1-universal-law-of-gravitation/"
+      },
+      {
+        "title": "Lesson 6: Contact Forces [6.1-6.2]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/6-1-contact-forces/"
+      },
+      {
+        "title": "Lesson 7: Tension and Springs [7.1-7.4]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/7-1-pushing-pulling-and-tension/"
+      },
+      {
+        "title": "Deep Dive: Friction [DD 1.1]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/dd-1-1-friction-at-the-nanoscale/"
+      },
+      {
+        "title": "Week 2 Worked Examples [PS.2.1-PS.2.3]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/ps-2-1-worked-example-sliding-block/"
+      },
+      {
+        "title": "Problem Set 2",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/problem-set-2/"
+      },
+      {
+        "title": "Week 3: Circular Motion",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/"
+      },
+      {
+        "title": "Week 3 Introduction",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/week-3-introduction/"
+      },
+      {
+        "title": "Lesson 8: Circular Motion - Position and Velocity [8.1-8.3]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/8-1-polar-coordinates/"
+      },
+      {
+        "title": "Lesson 9: Uniform Circular Motion [9.1-9.3]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/9-1-uniform-circular-motion/"
+      },
+      {
+        "title": "Lesson 10: Circular Motion – Acceleration [10.1-10.4]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/10-1-circular-motion-2013-acceleration/"
+      },
+      {
+        "title": "Lesson 11: Newton's 2nd Law and Circular Motion [11.1-11.3]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/11-1-newtons-2nd-law-and-circular-motion/"
+      },
+      {
+        "title": "Week 3 Worked Example",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/ps-3-1-worked-example-orbital-circular-motion/"
+      },
+      {
+        "title": "Problem Set 3",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/problem-set-3/"
+      },
+      {
+        "title": "Week 4: Drag Forces, Constraints and Continuous Systems",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/"
+      },
+      {
+        "title": "Week 4 Introduction",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/week-4-introduction/"
+      },
+      {
+        "title": "Lesson 12: Pulleys and Constraints [12.1-12.5]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/12-1-pulley-problems-part-i-set-up-the-equations/"
+      },
+      {
+        "title": "Lesson 13: Massive Rope [13.1-13.6]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/13-1-rope-hanging-between-trees/"
+      },
+      {
+        "title": "Lesson 14: Resistive Forces [14.1-14.3]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/14-1-intro-to-resistive-forces/"
+      },
+      {
+        "title": "Problem Set 4",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/problem-set-4/"
+      },
+      {
+        "title": "Week 5: Momentum and Impulse",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/"
+      },
+      {
+        "title": "Week 5 Introduction",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/week-5-introduction/"
+      },
+      {
+        "title": "Lesson 15: Momentum and Impulse [15.1-15.5]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/15-1-momentum-and-impulse/"
+      },
+      {
+        "title": "Lesson 16: Conservation of Momentum [16.1-16.2]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/16-1-conservation-of-momentum/"
+      },
+      {
+        "title": "Lesson 17: Center of Mass and Motion [17.1-17.7]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/17-1-definition-of-the-center-of-mass/"
+      },
+      {
+        "title": "Problem Set 5",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/problem-set-5/"
+      },
+      {
+        "title": "Week 6: Continuous Mass Transfer",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/"
+      },
+      {
+        "title": "Week 6 Introduction",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/week-6-introduction/"
+      },
+      {
+        "title": "Lesson 18: Relative Velocity and Recoil [18.1-18.4]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/18-1-relative-velocity/"
+      },
+      {
+        "title": "Lesson 19: Continuous Mass Transfer [19.1-19.7]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/19-1-rocket-problem-1-set-up-the-problem/"
+      },
+      {
+        "title": "Week 6 Worked Examples [PS.6.1-PS.6.2]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/ps-6-1-rocket-sled-problem/"
+      },
+      {
+        "title": "Problem Set 6",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/problem-set-6/"
+      },
+      {
+        "title": "Week 7: Kinetic Energy and Work",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/"
+      },
+      {
+        "title": "Week 7 Introduction",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/week-7-introduction/"
+      },
+      {
+        "title": "Lesson 20: Kinetic Energy and Work in 1D [20.1-20.6]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/20-1-kinetic-energy/"
+      },
+      {
+        "title": "Lesson 21: Kinetic Energy and Work in 2D and 3D [21.1-21.6]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/21-1-scalar-product-properties/"
+      },
+      {
+        "title": "Lesson 22: Conservative and Non-Conservative Forces [22.1-22.5]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/22-1-path-independence-gravity/"
+      },
+      {
+        "title": "Week 7 Worked Example",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/ps-7-1-worked-example-collision-and-sliding-on-a-rough-surface/"
+      },
+      {
+        "title": "Problem Set 7",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/problem-set-7/"
+      },
+      {
+        "title": "Week 8: Potential Energy and Energy Conservation",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/"
+      },
+      {
+        "title": "Week 8 Introduction",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/week-8-introduction/"
+      },
+      {
+        "title": "Lesson 23: Potential Energy [23.1-23.5]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/23-1-introduction-to-potential-energy/"
+      },
+      {
+        "title": "Lesson 24: Conservation of Energy [24.1-24.4]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/24-1-mechanical-energy-and-energy-conservation/"
+      },
+      {
+        "title": "Lesson 25: Potential Energy Diagrams [25.1-25.3]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/25-1-force-is-the-derivative-of-potential/"
+      },
+      {
+        "title": "Problem Set 8",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/problem-set-8/"
+      },
+      {
+        "title": "Week 9: Collision Theory",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/"
+      },
+      {
+        "title": "Week 9 Introduction",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/week-9-introduction/"
+      },
+      {
+        "title": "Lesson 26: Types of Collision [26.1-26.3]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/26-1-momentum-in-collisions/"
+      },
+      {
+        "title": "Lesson 27: Elastic Collisions [27.1-27.6]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/27-1-worked-example-elastic-1d-collision/"
+      },
+      {
+        "title": "Deep Dive: Center of Mass Reference Frame [DD.2.1-DD.2.7]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/dd-2-1-position-in-the-cm-frame/"
+      },
+      {
+        "title": "Problem Set 9",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/problem-set-9/"
+      },
+      {
+        "title": "Week 10: Rotational Motion",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/"
+      },
+      {
+        "title": "Week 10 Introduction",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/week-10-introduction/"
+      },
+      {
+        "title": "Lesson 28: Motion of a Rigid Body [28.1-28.3]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/28-1-rigid-bodies/"
+      },
+      {
+        "title": "Lesson 29: Moment of Inertia [29.1-29.6]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/29-1-kinetic-energy-of-rotation/"
+      },
+      {
+        "title": "Lesson 30: Torque [30.1-30.5]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/30-1-introduction-to-torque-and-rotational-dynamics/"
+      },
+      {
+        "title": "Lesson 31: Rotational Dynamics [31.1-31.7]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/31-1-relationship-between-torque-and-angular-acceleration/"
+      },
+      {
+        "title": "Week 10 Worked Example",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/ps-10-1-blocks-and-massive-pulley/"
+      },
+      {
+        "title": "Problem Set 10",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/problem-set-10/"
+      },
+      {
+        "title": "Week 11: Angular Momentum",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/"
+      },
+      {
+        "title": "Week 11 Introduction",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/week-11-introduction/"
+      },
+      {
+        "title": "Lesson 32: Angular Momentum of a Point Particle [32.1-32.4]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/32-1-angular-momentum-for-a-point-particle/"
+      },
+      {
+        "title": "Lesson 33: Angular Momentum of a Rigid Body [33.1-33.5]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/33-1-worked-example-angular-momentum-of-2-rotating-point-particles/"
+      },
+      {
+        "title": "Lesson 34: Torque and Angular Impulse [34.1-34.5]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/34-1-torque-causes-angular-momentum-to-change-point-particle/"
+      },
+      {
+        "title": "Problem Set 11",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/problem-set-11/"
+      },
+      {
+        "title": "Week 12: Rotations and Translation - Rolling",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/"
+      },
+      {
+        "title": "Week 12 Introduction",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/week-12-introduction/"
+      },
+      {
+        "title": "Lesson 35: Rolling Kinematics [35.1-35.5]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/35-1-translation-and-rotation-of-a-wheel/"
+      },
+      {
+        "title": "Lesson 36: Rolling Dynamics [36.1-36.5]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/36-1-friction-on-a-rolling-wheel/"
+      },
+      {
+        "title": "Lesson 37: Rolling Kinetic Energy & Angular Momentum [37.1-37.4]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/37-1-kinetic-energy-of-translation-and-rotation/"
+      },
+      {
+        "title": "Deep Dive: Gyroscopes [DD.3.1-DD.3.3]",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/dd-3-1-gyroscopes-1-free-body-diagrams-torque-and-rotating-vectors/"
+      },
+      {
+        "title": "Problem Set 12",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/problem-set-12/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/syllabus/"
+    },
+    {
+      "title": "About the Team",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/syllabus/about-the-team/"
+    },
+    {
+      "title": "Online Textbook",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/online-textbook/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/assignments/"
+    },
+    {
+      "title": "Review: Vectors",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/review-vectors/"
+    },
+    {
+      "title": "Lesson 0: Vectors [0.1 - 0.6]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/review-vectors/0-1-vectors-vs--scalars/"
+    },
+    {
+      "title": "Week 1: Kinematics",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/"
+    },
+    {
+      "title": "Week 1 Introduction",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/week-1-introduction/"
+    },
+    {
+      "title": "Lesson 1: 1D Kinematics - Position and Velocity [1.1-1.7]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/1-1-coordinate-systems-and-unit-vectors-in-1d-position-vector-in-1d/"
+    },
+    {
+      "title": "Lesson 2: 1D Kinematics - Acceleration [2.1-2.5]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/2-1-introduction-to-acceleration/"
+    },
+    {
+      "title": "Lesson 3: 2D Kinematics [3.1-3.5]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/3-1-coordinate-system-and-position-vector-in-2d/"
+    },
+    {
+      "title": "Week 1 Worked Examples [PS.1.1-PS.1.5]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/ps.1.1-three-questions-before-starting/"
+    },
+    {
+      "title": "Problem Set 1",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-1-kinematics/problem-set-1/"
+    },
+    {
+      "title": "Week 2: Newton's Laws",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/"
+    },
+    {
+      "title": "Week 2 Introduction",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/week-2-introduction/"
+    },
+    {
+      "title": "Lesson 4: Newton's Laws of Motion [4.1-4.4]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/4-1-newtons-first-and-second-laws/"
+    },
+    {
+      "title": "Lesson 5: Gravity [5.1-5.3]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/5-1-universal-law-of-gravitation/"
+    },
+    {
+      "title": "Lesson 6: Contact Forces [6.1-6.2]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/6-1-contact-forces/"
+    },
+    {
+      "title": "Lesson 7: Tension and Springs [7.1-7.4]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/7-1-pushing-pulling-and-tension/"
+    },
+    {
+      "title": "Deep Dive: Friction [DD 1.1]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/dd-1-1-friction-at-the-nanoscale/"
+    },
+    {
+      "title": "Week 2 Worked Examples [PS.2.1-PS.2.3]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/ps-2-1-worked-example-sliding-block/"
+    },
+    {
+      "title": "Problem Set 2",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-2-newtons-laws/problem-set-2/"
+    },
+    {
+      "title": "Week 3: Circular Motion",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/"
+    },
+    {
+      "title": "Week 3 Introduction",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/week-3-introduction/"
+    },
+    {
+      "title": "Lesson 8: Circular Motion - Position and Velocity [8.1-8.3]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/8-1-polar-coordinates/"
+    },
+    {
+      "title": "Lesson 9: Uniform Circular Motion [9.1-9.3]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/9-1-uniform-circular-motion/"
+    },
+    {
+      "title": "Lesson 10: Circular Motion – Acceleration [10.1-10.4]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/10-1-circular-motion-2013-acceleration/"
+    },
+    {
+      "title": "Lesson 11: Newton's 2nd Law and Circular Motion [11.1-11.3]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/11-1-newtons-2nd-law-and-circular-motion/"
+    },
+    {
+      "title": "Week 3 Worked Example",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/ps-3-1-worked-example-orbital-circular-motion/"
+    },
+    {
+      "title": "Problem Set 3",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-3-circular-motion/problem-set-3/"
+    },
+    {
+      "title": "Week 4: Drag Forces, Constraints and Continuous Systems",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/"
+    },
+    {
+      "title": "Week 4 Introduction",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/week-4-introduction/"
+    },
+    {
+      "title": "Lesson 12: Pulleys and Constraints [12.1-12.5]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/12-1-pulley-problems-part-i-set-up-the-equations/"
+    },
+    {
+      "title": "Lesson 13: Massive Rope [13.1-13.6]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/13-1-rope-hanging-between-trees/"
+    },
+    {
+      "title": "Lesson 14: Resistive Forces [14.1-14.3]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/14-1-intro-to-resistive-forces/"
+    },
+    {
+      "title": "Problem Set 4",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-4-drag-forces-constraints-and-continuous-systems/problem-set-4/"
+    },
+    {
+      "title": "Week 5: Momentum and Impulse",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/"
+    },
+    {
+      "title": "Week 5 Introduction",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/week-5-introduction/"
+    },
+    {
+      "title": "Lesson 15: Momentum and Impulse [15.1-15.5]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/15-1-momentum-and-impulse/"
+    },
+    {
+      "title": "Lesson 16: Conservation of Momentum [16.1-16.2]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/16-1-conservation-of-momentum/"
+    },
+    {
+      "title": "Lesson 17: Center of Mass and Motion [17.1-17.7]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/17-1-definition-of-the-center-of-mass/"
+    },
+    {
+      "title": "Problem Set 5",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-5-momentum-and-impulse/problem-set-5/"
+    },
+    {
+      "title": "Week 6: Continuous Mass Transfer",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/"
+    },
+    {
+      "title": "Week 6 Introduction",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/week-6-introduction/"
+    },
+    {
+      "title": "Lesson 18: Relative Velocity and Recoil [18.1-18.4]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/18-1-relative-velocity/"
+    },
+    {
+      "title": "Lesson 19: Continuous Mass Transfer [19.1-19.7]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/19-1-rocket-problem-1-set-up-the-problem/"
+    },
+    {
+      "title": "Week 6 Worked Examples [PS.6.1-PS.6.2]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/ps-6-1-rocket-sled-problem/"
+    },
+    {
+      "title": "Problem Set 6",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-6-continuous-mass-transfer/problem-set-6/"
+    },
+    {
+      "title": "Week 7: Kinetic Energy and Work",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/"
+    },
+    {
+      "title": "Week 7 Introduction",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/week-7-introduction/"
+    },
+    {
+      "title": "Lesson 20: Kinetic Energy and Work in 1D [20.1-20.6]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/20-1-kinetic-energy/"
+    },
+    {
+      "title": "Lesson 21: Kinetic Energy and Work in 2D and 3D [21.1-21.6]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/21-1-scalar-product-properties/"
+    },
+    {
+      "title": "Lesson 22: Conservative and Non-Conservative Forces [22.1-22.5]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/22-1-path-independence-gravity/"
+    },
+    {
+      "title": "Week 7 Worked Example",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/ps-7-1-worked-example-collision-and-sliding-on-a-rough-surface/"
+    },
+    {
+      "title": "Problem Set 7",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-7-kinetic-energy-and-work/problem-set-7/"
+    },
+    {
+      "title": "Week 8: Potential Energy and Energy Conservation",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/"
+    },
+    {
+      "title": "Week 8 Introduction",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/week-8-introduction/"
+    },
+    {
+      "title": "Lesson 23: Potential Energy [23.1-23.5]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/23-1-introduction-to-potential-energy/"
+    },
+    {
+      "title": "Lesson 24: Conservation of Energy [24.1-24.4]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/24-1-mechanical-energy-and-energy-conservation/"
+    },
+    {
+      "title": "Lesson 25: Potential Energy Diagrams [25.1-25.3]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/25-1-force-is-the-derivative-of-potential/"
+    },
+    {
+      "title": "Problem Set 8",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-8-potential-energy-and-energy-conservation/problem-set-8/"
+    },
+    {
+      "title": "Week 9: Collision Theory",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/"
+    },
+    {
+      "title": "Week 9 Introduction",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/week-9-introduction/"
+    },
+    {
+      "title": "Lesson 26: Types of Collision [26.1-26.3]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/26-1-momentum-in-collisions/"
+    },
+    {
+      "title": "Lesson 27: Elastic Collisions [27.1-27.6]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/27-1-worked-example-elastic-1d-collision/"
+    },
+    {
+      "title": "Deep Dive: Center of Mass Reference Frame [DD.2.1-DD.2.7]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/dd-2-1-position-in-the-cm-frame/"
+    },
+    {
+      "title": "Problem Set 9",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-9-collision-theory/problem-set-9/"
+    },
+    {
+      "title": "Week 10: Rotational Motion",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/"
+    },
+    {
+      "title": "Week 10 Introduction",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/week-10-introduction/"
+    },
+    {
+      "title": "Lesson 28: Motion of a Rigid Body [28.1-28.3]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/28-1-rigid-bodies/"
+    },
+    {
+      "title": "Lesson 29: Moment of Inertia [29.1-29.6]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/29-1-kinetic-energy-of-rotation/"
+    },
+    {
+      "title": "Lesson 30: Torque [30.1-30.5]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/30-1-introduction-to-torque-and-rotational-dynamics/"
+    },
+    {
+      "title": "Lesson 31: Rotational Dynamics [31.1-31.7]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/31-1-relationship-between-torque-and-angular-acceleration/"
+    },
+    {
+      "title": "Week 10 Worked Example",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/ps-10-1-blocks-and-massive-pulley/"
+    },
+    {
+      "title": "Problem Set 10",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-10-rotational-motion/problem-set-10/"
+    },
+    {
+      "title": "Week 11: Angular Momentum",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/"
+    },
+    {
+      "title": "Week 11 Introduction",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/week-11-introduction/"
+    },
+    {
+      "title": "Lesson 32: Angular Momentum of a Point Particle [32.1-32.4]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/32-1-angular-momentum-for-a-point-particle/"
+    },
+    {
+      "title": "Lesson 33: Angular Momentum of a Rigid Body [33.1-33.5]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/33-1-worked-example-angular-momentum-of-2-rotating-point-particles/"
+    },
+    {
+      "title": "Lesson 34: Torque and Angular Impulse [34.1-34.5]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/34-1-torque-causes-angular-momentum-to-change-point-particle/"
+    },
+    {
+      "title": "Problem Set 11",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-11-angular-momentum/problem-set-11/"
+    },
+    {
+      "title": "Week 12: Rotations and Translation - Rolling",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/"
+    },
+    {
+      "title": "Week 12 Introduction",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/week-12-introduction/"
+    },
+    {
+      "title": "Lesson 35: Rolling Kinematics [35.1-35.5]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/35-1-translation-and-rotation-of-a-wheel/"
+    },
+    {
+      "title": "Lesson 36: Rolling Dynamics [36.1-36.5]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/36-1-friction-on-a-rolling-wheel/"
+    },
+    {
+      "title": "Lesson 37: Rolling Kinetic Energy & Angular Momentum [37.1-37.4]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/37-1-kinetic-energy-of-translation-and-rotation/"
+    },
+    {
+      "title": "Deep Dive: Gyroscopes [DD.3.1-DD.3.3]",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/dd-3-1-gyroscopes-1-free-body-diagrams-torque-and-rotating-vectors/"
+    },
+    {
+      "title": "Problem Set 12",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/pages/week-12-rotations-and-translation-rolling/problem-set-12/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Classical Mechanics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

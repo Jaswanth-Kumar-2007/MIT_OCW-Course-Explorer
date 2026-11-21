@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-042-materials-project-laboratory-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/3-042-materials-project-laboratory-spring-2008/",
+  "extracted_at": "2026-11-21T20:41:56.508997+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Materials Project Laboratory",
+    "course_number": "3.042",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "As its name implies, the 3.042 Materials Project Laboratory involves working with such operations as investment casting of metals, injection molding of polymers, and sintering of ceramics. After all the abstraction and theory in the lecture part of the DMSE curriculum, many students have found this hands-on experience …Show more As its name implies, the 3.042 Materials Project Laboratory involves working with such operations as investment casting of metals, injection molding of polymers, and sintering of ceramics. After all the abstraction and theory in the lecture part of the DMSE curriculum, many students have found this hands-on experience with materials to be very fun stuff - several have said that 3.042/3.082 was their favorite DMSE subject. The lab is more than operating processing equipment, however. It is intended also to emulate professional practice in materials engineering project management, with aspects of design, analysis, teamwork, literature and patent searching, Web creation and oral presentation, and more.Show less",
+    "instructors": [
+      "Prof. David Roylance",
+      "Prof. Yet-Ming Chiang"
+    ],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Business",
+      "Project Management",
+      "Engineering",
+      "Materials Science and Engineering"
+    ],
+    "learning_resource_types": [
+      "Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Projects | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-042-materials-project-laboratory-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/3-042-materials-project-laboratory-spring-2008/pages/projects/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/3-042-materials-project-laboratory-spring-2008/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-042-materials-project-laboratory-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/3-042-materials-project-laboratory-spring-2008/pages/projects/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/3-042-materials-project-laboratory-spring-2008/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Materials Project Laboratory",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

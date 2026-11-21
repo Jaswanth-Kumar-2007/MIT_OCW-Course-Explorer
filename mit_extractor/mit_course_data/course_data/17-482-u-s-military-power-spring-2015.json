@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-482-u-s-military-power-spring-2015/",
+  "final_url": "https://ocw.mit.edu/courses/17-482-u-s-military-power-spring-2015/",
+  "extracted_at": "2026-11-21T18:31:53.973430+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "U.S. Military Power",
+    "course_number": "17.482",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2015",
+    "level": "Undergraduate, Graduate",
+    "description": "The purpose of this course is to acquaint the student with the missions, capabilities, and costs of the largely non-nuclear forces that make up the bulk of the U.S. military establishment. The course will also introduce the student to basic techniques for the assessment of relative military capabilities between …Show more The purpose of this course is to acquaint the student with the missions, capabilities, and costs of the largely non-nuclear forces that make up the bulk of the U.S. military establishment. The course will also introduce the student to basic techniques for the assessment of relative military capabilities between adversaries in given theaters of military action. Central to the course will be an examination of historical cases of military action that shed light on current defence issues. Many of these cases are recent.Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Social Science",
+      "Political Science",
+      "Public Administration",
+      "Military Studies",
+      "Security Studies",
+      "Urban Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | References and Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-482-u-s-military-power-spring-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-482-u-s-military-power-spring-2015/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-482-u-s-military-power-spring-2015/pages/assignments/"
+      },
+      {
+        "title": "References and Resources",
+        "url": "https://ocw.mit.edu/courses/17-482-u-s-military-power-spring-2015/pages/references-and-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-482-u-s-military-power-spring-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-482-u-s-military-power-spring-2015/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-482-u-s-military-power-spring-2015/pages/assignments/"
+    },
+    {
+      "title": "References and Resources",
+      "url": "https://ocw.mit.edu/courses/17-482-u-s-military-power-spring-2015/pages/references-and-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "U.S. Military Power",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

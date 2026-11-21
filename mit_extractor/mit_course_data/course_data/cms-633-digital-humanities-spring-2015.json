@@ -1,0 +1,156 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/",
+  "final_url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/",
+  "extracted_at": "2026-11-21T22:31:54.367978+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Digital Humanities",
+    "course_number": "CMS.633",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "This course examines the theory and practice of using computational methods in the emerging field of digital humanities. It develops an understanding of key digital humanities concepts, such as data representation, digital archives, information visualization, and user interaction through the study of contemporary …Show more This course examines the theory and practice of using computational methods in the emerging field of digital humanities. It develops an understanding of key digital humanities concepts, such as data representation, digital archives, information visualization, and user interaction through the study of contemporary research, in conjunction with working on real-world projects for scholarly, educational, and public needs. Students create prototypes, write design papers, and conduct user studies.Show less",
+    "instructors": [
+      "Dr. Kurt Fendt",
+      "Andy Kelleher Stuhl"
+    ],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Data Mining",
+      "Fine Arts",
+      "Media Studies",
+      "Digital Media",
+      "Humanities"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings and Assignments | Data and Tools | Student Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/instructor-insights/"
+      },
+      {
+        "title": "Digital Humanities at MIT",
+        "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/instructor-insights/digital-humanities-at-mit/"
+      },
+      {
+        "title": "Digital Humanities Course Projects",
+        "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/instructor-insights/digital-humanities-course-projects/"
+      },
+      {
+        "title": "Situating Digital Humanities Projects in Real-World Contexts",
+        "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/instructor-insights/situating-digital-humanities-projects-in-real-world-contexts/"
+      },
+      {
+        "title": "Annotation Studio",
+        "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/instructor-insights/on-annotation-studio/"
+      },
+      {
+        "title": "Course Iteration",
+        "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/instructor-insights/course-iteration/"
+      },
+      {
+        "title": "Readings and Assignments",
+        "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/readings-and-assignments/"
+      },
+      {
+        "title": "Data and Tools",
+        "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/data-and-tools/"
+      },
+      {
+        "title": "Student Projects",
+        "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/student-projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/instructor-insights/"
+    },
+    {
+      "title": "Digital Humanities at MIT",
+      "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/instructor-insights/digital-humanities-at-mit/"
+    },
+    {
+      "title": "Digital Humanities Course Projects",
+      "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/instructor-insights/digital-humanities-course-projects/"
+    },
+    {
+      "title": "Situating Digital Humanities Projects in Real-World Contexts",
+      "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/instructor-insights/situating-digital-humanities-projects-in-real-world-contexts/"
+    },
+    {
+      "title": "Annotation Studio",
+      "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/instructor-insights/on-annotation-studio/"
+    },
+    {
+      "title": "Course Iteration",
+      "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/instructor-insights/course-iteration/"
+    },
+    {
+      "title": "Readings and Assignments",
+      "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/readings-and-assignments/"
+    },
+    {
+      "title": "Data and Tools",
+      "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/data-and-tools/"
+    },
+    {
+      "title": "Student Projects",
+      "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/student-projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/cms-633-digital-humanities-spring-2015/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Digital Humanities",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

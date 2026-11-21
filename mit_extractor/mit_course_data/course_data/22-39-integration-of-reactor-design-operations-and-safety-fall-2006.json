@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-39-integration-of-reactor-design-operations-and-safety-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/22-39-integration-of-reactor-design-operations-and-safety-fall-2006/",
+  "extracted_at": "2026-11-21T20:20:42.007485+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Integration of Reactor Design, Operations, and Safety",
+    "course_number": "22.39",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Graduate",
+    "description": "This course integrates studies of engineering sciences, reactor physics and safety assessment into nuclear power plant design. Topics include materials issues in plant design and operations, aspects of thermal design, fuel depletion and fission-product poisoning, and temperature effects on reactivity, safety …Show more This course integrates studies of engineering sciences, reactor physics and safety assessment into nuclear power plant design. Topics include materials issues in plant design and operations, aspects of thermal design, fuel depletion and fission-product poisoning, and temperature effects on reactivity, safety considerations in regulations and operations, such as the evolution of the regulatory process, the concept of defense in depth, General Design Criteria, accident analysis, probabilistic risk assessment, and risk-informed regulations.Show less",
+    "instructors": [
+      "Prof. George Apostolakis",
+      "Prof. Neil Todreas",
+      "Prof. Ronald Ballinger",
+      "Prof. Andrew Kadak"
+    ],
+    "departments": [
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Energy",
+      "Nuclear Energy",
+      "Engineering",
+      "Nuclear Engineering",
+      "Nuclear Materials",
+      "Nuclear Systems, Policy, and Economics",
+      "Science",
+      "Physics",
+      "Nuclear Physics"
+    ],
+    "learning_resource_types": [
+      "Exams Lecture Notes Problem Sets Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-39-integration-of-reactor-design-operations-and-safety-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/22-39-integration-of-reactor-design-operations-and-safety-fall-2006/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/22-39-integration-of-reactor-design-operations-and-safety-fall-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/22-39-integration-of-reactor-design-operations-and-safety-fall-2006/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/22-39-integration-of-reactor-design-operations-and-safety-fall-2006/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-39-integration-of-reactor-design-operations-and-safety-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/22-39-integration-of-reactor-design-operations-and-safety-fall-2006/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/22-39-integration-of-reactor-design-operations-and-safety-fall-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/22-39-integration-of-reactor-design-operations-and-safety-fall-2006/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/22-39-integration-of-reactor-design-operations-and-safety-fall-2006/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Integration of Reactor Design, Operations, and Safety",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

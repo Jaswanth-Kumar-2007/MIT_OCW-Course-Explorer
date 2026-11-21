@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-296-furniture-making-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/4-296-furniture-making-spring-2005/",
+  "extracted_at": "2026-11-21T20:56:39.122367+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "Furniture Making",
+    "course_number": "4.296",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "Furniture making is in many ways like bridge building, connections holding posts apart with spans to support a deck. Many architects have tried their hand at furniture design, Wright, Mies Van Der Rohe, Aalto, Saarinen, Le Corbusier, and Gerhy. We will review the history of furniture making in America with a visit to …Show more Furniture making is in many ways like bridge building, connections holding posts apart with spans to support a deck. Many architects have tried their hand at furniture design, Wright, Mies Van Der Rohe, Aalto, Saarinen, Le Corbusier, and Gerhy. We will review the history of furniture making in America with a visit to the Decorative Arts Collection at the Museum of Fine Arts in Boston and have Cambridge artist/craftsman Mitch Ryerson show us his work and talk about design process. Students will learn traditional woodworking techniques beginning with the use of hand tools, power tools and finally woodworking machines. Students will build a single piece of furniture of an original design that must support someone weighing 185 lbs. sitting on it 12 inches off the ground made primarily of wood. Students should expect to spend approximately 80 hours in the shop outside of class time. Preregistered architecture students will get first priority but first meeting attendance is mandatory. Twelve student maximum, no exceptions. Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design",
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos Image Gallery"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Projects | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-296-furniture-making-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-296-furniture-making-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/4-296-furniture-making-spring-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-296-furniture-making-spring-2005/pages/projects/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-296-furniture-making-spring-2005/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-296-furniture-making-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-296-furniture-making-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/4-296-furniture-making-spring-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-296-furniture-making-spring-2005/pages/projects/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-296-furniture-making-spring-2005/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Furniture Making",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

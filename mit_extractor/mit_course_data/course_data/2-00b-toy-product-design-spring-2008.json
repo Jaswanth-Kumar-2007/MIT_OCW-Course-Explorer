@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2008/",
+  "extracted_at": "2026-11-21T18:56:24.471594+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Toy Product Design",
+    "course_number": "2.00B",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "Toy Product Design is a MIT Public Service Center service learning design course offered in the Spring semester. This course, previously listed as SP.778, is an introduction to the product design process with a focus on designing for play and entertainment. In this course, students work in small teams of 5-6 members to …Show more Toy Product Design is a MIT Public Service Center service learning design course offered in the Spring semester. This course, previously listed as SP.778, is an introduction to the product design process with a focus on designing for play and entertainment. In this course, students work in small teams of 5-6 members to design and prototype new toys. Students work closely with a local sponsor, an elementary school, and experienced mentors on a themed toy design project. Students will be introduced to the product development process, including determining customer needs; brainstorming; estimation; sketching; sketch modeling; concept development; design aesthetics; detailed design; prototyping; and written, visual, and oral communication. At the end of the course, students present their toy products at the Playsentations to toy designers, engineers, elementary school children and the MIT community. For more information about this course, see the 2.00B Web site. Show less",
+    "instructors": [
+      "Prof. David Wallace",
+      "Barry Kudrowitz"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design",
+      "Systems Engineering",
+      "Systems Design"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2008/pages/readings/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2008/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2008/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2008/pages/readings/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2008/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2008/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Toy Product Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

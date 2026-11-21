@@ -1,0 +1,353 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/",
+  "final_url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/",
+  "extracted_at": "2026-11-21T21:59:40.397961+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biology"
+  ],
+  "course_information": {
+    "title": "Applied Molecular Biology Lab",
+    "course_number": "7.003",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2022",
+    "level": "Undergraduate",
+    "description": "7.003 is an experimental biology course. You will spend most of your time in the teaching laboratory practicing fundamental techniques in molecular biology, genetics, and cell biology, and working with the model organism Saccharomyces cerevisiae (budding yeast). In addition to learning how to accurately and safely …Show more 7.003 is an experimental biology course. You will spend most of your time in the teaching laboratory practicing fundamental techniques in molecular biology, genetics, and cell biology, and working with the model organism Saccharomyces cerevisiae (budding yeast). In addition to learning how to accurately and safely perform these techniques, we want to help you understand how and why they work and what scientific questions they can address. The goal is for you to be able to design your own experiments to perform by the end of the semester.Show less",
+    "instructors": [
+      "Dr. Vanessa Cheung",
+      "Dr. Eric Chu"
+    ],
+    "departments": [
+      "Biology"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Cell Biology",
+      "Genetics",
+      "Molecular Biology"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Laboratory Assignments Problem Sets Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lab Resources | Lab Manual | Experiment 1: Genetic Screen | Experiment 2: Testing Mutants | Experiment 3: Identifying Mutants | Experiment 4: Analyzing RNA Expression | Experiment 5: Surface Display and Protein Engineering | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/instructor-insights/"
+      },
+      {
+        "title": "Lab Resources",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/lab-resources/"
+      },
+      {
+        "title": "Lab Safety Guidelines",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/lab-safety-guidelines/"
+      },
+      {
+        "title": "Lab Notebook Instructions",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/lab-notebook-instructions/"
+      },
+      {
+        "title": "Helpful Resources and Links",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/external-resources-and-links/"
+      },
+      {
+        "title": "Lab Manual",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/7003-lab-manual/"
+      },
+      {
+        "title": "Experiment 1: Genetic Screen",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-1-genetic-screen/"
+      },
+      {
+        "title": "Lab Day 1",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/lab-day-1/"
+      },
+      {
+        "title": "Lab Day 2",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-1-lab-day-2/"
+      },
+      {
+        "title": "Lab Day 3",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-1-lab-day-3/"
+      },
+      {
+        "title": "Lab Day 4",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-1-lab-day-4/"
+      },
+      {
+        "title": "Experiment 2: Testing Mutants",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-2-testing-the-945-factor-resistant-mutants/"
+      },
+      {
+        "title": "Lab Day 5",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-2-day-5/"
+      },
+      {
+        "title": "Lab Day 6",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-2-lab-day-6/"
+      },
+      {
+        "title": "Experiment 3: Identifying Mutants",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-identifying-the-alpha-resistant-mutants-by-plasmid-recovery/"
+      },
+      {
+        "title": "Lab Day 7",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-7/"
+      },
+      {
+        "title": "Lab Day 8",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-8/"
+      },
+      {
+        "title": "Lab Day 9",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-9/"
+      },
+      {
+        "title": "Lab Day 10",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-10/"
+      },
+      {
+        "title": "Lab Day 11",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-11/"
+      },
+      {
+        "title": "Lab Day 12",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-12/"
+      },
+      {
+        "title": "Lab Day 13",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-13/"
+      },
+      {
+        "title": "Experiment 4: Analyzing RNA Expression",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-4-analyzing-rna-expression-of-alpha-resistant-mutants/"
+      },
+      {
+        "title": "Lab Day 14",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-4-lab-day-14/"
+      },
+      {
+        "title": "Lab Day 15",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-4-lab-day-15/"
+      },
+      {
+        "title": "Lab Day 16",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-4-lab-day-16/"
+      },
+      {
+        "title": "Lab Day 17",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-4-lab-day-17/"
+      },
+      {
+        "title": "Lab Day 18",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-4-lab-day-18/"
+      },
+      {
+        "title": "Experiment 5: Surface Display and Protein Engineering",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-5-yeast-surface-display-and-protein-engineering/"
+      },
+      {
+        "title": "Lab Day 19",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-5-lab-day-19/"
+      },
+      {
+        "title": "Lab Day 20",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-5-lab-day-20/"
+      },
+      {
+        "title": "Lab Day 21",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-5-lab-day-21/"
+      },
+      {
+        "title": "Lab Day 22",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-5-lab-day-22/"
+      },
+      {
+        "title": "Lab Day 23",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-5-lab-day-23/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/instructor-insights/"
+    },
+    {
+      "title": "Lab Resources",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/lab-resources/"
+    },
+    {
+      "title": "Lab Safety Guidelines",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/lab-safety-guidelines/"
+    },
+    {
+      "title": "Lab Notebook Instructions",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/lab-notebook-instructions/"
+    },
+    {
+      "title": "Helpful Resources and Links",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/external-resources-and-links/"
+    },
+    {
+      "title": "Lab Manual",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/7003-lab-manual/"
+    },
+    {
+      "title": "Experiment 1: Genetic Screen",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-1-genetic-screen/"
+    },
+    {
+      "title": "Lab Day 1",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/lab-day-1/"
+    },
+    {
+      "title": "Lab Day 2",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-1-lab-day-2/"
+    },
+    {
+      "title": "Lab Day 3",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-1-lab-day-3/"
+    },
+    {
+      "title": "Lab Day 4",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-1-lab-day-4/"
+    },
+    {
+      "title": "Experiment 2: Testing Mutants",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-2-testing-the-945-factor-resistant-mutants/"
+    },
+    {
+      "title": "Lab Day 5",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-2-day-5/"
+    },
+    {
+      "title": "Lab Day 6",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-2-lab-day-6/"
+    },
+    {
+      "title": "Experiment 3: Identifying Mutants",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-identifying-the-alpha-resistant-mutants-by-plasmid-recovery/"
+    },
+    {
+      "title": "Lab Day 7",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-7/"
+    },
+    {
+      "title": "Lab Day 8",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-8/"
+    },
+    {
+      "title": "Lab Day 9",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-9/"
+    },
+    {
+      "title": "Lab Day 10",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-10/"
+    },
+    {
+      "title": "Lab Day 11",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-11/"
+    },
+    {
+      "title": "Lab Day 12",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-12/"
+    },
+    {
+      "title": "Lab Day 13",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-3-lab-day-13/"
+    },
+    {
+      "title": "Experiment 4: Analyzing RNA Expression",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-4-analyzing-rna-expression-of-alpha-resistant-mutants/"
+    },
+    {
+      "title": "Lab Day 14",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-4-lab-day-14/"
+    },
+    {
+      "title": "Lab Day 15",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-4-lab-day-15/"
+    },
+    {
+      "title": "Lab Day 16",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-4-lab-day-16/"
+    },
+    {
+      "title": "Lab Day 17",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-4-lab-day-17/"
+    },
+    {
+      "title": "Lab Day 18",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-4-lab-day-18/"
+    },
+    {
+      "title": "Experiment 5: Surface Display and Protein Engineering",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-5-yeast-surface-display-and-protein-engineering/"
+    },
+    {
+      "title": "Lab Day 19",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-5-lab-day-19/"
+    },
+    {
+      "title": "Lab Day 20",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-5-lab-day-20/"
+    },
+    {
+      "title": "Lab Day 21",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-5-lab-day-21/"
+    },
+    {
+      "title": "Lab Day 22",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-5-lab-day-22/"
+    },
+    {
+      "title": "Lab Day 23",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/experiment-5-lab-day-23/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/7-003-applied-molecular-biology-lab-spring-2022/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Applied Molecular Biology Lab",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

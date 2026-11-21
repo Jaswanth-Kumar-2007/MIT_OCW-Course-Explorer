@@ -1,0 +1,195 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/",
+  "extracted_at": "2026-11-21T22:31:04.254854+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing",
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Creating Video Games",
+    "course_number": "CMS.611J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "CMS.611J / 6.073 Creating Video Games is a class that introduces students to the complexities of working in small, multidisciplinary teams to develop video games. Students will learn creative design and production methods, working together in small teams to design, develop, and thoroughly test their own original …Show more CMS.611J / 6.073 Creating Video Games is a class that introduces students to the complexities of working in small, multidisciplinary teams to develop video games. Students will learn creative design and production methods, working together in small teams to design, develop, and thoroughly test their own original digital games. Design iteration across all aspects of video game development (game design, audio design, visual aesthetics, fiction and programming) will be stressed. Students will also be required to focus test their games, and will need to support and challenge their game design decisions with appropriate focus testing and data analysis.Show less",
+    "instructors": [
+      "Philip B. Tan",
+      "Richard Eberhardt",
+      "Sara Verrilli",
+      "Andrew Grant"
+    ],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Business",
+      "Project Management",
+      "Engineering",
+      "Computer Science",
+      "Software Design and Engineering",
+      "Fine Arts",
+      "Game Design",
+      "Media Studies",
+      "Digital Media"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes Lecture Videos Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Lecture Slides and Readings | Lecture Videos | Student Game Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/instructor-insights/"
+      },
+      {
+        "title": "Meet the Instructors",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/instructor-insights/meet-the-instructors/"
+      },
+      {
+        "title": "Video Playlist",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/instructor-insights/video-playlist/"
+      },
+      {
+        "title": "Client Insights",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/instructor-insights/client-insights/"
+      },
+      {
+        "title": "Student Insights",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/instructor-insights/student-insights/"
+      },
+      {
+        "title": "A Closer Look",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/instructor-insights/a-closer-look/"
+      },
+      {
+        "title": "Lecture Slides and Readings",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/lecture-slides-and-readings/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Student Game Projects",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/projects/"
+      },
+      {
+        "title": "Hello Waves",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/projects/hello-waves/"
+      },
+      {
+        "title": "Cholera Control",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/projects/cholera-control/"
+      },
+      {
+        "title": "Saving Gora Gora",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/projects/saving-gora-gora/"
+      },
+      {
+        "title": "Heat Wave",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/projects/heat-wave/"
+      },
+      {
+        "title": "Snap!",
+        "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/projects/snap/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/instructor-insights/"
+    },
+    {
+      "title": "Meet the Instructors",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/instructor-insights/meet-the-instructors/"
+    },
+    {
+      "title": "Video Playlist",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/instructor-insights/video-playlist/"
+    },
+    {
+      "title": "Client Insights",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/instructor-insights/client-insights/"
+    },
+    {
+      "title": "Student Insights",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/instructor-insights/student-insights/"
+    },
+    {
+      "title": "A Closer Look",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/instructor-insights/a-closer-look/"
+    },
+    {
+      "title": "Lecture Slides and Readings",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/lecture-slides-and-readings/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Student Game Projects",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/projects/"
+    },
+    {
+      "title": "Hello Waves",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/projects/hello-waves/"
+    },
+    {
+      "title": "Cholera Control",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/projects/cholera-control/"
+    },
+    {
+      "title": "Saving Gora Gora",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/projects/saving-gora-gora/"
+    },
+    {
+      "title": "Heat Wave",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/projects/heat-wave/"
+    },
+    {
+      "title": "Snap!",
+      "url": "https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/pages/projects/snap/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Creating Video Games",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

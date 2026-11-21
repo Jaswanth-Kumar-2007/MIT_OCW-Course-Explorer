@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-463-renaissance-literature-fall-2008/",
+  "final_url": "https://ocw.mit.edu/courses/21l-463-renaissance-literature-fall-2008/",
+  "extracted_at": "2026-11-21T19:49:13.823060+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Renaissance Literature",
+    "course_number": "21L.463",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "The Renaissance has justly become both famous and notorious as an age of discovery, and its voyages took place in many realms. This semester, we will read several history making narratives of early modern travel: first-hand accounts of discovery, captivity, conquest, or cultural encounter. As Europeans came to acquire …Show more The Renaissance has justly become both famous and notorious as an age of discovery, and its voyages took place in many realms. This semester, we will read several history making narratives of early modern travel: first-hand accounts of discovery, captivity, conquest, or cultural encounter. As Europeans came to acquire experience of unfamiliar places, literary texts of the period began to assimilate this experience by describing imagined voyages across real or fantastic landscapes. Finally, voyages of exploration served Renaissance writers as a metaphor: for intellectual inquiry, for spiritual development, or for the pursuit of love. Among the literary genres sampled this semester will be sonnets, plays, prose narratives, utopias, and chivalric romance. Authors and travellers will include Francis Petrarch, Amerigo Vespucci, Thomas More, Christopher Marlowe, Edmund Spenser, Hernán Cortés, John Donne, Francis Drake, Mary Rowlandson, Francis Bacon.Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "Intellectual History",
+      "Literature"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Readings"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-463-renaissance-literature-fall-2008/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-463-renaissance-literature-fall-2008/pages/assignments/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-463-renaissance-literature-fall-2008/pages/readings/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-463-renaissance-literature-fall-2008/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-463-renaissance-literature-fall-2008/pages/assignments/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-463-renaissance-literature-fall-2008/pages/readings/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Renaissance Literature",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

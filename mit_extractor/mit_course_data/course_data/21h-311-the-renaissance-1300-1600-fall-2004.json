@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/",
+  "extracted_at": "2026-11-21T19:32:10.244688+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "The Renaissance, 1300-1600",
+    "course_number": "21H.311",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Undergraduate",
+    "description": "The “Renaissance” as a phenomenon in European history is best understood as a series of social, political, and cultural responses to an intellectual trend which began in Italy in the fourteenth century. This intellectual tendency, known as humanism, or the studia humanitatis, was at the heart of …Show more The “Renaissance” as a phenomenon in European history is best understood as a series of social, political, and cultural responses to an intellectual trend which began in Italy in the fourteenth century. This intellectual tendency, known as humanism, or the studia humanitatis, was at the heart of developments in literature, the arts, the sciences, religion, and government for almost three hundred years. In this class, we will highlight the history of humanism, but we will also study religious reformations, high politics, the agrarian world, and European conquest and expansion abroad in the period.Show less",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Humanities",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Exams"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/pages/exams/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/pages/exams/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Renaissance, 1300-1600",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-450-literature-and-ethical-values-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/21l-450-literature-and-ethical-values-fall-2002/",
+  "extracted_at": "2026-11-21T19:48:34.331047+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "Literature and Ethical Values",
+    "course_number": "21L.450",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Undergraduate",
+    "description": "The aim of this subject is to acquaint the student with some important works of systematic ethical philosophy and to bring to bear the viewpoint of those works on the study of classic works of literature. This subject will trace the history of ethical speculation in systematic philosophy by identifying four major …Show more The aim of this subject is to acquaint the student with some important works of systematic ethical philosophy and to bring to bear the viewpoint of those works on the study of classic works of literature. This subject will trace the history of ethical speculation in systematic philosophy by identifying four major positions: two from the ancient world and the two most important traditions of ethical philosophy since the renaissance. The two ancient positions will be represented by Plato and Aristotle, the two modern positions by Immanuel Kant and John Stuart Mill. We will try to understand these four positions as engaged in a rivalry with one another, and we will also engage with the philosophy of Thomas Hobbes, which offers a bridge between ancient and modern conceptions and provides a source for the rivalry between the viewpoints of Kant and Mill. Further, we will be mindful that the modern positions are subject to criticism today by new currents of philosophical speculation, some of which argue for a return to the positions of Plato and Aristotle.Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Classics",
+      "Comparative Literature",
+      "Philosophy",
+      "Ethics"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-450-literature-and-ethical-values-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-450-literature-and-ethical-values-fall-2002/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-450-literature-and-ethical-values-fall-2002/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-450-literature-and-ethical-values-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-450-literature-and-ethical-values-fall-2002/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-450-literature-and-ethical-values-fall-2002/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Literature and Ethical Values",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

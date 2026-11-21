@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-093-information-exploration-becoming-a-savvy-scholar-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/3-093-information-exploration-becoming-a-savvy-scholar-fall-2006/",
+  "extracted_at": "2026-11-21T20:43:49.805380+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Information Exploration: Becoming a Savvy Scholar",
+    "course_number": "3.093",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This freshman course explores the scientific publication cycle, primary vs. secondary sources, and online and in-print bibliographic databases; how to search, find, evaluate, and cite information; indexing and abstracting; using special resources (e.g. patents) and “grey literature” (e.g. technical reports …Show more This freshman course explores the scientific publication cycle, primary vs. secondary sources, and online and in-print bibliographic databases; how to search, find, evaluate, and cite information; indexing and abstracting; using special resources (e.g. patents) and “grey literature” (e.g. technical reports and conference proceedings); conducting Web searches; and constructing literature reviews.Show less",
+    "instructors": [
+      "Prof. Donald Sadoway",
+      "Patty Durisin Barbera",
+      "Angie Locknar"
+    ],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Humanities",
+      "Literature",
+      "Academic Writing"
+    ],
+    "learning_resource_types": [
+      "Tutorial Videos Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Tutorials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-093-information-exploration-becoming-a-savvy-scholar-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/3-093-information-exploration-becoming-a-savvy-scholar-fall-2006/pages/assignments/"
+      },
+      {
+        "title": "Tutorials",
+        "url": "https://ocw.mit.edu/courses/3-093-information-exploration-becoming-a-savvy-scholar-fall-2006/pages/tutorials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-093-information-exploration-becoming-a-savvy-scholar-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/3-093-information-exploration-becoming-a-savvy-scholar-fall-2006/pages/assignments/"
+    },
+    {
+      "title": "Tutorials",
+      "url": "https://ocw.mit.edu/courses/3-093-information-exploration-becoming-a-savvy-scholar-fall-2006/pages/tutorials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Information Exploration: Becoming a Savvy Scholar",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

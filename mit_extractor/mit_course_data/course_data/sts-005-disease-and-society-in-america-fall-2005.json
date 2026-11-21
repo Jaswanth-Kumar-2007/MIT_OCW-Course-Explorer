@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/",
+  "final_url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/",
+  "extracted_at": "2026-11-21T23:09:34.748496+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Disease and Society in America",
+    "course_number": "STS.005",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2005",
+    "level": "Undergraduate",
+    "description": "This course examines the growing importance of medicine in culture, economics and politics. It uses an historical approach to examine the changing patterns of disease, the causes of morbidity and mortality, the evolution of medical theory and practice, the development of hospitals and the medical profession, the rise …Show more This course examines the growing importance of medicine in culture, economics and politics. It uses an historical approach to examine the changing patterns of disease, the causes of morbidity and mortality, the evolution of medical theory and practice, the development of hospitals and the medical profession, the rise of the biomedical research industry, and the ethics of health care in America.Show less",
+    "instructors": [],
+    "departments": [
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Epidemiology",
+      "Public Health",
+      "Humanities",
+      "History",
+      "American History",
+      "History of Science and Technology",
+      "Social Science",
+      "Political Science",
+      "American Politics",
+      "Sociology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Study Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/pages/assignments/"
+      },
+      {
+        "title": "Study Materials",
+        "url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/pages/study-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/pages/assignments/"
+    },
+    {
+      "title": "Study Materials",
+      "url": "https://ocw.mit.edu/courses/sts-005-disease-and-society-in-america-fall-2005/pages/study-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Disease and Society in America",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-351-managing-innovation-and-entrepreneurship-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/15-351-managing-innovation-and-entrepreneurship-spring-2008/",
+  "extracted_at": "2026-11-21T18:12:07.748437+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Managing Innovation and Entrepreneurship",
+    "course_number": "15.351",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Graduate",
+    "description": "This course discusses the basics every manager needs to organize successful technology-driven innovation in both entrepreneurial and established firms. We start by examining innovation-based strategies as a source of competitive advantage and then examine how to build organizations that excel at identifying, building …Show more This course discusses the basics every manager needs to organize successful technology-driven innovation in both entrepreneurial and established firms. We start by examining innovation-based strategies as a source of competitive advantage and then examine how to build organizations that excel at identifying, building and commercializing technological innovations. Major topics include how the innovation process works; creating an organizational environment that rewards innovation and entrepreneurship; designing appropriate innovation processes (e.g. stage-gate, portfolio management); organizing to take advantage of internal and external sources of innovation; and structuring entrepreneurial and established organizations for effective innovation. The course examines how entrepreneurs can shape their firms so that they continuously build and commercialize valuable innovations. Many of the examples also focus on how established firms can become more entrepreneurial in their approach to innovation.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Entrepreneurship",
+      "Innovation",
+      "Marketing",
+      "Operations Management",
+      "Project Management"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-351-managing-innovation-and-entrepreneurship-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-351-managing-innovation-and-entrepreneurship-spring-2008/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-351-managing-innovation-and-entrepreneurship-spring-2008/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-351-managing-innovation-and-entrepreneurship-spring-2008/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-351-managing-innovation-and-entrepreneurship-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-351-managing-innovation-and-entrepreneurship-spring-2008/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-351-managing-innovation-and-entrepreneurship-spring-2008/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-351-managing-innovation-and-entrepreneurship-spring-2008/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Managing Innovation and Entrepreneurship",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

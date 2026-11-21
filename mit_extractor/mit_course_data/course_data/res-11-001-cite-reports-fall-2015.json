@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-11-001-cite-reports-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/res-11-001-cite-reports-fall-2015/",
+  "extracted_at": "2026-11-21T23:03:10.137739+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "CITE Reports",
+    "course_number": "RES.11-001",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "NA",
+    "description": "Created in 2012 at the Massachusetts Institute of Technology, the Comprehensive Initiative on Technology Evaluation (CITE) is the first-ever program dedicated to developing methods for product evaluation in global development. CITE produces technology evaluations that provide evidence for data-driven decision-making by …Show more Created in 2012 at the Massachusetts Institute of Technology, the Comprehensive Initiative on Technology Evaluation (CITE) is the first-ever program dedicated to developing methods for product evaluation in global development. CITE produces technology evaluations that provide evidence for data-driven decision-making by development workers, donors, manufacturers, suppliers, and consumers themselves. In addition, CITE evaluations lead to significant developing insights, helping us better understand development challenges.Show less",
+    "instructors": [],
+    "departments": [
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Social Science",
+      "Public Administration",
+      "Science and Technology Policy",
+      "Society",
+      "The Developing World"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "CITE Reports"
+      }
+    ],
+    "links": [
+      {
+        "title": "CITE Reports",
+        "url": "https://ocw.mit.edu/courses/res-11-001-cite-reports-fall-2015/pages/cite-reports/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "CITE Reports",
+      "url": "https://ocw.mit.edu/courses/res-11-001-cite-reports-fall-2015/pages/cite-reports/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "CITE Reports",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/cms-s61-steam-learning-architecture-a-framework-for-educational-innovation-spring-2024/",
+  "final_url": "https://ocw.mit.edu/courses/cms-s61-steam-learning-architecture-a-framework-for-educational-innovation-spring-2024/",
+  "extracted_at": "2026-11-21T22:33:50.435094+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "STEAM Learning Architecture: A Framework for Educational Innovation",
+    "course_number": "CMS.S61",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2024",
+    "level": "Undergraduate",
+    "description": "This course explores the creation of new learning environments and experiences through the lens of the STEAM Learning Architecture, a framework developed by the pK-12 group at MIT Open Learning to guide approaches to teaching and learning for educational innovation. The framework prioritizes student-centered, hands-on …Show more This course explores the creation of new learning environments and experiences through the lens of the STEAM Learning Architecture, a framework developed by the pK-12 group at MIT Open Learning to guide approaches to teaching and learning for educational innovation. The framework prioritizes student-centered, hands-on learning, rooted in the Constructionist theory that the most powerful learning occurs through discovery, exploration, and creation. Guest speakers and site visits will provide context for final projects that produce innovative learning experiences for K-12 audiences.Show less",
+    "instructors": [
+      "Dr. Claudia Urrea",
+      "Emily Glass",
+      "Joe Diaz",
+      "Kirky DeLong"
+    ],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Teaching and Education",
+      "Curriculum and Teaching",
+      "Education Policy"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Lecture Notes Readings Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Lecture Slides"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/cms-s61-steam-learning-architecture-a-framework-for-educational-innovation-spring-2024/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/cms-s61-steam-learning-architecture-a-framework-for-educational-innovation-spring-2024/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/cms-s61-steam-learning-architecture-a-framework-for-educational-innovation-spring-2024/pages/assignments/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/cms-s61-steam-learning-architecture-a-framework-for-educational-innovation-spring-2024/pages/lecture-slides/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/cms-s61-steam-learning-architecture-a-framework-for-educational-innovation-spring-2024/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/cms-s61-steam-learning-architecture-a-framework-for-educational-innovation-spring-2024/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/cms-s61-steam-learning-architecture-a-framework-for-educational-innovation-spring-2024/pages/assignments/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/cms-s61-steam-learning-architecture-a-framework-for-educational-innovation-spring-2024/pages/lecture-slides/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "STEAM Learning Architecture: A Framework for Educational Innovation",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/",
+  "final_url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/",
+  "extracted_at": "2026-11-21T18:04:59.170280+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Economics"
+  ],
+  "course_information": {
+    "title": "International Economics I",
+    "course_number": "14.581",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2013",
+    "level": "Graduate",
+    "description": "This course covers, with a focus on both theory and empirics, advanced topics in international trade (as well as inter-regional trade and economic geography.) It includes the study of positive issues, such as: Why do countries trade? What goods do countries trade? What are the implications of openness for the location …Show more This course covers, with a focus on both theory and empirics, advanced topics in international trade (as well as inter-regional trade and economic geography.) It includes the study of positive issues, such as: Why do countries trade? What goods do countries trade? What are the implications of openness for the location of production, industries, occupations, and innovative activity? And, what impedes trade and why do some countries deliberately erect policy impediments to trade? The course also concerns normative issues, such as: Is trade openness beneficial to a representative agent? And, are there winners and losers from trade and if so, can we identify them? Throughout, these issues are approached in neoclassical settings as well as those with market failures, at the industry-level as well as the firm-level, and in the presence of both mobile and immobile factors (e.g., FDI, offshoring of tasks, multinational firms and immigration).Show less",
+    "instructors": [
+      "Prof. Arnaud Costinot",
+      "Prof. Dave Donaldson"
+    ],
+    "departments": [
+      "Economics"
+    ],
+    "topics": [
+      "Social Science",
+      "Economics",
+      "International Economics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Lecture Slides | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/pages/lecture-notes/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/pages/lecture-slides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/pages/lecture-notes/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/pages/lecture-slides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "International Economics I",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

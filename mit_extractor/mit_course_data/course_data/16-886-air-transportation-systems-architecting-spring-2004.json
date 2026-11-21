@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/16-886-air-transportation-systems-architecting-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/16-886-air-transportation-systems-architecting-spring-2004/",
+  "extracted_at": "2026-11-21T18:24:06.174496+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Aeronautics_and_Astronautics"
+  ],
+  "course_information": {
+    "title": "Air Transportation Systems Architecting",
+    "course_number": "16.886",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "This course addresses the architecting of air transportation systems. The focus is on the conceptual phase of product definition, including technical, economic, market, environmental, regulatory, legal, manufacturing, and societal factors. It centers on a realistic system case study and includes a number of lectures …Show more This course addresses the architecting of air transportation systems. The focus is on the conceptual phase of product definition, including technical, economic, market, environmental, regulatory, legal, manufacturing, and societal factors. It centers on a realistic system case study and includes a number of lectures from industry and government. Past examples include: the Very Large Transport Aircraft, a Supersonic Business Jet, and a Next Generation Cargo System. The course identifies the critical system level issues and analyzes them in depth via student team projects and individual assignments. The overall goal of the semester is to produce a business plan and a system specifications document that can be used to assess candidate systems.Show less",
+    "instructors": [
+      "Earll Murman",
+      "Prof. John Hansman",
+      "Prof. John-Paul Clarke"
+    ],
+    "departments": [
+      "Aeronautics_and_Astronautics",
+      "Aeronautics and Astronautics"
+    ],
+    "topics": [
+      "Business",
+      "Operations Management",
+      "Engineering",
+      "Aerospace Engineering",
+      "Systems Engineering",
+      "Social Science",
+      "Urban Studies",
+      "Transportation Planning"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Projects | Course Pedagogy"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/16-886-air-transportation-systems-architecting-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/16-886-air-transportation-systems-architecting-spring-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/16-886-air-transportation-systems-architecting-spring-2004/pages/projects/"
+      },
+      {
+        "title": "Course Pedagogy",
+        "url": "https://ocw.mit.edu/courses/16-886-air-transportation-systems-architecting-spring-2004/pages/course-pedagogy/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/16-886-air-transportation-systems-architecting-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/16-886-air-transportation-systems-architecting-spring-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/16-886-air-transportation-systems-architecting-spring-2004/pages/projects/"
+    },
+    {
+      "title": "Course Pedagogy",
+      "url": "https://ocw.mit.edu/courses/16-886-air-transportation-systems-architecting-spring-2004/pages/course-pedagogy/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Air Transportation Systems Architecting",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

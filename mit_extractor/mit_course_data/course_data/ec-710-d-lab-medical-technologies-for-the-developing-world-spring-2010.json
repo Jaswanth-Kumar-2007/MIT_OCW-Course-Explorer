@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/",
+  "final_url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/",
+  "extracted_at": "2026-11-21T22:35:03.682513+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Edgerton_Center"
+  ],
+  "course_information": {
+    "title": "D-Lab: Medical Technologies for the Developing World",
+    "course_number": "EC.710",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2010",
+    "level": "Undergraduate",
+    "description": "D-Lab Health provides a multidisciplinary approach to global health technology design via guest lectures and a major project based on fieldwork. We will explore the current state of global health challenges and learn how to design medical technologies that address those problems. Students may travel to Nicaragua during …Show more D-Lab Health provides a multidisciplinary approach to global health technology design via guest lectures and a major project based on fieldwork. We will explore the current state of global health challenges and learn how to design medical technologies that address those problems. Students may travel to Nicaragua during spring break to work with health professionals, using medical technology design kits to gain field experience for their device challenge. As a final class deliverable, you will create a product design solution to address challenges observed in the field. The resulting designs are prototyped in the summer for continued evaluation and testing.Show less",
+    "instructors": [],
+    "departments": [
+      "Edgerton_Center",
+      "Edgerton Center"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Biomedicine",
+      "Public Health",
+      "Society",
+      "The Developing World"
+    ],
+    "learning_resource_types": [
+      "Design Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lectures and Readings | Labs and Readings | Assignments | Projects | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/pages/syllabus/"
+      },
+      {
+        "title": "Lectures and Readings",
+        "url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/pages/lectures-and-readings/"
+      },
+      {
+        "title": "Labs and Readings",
+        "url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/pages/labs-and-readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/pages/projects/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/pages/syllabus/"
+    },
+    {
+      "title": "Lectures and Readings",
+      "url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/pages/lectures-and-readings/"
+    },
+    {
+      "title": "Labs and Readings",
+      "url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/pages/labs-and-readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/pages/projects/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/ec-710-d-lab-medical-technologies-for-the-developing-world-spring-2010/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "D-Lab: Medical Technologies for the Developing World",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/hst-936x-global-health-informatics-to-improve-quality-of-care-spring-2020/",
+  "final_url": "https://ocw.mit.edu/courses/hst-936x-global-health-informatics-to-improve-quality-of-care-spring-2020/",
+  "extracted_at": "2026-11-21T22:52:00.617073+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Health_Sciences_and_Technology"
+  ],
+  "course_information": {
+    "title": "Global Health Informatics to Improve Quality of Care",
+    "course_number": "HST.936X",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2020",
+    "level": "Graduate",
+    "description": "This course will explore innovations in information systems for health care delivery in developing countries, and focus not only on the importance of technology, but also on broader issues necessary for its success, such as quality improvement, project management, and leadership skills. This course is targeted toward …Show more This course will explore innovations in information systems for health care delivery in developing countries, and focus not only on the importance of technology, but also on broader issues necessary for its success, such as quality improvement, project management, and leadership skills. This course is targeted toward individuals interested in designing or implementing a health information and communication technology (ICT) solution in the developing world. Implementing a health information technology project requires multidisciplinary teams. Thus, with this course, we hope to bring together individuals from a variety of disciplines—computer science, medicine, engineering, public health, policy, and business. What you’ll learn: Global health burden Design thinking Health informatics Software development process Evaluation and monitoring This course is part of the Open Learning Library, which is free to use. You have the option to sign up and enroll in the course if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [
+      "Dr. Ken Paik",
+      "Leo A. Celi",
+      "Juan Sebastián Osorio"
+    ],
+    "departments": [
+      "Health_Sciences_and_Technology",
+      "Health Sciences and Technology"
+    ],
+    "topics": [
+      "Business",
+      "Health Care Management",
+      "Information Technology",
+      "Engineering",
+      "Computer Science",
+      "Software Design and Engineering",
+      "Systems Engineering",
+      "Systems Design",
+      "Health and Medicine",
+      "Public Health"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Global Health Informatics to Improve Quality of Care",
+        "url": "https://ocw.mit.edu/courses/hst-936x-global-health-informatics-to-improve-quality-of-care-spring-2020/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Global Health Informatics to Improve Quality of Care",
+      "url": "https://ocw.mit.edu/courses/hst-936x-global-health-informatics-to-improve-quality-of-care-spring-2020/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Global Health Informatics to Improve Quality of Care",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

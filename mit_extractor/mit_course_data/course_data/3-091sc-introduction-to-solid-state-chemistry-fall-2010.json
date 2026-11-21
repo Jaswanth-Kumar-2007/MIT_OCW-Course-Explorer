@@ -1,0 +1,521 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/",
+  "final_url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/",
+  "extracted_at": "2026-11-21T20:43:36.310883+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Introduction to Solid State Chemistry",
+    "course_number": "3.091SC",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2010",
+    "level": "Undergraduate",
+    "description": "Introduction to Solid State Chemistry is a first-year single-semester college course on the principles of chemistry. This unique and popular course satisfies MIT’s general chemistry degree requirement, with an emphasis on solid-state materials and their application to engineering systems. Course Format This …Show more Introduction to Solid State Chemistry is a first-year single-semester college course on the principles of chemistry. This unique and popular course satisfies MIT’s general chemistry degree requirement, with an emphasis on solid-state materials and their application to engineering systems. Course Format This course has been designed for independent study. It provides everything you will need to understand the concepts covered in the course. The materials include: A complete set of Lecture Videos by Prof. Sadoway. Detailed Course Notes for most video sessions, plus readings in several suggested textbooks. Homework problems with solution keys, to further develop your understanding. For Further Study collections of links to supplemental online content. Self-Assessment pages containing quiz and exam problems to assess your mastery, and Help Session Videos in which teaching assistants take you step-by-step through exam problem solutions. About OCW Scholar OCW Scholar courses are designed specifically for OCW’s single largest audience: independent learners. These courses are substantially more complete than typical OCW courses, and include new custom-created content as well as materials repurposed from previously published courses. Learn more about OCW Scholar. Show less",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Chemical Engineering",
+      "Materials Science and Engineering",
+      "Science",
+      "Chemistry"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Notes Lecture Videos Problem Set Solutions Problem Sets Problem-solving Videos Supplemental Exam Materials"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Structure of the Atom | Bonding and Molecules | Electronic Materials | Crystalline Materials | Amorphous Materials | Reactions and Kinetics | Aqueous Solutions | Organic Materials | Solid Solutions | Final Exam"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/syllabus/"
+      },
+      {
+        "title": "Reference Materials and Suggested Textbooks",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/syllabus/suggested-textbooks/"
+      },
+      {
+        "title": "Meet the TAs",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/syllabus/meet-the-tas/"
+      },
+      {
+        "title": "Structure of the Atom",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/"
+      },
+      {
+        "title": "1. Introduction to Solid State Chemistry",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/1-introduction-to-solid-state-chemistry/"
+      },
+      {
+        "title": "2. The Periodic Table",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/2-periodic-table/"
+      },
+      {
+        "title": "3. Atomic Models: Rutherford & Bohr",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/3-atomic-models/"
+      },
+      {
+        "title": "4. Matter/Energy Interactions: Atomic Spectra",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/4-matter-energy-interactions/"
+      },
+      {
+        "title": "5. Electron Shell Model & Quantum Numbers",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/5-electron-shell-model-quantum-numbers/"
+      },
+      {
+        "title": "6. Particle-Wave Duality",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/6-particle-wave-duality/"
+      },
+      {
+        "title": "7. The Aufbau Principle; Photoelectron Spectroscopy",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/7--the-aufbau-principle-photoelectron-spectroscopy/"
+      },
+      {
+        "title": "Self-Assessment",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/self-assessment-structure-of-the-atom/"
+      },
+      {
+        "title": "Bonding and Molecules",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/"
+      },
+      {
+        "title": "8. Ionic Crystals; Born-Haber Cycle",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/8--ionic-crystals-born-haber-cycle/"
+      },
+      {
+        "title": "9. Drawing Lewis Structures",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/9--drawing-lewis-structures/"
+      },
+      {
+        "title": "10. Hybridized & Molecular Orbitals; Paramagnetism",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/10--hybridized-molecular-orbitals-paramagnetism/"
+      },
+      {
+        "title": "11. The Shapes of Molecules",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/11--the-shapes-of-molecules/"
+      },
+      {
+        "title": "12. Intermolecular Forces",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/12--intermolecular-forces/"
+      },
+      {
+        "title": "Self-Assessment",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/self-assessment/"
+      },
+      {
+        "title": "Electronic Materials",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/electronic-materials/"
+      },
+      {
+        "title": "13. Band Theory of Solids",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/electronic-materials/13-band-theory-of-solids/"
+      },
+      {
+        "title": "14. Semiconductors",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/electronic-materials/14-semiconductors/"
+      },
+      {
+        "title": "Self-Assessment",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/electronic-materials/self-assessment-electronic-materials/"
+      },
+      {
+        "title": "Crystalline Materials",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/"
+      },
+      {
+        "title": "15. Introduction to Crystallography",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/15-introduction-to-crystallography/"
+      },
+      {
+        "title": "16. Crystallographic Notation & X-Rays",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/16-crystallographic-notation-x-rays/"
+      },
+      {
+        "title": "17. X-Ray Emission & Absorption",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/17-x-ray-emission-absorption/"
+      },
+      {
+        "title": "18. X-Ray Diffraction Techniques",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/18-x-ray-diffraction-techniques/"
+      },
+      {
+        "title": "19. Point & Line Defects",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/19-point-and-line-defects/"
+      },
+      {
+        "title": "20. Line, Interface & Bulk Defects",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/20-line-interface-and-bulk-defects/"
+      },
+      {
+        "title": "Self-Assessment: Crystalline Materials",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/self-assessment-crystalline-materials/"
+      },
+      {
+        "title": "Amorphous Materials",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/amorphous-materials/"
+      },
+      {
+        "title": "21. Introduction to Glasses",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/amorphous-materials/21-introduction-to-glasses/"
+      },
+      {
+        "title": "22. Engineering Glass Properties; Introduction to Kinetics",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/amorphous-materials/22--engineering-glass-properties-introduction-to-kinetics/"
+      },
+      {
+        "title": "Self-Assessment",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/amorphous-materials/self-assessment-amorphous-materials/"
+      },
+      {
+        "title": "Reactions and Kinetics",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/reactions-and-kinetics/"
+      },
+      {
+        "title": "23. Reaction Rates",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/reactions-and-kinetics/23-reaction-rates/"
+      },
+      {
+        "title": "24. Diffusion",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/reactions-and-kinetics/24-diffusion/"
+      },
+      {
+        "title": "Self-Assessment",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/reactions-and-kinetics/self-assessment-reactions-and-kinetics/"
+      },
+      {
+        "title": "Aqueous Solutions",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/aqueous-solutions/"
+      },
+      {
+        "title": "25. Introduction to Aqueous Solutions",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/aqueous-solutions/25-introduction-to-aqueous-solutions/"
+      },
+      {
+        "title": "26. Acids & Bases",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/aqueous-solutions/26-acids-and-bases/"
+      },
+      {
+        "title": "Self-Assessment",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/aqueous-solutions/self-assessment-aqueous-solutions/"
+      },
+      {
+        "title": "Organic Materials",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/"
+      },
+      {
+        "title": "27. Introduction to Organic Chemistry",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/27-introduction-to-organic-chemistry/"
+      },
+      {
+        "title": "28. Polymers: Structure & Composition",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/28-polymers-structure-composition/"
+      },
+      {
+        "title": "29. Polymers: Synthesis, Properties & Applications",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/29-polymers-synthesis-properties-applications/"
+      },
+      {
+        "title": "30. Biochemistry: Amino Acids",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/30-amino-acids/"
+      },
+      {
+        "title": "31. Biochemistry: Protein Structure",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/31-protein-structure/"
+      },
+      {
+        "title": "32. Biochemistry: Lipids, Nucleic Acids & DNA",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/32-lipids-nucleic-acids-dna/"
+      },
+      {
+        "title": "Self-Assessment",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/self-assessment-organic-materials/"
+      },
+      {
+        "title": "Solid Solutions",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/solid-solutions/"
+      },
+      {
+        "title": "33. Unary Phase Diagrams",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/solid-solutions/33-unary-phase-diagrams/"
+      },
+      {
+        "title": "34. Binary Phase Diagrams: Complete Solubility",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/solid-solutions/34-binary-phase-diagrams-complete-solubility/"
+      },
+      {
+        "title": "35. Binary Phase Diagrams: Limited Solubility",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/solid-solutions/35-binary-phase-diagrams-limited-solubility/"
+      },
+      {
+        "title": "Self-Assessment",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/solid-solutions/self-assessment-solid-solutions/"
+      },
+      {
+        "title": "Final Exam",
+        "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/final-exam/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/syllabus/"
+    },
+    {
+      "title": "Reference Materials and Suggested Textbooks",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/syllabus/suggested-textbooks/"
+    },
+    {
+      "title": "Meet the TAs",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/syllabus/meet-the-tas/"
+    },
+    {
+      "title": "Structure of the Atom",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/"
+    },
+    {
+      "title": "1. Introduction to Solid State Chemistry",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/1-introduction-to-solid-state-chemistry/"
+    },
+    {
+      "title": "2. The Periodic Table",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/2-periodic-table/"
+    },
+    {
+      "title": "3. Atomic Models: Rutherford & Bohr",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/3-atomic-models/"
+    },
+    {
+      "title": "4. Matter/Energy Interactions: Atomic Spectra",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/4-matter-energy-interactions/"
+    },
+    {
+      "title": "5. Electron Shell Model & Quantum Numbers",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/5-electron-shell-model-quantum-numbers/"
+    },
+    {
+      "title": "6. Particle-Wave Duality",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/6-particle-wave-duality/"
+    },
+    {
+      "title": "7. The Aufbau Principle; Photoelectron Spectroscopy",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/7--the-aufbau-principle-photoelectron-spectroscopy/"
+    },
+    {
+      "title": "Self-Assessment",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/structure-of-the-atom/self-assessment-structure-of-the-atom/"
+    },
+    {
+      "title": "Bonding and Molecules",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/"
+    },
+    {
+      "title": "8. Ionic Crystals; Born-Haber Cycle",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/8--ionic-crystals-born-haber-cycle/"
+    },
+    {
+      "title": "9. Drawing Lewis Structures",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/9--drawing-lewis-structures/"
+    },
+    {
+      "title": "10. Hybridized & Molecular Orbitals; Paramagnetism",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/10--hybridized-molecular-orbitals-paramagnetism/"
+    },
+    {
+      "title": "11. The Shapes of Molecules",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/11--the-shapes-of-molecules/"
+    },
+    {
+      "title": "12. Intermolecular Forces",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/12--intermolecular-forces/"
+    },
+    {
+      "title": "Self-Assessment",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/bonding-and-molecules/self-assessment/"
+    },
+    {
+      "title": "Electronic Materials",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/electronic-materials/"
+    },
+    {
+      "title": "13. Band Theory of Solids",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/electronic-materials/13-band-theory-of-solids/"
+    },
+    {
+      "title": "14. Semiconductors",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/electronic-materials/14-semiconductors/"
+    },
+    {
+      "title": "Self-Assessment",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/electronic-materials/self-assessment-electronic-materials/"
+    },
+    {
+      "title": "Crystalline Materials",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/"
+    },
+    {
+      "title": "15. Introduction to Crystallography",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/15-introduction-to-crystallography/"
+    },
+    {
+      "title": "16. Crystallographic Notation & X-Rays",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/16-crystallographic-notation-x-rays/"
+    },
+    {
+      "title": "17. X-Ray Emission & Absorption",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/17-x-ray-emission-absorption/"
+    },
+    {
+      "title": "18. X-Ray Diffraction Techniques",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/18-x-ray-diffraction-techniques/"
+    },
+    {
+      "title": "19. Point & Line Defects",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/19-point-and-line-defects/"
+    },
+    {
+      "title": "20. Line, Interface & Bulk Defects",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/20-line-interface-and-bulk-defects/"
+    },
+    {
+      "title": "Self-Assessment: Crystalline Materials",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/self-assessment-crystalline-materials/"
+    },
+    {
+      "title": "Amorphous Materials",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/amorphous-materials/"
+    },
+    {
+      "title": "21. Introduction to Glasses",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/amorphous-materials/21-introduction-to-glasses/"
+    },
+    {
+      "title": "22. Engineering Glass Properties; Introduction to Kinetics",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/amorphous-materials/22--engineering-glass-properties-introduction-to-kinetics/"
+    },
+    {
+      "title": "Self-Assessment",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/amorphous-materials/self-assessment-amorphous-materials/"
+    },
+    {
+      "title": "Reactions and Kinetics",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/reactions-and-kinetics/"
+    },
+    {
+      "title": "23. Reaction Rates",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/reactions-and-kinetics/23-reaction-rates/"
+    },
+    {
+      "title": "24. Diffusion",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/reactions-and-kinetics/24-diffusion/"
+    },
+    {
+      "title": "Self-Assessment",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/reactions-and-kinetics/self-assessment-reactions-and-kinetics/"
+    },
+    {
+      "title": "Aqueous Solutions",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/aqueous-solutions/"
+    },
+    {
+      "title": "25. Introduction to Aqueous Solutions",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/aqueous-solutions/25-introduction-to-aqueous-solutions/"
+    },
+    {
+      "title": "26. Acids & Bases",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/aqueous-solutions/26-acids-and-bases/"
+    },
+    {
+      "title": "Self-Assessment",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/aqueous-solutions/self-assessment-aqueous-solutions/"
+    },
+    {
+      "title": "Organic Materials",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/"
+    },
+    {
+      "title": "27. Introduction to Organic Chemistry",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/27-introduction-to-organic-chemistry/"
+    },
+    {
+      "title": "28. Polymers: Structure & Composition",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/28-polymers-structure-composition/"
+    },
+    {
+      "title": "29. Polymers: Synthesis, Properties & Applications",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/29-polymers-synthesis-properties-applications/"
+    },
+    {
+      "title": "30. Biochemistry: Amino Acids",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/30-amino-acids/"
+    },
+    {
+      "title": "31. Biochemistry: Protein Structure",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/31-protein-structure/"
+    },
+    {
+      "title": "32. Biochemistry: Lipids, Nucleic Acids & DNA",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/32-lipids-nucleic-acids-dna/"
+    },
+    {
+      "title": "Self-Assessment",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/organic-materials/self-assessment-organic-materials/"
+    },
+    {
+      "title": "Solid Solutions",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/solid-solutions/"
+    },
+    {
+      "title": "33. Unary Phase Diagrams",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/solid-solutions/33-unary-phase-diagrams/"
+    },
+    {
+      "title": "34. Binary Phase Diagrams: Complete Solubility",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/solid-solutions/34-binary-phase-diagrams-complete-solubility/"
+    },
+    {
+      "title": "35. Binary Phase Diagrams: Limited Solubility",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/solid-solutions/35-binary-phase-diagrams-limited-solubility/"
+    },
+    {
+      "title": "Self-Assessment",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/solid-solutions/self-assessment-solid-solutions/"
+    },
+    {
+      "title": "Final Exam",
+      "url": "https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/final-exam/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Solid State Chemistry",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

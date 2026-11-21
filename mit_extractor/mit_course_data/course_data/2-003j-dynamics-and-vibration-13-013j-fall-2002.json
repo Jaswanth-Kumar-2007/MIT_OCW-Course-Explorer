@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-vibration-13-013j-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-vibration-13-013j-fall-2002/",
+  "extracted_at": "2026-11-21T18:55:42.564404+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Dynamics and Vibration (13.013J)",
+    "course_number": "2.003J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Undergraduate",
+    "description": "Introduction to dynamics and vibration of lumped-parameter models of mechanical systems. Three-dimensional particle kinematics. Force-momentum formulation for systems of particles and for rigid bodies (direct method). Newton-Euler equations. Work-energy (variational) formulation for systems particles and for rigid …Show more Introduction to dynamics and vibration of lumped-parameter models of mechanical systems. Three-dimensional particle kinematics. Force-momentum formulation for systems of particles and for rigid bodies (direct method). Newton-Euler equations. Work-energy (variational) formulation for systems particles and for rigid bodies (indirect method). Virtual displacements and work. Lagrange’s equations for systems of particles and for rigid bodies. Linearization of equations of motion. Linear stability analysis of mechanical systems. Free and forced vibration of linear damped lumped parameter multi-degree of freedom models of mechanical systems. Application to the design of ocean and civil engineering structures such as tension leg platforms. This subject was originally offered in Course 13 (Department of Ocean Engineering) as 13.013J. In 2005, ocean engineering became part of Course 2 (Department of Mechanical Engineering), and this subject merged with 2.003. Show less",
+    "instructors": [
+      "Prof. J. Kim Vandiver",
+      "Prof. Nicholas Patrikalakis"
+    ],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Mechanical_ENgineering",
+      "Mechanical Engineering",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Dynamics and Control",
+      "Solid Mechanics",
+      "Ocean Engineering",
+      "Ocean Structures",
+      "Science",
+      "Physics",
+      "Classical Mechanics"
+    ],
+    "learning_resource_types": [
+      "Exams Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Exams | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-vibration-13-013j-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-vibration-13-013j-fall-2002/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-vibration-13-013j-fall-2002/pages/exams/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-vibration-13-013j-fall-2002/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-vibration-13-013j-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-vibration-13-013j-fall-2002/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-vibration-13-013j-fall-2002/pages/exams/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/2-003j-dynamics-and-vibration-13-013j-fall-2002/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Dynamics and Vibration (13.013J)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

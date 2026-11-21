@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/11-337j-urban-design-policy-and-action-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/11-337j-urban-design-policy-and-action-spring-2007/",
+  "extracted_at": "2026-11-21T17:46:48.467901+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Architecture",
+    "Urban_Studies_and_Planning"
+  ],
+  "course_information": {
+    "title": "Urban Design Policy and Action",
+    "course_number": "11.337J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Graduate",
+    "description": "Governments at every level assume a measure of responsibility for seeking good design. Some of that responsibility is exercised directly—through the design and construction of government buildings, for example. But most changes to our environments are neither designed nor built by governments. Rather, they are the …Show more Governments at every level assume a measure of responsibility for seeking good design. Some of that responsibility is exercised directly—through the design and construction of government buildings, for example. But most changes to our environments are neither designed nor built by governments. Rather, they are the result of the actions and investments of private individuals, institutions, corporations, joint ventures, or private/public collaborations. Yet, the actions of all of these actors are affected by the design policies of government and the interventions that are undertaken to implement those policies. In this advanced graduate-level seminar we will explore new ways of thinking about urban design policy in an attempt to better understand just what government does—and what it can do effectively—in the realm of design policy.Show less",
+    "instructors": [],
+    "departments": [
+      "Architecture",
+      "Urban_Studies_and_Planning",
+      "Urban Studies and Planning"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Environmental Design",
+      "Social Science",
+      "Public Administration",
+      "Public Policy",
+      "Urban Studies",
+      "Urban Planning"
+    ],
+    "learning_resource_types": [
+      "Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/11-337j-urban-design-policy-and-action-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/11-337j-urban-design-policy-and-action-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/11-337j-urban-design-policy-and-action-spring-2007/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/11-337j-urban-design-policy-and-action-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/11-337j-urban-design-policy-and-action-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/11-337j-urban-design-policy-and-action-spring-2007/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Urban Design Policy and Action",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

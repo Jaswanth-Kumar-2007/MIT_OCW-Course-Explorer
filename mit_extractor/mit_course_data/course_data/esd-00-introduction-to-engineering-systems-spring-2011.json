@@ -1,0 +1,136 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/",
+  "extracted_at": "2026-11-21T22:41:43.520386+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Engineering_System_and_Divison"
+  ],
+  "course_information": {
+    "title": "Introduction to Engineering Systems",
+    "course_number": "ESD.00",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "Students in ESD.00 work on projects to address large, complex and seemingly intractable real-world problems, such as energy supply, environmental issues, health care delivery, and critical infrastructure (e.g., telecommunications, water supply, and transportation). The course introduces interdisciplinary approaches - …Show more Students in ESD.00 work on projects to address large, complex and seemingly intractable real-world problems, such as energy supply, environmental issues, health care delivery, and critical infrastructure (e.g., telecommunications, water supply, and transportation). The course introduces interdisciplinary approaches - rooted in engineering, management, and the social sciences - to considering these critical contemporary issues. Small, faculty-led teams select an engineering systems term project to illustrate one or more of these approaches.Show less",
+    "instructors": [
+      "Prof. Joseph Sussman",
+      "Dr. Afreen Siddiqi",
+      "Regina Clewlow"
+    ],
+    "departments": [
+      "Engineering_System_and_Divison",
+      "Engineering Systems Division"
+    ],
+    "topics": [
+      "Engineering",
+      "Systems Engineering"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Set Solutions Problem Sets Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/projects/"
+      },
+      {
+        "title": "Environmental Analysis of HSR: Overview",
+        "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/projects/environmental-analysis-of-high-speed-rail-overview/"
+      },
+      {
+        "title": "Environmental Analysis of HSR: Calendar",
+        "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/projects/environmental-analysis-of-high-speed-rail-calendar/"
+      },
+      {
+        "title": "Environmental Analysis of HSR: Readings",
+        "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/projects/environmental-analysis-of-high-speed-rail-readings/"
+      },
+      {
+        "title": "Environmental Analysis of HSR: Recitations",
+        "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/projects/environmental-analysis-of-high-speed-rail-recitations/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/projects/"
+    },
+    {
+      "title": "Environmental Analysis of HSR: Overview",
+      "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/projects/environmental-analysis-of-high-speed-rail-overview/"
+    },
+    {
+      "title": "Environmental Analysis of HSR: Calendar",
+      "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/projects/environmental-analysis-of-high-speed-rail-calendar/"
+    },
+    {
+      "title": "Environmental Analysis of HSR: Readings",
+      "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/projects/environmental-analysis-of-high-speed-rail-readings/"
+    },
+    {
+      "title": "Environmental Analysis of HSR: Recitations",
+      "url": "https://ocw.mit.edu/courses/esd-00-introduction-to-engineering-systems-spring-2011/pages/projects/environmental-analysis-of-high-speed-rail-recitations/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Engineering Systems",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

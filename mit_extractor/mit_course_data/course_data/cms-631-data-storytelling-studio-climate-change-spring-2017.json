@@ -1,0 +1,232 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/",
+  "final_url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/",
+  "extracted_at": "2026-11-21T22:31:47.248268+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing",
+    "Media_Arts_and_Sciences"
+  ],
+  "course_information": {
+    "title": "Data Storytelling Studio: Climate Change",
+    "course_number": "CMS.631",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2017",
+    "level": "Undergraduate",
+    "description": "This course explores visualization methodologies to conceive and represent systems and data, e.g., financial, media, economic, political, etc., with a particular focus on climate change data in this version of the course. Topics include basic methods for research, cleaning, and analysis of datasets, and creative …Show more This course explores visualization methodologies to conceive and represent systems and data, e.g., financial, media, economic, political, etc., with a particular focus on climate change data in this version of the course. Topics include basic methods for research, cleaning, and analysis of datasets, and creative methods of data presentation and storytelling. The course considers the emotional, aesthetic, ethical, and practical effects of different presentation methods as well as how to develop metrics for assessing impact. Coursework includes readings, visualization exercises, and a final project.Show less",
+    "instructors": [],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Media_Arts_and_Sciences",
+      "Media Arts and Sciences",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Game Design",
+      "Media Studies",
+      "Visual Arts",
+      "Graphic Design",
+      "Social Science",
+      "Anthropology",
+      "Ethnography",
+      "Communication"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Class Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/"
+      },
+      {
+        "title": "A Compass-Led Course",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/a-compass-led-course/"
+      },
+      {
+        "title": "Misconceptions about Data Storytelling",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/misconceptions-about-data-storytelling/"
+      },
+      {
+        "title": "Thinking with Climate Data",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/thinking-with-climate-data/"
+      },
+      {
+        "title": "Tips for Making Teamwork Work Well",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/tips-for-making-teamwork-work-well/"
+      },
+      {
+        "title": "Using a Class Blog for Learning",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/using-a-class-blog-for-learning/"
+      },
+      {
+        "title": "Making Things Local",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/making-things-local/"
+      },
+      {
+        "title": "Compelling Data Storytelling Techniques",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/compelling-data-storytelling-techniques/"
+      },
+      {
+        "title": "Advice for Students",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/advice-for-students/"
+      },
+      {
+        "title": "Tips for Educators",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/tips-for-educators/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/readings/"
+      },
+      {
+        "title": "Class Notes",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/class-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/"
+      },
+      {
+        "title": "Final Project Requirements",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/final-project-requirements/"
+      },
+      {
+        "title": "Donate by Playing: A Fundraising Board Game",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/donate-by-playing/"
+      },
+      {
+        "title": "How Much Do You Actually Know About Commuting In Boston?",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/how-much-do-you-actually-know-about-commuting-in-boston/"
+      },
+      {
+        "title": "Affluent White Bostonians Unfairly Targeted by Stop and Frisk Practices…Mostly While Leaving SoulCycle",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/affluent-white-bostonians-unfairly-targeted-by-stop-and-frisk-practicesmostly-while-leaving-soulcycle/"
+      },
+      {
+        "title": "BeeSmart",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/beesmart/"
+      },
+      {
+        "title": "Save the Bees",
+        "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/save-the-bees/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/"
+    },
+    {
+      "title": "A Compass-Led Course",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/a-compass-led-course/"
+    },
+    {
+      "title": "Misconceptions about Data Storytelling",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/misconceptions-about-data-storytelling/"
+    },
+    {
+      "title": "Thinking with Climate Data",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/thinking-with-climate-data/"
+    },
+    {
+      "title": "Tips for Making Teamwork Work Well",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/tips-for-making-teamwork-work-well/"
+    },
+    {
+      "title": "Using a Class Blog for Learning",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/using-a-class-blog-for-learning/"
+    },
+    {
+      "title": "Making Things Local",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/making-things-local/"
+    },
+    {
+      "title": "Compelling Data Storytelling Techniques",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/compelling-data-storytelling-techniques/"
+    },
+    {
+      "title": "Advice for Students",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/advice-for-students/"
+    },
+    {
+      "title": "Tips for Educators",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/instructor-insights/tips-for-educators/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/readings/"
+    },
+    {
+      "title": "Class Notes",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/class-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/"
+    },
+    {
+      "title": "Final Project Requirements",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/final-project-requirements/"
+    },
+    {
+      "title": "Donate by Playing: A Fundraising Board Game",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/donate-by-playing/"
+    },
+    {
+      "title": "How Much Do You Actually Know About Commuting In Boston?",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/how-much-do-you-actually-know-about-commuting-in-boston/"
+    },
+    {
+      "title": "Affluent White Bostonians Unfairly Targeted by Stop and Frisk Practices…Mostly While Leaving SoulCycle",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/affluent-white-bostonians-unfairly-targeted-by-stop-and-frisk-practicesmostly-while-leaving-soulcycle/"
+    },
+    {
+      "title": "BeeSmart",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/beesmart/"
+    },
+    {
+      "title": "Save the Bees",
+      "url": "https://ocw.mit.edu/courses/cms-631-data-storytelling-studio-climate-change-spring-2017/pages/assignments/save-the-bees/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Data Storytelling Studio: Climate Change",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

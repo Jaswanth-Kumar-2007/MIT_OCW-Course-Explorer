@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/4-302-bsad-foundations-in-the-visual-arts-fall-2003/",
+  "final_url": "https://ocw.mit.edu/courses/4-302-bsad-foundations-in-the-visual-arts-fall-2003/",
+  "extracted_at": "2026-11-21T20:56:49.659126+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Architecture"
+  ],
+  "course_information": {
+    "title": "BSAD Foundations in the Visual Arts",
+    "course_number": "4.302",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2003",
+    "level": "Undergraduate",
+    "description": "This class offers a foundation in the visual art practice and its critical analysis for beginning architecture students. Emphasis is on long-range artistic development and its analogies to architectural thinking and practice. Students will learn to communicate ideas and experiences through various two-dimensional, and …Show more This class offers a foundation in the visual art practice and its critical analysis for beginning architecture students. Emphasis is on long-range artistic development and its analogies to architectural thinking and practice. Students will learn to communicate ideas and experiences through various two-dimensional, and three-dimensional, and time-based media, including installations, performance and video. Lectures, visiting artist presentations, field trips, and readings supplement studio practice.Show less",
+    "instructors": [
+      "Prof. Sanjit Sethi",
+      "Prof. Wendy Jacob"
+    ],
+    "departments": [
+      "Architecture"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Architecture",
+      "Architectural Design",
+      "Visual Arts"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/4-302-bsad-foundations-in-the-visual-arts-fall-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/4-302-bsad-foundations-in-the-visual-arts-fall-2003/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/4-302-bsad-foundations-in-the-visual-arts-fall-2003/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/4-302-bsad-foundations-in-the-visual-arts-fall-2003/pages/projects/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/4-302-bsad-foundations-in-the-visual-arts-fall-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/4-302-bsad-foundations-in-the-visual-arts-fall-2003/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/4-302-bsad-foundations-in-the-visual-arts-fall-2003/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/4-302-bsad-foundations-in-the-visual-arts-fall-2003/pages/projects/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "BSAD Foundations in the Visual Arts",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21a-303j-the-anthropology-of-biology-spring-2022/",
+  "final_url": "https://ocw.mit.edu/courses/21a-303j-the-anthropology-of-biology-spring-2022/",
+  "extracted_at": "2026-11-21T19:13:21.871507+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology",
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "The Anthropology of Biology",
+    "course_number": "21A.303J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2022",
+    "level": "Undergraduate",
+    "description": "This course applies the tools of anthropology to examine biology in the age of genomics, biotechnological enterprise, biodiversity conservation, pharmaceutical bioprospecting, and synthetic biology. It examines such social concerns such as bioterrorism, genetic modification, and cloning. It offers an anthropological …Show more This course applies the tools of anthropology to examine biology in the age of genomics, biotechnological enterprise, biodiversity conservation, pharmaceutical bioprospecting, and synthetic biology. It examines such social concerns such as bioterrorism, genetic modification, and cloning. It offers an anthropological inquiry into how the substances and explanations of biology — ecological, organismic, cellular, molecular, genetic, informatic — are changing. The course also examines such artifacts as cell lines, biodiversity databases, and artificial life models, and using primary sources in biology, social studies of the life sciences, and literary and cinematic materials, asks how we might answer Erwin Schrödinger’s 1944 question, “What Is Life?”, today.Show less",
+    "instructors": [],
+    "departments": [
+      "Anthropology",
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Social Science",
+      "Anthropology",
+      "Biological Anthropology"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Readings Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Slides | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21a-303j-the-anthropology-of-biology-spring-2022/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21a-303j-the-anthropology-of-biology-spring-2022/pages/readings/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/21a-303j-the-anthropology-of-biology-spring-2022/pages/lecture-slides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21a-303j-the-anthropology-of-biology-spring-2022/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21a-303j-the-anthropology-of-biology-spring-2022/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21a-303j-the-anthropology-of-biology-spring-2022/pages/readings/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/21a-303j-the-anthropology-of-biology-spring-2022/pages/lecture-slides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21a-303j-the-anthropology-of-biology-spring-2022/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Anthropology of Biology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-846-topics-in-performance-studies-comedy-across-media-spring-2018/",
+  "final_url": "https://ocw.mit.edu/courses/21m-846-topics-in-performance-studies-comedy-across-media-spring-2018/",
+  "extracted_at": "2026-11-21T20:08:15.947242+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Theater_Arts"
+  ],
+  "course_information": {
+    "title": "Topics in Performance Studies: Comedy Across Media",
+    "course_number": "21T.424",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2018",
+    "level": "Undergraduate",
+    "description": "This multidisciplinary lecture / workshop engages students in a variety of approaches to the study and practice of performance as an area of aesthetic and social interaction. Special attention is paid to the use of diverse media in performance. Interdisciplinary approaches to study encourage students to seek out …Show more This multidisciplinary lecture / workshop engages students in a variety of approaches to the study and practice of performance as an area of aesthetic and social interaction. Special attention is paid to the use of diverse media in performance. Interdisciplinary approaches to study encourage students to seek out material histories of performance and practice.Show less",
+    "instructors": [],
+    "departments": [
+      "Theater_Arts",
+      "Theater Arts"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Digital Media",
+      "Performance Arts",
+      "Theater",
+      "Humanities",
+      "Literature",
+      "Comedy"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus and Calendar | Readings, Audio, and Video | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus and Calendar",
+        "url": "https://ocw.mit.edu/courses/21m-846-topics-in-performance-studies-comedy-across-media-spring-2018/pages/syllabus-and-calendar/"
+      },
+      {
+        "title": "Readings, Audio, and Video",
+        "url": "https://ocw.mit.edu/courses/21m-846-topics-in-performance-studies-comedy-across-media-spring-2018/pages/readings-audio-and-video/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-846-topics-in-performance-studies-comedy-across-media-spring-2018/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus and Calendar",
+      "url": "https://ocw.mit.edu/courses/21m-846-topics-in-performance-studies-comedy-across-media-spring-2018/pages/syllabus-and-calendar/"
+    },
+    {
+      "title": "Readings, Audio, and Video",
+      "url": "https://ocw.mit.edu/courses/21m-846-topics-in-performance-studies-comedy-across-media-spring-2018/pages/readings-audio-and-video/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-846-topics-in-performance-studies-comedy-across-media-spring-2018/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Topics in Performance Studies: Comedy Across Media",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

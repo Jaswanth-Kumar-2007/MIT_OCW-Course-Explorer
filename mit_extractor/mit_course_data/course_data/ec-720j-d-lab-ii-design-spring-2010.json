@@ -1,0 +1,153 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/",
+  "final_url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/",
+  "extracted_at": "2026-11-21T22:36:50.158796+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Edgerton_Center",
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "D-Lab II: Design",
+    "course_number": "EC.720J",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2010",
+    "level": "Undergraduate",
+    "description": "D-Lab: Design addresses problems faced by undeserved communities with a focus on design, experimentation, and prototyping processes. Particular attention is placed on constraints faced when designing for developing countries. Multidisciplinary teams work on semester-long projects in collaboration with community …Show more D-Lab: Design addresses problems faced by undeserved communities with a focus on design, experimentation, and prototyping processes. Particular attention is placed on constraints faced when designing for developing countries. Multidisciplinary teams work on semester-long projects in collaboration with community partners, field practitioners, and experts in relevant fields. Topics covered include design for affordability, design for manufacture, sustainability, and strategies for working effectively with community partners and customers. Students may continue projects begun in EC.701J D-Lab I: Development.Show less",
+    "instructors": [
+      "Amy J. Smith",
+      "Victor Grau Serrat"
+    ],
+    "departments": [
+      "Edgerton_Center",
+      "Mechanical_ENgineering",
+      "Edgerton Center",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Science",
+      "Earth Science",
+      "Sustainability",
+      "Social Science",
+      "Economics",
+      "Developmental Economics",
+      "Society",
+      "The Developing World"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments with Examples Design Assignments Lecture Notes Projects with Examples Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Course Notes | Readings | Assignments | Projects | Design Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/syllabus/"
+      },
+      {
+        "title": "Course Notes",
+        "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/course-notes/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/projects/"
+      },
+      {
+        "title": "Design Packet: Introduction",
+        "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/projects/intro/"
+      },
+      {
+        "title": "Design Packet Phase 1: Information",
+        "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/projects/info/"
+      },
+      {
+        "title": "Design Packet Phase 2: Ideas",
+        "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/projects/ideas/"
+      },
+      {
+        "title": "Design Packet Phase 3: Implementation",
+        "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/projects/impl/"
+      },
+      {
+        "title": "Design Resources",
+        "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/syllabus/"
+    },
+    {
+      "title": "Course Notes",
+      "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/course-notes/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/projects/"
+    },
+    {
+      "title": "Design Packet: Introduction",
+      "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/projects/intro/"
+    },
+    {
+      "title": "Design Packet Phase 1: Information",
+      "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/projects/info/"
+    },
+    {
+      "title": "Design Packet Phase 2: Ideas",
+      "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/projects/ideas/"
+    },
+    {
+      "title": "Design Packet Phase 3: Implementation",
+      "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/projects/impl/"
+    },
+    {
+      "title": "Design Resources",
+      "url": "https://ocw.mit.edu/courses/ec-720j-d-lab-ii-design-spring-2010/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "D-Lab II: Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

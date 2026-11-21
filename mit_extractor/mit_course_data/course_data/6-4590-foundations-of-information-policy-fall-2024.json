@@ -1,0 +1,75 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-4590-foundations-of-information-policy-fall-2024/",
+  "final_url": "https://ocw.mit.edu/courses/6-4590-foundations-of-information-policy-fall-2024/",
+  "extracted_at": "2026-11-21T21:28:58.197180+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science",
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Foundations of Information Policy",
+    "course_number": "6.4590",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2024",
+    "level": "Undergraduate, Graduate",
+    "description": "In this class, we will consider the interaction between law, policy, and technology as they relate to the evolving controversies over control of the internet. Our goal is for participants to develop the technical, legal, and rhetorical skills to analyze and participate in the evolution of the global public policy …Show more In this class, we will consider the interaction between law, policy, and technology as they relate to the evolving controversies over control of the internet. Our goal is for participants to develop the technical, legal, and rhetorical skills to analyze and participate in the evolution of the global public policy environments that govern human behavior on the internet. Topics include history of internet policy, the relationship between technical architecture and law, privacy, cybersecurity, freedom of expression, intellectual property, electronic surveillance, trade policy, and international affairs. Show less",
+    "instructors": [
+      "Prof. Daniel Weitzner",
+      "Prof. Michael M.J. Fischer",
+      "Prof. Harold Abelson"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Science_Technology_and_Society",
+      "Electrical Engineering and Computer Science",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Social Science",
+      "Public Administration",
+      "Science and Technology Policy"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Readings Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Foundations of Information Policy",
+        "url": "https://ocw.mit.edu/courses/6-4590-foundations-of-information-policy-fall-2024/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Foundations of Information Policy",
+      "url": "https://ocw.mit.edu/courses/6-4590-foundations-of-information-policy-fall-2024/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Foundations of Information Policy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

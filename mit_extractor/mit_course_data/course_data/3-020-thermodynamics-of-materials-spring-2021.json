@@ -1,0 +1,145 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/",
+  "final_url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/",
+  "extracted_at": "2026-11-21T20:39:23.196348+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Thermodynamics of Materials",
+    "course_number": "3.020",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2021",
+    "level": "Undergraduate",
+    "description": "This course introduces the competition between energetics and disorder that underpins materials thermodynamics. Classical thermodynamic concepts are presented in the context of phase equilibria including phase transformations, phase diagrams, and chemical reactions. The course also covers computerized thermodynamics …Show more This course introduces the competition between energetics and disorder that underpins materials thermodynamics. Classical thermodynamic concepts are presented in the context of phase equilibria including phase transformations, phase diagrams, and chemical reactions. The course also covers computerized thermodynamics and provides an introduction to statistical thermodynamics.Show less",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Materials Science and Engineering",
+      "Science",
+      "Physics",
+      "Thermodynamics"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos Editable Files Instructor Insights Lecture Notes Lecture Videos Presentation Assignments Problem Sets Readings"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Notes | Lecture Videos | Assignments | Supplemental Videos"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/pages/lecture-notes-and-latex/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/pages/assignments/"
+      },
+      {
+        "title": "Problem Sets",
+        "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/lists/problem-sets/"
+      },
+      {
+        "title": "Recitation Problems",
+        "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/lists/recitation-problems/"
+      },
+      {
+        "title": "CI-M Assignments",
+        "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/pages/communications-assignments/"
+      },
+      {
+        "title": "Supplemental Videos",
+        "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/video_galleries/supplemental-videos/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/pages/lecture-notes-and-latex/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/pages/assignments/"
+    },
+    {
+      "title": "Problem Sets",
+      "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/lists/problem-sets/"
+    },
+    {
+      "title": "Recitation Problems",
+      "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/lists/recitation-problems/"
+    },
+    {
+      "title": "CI-M Assignments",
+      "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/pages/communications-assignments/"
+    },
+    {
+      "title": "Supplemental Videos",
+      "url": "https://ocw.mit.edu/courses/3-020-thermodynamics-of-materials-spring-2021/video_galleries/supplemental-videos/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Thermodynamics of Materials",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

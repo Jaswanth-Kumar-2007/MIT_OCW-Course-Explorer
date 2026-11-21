@@ -1,0 +1,57 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/7-00-covid-19-sars-cov-2-and-the-pandemic-fall-2021/",
+  "final_url": "https://ocw.mit.edu/courses/7-00-covid-19-sars-cov-2-and-the-pandemic-fall-2021/",
+  "extracted_at": "2026-11-21T21:59:19.602442+05:30",
+  "http_status": "200",
+  "extraction_status": "partial",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "section navigation not found"
+  ],
+  "catalogue_departments": [
+    "Biology"
+  ],
+  "course_information": {
+    "title": "COVID-19, SARS-CoV-2, and the Pandemic",
+    "course_number": "7.00",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2021",
+    "level": "Undergraduate",
+    "description": "During Fall 2021, all MIT students and the general public are welcome to join Professors Richard Young and Facundo Batista as they discuss the science of the COVID-19 pandemic. The livestream of the lectures is available to the public, but only registered students are able to ask questions during the Q&A. Lectures …Show more During Fall 2021, all MIT students and the general public are welcome to join Professors Richard Young and Facundo Batista as they discuss the science of the COVID-19 pandemic. The livestream of the lectures is available to the public, but only registered students are able to ask questions during the Q&A. Lectures will be given by leading experts on the fundamentals of coronavirus and host cell biology, immunology, epidemiology, clinical disease, and vaccine and therapeutic development. Guest faculty include Amy Barczak, Dan Barouch, Arup Chakraborty, Victoria Clark, Shane Crotty, Anthony Fauci, Britt Glaunsinger, Salim Karim, Shiv Pillai, Rochelle Walensky, Bruce Walker, Laura Walker, and Andrew Ward. Show less",
+    "instructors": [],
+    "departments": [
+      "Biology"
+    ],
+    "topics": [
+      "Science",
+      "Biology",
+      "Cell Biology",
+      "Genetics",
+      "Microbiology",
+      "Molecular Biology",
+      "Virology"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": []
+  },
+  "section_navigation": [],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "COVID-19, SARS-CoV-2, and the Pandemic",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

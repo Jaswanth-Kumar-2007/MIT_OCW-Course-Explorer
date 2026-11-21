@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-18-004-the-torch-or-the-firehose-a-guide-to-section-teaching-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/res-18-004-the-torch-or-the-firehose-a-guide-to-section-teaching-spring-2009/",
+  "extracted_at": "2026-11-21T23:04:22.324177+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mathematics"
+  ],
+  "course_information": {
+    "title": "The Torch or The Firehose: A Guide to Section Teaching",
+    "course_number": "RES.18-004",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "“Getting an education at MIT is like trying to drink from a firehose.” — folk saying The Torch or The Firehose: A Guide to Section Teaching, by MIT Mathematics Professor Arthur Mattuck, is a guide to recitation teaching at MIT. During a typical recitation section, a teaching assistant (TA) meets with a small group of …Show more “Getting an education at MIT is like trying to drink from a firehose.” — folk saying The Torch or The Firehose: A Guide to Section Teaching, by MIT Mathematics Professor Arthur Mattuck, is a guide to recitation teaching at MIT. During a typical recitation section, a teaching assistant (TA) meets with a small group of students to review the most recent lecture, expand on the concepts, work through practice problems, and conduct a discussion with the students. With good humor and sound advice, Professor Mattuck offers both novice and seasoned recitation instructors guidelines on how sections can best serve as a complement to lectures, how to help students become better learners, and how to enjoy their experience as recitation teachers. Lecturers claim they have learned something from it, too. This content was first published as a printed booklet in 1981. This is the second edition. It has had a wide distribution, both at MIT and other universities, since it first appeared. It is finally available in digital format to allow broader distribution and use of this valuable material. If any significant changes are required to adapt it to the needs of another institution, please clearly notify readers that the work is modified from the orginal version and provide a link to this web site. For archival purposes, translators should notify MIT OpenCourseWare of their version. Show less",
+    "instructors": [],
+    "departments": [
+      "Mathematics"
+    ],
+    "topics": [
+      "Teaching and Education",
+      "Curriculum and Teaching",
+      "Higher Education"
+    ],
+    "learning_resource_types": [
+      "Open Textbooks"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "span.course-nav-text-wrapper",
+        "text": "Open Textbook"
+      }
+    ],
+    "links": [
+      {
+        "title": "Open Textbook",
+        "url": "https://ocw.mit.edu/courses/res-18-004-the-torch-or-the-firehose-a-guide-to-section-teaching-spring-2009/pages/open-textbook/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Open Textbook",
+      "url": "https://ocw.mit.edu/courses/res-18-004-the-torch-or-the-firehose-a-guide-to-section-teaching-spring-2009/pages/open-textbook/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Torch or The Firehose: A Guide to Section Teaching",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

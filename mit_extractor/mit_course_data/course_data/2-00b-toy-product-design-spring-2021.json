@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2021/",
+  "final_url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2021/",
+  "extracted_at": "2026-11-21T18:56:29.781324+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Toy Product Design",
+    "course_number": "2.00B",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2021",
+    "level": "Undergraduate",
+    "description": "Toy Product Design is an introduction to the product design process with a focus on designing for play and entertainment. It is a project-centric class offered in the Spring semester. Students work in small teams of 5–6 members to design and prototype new toys. Students will be introduced to various design topics, …Show more Toy Product Design is an introduction to the product design process with a focus on designing for play and entertainment. It is a project-centric class offered in the Spring semester. Students work in small teams of 5–6 members to design and prototype new toys. Students will be introduced to various design topics, including: brainstorming; estimation; sketching; graphic design; drawing and marker rendering; sketch modeling; concept development; design aesthetics; prototyping; and written, visual, and oral communication.Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design",
+      "Systems Engineering",
+      "Systems Design"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects with Examples Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Toy Product Design",
+        "url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2021/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Toy Product Design",
+      "url": "https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2021/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Toy Product Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

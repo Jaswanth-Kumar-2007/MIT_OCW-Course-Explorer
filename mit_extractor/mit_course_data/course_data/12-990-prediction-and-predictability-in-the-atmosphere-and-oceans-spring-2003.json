@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/12-990-prediction-and-predictability-in-the-atmosphere-and-oceans-spring-2003/",
+  "final_url": "https://ocw.mit.edu/courses/12-990-prediction-and-predictability-in-the-atmosphere-and-oceans-spring-2003/",
+  "extracted_at": "2026-11-21T18:01:06.242937+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Earth_Atmospheric_and_Planetary_Science"
+  ],
+  "course_information": {
+    "title": "Prediction and Predictability in the Atmosphere and Oceans",
+    "course_number": "12.990",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2003",
+    "level": "Graduate",
+    "description": "Forecasting is the ultimate form of model validation. But even if a perfect model is in hand, imperfect forecasts are likely. This course will cover the factors that limit our ability to produce good forecasts, will show how the quality of forecasts can be gauged a priori (predicting our ability to predict!), and will …Show more Forecasting is the ultimate form of model validation. But even if a perfect model is in hand, imperfect forecasts are likely. This course will cover the factors that limit our ability to produce good forecasts, will show how the quality of forecasts can be gauged a priori (predicting our ability to predict!), and will cover the state of the art in operational atmosphere and ocean forecasting systems.Show less",
+    "instructors": [],
+    "departments": [
+      "Earth_Atmospheric_and_Planetary_Science",
+      "Earth, Atmospheric, and Planetary Sciences"
+    ],
+    "topics": [
+      "Mathematics",
+      "Differential Equations",
+      "Linear Algebra",
+      "Probability and Statistics",
+      "Science",
+      "Earth Science",
+      "Atmospheric Science",
+      "Oceanography"
+    ],
+    "learning_resource_types": [
+      "Programming Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments | Tools"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/12-990-prediction-and-predictability-in-the-atmosphere-and-oceans-spring-2003/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/12-990-prediction-and-predictability-in-the-atmosphere-and-oceans-spring-2003/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/12-990-prediction-and-predictability-in-the-atmosphere-and-oceans-spring-2003/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/12-990-prediction-and-predictability-in-the-atmosphere-and-oceans-spring-2003/pages/assignments/"
+      },
+      {
+        "title": "Tools",
+        "url": "https://ocw.mit.edu/courses/12-990-prediction-and-predictability-in-the-atmosphere-and-oceans-spring-2003/pages/tools/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/12-990-prediction-and-predictability-in-the-atmosphere-and-oceans-spring-2003/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/12-990-prediction-and-predictability-in-the-atmosphere-and-oceans-spring-2003/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/12-990-prediction-and-predictability-in-the-atmosphere-and-oceans-spring-2003/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/12-990-prediction-and-predictability-in-the-atmosphere-and-oceans-spring-2003/pages/assignments/"
+    },
+    {
+      "title": "Tools",
+      "url": "https://ocw.mit.edu/courses/12-990-prediction-and-predictability-in-the-atmosphere-and-oceans-spring-2003/pages/tools/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Prediction and Predictability in the Atmosphere and Oceans",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

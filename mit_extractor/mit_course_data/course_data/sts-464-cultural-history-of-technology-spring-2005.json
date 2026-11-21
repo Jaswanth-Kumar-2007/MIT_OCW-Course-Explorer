@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/sts-464-cultural-history-of-technology-spring-2005/",
+  "final_url": "https://ocw.mit.edu/courses/sts-464-cultural-history-of-technology-spring-2005/",
+  "extracted_at": "2026-11-21T23:11:14.613543+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Cultural History of Technology",
+    "course_number": "STS.464",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2005",
+    "level": "Graduate",
+    "description": "The subject of this course is the historical process by which the meaning of “technology” has been constructed. Although the word itself is traceable to the ancient Greek root teckhne (meaning art), it did not enter the English language until the 17th century, and did not acquire its current meaning until …Show more The subject of this course is the historical process by which the meaning of “technology” has been constructed. Although the word itself is traceable to the ancient Greek root teckhne (meaning art), it did not enter the English language until the 17th century, and did not acquire its current meaning until after World War I. The aim of the course, then, is to explore various sectors of industrializing 19th and 20th century Western society and culture with a view to explaining and assessing the emergence of technology as a pivotal word (and concept) in contemporary (especially Anglo-American) thought and expression. Note: In the interests of freshness and topicality we regard the STS.464 syllabus as sufficiently flexible to permit some — mostly minor — variations from year to year. One example of a different STS.464 syllabus can be found in STS.464 Technology and the Literary Imagination, Spring 2008. Show less",
+    "instructors": [
+      "Prof. Leo Marx",
+      "Prof. Rosalind Williams"
+    ],
+    "departments": [
+      "Science_Technology_and_Society",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "History of Science and Technology",
+      "Intellectual History"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Seminar Discussions"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/sts-464-cultural-history-of-technology-spring-2005/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/sts-464-cultural-history-of-technology-spring-2005/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/sts-464-cultural-history-of-technology-spring-2005/pages/assignments/"
+      },
+      {
+        "title": "Seminar Discussions",
+        "url": "https://ocw.mit.edu/courses/sts-464-cultural-history-of-technology-spring-2005/pages/seminar-discussions/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/sts-464-cultural-history-of-technology-spring-2005/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/sts-464-cultural-history-of-technology-spring-2005/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/sts-464-cultural-history-of-technology-spring-2005/pages/assignments/"
+    },
+    {
+      "title": "Seminar Discussions",
+      "url": "https://ocw.mit.edu/courses/sts-464-cultural-history-of-technology-spring-2005/pages/seminar-discussions/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Cultural History of Technology",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/cms-801-media-in-transition-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/cms-801-media-in-transition-fall-2012/",
+  "extracted_at": "2026-11-21T22:32:07.437998+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Comparative_Media_Studies_Writing"
+  ],
+  "course_information": {
+    "title": "Media in Transition",
+    "course_number": "CMS.801",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Graduate",
+    "description": "This course centers on historical eras in which the form and function of media technologies were radically transformed. It includes consideration of the “Gutenberg Revolution,” the rise of modern mass media, and the “digital revolution,” among other case studies of media transformation and …Show more This course centers on historical eras in which the form and function of media technologies were radically transformed. It includes consideration of the “Gutenberg Revolution,” the rise of modern mass media, and the “digital revolution,” among other case studies of media transformation and cultural change. Readings are in cultural and social history and historiographic method.Show less",
+    "instructors": [],
+    "departments": [
+      "Comparative_Media_Studies_Writing",
+      "Comparative Media Studies/Writing"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Media Studies",
+      "Humanities",
+      "History"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/cms-801-media-in-transition-fall-2012/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/cms-801-media-in-transition-fall-2012/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/cms-801-media-in-transition-fall-2012/pages/assignments/"
+      },
+      {
+        "title": "First Paper Assignment",
+        "url": "https://ocw.mit.edu/courses/cms-801-media-in-transition-fall-2012/pages/assignments/first-paper-assignment/"
+      },
+      {
+        "title": "Final Paper Assignment",
+        "url": "https://ocw.mit.edu/courses/cms-801-media-in-transition-fall-2012/pages/assignments/final-paper-assignment/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/cms-801-media-in-transition-fall-2012/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/cms-801-media-in-transition-fall-2012/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/cms-801-media-in-transition-fall-2012/pages/assignments/"
+    },
+    {
+      "title": "First Paper Assignment",
+      "url": "https://ocw.mit.edu/courses/cms-801-media-in-transition-fall-2012/pages/assignments/first-paper-assignment/"
+    },
+    {
+      "title": "Final Paper Assignment",
+      "url": "https://ocw.mit.edu/courses/cms-801-media-in-transition-fall-2012/pages/assignments/final-paper-assignment/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Media in Transition",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

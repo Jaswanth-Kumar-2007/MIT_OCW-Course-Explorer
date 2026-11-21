@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/",
+  "final_url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/",
+  "extracted_at": "2026-11-21T18:19:38.260249+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Blockchain and Money",
+    "course_number": "15.S12",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2018",
+    "level": "Graduate",
+    "description": "This course is for students wishing to explore blockchain technology’s potential use—by entrepreneurs and incumbents—to change the world of money and finance. The course begins with a review of Bitcoin and an understanding of the commercial, technical, and public policy fundamentals of blockchain technology, …Show more This course is for students wishing to explore blockchain technology’s potential use—by entrepreneurs and incumbents—to change the world of money and finance. The course begins with a review of Bitcoin and an understanding of the commercial, technical, and public policy fundamentals of blockchain technology, distributed ledgers, and smart contracts. The class then continues on to current and potential blockchain applications in the financial sector.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Finance",
+      "Information Technology",
+      "Engineering",
+      "Computer Science",
+      "Algorithms and Data Structures",
+      "Computer Networks",
+      "Cryptography"
+    ],
+    "learning_resource_types": [
+      "Lecture Videos Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Video Lectures | Lecture Slides | Readings | Study Questions | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/pages/syllabus/"
+      },
+      {
+        "title": "Video Lectures",
+        "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/video_galleries/video-lectures/"
+      },
+      {
+        "title": "Lecture Slides",
+        "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/pages/lecture-slides/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/pages/readings/readings/"
+      },
+      {
+        "title": "Recommended Books",
+        "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/pages/readings/recommended-books/"
+      },
+      {
+        "title": "Study Questions",
+        "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/pages/study-questions/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/pages/syllabus/"
+    },
+    {
+      "title": "Video Lectures",
+      "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/video_galleries/video-lectures/"
+    },
+    {
+      "title": "Lecture Slides",
+      "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/pages/lecture-slides/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/pages/readings/readings/"
+    },
+    {
+      "title": "Recommended Books",
+      "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/pages/readings/recommended-books/"
+    },
+    {
+      "title": "Study Questions",
+      "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/pages/study-questions/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Blockchain and Money",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

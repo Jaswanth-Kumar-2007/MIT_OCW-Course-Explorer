@@ -1,0 +1,146 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/",
+  "final_url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/",
+  "extracted_at": "2026-11-21T21:57:57.055064+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "Introduction to C and C++",
+    "course_number": "6.S096",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2013",
+    "level": "Undergraduate",
+    "description": "This course provides a fast-paced introduction to the C and C++ programming languages. You will learn the required background knowledge, including memory management, pointers, preprocessor macros, object-oriented programming, and how to find bugs when you inevitably use any of those incorrectly. There will be daily …Show more This course provides a fast-paced introduction to the C and C++ programming languages. You will learn the required background knowledge, including memory management, pointers, preprocessor macros, object-oriented programming, and how to find bugs when you inevitably use any of those incorrectly. There will be daily assignments and a small-scale individual project. This course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month. Show less",
+    "instructors": [
+      "Tom Lieber",
+      "Kyle Murray",
+      "Frank Li"
+    ],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Programming Languages",
+      "Software Design and Engineering"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets Programming Assignments with Examples Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus and Software | Lectures and Assignments | Final Project"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus and Software",
+        "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/syllabus/"
+      },
+      {
+        "title": "Lectures and Assignments",
+        "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/"
+      },
+      {
+        "title": "Compilation Pipeline",
+        "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/compilation-pipeline/"
+      },
+      {
+        "title": "Core C",
+        "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/core-c-control-structures-variables-scope-and-uninitialized-memory/"
+      },
+      {
+        "title": "C Memory Management",
+        "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/c-memory-management/"
+      },
+      {
+        "title": "Data Structures, Debugging",
+        "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/data-structures-debugging/"
+      },
+      {
+        "title": "C++ Introduction, Classes, and Templates",
+        "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/c-introduction-classes-and-templates/"
+      },
+      {
+        "title": "C++ Inheritance",
+        "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/c-inheritance/"
+      },
+      {
+        "title": "Final Project",
+        "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/final-project/final-project/"
+      },
+      {
+        "title": "Starter Kit",
+        "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/final-project/starter-kit/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus and Software",
+      "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/syllabus/"
+    },
+    {
+      "title": "Lectures and Assignments",
+      "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/"
+    },
+    {
+      "title": "Compilation Pipeline",
+      "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/compilation-pipeline/"
+    },
+    {
+      "title": "Core C",
+      "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/core-c-control-structures-variables-scope-and-uninitialized-memory/"
+    },
+    {
+      "title": "C Memory Management",
+      "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/c-memory-management/"
+    },
+    {
+      "title": "Data Structures, Debugging",
+      "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/data-structures-debugging/"
+    },
+    {
+      "title": "C++ Introduction, Classes, and Templates",
+      "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/c-introduction-classes-and-templates/"
+    },
+    {
+      "title": "C++ Inheritance",
+      "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/lectures-and-assignments/c-inheritance/"
+    },
+    {
+      "title": "Final Project",
+      "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/final-project/final-project/"
+    },
+    {
+      "title": "Starter Kit",
+      "url": "https://ocw.mit.edu/courses/6-s096-introduction-to-c-and-c-january-iap-2013/pages/final-project/starter-kit/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to C and C++",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

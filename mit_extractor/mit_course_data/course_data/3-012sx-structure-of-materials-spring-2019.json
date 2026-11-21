@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/3-012sx-structure-of-materials-spring-2019/",
+  "final_url": "https://ocw.mit.edu/courses/3-012sx-structure-of-materials-spring-2019/",
+  "extracted_at": "2026-11-21T20:39:01.535418+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Structure of Materials",
+    "course_number": "3.012SX",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2019",
+    "level": "Undergraduate",
+    "description": "Structure—or the arrangement of materials’ internal components—determines virtually everything about a material: its properties, its potential applications, and its performance within those applications. This three-part course explores the structure of a wide variety of materials with current-day engineering …Show more Structure—or the arrangement of materials’ internal components—determines virtually everything about a material: its properties, its potential applications, and its performance within those applications. This three-part course explores the structure of a wide variety of materials with current-day engineering applications. Taken together, the three modules provide similar content to MIT’s sophomore-level materials structure curriculum. Part 1 of the course introduces amorphous materials and explores glasses and polymers, the factors that influence their structure, and how materials scientists measure and describe the structure of these materials. Then we discuss what it means for a material to be crystalline, how we describe periodic arrangement of atoms in a crystal, and how we can determine the structure of crystals through x-ray diffraction. Parts 2 and 3 explore the structure of materials in further depth. This course was organized as a three-part series on MITx by MIT’s Department of Materials Science and Engineering and is now archived on the Open Learning Library, which is free to use. You have the option to sign up and enroll in each module if you want to track your progress, or you can view and use all the materials without enrolling. Show less",
+    "instructors": [],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Materials Science and Engineering"
+    ],
+    "learning_resource_types": [
+      "Exam Solutions Exams Lecture Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Structure of Materials",
+        "url": "https://ocw.mit.edu/courses/3-012sx-structure-of-materials-spring-2019/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Structure of Materials",
+      "url": "https://ocw.mit.edu/courses/3-012sx-structure-of-materials-spring-2019/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Structure of Materials",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

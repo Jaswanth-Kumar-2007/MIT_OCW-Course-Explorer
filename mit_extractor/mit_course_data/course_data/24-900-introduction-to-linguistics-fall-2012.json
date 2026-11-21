@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/",
+  "final_url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/",
+  "extracted_at": "2026-11-21T20:30:11.051054+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Linguisitics_and_Philosophy"
+  ],
+  "course_information": {
+    "title": "Introduction to Linguistics",
+    "course_number": "24.900",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2012",
+    "level": "Undergraduate",
+    "description": "This course studies what is language and what does knowledge of a language consist of. It asks how do children learn languages and is language unique to humans; why are there many languages; how do languages change; is any language or dialect superior to another; and how are speech and writing related. Context for …Show more This course studies what is language and what does knowledge of a language consist of. It asks how do children learn languages and is language unique to humans; why are there many languages; how do languages change; is any language or dialect superior to another; and how are speech and writing related. Context for these and similar questions is provided by basic examination of internal organization of sentences, words, and sound systems. No prior training in linguistics is assumed.Show less",
+    "instructors": [],
+    "departments": [
+      "Linguisitics_and_Philosophy",
+      "Linguistics and Philosophy"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "Linguistics",
+      "Syntax"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Other Materials | Lecture Summaries | Assignments | Exams | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Other Materials",
+        "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/readings-and-other-materials/"
+      },
+      {
+        "title": "Lecture Summaries",
+        "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/lecture-summaries/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/assignments/"
+      },
+      {
+        "title": "Exams",
+        "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/exams/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Other Materials",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/readings-and-other-materials/"
+    },
+    {
+      "title": "Lecture Summaries",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/lecture-summaries/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/assignments/"
+    },
+    {
+      "title": "Exams",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/exams/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Linguistics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

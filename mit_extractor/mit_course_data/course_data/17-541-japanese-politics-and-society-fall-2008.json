@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-541-japanese-politics-and-society-fall-2008/",
+  "final_url": "https://ocw.mit.edu/courses/17-541-japanese-politics-and-society-fall-2008/",
+  "extracted_at": "2026-11-21T18:34:15.577018+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Japanese Politics and Society",
+    "course_number": "17.541",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2008",
+    "level": "Undergraduate, Graduate",
+    "description": "This course is designed for students seeking a fundamental understanding of Japanese history, politics, culture, and the economy. “Raw Fish 101” (as it is often labeled) combines lectures, seminar discussion, small-team case studies, and Web page construction exercises, all designed to shed light on …Show more This course is designed for students seeking a fundamental understanding of Japanese history, politics, culture, and the economy. “Raw Fish 101” (as it is often labeled) combines lectures, seminar discussion, small-team case studies, and Web page construction exercises, all designed to shed light on contemporary Japan.Show less",
+    "instructors": [
+      "Patricia Gercik",
+      "Prof. Richard J. Samuels"
+    ],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "Asian History",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Economics",
+      "Political Economy",
+      "Political Science",
+      "Society",
+      "Asian Studies"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-541-japanese-politics-and-society-fall-2008/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-541-japanese-politics-and-society-fall-2008/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-541-japanese-politics-and-society-fall-2008/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-541-japanese-politics-and-society-fall-2008/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-541-japanese-politics-and-society-fall-2008/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-541-japanese-politics-and-society-fall-2008/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Japanese Politics and Society",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

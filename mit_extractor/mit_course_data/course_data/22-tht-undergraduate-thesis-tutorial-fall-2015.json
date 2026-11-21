@@ -1,0 +1,115 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/",
+  "final_url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/",
+  "extracted_at": "2026-11-21T20:24:30.201076+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Undergraduate Thesis Tutorial",
+    "course_number": "22.THT",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "This course is a series of lectures on prospectus and thesis writing. It is a required course for undergraduate Nuclear Science and Engineering majors, taken during the fall semester of their senior year. Students select a thesis topic and a thesis advisor who reviews and approves the prospectus for thesis work in the …Show more This course is a series of lectures on prospectus and thesis writing. It is a required course for undergraduate Nuclear Science and Engineering majors, taken during the fall semester of their senior year. Students select a thesis topic and a thesis advisor who reviews and approves the prospectus for thesis work in the subsequent spring term.Show less",
+    "instructors": [
+      "Prof. Michael Short",
+      "Jane Kokernak",
+      "Christine Sherratt"
+    ],
+    "departments": [
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Nuclear Engineering",
+      "Humanities",
+      "Literature",
+      "Academic Writing"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Written Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Guides, Templates and Tools | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/pages/instructor-insights/"
+      },
+      {
+        "title": "Improving the NSE Undergraduate Thesis Tutorial",
+        "url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/pages/instructor-insights/improving-the-nse-undergraduate-thesis-tutorial/"
+      },
+      {
+        "title": "Teaching Science Communication",
+        "url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/pages/instructor-insights/teaching-science-communication/"
+      },
+      {
+        "title": "Guides, Templates and Tools",
+        "url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/pages/guides-templates-and-tools/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/pages/instructor-insights/"
+    },
+    {
+      "title": "Improving the NSE Undergraduate Thesis Tutorial",
+      "url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/pages/instructor-insights/improving-the-nse-undergraduate-thesis-tutorial/"
+    },
+    {
+      "title": "Teaching Science Communication",
+      "url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/pages/instructor-insights/teaching-science-communication/"
+    },
+    {
+      "title": "Guides, Templates and Tools",
+      "url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/pages/guides-templates-and-tools/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/22-tht-undergraduate-thesis-tutorial-fall-2015/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Undergraduate Thesis Tutorial",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

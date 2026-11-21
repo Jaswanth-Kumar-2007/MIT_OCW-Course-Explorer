@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21m-715-the-craft-of-costume-design-fall-2009/",
+  "final_url": "https://ocw.mit.edu/courses/21m-715-the-craft-of-costume-design-fall-2009/",
+  "extracted_at": "2026-11-21T20:07:40.780210+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Theater_Arts"
+  ],
+  "course_information": {
+    "title": "The Craft of Costume Design",
+    "course_number": "21T.222",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "This class provides an overview of some of the techniques used in creating costume pieces that are crafted rather than sewn. We will use a variety of materials and techniques to create specific costume pieces while at the same time exploring alternative applications possible for each material/technique.",
+    "instructors": [],
+    "departments": [
+      "Theater_Arts",
+      "Theater Arts"
+    ],
+    "topics": [
+      "Fine Arts",
+      "Performance Arts",
+      "Theatrical Design"
+    ],
+    "learning_resource_types": [
+      "Design Assignments with Examples Image Gallery Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Assignments | Projects | Image Galleries"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21m-715-the-craft-of-costume-design-fall-2009/pages/syllabus/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21m-715-the-craft-of-costume-design-fall-2009/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/21m-715-the-craft-of-costume-design-fall-2009/pages/projects/"
+      },
+      {
+        "title": "Image Galleries",
+        "url": "https://ocw.mit.edu/courses/21m-715-the-craft-of-costume-design-fall-2009/pages/image-galleries/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21m-715-the-craft-of-costume-design-fall-2009/pages/syllabus/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21m-715-the-craft-of-costume-design-fall-2009/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/21m-715-the-craft-of-costume-design-fall-2009/pages/projects/"
+    },
+    {
+      "title": "Image Galleries",
+      "url": "https://ocw.mit.edu/courses/21m-715-the-craft-of-costume-design-fall-2009/pages/image-galleries/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The Craft of Costume Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

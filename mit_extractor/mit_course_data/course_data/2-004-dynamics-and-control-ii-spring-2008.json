@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/",
+  "final_url": "https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/",
+  "extracted_at": "2026-11-21T18:55:50.624303+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Dynamics and Control II",
+    "course_number": "2.004",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2008",
+    "level": "Undergraduate",
+    "description": "Upon successful completion of this course, students will be able to: Create lumped parameter models (expressed as ODEs) of simple dynamic systems in the electrical and mechanical energy domains Make quantitative estimates of model parameters from experimental measurements Obtain the time-domain response of linear …Show more Upon successful completion of this course, students will be able to: Create lumped parameter models (expressed as ODEs) of simple dynamic systems in the electrical and mechanical energy domains Make quantitative estimates of model parameters from experimental measurements Obtain the time-domain response of linear systems to initial conditions and/or common forcing functions (specifically; impulse, step and ramp input) by both analytical and computational methods Obtain the frequency-domain response of linear systems to sinusoidal inputs Compensate the transient response of dynamic systems using feedback techniques Design, implement and test an active control system to achieve a desired performance measure Mastery of these topics will be assessed via homework, quizzes/exams, and lab assignments. Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Mechanical Engineering",
+      "Mathematics",
+      "Applied Mathematics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Set Solutions Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Labs | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs",
+        "url": "https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/pages/labs/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs",
+      "url": "https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/pages/labs/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Dynamics and Control II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21h-211-the-united-states-in-the-nuclear-age-spring-2016/",
+  "final_url": "https://ocw.mit.edu/courses/21h-211-the-united-states-in-the-nuclear-age-spring-2016/",
+  "extracted_at": "2026-11-21T19:30:46.896507+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "History"
+  ],
+  "course_information": {
+    "title": "The United States in the Nuclear Age",
+    "course_number": "21H.211",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2016",
+    "level": "Undergraduate",
+    "description": "This subject examines the unique culture that developed in the United States after World War II. The dawn of the nuclear age and the ensuing Cold War fundamentally altered American politics and social life. It also led to a flowering of technological experimentation and rapid innovation in the sciences. Over the course …Show more This subject examines the unique culture that developed in the United States after World War II. The dawn of the nuclear age and the ensuing Cold War fundamentally altered American politics and social life. It also led to a flowering of technological experimentation and rapid innovation in the sciences. Over the course of the term, students will explore how Americans responded to these changes, and how those responses continue to shape life in the US today.Show less",
+    "instructors": [],
+    "departments": [
+      "History"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "American History",
+      "History of Science and Technology"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Films | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21h-211-the-united-states-in-the-nuclear-age-spring-2016/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Films",
+        "url": "https://ocw.mit.edu/courses/21h-211-the-united-states-in-the-nuclear-age-spring-2016/pages/readings-and-films/"
+      },
+      {
+        "title": "Readings and Films Guides",
+        "url": "https://ocw.mit.edu/courses/21h-211-the-united-states-in-the-nuclear-age-spring-2016/pages/readings-and-films/readings-and-films-guides/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21h-211-the-united-states-in-the-nuclear-age-spring-2016/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21h-211-the-united-states-in-the-nuclear-age-spring-2016/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Films",
+      "url": "https://ocw.mit.edu/courses/21h-211-the-united-states-in-the-nuclear-age-spring-2016/pages/readings-and-films/"
+    },
+    {
+      "title": "Readings and Films Guides",
+      "url": "https://ocw.mit.edu/courses/21h-211-the-united-states-in-the-nuclear-age-spring-2016/pages/readings-and-films/readings-and-films-guides/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21h-211-the-united-states-in-the-nuclear-age-spring-2016/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The United States in the Nuclear Age",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

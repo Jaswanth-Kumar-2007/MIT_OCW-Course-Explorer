@@ -1,0 +1,102 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-1-001-project-evaluation-essays-and-case-studies-fall-2023/",
+  "final_url": "https://ocw.mit.edu/courses/res-1-001-project-evaluation-essays-and-case-studies-fall-2023/",
+  "extracted_at": "2026-11-21T23:02:57.949098+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Civil_and_Environmental_ENgineering"
+  ],
+  "course_information": {
+    "title": "Project Evaluation: Essays and Case Studies",
+    "course_number": "RES.1-001",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2023",
+    "level": "Undergraduate",
+    "description": "This book, Project Evaluation: Essays and Case Studies, is based primarily upon materials prepared between 1997 and 2010 by Carl D. Martland for 1.011 Project Evaluation, a required course within MIT’s Department of Civil & Environmental Engineering that he designed, developed, and taught for many years. It is …Show more This book, Project Evaluation: Essays and Case Studies, is based primarily upon materials prepared between 1997 and 2010 by Carl D. Martland for 1.011 Project Evaluation, a required course within MIT’s Department of Civil & Environmental Engineering that he designed, developed, and taught for many years. It is structured to be of interest to anyone focused on infrastructure systems, especially engineers, planners, and managers who design, build and operate such systems. The book may also be of interest to students in planning or engineering who are interested in transportation, water resources, energy, city planning, or real estate development. Project Evaluation: Essays and Case Studies is published in two stand-alone volumes. Volume I provides an overview of project evaluation as a multi-dimensional process aimed at creating projects that meet the needs of society. Volume II examines the equivalence relationships that can be used to compare cash flows or economic costs and benefits over the life of a project. Show less",
+    "instructors": [],
+    "departments": [
+      "Civil_and_Environmental_ENgineering",
+      "Civil and Environmental Engineering"
+    ],
+    "topics": [
+      "Business",
+      "Project Management",
+      "Real Estate",
+      "Energy",
+      "Buildings",
+      "Transportation",
+      "Engineering",
+      "Civil Engineering",
+      "Social Science",
+      "Economics"
+    ],
+    "learning_resource_types": [
+      "Open Textbooks Problem Sets Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Open Textbook (Volume I) | Open Textbook (Volume II) | Related Syllabus | Related Problem Sets"
+      }
+    ],
+    "links": [
+      {
+        "title": "Open Textbook (Volume I)",
+        "url": "https://ocw.mit.edu/courses/res-1-001-project-evaluation-essays-and-case-studies-fall-2023/lists/online-textbook/"
+      },
+      {
+        "title": "Open Textbook (Volume II)",
+        "url": "https://ocw.mit.edu/courses/res-1-001-project-evaluation-essays-and-case-studies-fall-2023/lists/online-textbook-volume-ii/"
+      },
+      {
+        "title": "Related Syllabus",
+        "url": "https://ocw.mit.edu/courses/res-1-001-project-evaluation-essays-and-case-studies-fall-2023/pages/related-syllabus/"
+      },
+      {
+        "title": "Related Problem Sets",
+        "url": "https://ocw.mit.edu/courses/res-1-001-project-evaluation-essays-and-case-studies-fall-2023/lists/related-problem-sets/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Open Textbook (Volume I)",
+      "url": "https://ocw.mit.edu/courses/res-1-001-project-evaluation-essays-and-case-studies-fall-2023/lists/online-textbook/"
+    },
+    {
+      "title": "Open Textbook (Volume II)",
+      "url": "https://ocw.mit.edu/courses/res-1-001-project-evaluation-essays-and-case-studies-fall-2023/lists/online-textbook-volume-ii/"
+    },
+    {
+      "title": "Related Syllabus",
+      "url": "https://ocw.mit.edu/courses/res-1-001-project-evaluation-essays-and-case-studies-fall-2023/pages/related-syllabus/"
+    },
+    {
+      "title": "Related Problem Sets",
+      "url": "https://ocw.mit.edu/courses/res-1-001-project-evaluation-essays-and-case-studies-fall-2023/lists/related-problem-sets/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Project Evaluation: Essays and Case Studies",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-009-product-engineering-process-fall-2021/",
+  "final_url": "https://ocw.mit.edu/courses/2-009-product-engineering-process-fall-2021/",
+  "extracted_at": "2026-11-21T18:56:09.876562+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found",
+    "no sidebar container found; used all course-scoped links on page"
+  ],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Product Engineering Process",
+    "course_number": "2.009",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2021",
+    "level": "Undergraduate",
+    "description": "In this hands-on undergraduate class, students work in large teams of approximately 15-20 individuals to design and build working alpha prototypes of new products. The course is designed to emulate what engineers might experience as part of a design team in a modern product development firm. The large teams must work …Show more In this hands-on undergraduate class, students work in large teams of approximately 15-20 individuals to design and build working alpha prototypes of new products. The course is designed to emulate what engineers might experience as part of a design team in a modern product development firm. The large teams must work effectively to realize this task, so students also learn about group dynamics, team roles and management, consensus building, and the value of communication. Each year there is a broad theme which serves as a launching point for new product opportunities. At the end of the course, teams present their work to a live audience of ~1100 practicing product designers, entrepreneurs, academics, and classmates, as well as a significant live webcast audience—in the tens of thousands. Key Goals: To improve creative-thinking capability. To improve ability to identify significant product opportunities, and to develop appropriate solutions through a structured product development process. To improve expertise in constructing models for reasoning about design alternatives. These include estimations, sketches, sketch models, spreadsheets, geometric models, mockups, and prototypes. To improve engineering expertise and proficiency in techniques for building high-quality product models and prototypes. To learn about and experience structured methods for working in large teams on a project that requires teamwork to be successful. To improve presentation skills using a wide variety of media. To develop an understanding of, and enthusiasm for, the engineering activities involved with designing a new product. To develop an appreciation for the significance of societal contributions that can be made as a technological innovator. Show less",
+    "instructors": [],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Business",
+      "Innovation",
+      "Project Management",
+      "Engineering",
+      "Mechanical Engineering",
+      "Mechanical Design",
+      "Systems Engineering",
+      "Systems Design"
+    ],
+    "learning_resource_types": [
+      "Image Gallery Lecture Notes Projects with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [],
+    "links": [
+      {
+        "title": "Product Engineering Process",
+        "url": "https://ocw.mit.edu/courses/2-009-product-engineering-process-fall-2021/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Product Engineering Process",
+      "url": "https://ocw.mit.edu/courses/2-009-product-engineering-process-fall-2021/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Product Engineering Process",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

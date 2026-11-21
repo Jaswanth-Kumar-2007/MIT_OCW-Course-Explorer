@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-04j-social-problems-of-nuclear-energy-fall-2025/",
+  "final_url": "https://ocw.mit.edu/courses/22-04j-social-problems-of-nuclear-energy-fall-2025/",
+  "extracted_at": "2026-11-21T20:16:28.775160+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Nuclear_Science_and_ENgineering",
+    "Science_Technology_and_Society"
+  ],
+  "course_information": {
+    "title": "Social Problems of Nuclear Energy",
+    "course_number": "22.04J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2025",
+    "level": "Undergraduate",
+    "description": "This course examines nuclear power as a low‑carbon electricity source, balancing its potential role in addressing climate change against longstanding technical, economic, and social challenges. Topics include the ability of nuclear power to help mitigate climate change; challenges associated with ensuring nuclear …Show more This course examines nuclear power as a low‑carbon electricity source, balancing its potential role in addressing climate change against longstanding technical, economic, and social challenges. Topics include the ability of nuclear power to help mitigate climate change; challenges associated with ensuring nuclear safety; the effects of nuclear accidents; the management of nuclear waste; the linkages between nuclear power and nuclear weapons, the consequences of nuclear war; and political challenges to the safe and economic regulation of the nuclear industry. Students explore both fission and fusion technologies, emerging reactor designs, policy options, and the institutional and societal constraints shaping nuclear power’s future. Emphasis is placed on critical evaluation of tradeoffs, uncertainties, and value judgments involved in decisions about nuclear energy within an increasingly competitive renewable energy landscape.Show less",
+    "instructors": [],
+    "departments": [
+      "Nuclear_Science_and_ENgineering",
+      "Science_Technology_and_Society",
+      "Nuclear Science and Engineering",
+      "Science, Technology, and Society"
+    ],
+    "topics": [
+      "Energy",
+      "Nuclear Energy",
+      "Engineering",
+      "Nuclear Engineering"
+    ],
+    "learning_resource_types": [
+      "Instructor Insights Lecture Videos Readings Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Readings | Lecture Videos | Final Paper"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-04j-social-problems-of-nuclear-energy-fall-2025/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/22-04j-social-problems-of-nuclear-energy-fall-2025/pages/instructor-insights/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/22-04j-social-problems-of-nuclear-energy-fall-2025/pages/readings/"
+      },
+      {
+        "title": "Lecture Videos",
+        "url": "https://ocw.mit.edu/courses/22-04j-social-problems-of-nuclear-energy-fall-2025/video_galleries/lecture-videos/"
+      },
+      {
+        "title": "Final Paper",
+        "url": "https://ocw.mit.edu/courses/22-04j-social-problems-of-nuclear-energy-fall-2025/pages/final-paper/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-04j-social-problems-of-nuclear-energy-fall-2025/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/22-04j-social-problems-of-nuclear-energy-fall-2025/pages/instructor-insights/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/22-04j-social-problems-of-nuclear-energy-fall-2025/pages/readings/"
+    },
+    {
+      "title": "Lecture Videos",
+      "url": "https://ocw.mit.edu/courses/22-04j-social-problems-of-nuclear-energy-fall-2025/video_galleries/lecture-videos/"
+    },
+    {
+      "title": "Final Paper",
+      "url": "https://ocw.mit.edu/courses/22-04j-social-problems-of-nuclear-energy-fall-2025/pages/final-paper/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Social Problems of Nuclear Energy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/",
+  "final_url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/",
+  "extracted_at": "2026-11-21T23:02:48.833591+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Athletics_Physical_Education_and_Recreation"
+  ],
+  "course_information": {
+    "title": "Sailing",
+    "course_number": "PE.810",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2007",
+    "level": "Undergraduate",
+    "description": "The purpose of this class is to tell you something about our Tech Dinghy and how to sail it. This OCW site is arranged as a series of skills, explained both with lecture notes and videos. Please do not think of these skill checks as tests, but instead, as measures of your understanding of our sport. We don’t …Show more The purpose of this class is to tell you something about our Tech Dinghy and how to sail it. This OCW site is arranged as a series of skills, explained both with lecture notes and videos. Please do not think of these skill checks as tests, but instead, as measures of your understanding of our sport. We don’t expect perfection from our beginners, but only that our members be able to safely handle the boats and themselves on the Charles. For those who wish it, there will be much more that can be learned about other boats and other waters, but what can be learned here will provide the basis to build on. For more detail, a text on sailing the Tech Dinghy is provided in the readings section.Show less",
+    "instructors": [],
+    "departments": [
+      "Athletics_Physical_Education_and_Recreation",
+      "Athletics, Physical Education and Recreation"
+    ],
+    "topics": [
+      "Health and Medicine",
+      "Physical Education and Recreation"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Video"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/pages/lecture-notes/"
+      },
+      {
+        "title": "Video",
+        "url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/pages/video/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/pages/lecture-notes/"
+    },
+    {
+      "title": "Video",
+      "url": "https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/pages/video/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Sailing",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

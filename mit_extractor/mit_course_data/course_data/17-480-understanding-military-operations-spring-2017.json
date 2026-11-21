@@ -1,0 +1,99 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/17-480-understanding-military-operations-spring-2017/",
+  "final_url": "https://ocw.mit.edu/courses/17-480-understanding-military-operations-spring-2017/",
+  "extracted_at": "2026-11-21T18:31:40.021099+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Political_Science"
+  ],
+  "course_information": {
+    "title": "Understanding Military Operations",
+    "course_number": "17.480",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2017",
+    "level": "Graduate",
+    "description": "This course examines selected past, current, and future sea, air, space, and land battlefields and looks at the interaction in each of these warfare areas between existing military doctrine and weapons, sensors, communications, and information processing technologies. It also explores how technological development, …Show more This course examines selected past, current, and future sea, air, space, and land battlefields and looks at the interaction in each of these warfare areas between existing military doctrine and weapons, sensors, communications, and information processing technologies. It also explores how technological development, whether innovative or stagnant, is influenced in each warfare area by military doctrine.Show less",
+    "instructors": [],
+    "departments": [
+      "Political_Science",
+      "Political Science"
+    ],
+    "topics": [
+      "Business",
+      "Organizational Behavior",
+      "Social Science",
+      "Public Administration",
+      "Military Studies",
+      "Science and Technology Policy",
+      "Security Studies"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/17-480-understanding-military-operations-spring-2017/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/17-480-understanding-military-operations-spring-2017/pages/readings/"
+      },
+      {
+        "title": "Optional Additional Readings",
+        "url": "https://ocw.mit.edu/courses/17-480-understanding-military-operations-spring-2017/pages/readings/optional-additional-readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/17-480-understanding-military-operations-spring-2017/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/17-480-understanding-military-operations-spring-2017/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/17-480-understanding-military-operations-spring-2017/pages/readings/"
+    },
+    {
+      "title": "Optional Additional Readings",
+      "url": "https://ocw.mit.edu/courses/17-480-understanding-military-operations-spring-2017/pages/readings/optional-additional-readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/17-480-understanding-military-operations-spring-2017/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Understanding Military Operations",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

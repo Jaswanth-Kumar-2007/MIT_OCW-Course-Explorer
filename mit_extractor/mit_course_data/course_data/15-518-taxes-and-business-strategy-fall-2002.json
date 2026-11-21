@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-518-taxes-and-business-strategy-fall-2002/",
+  "final_url": "https://ocw.mit.edu/courses/15-518-taxes-and-business-strategy-fall-2002/",
+  "extracted_at": "2026-11-21T18:14:17.026707+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Taxes and Business Strategy",
+    "course_number": "15.518",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2002",
+    "level": "Graduate",
+    "description": "Traditional finance and other business courses analyze a broad spectrum of factors affecting business decision-making but typically give little systematic consideration to the role of taxes. In contrast, traditional tax accounting courses concentrate on administrative issues while ignoring the richness of the context …Show more Traditional finance and other business courses analyze a broad spectrum of factors affecting business decision-making but typically give little systematic consideration to the role of taxes. In contrast, traditional tax accounting courses concentrate on administrative issues while ignoring the richness of the context in which tax factors operate. The objective of the course is to bridge this gap by providing a framework for recognizing tax planning opportunities and applying basic principles of tax strategy.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Finance",
+      "Management",
+      "Social Science",
+      "Economics",
+      "Industrial Organization"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Problem Sets"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-518-taxes-and-business-strategy-fall-2002/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-518-taxes-and-business-strategy-fall-2002/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-518-taxes-and-business-strategy-fall-2002/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-518-taxes-and-business-strategy-fall-2002/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-518-taxes-and-business-strategy-fall-2002/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-518-taxes-and-business-strategy-fall-2002/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Taxes and Business Strategy",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

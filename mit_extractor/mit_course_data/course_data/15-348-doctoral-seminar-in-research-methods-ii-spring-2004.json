@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-348-doctoral-seminar-in-research-methods-ii-spring-2004/",
+  "final_url": "https://ocw.mit.edu/courses/15-348-doctoral-seminar-in-research-methods-ii-spring-2004/",
+  "extracted_at": "2026-11-21T18:12:02.068026+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Doctoral Seminar in Research Methods II",
+    "course_number": "15.348",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "A large proportion of contemporary research on organizations, strategy and management relies on quantitative research methods. This course is designed to provide an introduction to some of the most commonly used quantitative techniques, including logit/probit models, count models, event history models, and pooled …Show more A large proportion of contemporary research on organizations, strategy and management relies on quantitative research methods. This course is designed to provide an introduction to some of the most commonly used quantitative techniques, including logit/probit models, count models, event history models, and pooled cross-section techniques.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Mathematics",
+      "Probability and Statistics",
+      "Social Science"
+    ],
+    "learning_resource_types": [
+      "Activity Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-348-doctoral-seminar-in-research-methods-ii-spring-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-348-doctoral-seminar-in-research-methods-ii-spring-2004/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-348-doctoral-seminar-in-research-methods-ii-spring-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-348-doctoral-seminar-in-research-methods-ii-spring-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-348-doctoral-seminar-in-research-methods-ii-spring-2004/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-348-doctoral-seminar-in-research-methods-ii-spring-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Doctoral Seminar in Research Methods II",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

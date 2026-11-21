@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21a-442j-violence-human-rights-and-justice-fall-2014/",
+  "final_url": "https://ocw.mit.edu/courses/21a-442j-violence-human-rights-and-justice-fall-2014/",
+  "extracted_at": "2026-11-21T19:14:01.412112+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Anthropology",
+    "Womens_and_Gender_STudies"
+  ],
+  "course_information": {
+    "title": "Violence, Human Rights, and Justice",
+    "course_number": "21A.442J",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2014",
+    "level": "Undergraduate",
+    "description": "This course examines the problem of mass violence and oppression in the contemporary world, and the concept of human rights as a defense against such abuse. It explores questions of cultural relativism, race, gender and ethnicity. It examines case studies from war crimes tribunals, truth commissions, anti-terrorist …Show more This course examines the problem of mass violence and oppression in the contemporary world, and the concept of human rights as a defense against such abuse. It explores questions of cultural relativism, race, gender and ethnicity. It examines case studies from war crimes tribunals, truth commissions, anti-terrorist policies and other judicial attempts to redress state-sponsored wrongs. It also considers whether the human rights framework effectively promotes the rule of law in modern societies. Students debate moral positions and address ideas of moral relativism.Show less",
+    "instructors": [],
+    "departments": [
+      "Anthropology",
+      "Womens_and_Gender_STudies",
+      "Women's and Gender Studies"
+    ],
+    "topics": [
+      "Humanities",
+      "Philosophy",
+      "Political Philosophy",
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology",
+      "Sociology",
+      "Social Justice"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings and Films | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21a-442j-violence-human-rights-and-justice-fall-2014/pages/syllabus/"
+      },
+      {
+        "title": "Readings and Films",
+        "url": "https://ocw.mit.edu/courses/21a-442j-violence-human-rights-and-justice-fall-2014/pages/readings-and-films/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21a-442j-violence-human-rights-and-justice-fall-2014/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21a-442j-violence-human-rights-and-justice-fall-2014/pages/syllabus/"
+    },
+    {
+      "title": "Readings and Films",
+      "url": "https://ocw.mit.edu/courses/21a-442j-violence-human-rights-and-justice-fall-2014/pages/readings-and-films/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21a-442j-violence-human-rights-and-justice-fall-2014/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Violence, Human Rights, and Justice",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

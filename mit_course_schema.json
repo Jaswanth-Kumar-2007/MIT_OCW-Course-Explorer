@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/mit_ocw_course_record.schema.json",
+  "title": "MIT OCW Course Record",
+  "description": "Schema for an individual MIT OpenCourseWare course record as produced by the MIT extractor and stored in mit_website/public/data/mit_ocw_courses.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "source",
+    "source_url",
+    "final_url",
+    "extracted_at",
+    "http_status",
+    "extraction_status",
+    "page_error",
+    "warnings",
+    "catalogue_departments",
+    "course_information",
+    "sidebar",
+    "section_navigation",
+    "page_headings"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "description": "Schema version of the extracted record.",
+      "const": "2.1"
+    },
+    "source": {
+      "type": "string",
+      "description": "Data source name.",
+      "const": "MIT OpenCourseWare"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Canonical input/source URL for the course record."
+    },
+    "final_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Final URL observed after page load/navigation."
+    },
+    "extracted_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Timestamp when the record was extracted (ISO 8601)."
+    },
+    "http_status": {
+      "type": "string",
+      "description": "HTTP status as a string (e.g., \"200\"), or \"NA\" when unavailable.",
+      "examples": ["200", "404", "NA"]
+    },
+    "extraction_status": {
+      "type": "string",
+      "description": "Extraction outcome for the course page.",
+      "enum": ["success", "partial", "failed_to_load", "retired_or_not_found"]
+    },
+    "page_error": {
+      "type": "string",
+      "description": "Page/load/evaluation error message, or \"NA\" when no error was recorded."
+    },
+    "warnings": {
+      "type": "array",
+      "description": "Non-fatal extraction warnings. Empty array when no warnings were recorded.",
+      "items": {
+        "type": "string"
+      }
+    },
+    "catalogue_departments": {
+      "type": "array",
+      "description": "Department associations preserved from the validated input catalogue. Cross-listed courses may have multiple departments.",
+      "items": {
+        "type": "string"
+      }
+    },
+    "course_information": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "course_number",
+        "cross_listed_numbers",
+        "semester",
+        "year",
+        "level",
+        "description",
+        "instructors",
+        "departments",
+        "topics",
+        "learning_resource_types"
+      ],
+      "description": "Course metadata extracted from the course page, merged with catalogue department associations where applicable.",
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Course title, or \"NA\" if not found."
+        },
+        "course_number": {
+          "type": "string",
+          "description": "Primary course number (e.g., \"1.00\", \"6.006\", \"RES.6-006\") or \"NA\" if not found."
+        },
+        "cross_listed_numbers": {
+          "type": "array",
+          "description": "Additional cross-listed course numbers detected from the course banner/header. Empty array when none.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "semester": {
+          "type": "string",
+          "description": "Semester/term name (e.g., \"Spring\", \"Fall\", \"January IAP\") or \"NA\" if not found."
+        },
+        "year": {
+          "type": "string",
+          "description": "Academic year as a string (e.g., \"2012\") or \"NA\" if not found."
+        },
+        "level": {
+          "type": "string",
+          "description": "Course level(s), such as \"Undergraduate\", \"Graduate\", or comma-separated combinations; \"NA\" if not found."
+        },
+        "description": {
+          "type": "string",
+          "description": "Course description text, or \"NA\" if not found."
+        },
+        "instructors": {
+          "type": "array",
+          "description": "Instructor names. Empty array when not found.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "departments": {
+          "type": "array",
+          "description": "Department names associated with the course. Includes catalogue departments and may include webpage-detected departments; may be empty in failure cases.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "topics": {
+          "type": "array",
+          "description": "Course topics/subjects. Empty array when not found.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "learning_resource_types": {
+          "type": "array",
+          "description": "Learning resource types reported by OCW. Empty array when not found.",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "sidebar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text_blocks", "links"],
+      "description": "Sidebar/navigation content extracted from the course page.",
+      "properties": {
+        "text_blocks": {
+          "type": "array",
+          "description": "Sidebar text blocks. Empty array when no sidebar text was extracted.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["selector", "text"],
+            "properties": {
+              "selector": {
+                "type": "string",
+                "description": "CSS-like selector/description of the sidebar element."
+              },
+              "text": {
+                "type": "string",
+                "description": "Extracted sidebar text, with items joined by \" | \"."
+              }
+            }
+          }
+        },
+        "links": {
+          "type": "array",
+          "description": "Sidebar/course-scope links. In current records this mirrors section_navigation.",
+          "items": {
+            "$ref": "#/$defs/navigationLink"
+          }
+        }
+      }
+    },
+    "section_navigation": {
+      "type": "array",
+      "description": "Course-scoped section navigation links (e.g., Syllabus, Readings, Assignments). Calendar links are excluded. Empty array when none found.",
+      "items": {
+        "$ref": "#/$defs/navigationLink"
+      }
+    },
+    "page_headings": {
+      "type": "array",
+      "description": "Extracted page headings (h1-h4) from the course page, deduplicated. Calendar headings are excluded.",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "navigationLink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "url"],
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Visible link title."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Absolute URL for the course-scoped section link."
+        }
+      }
+    }
+  }
+}

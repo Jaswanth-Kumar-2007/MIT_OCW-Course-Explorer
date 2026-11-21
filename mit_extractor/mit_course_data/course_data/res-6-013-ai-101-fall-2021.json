@@ -1,0 +1,79 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-6-013-ai-101-fall-2021/",
+  "final_url": "https://ocw.mit.edu/courses/res-6-013-ai-101-fall-2021/",
+  "extracted_at": "2026-11-21T23:06:48.770755+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Electrical_Engineering_and_Computer_Science"
+  ],
+  "course_information": {
+    "title": "AI 101",
+    "course_number": "RES.6-013",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2021",
+    "level": "Undergraduate",
+    "description": "Machine vision. Data wrangling. Reinforcement learning. What do these terms even mean? In AI 101, MIT researcher Brandon Leshchinskiy offers an introduction to artificial intelligence that’s designed specifically for those with little to no background in the subject. The workshop starts with a summary of key …Show more Machine vision. Data wrangling. Reinforcement learning. What do these terms even mean? In AI 101, MIT researcher Brandon Leshchinskiy offers an introduction to artificial intelligence that’s designed specifically for those with little to no background in the subject. The workshop starts with a summary of key concepts in AI, followed by an interactive exercise where participants train their own algorithm. Finally, it closes with a summary of key takeaways and Q/A. All are welcome!Show less",
+    "instructors": [],
+    "departments": [
+      "Electrical_Engineering_and_Computer_Science",
+      "Electrical Engineering and Computer Science"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Artificial Intelligence"
+    ],
+    "learning_resource_types": [
+      "Editable Files Video Materials"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Video Presentation | Supporting Materials"
+      }
+    ],
+    "links": [
+      {
+        "title": "Video Presentation",
+        "url": "https://ocw.mit.edu/courses/res-6-013-ai-101-fall-2021/pages/video-and-supporting-materials/"
+      },
+      {
+        "title": "Supporting Materials",
+        "url": "https://ocw.mit.edu/courses/res-6-013-ai-101-fall-2021/pages/supporting-materials/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Video Presentation",
+      "url": "https://ocw.mit.edu/courses/res-6-013-ai-101-fall-2021/pages/video-and-supporting-materials/"
+    },
+    {
+      "title": "Supporting Materials",
+      "url": "https://ocw.mit.edu/courses/res-6-013-ai-101-fall-2021/pages/supporting-materials/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "AI 101",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

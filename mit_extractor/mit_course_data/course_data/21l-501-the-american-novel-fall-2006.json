@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/21l-501-the-american-novel-fall-2006/",
+  "final_url": "https://ocw.mit.edu/courses/21l-501-the-american-novel-fall-2006/",
+  "extracted_at": "2026-11-21T19:50:33.022463+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Literature"
+  ],
+  "course_information": {
+    "title": "The American Novel",
+    "course_number": "21L.501",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This course explores the metaphorical, historical, social, and psychological value of ghosts in the American novel. Using the theme of “haunting” as a flashpoint for class discussion and a thematic center for our readerly attention, this course examines the American novel in the context of the various …Show more This course explores the metaphorical, historical, social, and psychological value of ghosts in the American novel. Using the theme of “haunting” as a flashpoint for class discussion and a thematic center for our readerly attention, this course examines the American novel in the context of the various histories which might be said to haunt fictional characters in the American novel, to haunt the American novel itself, and ultimately to haunt us: America’s colonial past, its slave past, and other memorable and painful chapters in its past.Show less",
+    "instructors": [],
+    "departments": [
+      "Literature"
+    ],
+    "topics": [
+      "Humanities",
+      "History",
+      "American History",
+      "Literature",
+      "Criticism",
+      "Fiction"
+    ],
+    "learning_resource_types": [
+      "Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/21l-501-the-american-novel-fall-2006/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/21l-501-the-american-novel-fall-2006/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/21l-501-the-american-novel-fall-2006/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/21l-501-the-american-novel-fall-2006/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/21l-501-the-american-novel-fall-2006/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/21l-501-the-american-novel-fall-2006/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "The American Novel",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

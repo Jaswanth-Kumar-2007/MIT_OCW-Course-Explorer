@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/wgs-150-gender-power-leadership-and-the-workplace-spring-2015/",
+  "final_url": "https://ocw.mit.edu/courses/wgs-150-gender-power-leadership-and-the-workplace-spring-2015/",
+  "extracted_at": "2026-11-21T23:11:41.824710+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Womens_and_Gender_STudies"
+  ],
+  "course_information": {
+    "title": "Gender, Power, Leadership and the Workplace",
+    "course_number": "WGS.150",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2015",
+    "level": "Undergraduate",
+    "description": "The course will focus primarily on contemporary discourses concerning gender inequality. Most of the readings assigned will be recent articles published in U.S. and British media capturing the latest thinking and research on gender inequality in the workplace. The class will be highly interactive combining case …Show more The course will focus primarily on contemporary discourses concerning gender inequality. Most of the readings assigned will be recent articles published in U.S. and British media capturing the latest thinking and research on gender inequality in the workplace. The class will be highly interactive combining case studies, videos, debates, guest speakers, and in-class simulations.Show less",
+    "instructors": [],
+    "departments": [
+      "Womens_and_Gender_STudies",
+      "Women's and Gender Studies"
+    ],
+    "topics": [
+      "Business",
+      "Leadership",
+      "Organizational Behavior",
+      "Society",
+      "Gender Studies",
+      "Women's Studies"
+    ],
+    "learning_resource_types": [
+      "Presentation Assignments Written Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/wgs-150-gender-power-leadership-and-the-workplace-spring-2015/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/wgs-150-gender-power-leadership-and-the-workplace-spring-2015/pages/readings/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/wgs-150-gender-power-leadership-and-the-workplace-spring-2015/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/wgs-150-gender-power-leadership-and-the-workplace-spring-2015/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/wgs-150-gender-power-leadership-and-the-workplace-spring-2015/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/wgs-150-gender-power-leadership-and-the-workplace-spring-2015/pages/readings/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/wgs-150-gender-power-leadership-and-the-workplace-spring-2015/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/wgs-150-gender-power-leadership-and-the-workplace-spring-2015/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Gender, Power, Leadership and the Workplace",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

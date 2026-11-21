@@ -1,0 +1,118 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/",
+  "extracted_at": "2026-11-21T18:56:48.103541+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Mechanical_ENgineering"
+  ],
+  "course_information": {
+    "title": "Design of Ocean Systems",
+    "course_number": "2.019",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "This course covers the complete cycle of designing an ocean system using computational design tools for the conceptual and preliminary design stages. Students complete the projects in teams with each student responsible for a specific subsystem. Lectures cover such topics as hydrodynamics; structures; power and thermal …Show more This course covers the complete cycle of designing an ocean system using computational design tools for the conceptual and preliminary design stages. Students complete the projects in teams with each student responsible for a specific subsystem. Lectures cover such topics as hydrodynamics; structures; power and thermal aspects of ocean vehicles; environment, materials, and construction for ocean use; and generation and evaluation of design alternatives. The course focuses on innovative design concepts chosen from high-speed ships, submersibles, autonomous vehicles, and floating and submerged deep-water offshore platforms. Lectures on ethics in engineering practice are included, and instruction and practice in oral and written communication is provided.Show less",
+    "instructors": [
+      "Prof. Chryssostomos Chryssostomidis",
+      "Dr. Yuming Liu"
+    ],
+    "departments": [
+      "Mechanical_ENgineering",
+      "Mechanical Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Aerospace Engineering",
+      "Structural Mechanics",
+      "Mechanical Engineering",
+      "Fluid Mechanics",
+      "Ocean Engineering",
+      "Ocean Structures",
+      "Systems Engineering",
+      "Computational Science and Engineering"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Labs and Projects"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/pages/lecture-notes/"
+      },
+      {
+        "title": "Labs and Projects",
+        "url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/pages/labs-and-projects/"
+      },
+      {
+        "title": "Part I Design: Ship Sizing and Hydrostatics",
+        "url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/pages/labs-and-projects/part-i/"
+      },
+      {
+        "title": "Part II Design: Hydrodynamic Loads and Seakeeping Analysis",
+        "url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/pages/labs-and-projects/part-ii/"
+      },
+      {
+        "title": "Part III Design: Mooring System Design",
+        "url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/pages/labs-and-projects/part-iii/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/pages/lecture-notes/"
+    },
+    {
+      "title": "Labs and Projects",
+      "url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/pages/labs-and-projects/"
+    },
+    {
+      "title": "Part I Design: Ship Sizing and Hydrostatics",
+      "url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/pages/labs-and-projects/part-i/"
+    },
+    {
+      "title": "Part II Design: Hydrodynamic Loads and Seakeeping Analysis",
+      "url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/pages/labs-and-projects/part-ii/"
+    },
+    {
+      "title": "Part III Design: Mooring System Design",
+      "url": "https://ocw.mit.edu/courses/2-019-design-of-ocean-systems-spring-2011/pages/labs-and-projects/part-iii/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Design of Ocean Systems",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

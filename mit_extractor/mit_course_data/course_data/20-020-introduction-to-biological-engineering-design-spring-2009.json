@@ -1,0 +1,127 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/",
+  "final_url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/",
+  "extracted_at": "2026-11-21T19:05:56.252414+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Biological_Engineering"
+  ],
+  "course_information": {
+    "title": "Introduction to Biological Engineering Design",
+    "course_number": "20.020",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2009",
+    "level": "Undergraduate",
+    "description": "This class is a project-based introduction to the engineering of synthetic biological systems. Throughout the term, students develop projects that are responsive to real-world problems of their choosing, and whose solutions depend on biological technologies. Lectures, discussions, and studio exercises will introduce …Show more This class is a project-based introduction to the engineering of synthetic biological systems. Throughout the term, students develop projects that are responsive to real-world problems of their choosing, and whose solutions depend on biological technologies. Lectures, discussions, and studio exercises will introduce (1) components and control of prokaryotic and eukaryotic behavior, (2) DNA synthesis, standards, and abstraction in biological engineering, and (3) issues of human practice, including biological safety; security; ownership, sharing, and innovation; and ethics. Enrollment preference is given to freshmen. This subject was originally developed and first taught in Spring 2008 by Drew Endy and Natalie Kuldell. Many of Drew’s materials are used in this Spring 2009 version, and are included with his permission. This OCW Web site is based on the OpenWetWare class Wiki, found at OpenWetWare: 20.020 (S09) Show less",
+    "instructors": [
+      "Dr. Natalie Kuldell",
+      "Prof. Andrew Endy"
+    ],
+    "departments": [
+      "Biological_Engineering",
+      "Biological Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Biological Engineering"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Projects with Examples Tutorial Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture and Studio Notes | Readings (20.902) | Assignments | Projects | Team Building Resources | Teacher Resources | BioBuilder Animations"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/syllabus/"
+      },
+      {
+        "title": "Lecture and Studio Notes",
+        "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/lecture-and-studio-notes/"
+      },
+      {
+        "title": "Readings (20.902)",
+        "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/readings-20-902/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/assignments/"
+      },
+      {
+        "title": "Projects",
+        "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/projects/"
+      },
+      {
+        "title": "Team Building Resources",
+        "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/team-building-resources/"
+      },
+      {
+        "title": "Teacher Resources",
+        "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/teacher-resources/"
+      },
+      {
+        "title": "BioBuilder Animations",
+        "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/video_galleries/biobuilder-animations/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/syllabus/"
+    },
+    {
+      "title": "Lecture and Studio Notes",
+      "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/lecture-and-studio-notes/"
+    },
+    {
+      "title": "Readings (20.902)",
+      "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/readings-20-902/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/assignments/"
+    },
+    {
+      "title": "Projects",
+      "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/projects/"
+    },
+    {
+      "title": "Team Building Resources",
+      "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/team-building-resources/"
+    },
+    {
+      "title": "Teacher Resources",
+      "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/pages/teacher-resources/"
+    },
+    {
+      "title": "BioBuilder Animations",
+      "url": "https://ocw.mit.edu/courses/20-020-introduction-to-biological-engineering-design-spring-2009/video_galleries/biobuilder-animations/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Introduction to Biological Engineering Design",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

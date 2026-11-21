@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/",
+  "final_url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/",
+  "extracted_at": "2026-11-21T23:05:09.757824+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Gloabl_STudies_and_Languages"
+  ],
+  "course_information": {
+    "title": "Learning Chinese: A Foundation Course in Mandarin (汉语基础教材)",
+    "course_number": "RES.21G-003",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2011",
+    "level": "Undergraduate",
+    "description": "This online textbook represents materials that were used in the first four semesters (two years) of the Mandarin program at MIT. They eventually formed the basis of a print textbook of the same name, published by Yale University Press. The OCW course materials were extensively revised, and at times reordered, before …Show more This online textbook represents materials that were used in the first four semesters (two years) of the Mandarin program at MIT. They eventually formed the basis of a print textbook of the same name, published by Yale University Press. The OCW course materials were extensively revised, and at times reordered, before publication, but the general principles of the original remain: to provide a comprehensive resource for the foundation levels of the Chinese language that separates the learning of oral skills from literary (the former being transcribed in pinyin, and the latter in characters). This resource contains the complete online version of the text and accompanying audio recordings.Show less",
+    "instructors": [],
+    "departments": [
+      "Gloabl_STudies_and_Languages",
+      "Global Studies and Languages"
+    ],
+    "topics": [
+      "Humanities",
+      "Language",
+      "Chinese"
+    ],
+    "learning_resource_types": []
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "li.course-nav-list-item",
+        "text": "Online Textbook"
+      }
+    ],
+    "links": [
+      {
+        "title": "Online Textbook",
+        "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/pages/online-textbook/"
+      },
+      {
+        "title": "Part I",
+        "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/pages/online-textbook/part-i-introduction-units-1-4-character-lessons-1-3/"
+      },
+      {
+        "title": "Part II",
+        "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/pages/online-textbook/part-ii-units-5-7-character-lessons-4-6/"
+      },
+      {
+        "title": "Part III",
+        "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/pages/online-textbook/part-iii-units-8-10-character-lesson-7/"
+      },
+      {
+        "title": "Part IV",
+        "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/pages/online-textbook/part-iv-units-11-12-menu-supplement/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Online Textbook",
+      "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/pages/online-textbook/"
+    },
+    {
+      "title": "Part I",
+      "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/pages/online-textbook/part-i-introduction-units-1-4-character-lessons-1-3/"
+    },
+    {
+      "title": "Part II",
+      "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/pages/online-textbook/part-ii-units-5-7-character-lessons-4-6/"
+    },
+    {
+      "title": "Part III",
+      "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/pages/online-textbook/part-iii-units-8-10-character-lesson-7/"
+    },
+    {
+      "title": "Part IV",
+      "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/pages/online-textbook/part-iv-units-11-12-menu-supplement/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Chinese: A Foundation Course in Mandarin (汉语基础教材)",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

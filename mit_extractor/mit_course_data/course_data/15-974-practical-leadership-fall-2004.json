@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/15-974-practical-leadership-fall-2004/",
+  "final_url": "https://ocw.mit.edu/courses/15-974-practical-leadership-fall-2004/",
+  "extracted_at": "2026-11-21T18:18:40.730269+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "SLoan_School_of_Management"
+  ],
+  "course_information": {
+    "title": "Practical Leadership",
+    "course_number": "15.974",
+    "cross_listed_numbers": [],
+    "semester": "Fall",
+    "year": "2004",
+    "level": "Graduate",
+    "description": "Practical Leadership is an interactive seminar where students receive repeated coaching and real-time feedback on their own leadership capabilities from their peers and the instructor. The course is structured around a set of readings. However, the key component is each student’s own self-assessment. These …Show more Practical Leadership is an interactive seminar where students receive repeated coaching and real-time feedback on their own leadership capabilities from their peers and the instructor. The course is structured around a set of readings. However, the key component is each student’s own self-assessment. These self-assessments are done by the students in the first week of the semester. The areas for improvement that the students identify are then targeted in the weekly role plays that are customized for each student in the class. The goal of the class is for each student to increase his or her own leadership abilities through an ongoing cycle of practice, feedback and reflection.Show less",
+    "instructors": [],
+    "departments": [
+      "SLoan_School_of_Management",
+      "Sloan School of Management"
+    ],
+    "topics": [
+      "Business",
+      "Leadership",
+      "Social Science",
+      "Communication"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Presentation Assignments"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Readings | Lecture Notes | Assignments"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/15-974-practical-leadership-fall-2004/pages/syllabus/"
+      },
+      {
+        "title": "Readings",
+        "url": "https://ocw.mit.edu/courses/15-974-practical-leadership-fall-2004/pages/readings/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/15-974-practical-leadership-fall-2004/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/15-974-practical-leadership-fall-2004/pages/assignments/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/15-974-practical-leadership-fall-2004/pages/syllabus/"
+    },
+    {
+      "title": "Readings",
+      "url": "https://ocw.mit.edu/courses/15-974-practical-leadership-fall-2004/pages/readings/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/15-974-practical-leadership-fall-2004/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/15-974-practical-leadership-fall-2004/pages/assignments/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Practical Leadership",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

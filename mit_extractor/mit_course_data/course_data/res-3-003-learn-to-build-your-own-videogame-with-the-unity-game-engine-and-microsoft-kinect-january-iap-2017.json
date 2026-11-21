@@ -1,0 +1,191 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/",
+  "final_url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/",
+  "extracted_at": "2026-11-21T23:05:56.020126+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [],
+  "catalogue_departments": [
+    "Material_Science_and_Engineering"
+  ],
+  "course_information": {
+    "title": "Learn to Build Your Own Videogame with the Unity Game Engine and Microsoft Kinect",
+    "course_number": "RES.3-003",
+    "cross_listed_numbers": [],
+    "semester": "January IAP",
+    "year": "2017",
+    "level": "Undergraduate",
+    "description": "This is a 9-day hands-on workshop about designing, building, and publishing simple educational videogames. No previous experience with computer programming or videogame design is required; beginning students will be taught everything they need to know and advanced students will be challenged to learn new skills. …Show more This is a 9-day hands-on workshop about designing, building, and publishing simple educational videogames. No previous experience with computer programming or videogame design is required; beginning students will be taught everything they need to know and advanced students will be challenged to learn new skills. Participants will learn about videogame creation using the Unity game engine, collaborative software development using GitHub, gesture handling using the Microsoft Kinect, 3D digital object creation, videogame design, and small team management. This course is offered during the Independent Activities Period (IAP), which is a special 4-week term at MIT that runs from the first week of January until the end of the month. Show less",
+    "instructors": [
+      "Kyle Keane",
+      "Andrew Ringler",
+      "Abhinav Gandhi",
+      "Mark Vrablic"
+    ],
+    "departments": [
+      "Material_Science_and_Engineering",
+      "Materials Science and Engineering"
+    ],
+    "topics": [
+      "Engineering",
+      "Computer Science",
+      "Graphics and Visualization",
+      "Software Design and Engineering",
+      "Fine Arts",
+      "Game Design",
+      "Media Studies",
+      "Digital Media"
+    ],
+    "learning_resource_types": [
+      "Demonstration Videos Instructor Insights Lecture Videos Projects with Examples Tutorial Videos"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Instructor Insights | Class Activities | Student Projects | Host Your Own Workshop"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/syllabus/"
+      },
+      {
+        "title": "Instructor Insights",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/instructor-insights/"
+      },
+      {
+        "title": "Two Weeks, Two Life Skills",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/instructor-insights/two-weeks-two-life-skills/"
+      },
+      {
+        "title": "If You Know Something, Share it with Someone",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/instructor-insights/if-you-know-something-share-it-with-someone/"
+      },
+      {
+        "title": "Failing, On Purpose",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/instructor-insights/failing-on-purpose/"
+      },
+      {
+        "title": "Impressions and Advice",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/instructor-insights/impressions-and-advice/"
+      },
+      {
+        "title": "Class Activities",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/class-activities/"
+      },
+      {
+        "title": "Getting Started",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/class-activities/getting-started/"
+      },
+      {
+        "title": "Guided Tutorial",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/class-activities/guided-tutorial/"
+      },
+      {
+        "title": "Collaboration",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/class-activities/collaboration/"
+      },
+      {
+        "title": "Expanding on Tutorials",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/class-activities/expanding-on-tutorials/"
+      },
+      {
+        "title": "Student Projects",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/student-projects/"
+      },
+      {
+        "title": "Short Project",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/student-projects/short-project/"
+      },
+      {
+        "title": "Long Project",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/student-projects/long-project/"
+      },
+      {
+        "title": "Host Your Own Workshop",
+        "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/host-your-own-workshop/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/syllabus/"
+    },
+    {
+      "title": "Instructor Insights",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/instructor-insights/"
+    },
+    {
+      "title": "Two Weeks, Two Life Skills",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/instructor-insights/two-weeks-two-life-skills/"
+    },
+    {
+      "title": "If You Know Something, Share it with Someone",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/instructor-insights/if-you-know-something-share-it-with-someone/"
+    },
+    {
+      "title": "Failing, On Purpose",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/instructor-insights/failing-on-purpose/"
+    },
+    {
+      "title": "Impressions and Advice",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/instructor-insights/impressions-and-advice/"
+    },
+    {
+      "title": "Class Activities",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/class-activities/"
+    },
+    {
+      "title": "Getting Started",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/class-activities/getting-started/"
+    },
+    {
+      "title": "Guided Tutorial",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/class-activities/guided-tutorial/"
+    },
+    {
+      "title": "Collaboration",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/class-activities/collaboration/"
+    },
+    {
+      "title": "Expanding on Tutorials",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/class-activities/expanding-on-tutorials/"
+    },
+    {
+      "title": "Student Projects",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/student-projects/"
+    },
+    {
+      "title": "Short Project",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/student-projects/short-project/"
+    },
+    {
+      "title": "Long Project",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/student-projects/long-project/"
+    },
+    {
+      "title": "Host Your Own Workshop",
+      "url": "https://ocw.mit.edu/courses/res-3-003-learn-to-build-your-own-videogame-with-the-unity-game-engine-and-microsoft-kinect-january-iap-2017/pages/host-your-own-workshop/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructors",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Learn to Build Your Own Videogame with the Unity Game Engine and Microsoft Kinect",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}

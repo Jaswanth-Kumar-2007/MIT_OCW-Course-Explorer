@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "source": "MIT OpenCourseWare",
+  "source_url": "https://ocw.mit.edu/courses/22-012-seminar-fusion-and-plasma-physics-spring-2006/",
+  "final_url": "https://ocw.mit.edu/courses/22-012-seminar-fusion-and-plasma-physics-spring-2006/",
+  "extracted_at": "2026-11-21T20:16:09.734627+05:30",
+  "http_status": "200",
+  "extraction_status": "success",
+  "page_error": "NA",
+  "warnings": [
+    "instructors not found"
+  ],
+  "catalogue_departments": [
+    "Nuclear_Science_and_ENgineering"
+  ],
+  "course_information": {
+    "title": "Seminar: Fusion and Plasma Physics",
+    "course_number": "22.012",
+    "cross_listed_numbers": [],
+    "semester": "Spring",
+    "year": "2006",
+    "level": "Undergraduate",
+    "description": "This course uses lectures and discussion to introduce the range of topics relevant to plasma physics and fusion engineering. An introductory discussion of the economic and ecological motivation for the development of fusion power is also presented. Contemporary magnetic confinement schemes, theoretical questions, and …Show more This course uses lectures and discussion to introduce the range of topics relevant to plasma physics and fusion engineering. An introductory discussion of the economic and ecological motivation for the development of fusion power is also presented. Contemporary magnetic confinement schemes, theoretical questions, and engineering considerations are presented by expert guest lecturers. Students enrolled in the course also tour the Plasma Science and Fusion Center experimental facilities.Show less",
+    "instructors": [],
+    "departments": [
+      "Nuclear_Science_and_ENgineering",
+      "Nuclear Science and Engineering"
+    ],
+    "topics": [
+      "Science",
+      "Physics",
+      "Nuclear Physics"
+    ],
+    "learning_resource_types": [
+      "Lecture Notes Presentation Assignments with Examples"
+    ]
+  },
+  "sidebar": {
+    "text_blocks": [
+      {
+        "selector": "nav.course-nav",
+        "text": "Syllabus | Lecture Notes | Assignments | Related Resources"
+      }
+    ],
+    "links": [
+      {
+        "title": "Syllabus",
+        "url": "https://ocw.mit.edu/courses/22-012-seminar-fusion-and-plasma-physics-spring-2006/pages/syllabus/"
+      },
+      {
+        "title": "Lecture Notes",
+        "url": "https://ocw.mit.edu/courses/22-012-seminar-fusion-and-plasma-physics-spring-2006/pages/lecture-notes/"
+      },
+      {
+        "title": "Assignments",
+        "url": "https://ocw.mit.edu/courses/22-012-seminar-fusion-and-plasma-physics-spring-2006/pages/assignments/"
+      },
+      {
+        "title": "Related Resources",
+        "url": "https://ocw.mit.edu/courses/22-012-seminar-fusion-and-plasma-physics-spring-2006/pages/related-resources/"
+      }
+    ]
+  },
+  "section_navigation": [
+    {
+      "title": "Syllabus",
+      "url": "https://ocw.mit.edu/courses/22-012-seminar-fusion-and-plasma-physics-spring-2006/pages/syllabus/"
+    },
+    {
+      "title": "Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/22-012-seminar-fusion-and-plasma-physics-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "title": "Assignments",
+      "url": "https://ocw.mit.edu/courses/22-012-seminar-fusion-and-plasma-physics-spring-2006/pages/assignments/"
+    },
+    {
+      "title": "Related Resources",
+      "url": "https://ocw.mit.edu/courses/22-012-seminar-fusion-and-plasma-physics-spring-2006/pages/related-resources/"
+    }
+  ],
+  "page_headings": [
+    "Browse Course Material",
+    "Course Info",
+    "Instructor",
+    "Departments",
+    "As Taught In",
+    "Level",
+    "Topics",
+    "Learning Resource Types",
+    "Seminar: Fusion and Plasma Physics",
+    "Course Description",
+    "You are leaving MIT OpenCourseWare"
+  ]
+}
