@@ -40,6 +40,13 @@ const STOP_WORDS = new Set([
   "courses", "introduction", "about", "learn", "learning",
 ]);
 
+const MIN_PREFIX_LENGTH = 3;
+const MIN_FUZZY_LENGTH = 4;
+const MAX_FUZZY_DISTANCE_SHORT = 1;
+const MAX_FUZZY_DISTANCE_LONG = 2;
+const PREFIX_SCORE_FACTOR = 0.85;
+const FUZZY_SCORE_FACTOR = 0.65;
+
 const SYNONYMS: Record<string, string[]> = {
   ml: ["machine", "learning"],
   ai: ["artificial", "intelligence"],
@@ -115,17 +122,61 @@ function tokenize(value: string): string[] {
     .filter((word) => word.length > 1 && !STOP_WORDS.has(word));
 }
 
-function expandQuery(query: string): string[] {
-  const original = tokenize(query);
-  const expanded = [...original];
+type QueryTerm = {
+  raw: string;
+  expanded: string[];
+};
 
-  for (const word of original) {
-    const synonyms = SYNONYMS[word];
-    if (synonyms) expanded.push(...synonyms);
+function levenshtein(a: string, b: string): number {
+  if (a === b) return 0;
+  if (a.length === 0) return b.length;
+  if (b.length === 0) return a.length;
+  if (Math.abs(a.length - b.length) > MAX_FUZZY_DISTANCE_LONG) {
+    return MAX_FUZZY_DISTANCE_LONG + 1;
   }
 
-  return [...new Set(expanded)];
+  const prev = new Array<number>(b.length + 1);
+  const curr = new Array<number>(b.length + 1);
+  for (let j = 0; j <= b.length; j += 1) prev[j] = j;
+
+  for (let i = 1; i <= a.length; i += 1) {
+    curr[0] = i;
+    let rowMin = curr[0];
+    const ac = a.charCodeAt(i - 1);
+    for (let j = 1; j <= b.length; j += 1) {
+      const cost = ac === b.charCodeAt(j - 1) ? 0 : 1;
+      const val = Math.min(
+        prev[j] + 1,
+        curr[j - 1] + 1,
+        prev[j - 1] + cost,
+      );
+      curr[j] = val;
+      if (val < rowMin) rowMin = val;
+    }
+    if (rowMin > MAX_FUZZY_DISTANCE_LONG) return MAX_FUZZY_DISTANCE_LONG + 1;
+    for (let j = 0; j <= b.length; j += 1) prev[j] = curr[j];
+  }
+
+  return prev[b.length];
 }
+
+function maxFuzzyDistance(term: string): number {
+  return term.length >= 7 ? MAX_FUZZY_DISTANCE_LONG : MAX_FUZZY_DISTANCE_SHORT;
+}
+
+function expandRawTerm(term: string): string[] {
+  const expanded = [term];
+  const synonyms = SYNONYMS[term];
+  if (synonyms) expanded.push(...synonyms);
+  return [...new Set(expanded)].filter((w) => w.length > 1 && !STOP_WORDS.has(w));
+}
+
+function buildQueryTerms(query: string): QueryTerm[] {
+  const original = tokenize(query);
+  return original.map((raw) => ({ raw, expanded: expandRawTerm(raw) }));
+}
+
+
 
 function getFirst(
   objects: Array<Record<string, unknown> | undefined>,
@@ -259,6 +310,10 @@ export class CourseSearchEngine {
 
   private averageLength: Record<Field, number>;
 
+  private vocabulary: Set<string>;
+
+  private vocabularyByLength: Map<number, string[]>;
+
   constructor(courses: Course[]) {
     this.courses = courses;
 
@@ -291,6 +346,9 @@ export class CourseSearchEngine {
       syllabus: 0,
     };
 
+    this.vocabulary = new Set();
+    this.vocabularyByLength = new Map();
+
     this.buildIndex();
   }
 
@@ -310,9 +368,12 @@ export class CourseSearchEngine {
       const tokens = {} as Record<Field, string[]>;
 
       for (const field of FIELDS) {
-        tokens[field] = tokenize(fields[field]);
+        const text = cleanText(fields[field]);
+        tokens[field] = tokenize(text);
 
-        this.indexes[field].add(course.id, fields[field]);
+        if (text) {
+          this.indexes[field].add(course.id, text);
+        }
 
         this.averageLength[field] += tokens[field].length;
 
@@ -323,6 +384,7 @@ export class CourseSearchEngine {
             this.documentFrequency[field].get(token) ?? 0;
 
           this.documentFrequency[field].set(token, current + 1);
+          this.vocabulary.add(token);
         }
       }
 
@@ -333,22 +395,107 @@ export class CourseSearchEngine {
       this.averageLength[field] =
         total > 0 ? this.averageLength[field] / total : 0;
     }
+
+    for (const token of this.vocabulary) {
+      const len = token.length;
+      const bucket = this.vocabularyByLength.get(len) ?? [];
+      bucket.push(token);
+      this.vocabularyByLength.set(len, bucket);
+    }
+
+    for (const bucket of this.vocabularyByLength.values()) {
+      bucket.sort();
+    }
+  }
+
+  private resolveFuzzyTerm(raw: string): string[] {
+    if (raw.length < MIN_FUZZY_LENGTH) return [];
+
+    const maxDist = maxFuzzyDistance(raw);
+    const minLen = Math.max(MIN_FUZZY_LENGTH, raw.length - maxDist);
+    const maxLen = raw.length + maxDist;
+    let bestDist = maxDist + 1;
+    const matches: Array<{ token: string; dist: number }> = [];
+
+    for (let len = minLen; len <= maxLen; len += 1) {
+      const bucket = this.vocabularyByLength.get(len);
+      if (!bucket) continue;
+      for (const token of bucket) {
+        if (token === raw) return [];
+        if (token.startsWith(raw) || raw.startsWith(token)) continue;
+        const dist = levenshtein(raw, token);
+        if (dist <= maxDist) {
+          matches.push({ token, dist });
+          if (dist < bestDist) bestDist = dist;
+        }
+      }
+    }
+
+    return matches
+      .filter((m) => m.dist === bestDist)
+      .sort((a, b) => a.token.localeCompare(b.token))
+      .slice(0, 5)
+      .map((m) => m.token);
+  }
+
+  private resolveQueryMatches(queryTerms: QueryTerm[]): Map<string, Map<string, number>> {
+    const matches = new Map<string, Map<string, number>>();
+
+    for (const term of queryTerms) {
+      const termMatches = new Map<string, number>();
+
+      for (const expanded of term.expanded) {
+        if (this.vocabulary.has(expanded)) {
+          termMatches.set(expanded, Math.max(termMatches.get(expanded) ?? 0, 1));
+        }
+      }
+
+      if (term.raw.length >= MIN_PREFIX_LENGTH) {
+        const minLen = Math.max(term.raw.length, MIN_PREFIX_LENGTH);
+        const maxLen = term.raw.length + 12;
+        for (let len = minLen; len <= maxLen; len += 1) {
+          const bucket = this.vocabularyByLength.get(len);
+          if (!bucket) continue;
+          for (const token of bucket) {
+            if (token.startsWith(term.raw) && token !== term.raw) {
+              termMatches.set(token, Math.max(termMatches.get(token) ?? 0, PREFIX_SCORE_FACTOR));
+            }
+          }
+        }
+      }
+
+      if (!this.vocabulary.has(term.raw)) {
+        const fuzzy = this.resolveFuzzyTerm(term.raw);
+        for (const token of fuzzy) {
+          termMatches.set(token, Math.max(termMatches.get(token) ?? 0, FUZZY_SCORE_FACTOR));
+        }
+      }
+
+      matches.set(term.raw, termMatches);
+    }
+
+    return matches;
   }
 
   private retrieveCandidates(
-    queryTerms: string[],
+    queryTerms: QueryTerm[],
+    queryMatches: Map<string, Map<string, number>>,
   ): Set<string> {
     const candidates = new Set<string>();
 
     for (const term of queryTerms) {
-      for (const field of FIELDS) {
-        const hits = this.indexes[field].search(
-          term,
-          MAX_CANDIDATES,
-        ) as Array<string | number>;
+      const matchMap = queryMatches.get(term.raw);
+      if (!matchMap) continue;
+      for (const matchedToken of matchMap.keys()) {
+        for (const field of FIELDS) {
+          const hits = this.indexes[field].search(
+            matchedToken,
+            MAX_CANDIDATES,
+          ) as Array<string | number>;
 
-        for (const hit of hits) {
-          candidates.add(String(hit));
+          for (const hit of hits) {
+            candidates.add(String(hit));
+          }
         }
       }
     }
@@ -358,7 +505,8 @@ export class CourseSearchEngine {
 
   private calculateBM25(
     courseId: string,
-    queryTerms: string[],
+    queryTerms: QueryTerm[],
+    queryMatches: Map<string, Map<string, number>>,
   ): { score: number; matchedTerms: string[] } {
     const fields = this.tokenized.get(courseId);
 
@@ -383,26 +531,39 @@ export class CourseSearchEngine {
       }
 
       for (const term of queryTerms) {
-        const tf = counts.get(term) ?? 0;
+        const matchMap = queryMatches.get(term.raw);
+        if (!matchMap || matchMap.size === 0) continue;
 
-        if (tf === 0) continue;
+        let bestTermScore = 0;
+        let bestToken = "";
 
-        matchedTerms.add(term);
+        for (const [matchedToken, factor] of matchMap) {
+          const tf = counts.get(matchedToken) ?? 0;
+          if (tf === 0) continue;
 
-        const df =
-          this.documentFrequency[field].get(term) ?? 0;
+          const df =
+            this.documentFrequency[field].get(matchedToken) ?? 0;
 
-        const idf = Math.log(
-          1 + (N - df + 0.5) / (df + 0.5),
-        );
+          const idf = Math.log(
+            1 + (N - df + 0.5) / (df + 0.5),
+          );
 
-        const denominator =
-          tf + K1 * (1 - B + B * (length / average));
+          const denominator =
+            tf + K1 * (1 - B + B * (length / average));
 
-        const termScore =
-          idf * ((tf * (K1 + 1)) / denominator);
+          const termScore =
+            idf * ((tf * (K1 + 1)) / denominator) * factor;
 
-        totalScore += FIELD_WEIGHTS[field] * termScore;
+          if (termScore > bestTermScore) {
+            bestTermScore = termScore;
+            bestToken = matchedToken;
+          }
+        }
+
+        if (bestTermScore > 0) {
+          totalScore += FIELD_WEIGHTS[field] * bestTermScore;
+          matchedTerms.add(bestToken || term.raw);
+        }
       }
     }
 
@@ -413,11 +574,15 @@ export class CourseSearchEngine {
   }
 
   search(query: string, limit = 20): SearchResult[] {
-    const queryTerms = expandQuery(query);
+    const queryTerms = buildQueryTerms(query);
 
     if (queryTerms.length === 0) return [];
 
-    const candidates = this.retrieveCandidates(queryTerms);
+    const queryMatches = this.resolveQueryMatches(queryTerms);
+    const hasAnyMatch = [...queryMatches.values()].some((m) => m.size > 0);
+    if (!hasAnyMatch) return [];
+
+    const candidates = this.retrieveCandidates(queryTerms, queryMatches);
 
     const courseMap = new Map(
       this.courses.map((course) => [course.id, course]),
@@ -430,7 +595,7 @@ export class CourseSearchEngine {
 
       if (!course) continue;
 
-      const result = this.calculateBM25(id, queryTerms);
+      const result = this.calculateBM25(id, queryTerms, queryMatches);
 
       if (result.score <= 0) continue;
 
