@@ -15,6 +15,7 @@ A two-part educational resource discovery project built around [MIT OpenCourseWa
   - [Extractor](#extractor)
   - [Website](#website)
 - [Technology Stack](#technology-stack)
+- [Known Issues](#known-issues)
 - [Licensing and Attribution](#licensing-and-attribution)
 - [Future Development](#future-development)
 - [Subproject Documentation](#subproject-documentation)
@@ -64,13 +65,14 @@ The website is a React + TypeScript frontend for exploring the extracted MIT OCW
 ### Directory Structure
 
 ```text
-MIT_Data/
+MIT_OCW-Course-Explorer/
+├── LICENSE                            # MIT licence for the code in this repository
 ├── README.md                          # Parent project documentation (this file)
 ├── mit_extractor/                     # Python/Playwright extraction pipeline
 │   ├── README.md
 │   ├── extract_mit_course_urls.py     # URL collection helper (HTML -> URL catalogue)
 │   ├── mit_ocw_link_extractor.py      # Course-page extractor (v2.1)
-│   ├── mit_ocw_link_extractor.py.bak
+│   ├── clean_descriptions.py          # Repairs descriptions saved twice by older runs
 │   ├── mit_course_urls/               # Validated URL collection input
 │   │   ├── all_courses.json
 │   │   ├── all_course_urls.txt
@@ -81,9 +83,9 @@ MIT_Data/
 │   │       ├── validation_report.txt
 │   │       └── url_consistency_report.csv
 │   ├── raw/                           # Raw department HTML inputs
-│   ├── raw_courses/
-│   ├── checkpoints/
-│   ├── logs/
+│   ├── raw_courses/                   # Created when the extractor runs
+│   ├── checkpoints/                   # Created when the extractor runs
+│   ├── logs/                          # Created when the extractor runs
 │   └── mit_course_data/               # Extraction outputs
 │       ├── course_data/               # Individual extracted course JSON files
 │       ├── mit_ocw_courses.json       # Combined extracted dataset
@@ -138,7 +140,7 @@ Course Search Results and Details
 
 ## Dataset Information
 
-The dataset figures below are based on the current master dataset files present in this workspace (`mit_extractor/mit_course_data/combination_report.json` and `mit_website/public/data/mit_ocw_courses.json`).
+The dataset figures below are based on the current master dataset files in this repository (`mit_extractor/mit_course_data/combination_report.json` and `mit_website/public/data/mit_ocw_courses.json`).
 
 | Field | Value |
 |---|---:|
@@ -170,6 +172,19 @@ The dataset figures below are based on the current master dataset files present 
 - Python 3.10+ recommended (the extractor uses modern type syntax such as `list[str]` and `str | None`).
 - `playwright` Python package.
 - Playwright Chromium browser (`python3 -m playwright install chromium`).
+
+#### Environment setup (Windows, PowerShell)
+
+```powershell
+cd mit_extractor
+py -3 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install playwright
+python -m playwright install chromium
+```
+
+Then use `python` instead of `python3` in the commands below.
 
 #### Environment setup (Ubuntu/Linux)
 
@@ -282,7 +297,22 @@ The table below reflects technologies actually present in project files/configur
 | Data format | JSON | Course catalogues, per-course records, master dataset |
 | Linting (website) | ESLint, typescript-eslint, React hooks/refresh plugins | `mit_website/package.json`, `eslint.config.js` |
 
+## Known Issues
+
+- **Resource types in older records:** in about 1,700 of the 2,554 records,
+  `course_information.learning_resource_types` holds one joined string
+  (for example `"Exams Instructor Insights Lecture Notes"`) instead of one entry per type.
+  The extractor now reads each type separately (checked on live course pages),
+  but the saved records have not been re-extracted yet. To fix them, run
+  `python3 mit_ocw_link_extractor.py --force`, which takes a long time for all courses.
+- **Descriptions:** older runs saved the description twice ("…Show more … Show less").
+  The extractor now reads the full text, and `mit_extractor/clean_descriptions.py` repaired the saved records.
+  A few records still end with `…` because only the shortened text had been saved.
+
 ## Licensing and Attribution
+
+**Code:** the code in this repository is released under the [MIT License](./LICENSE).
+The MIT licence does not cover MIT OpenCourseWare content or the dataset derived from it; see below.
 
 MIT OpenCourseWare is the source of the educational course information used by this project.
 

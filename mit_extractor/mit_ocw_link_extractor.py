@@ -82,6 +82,23 @@ def clean_text(value: str | None) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
+_SHOW_MORE_RE = re.compile(r"^.*?…?\s*Show more\s*(?P<full>.*?)\s*Show less\s*$", re.S)
+_TRAILING_SHOW_MORE_RE = re.compile(r"\s*Show more$")
+
+
+def clean_description(text: str) -> str:
+    """Turn 'short text…Show more full text Show less' into 'full text'.
+
+    Older runs saved the collapsed and the expanded description together.
+    If only the collapsed text was saved, just remove the trailing button label.
+    """
+    text = text or ""
+    match = _SHOW_MORE_RE.match(text)
+    if match:
+        return match.group("full")
+    return _TRAILING_SHOW_MORE_RE.sub("", text)
+
+
 def scalar(value: Any) -> str:
     text = clean_text(str(value)) if value is not None else ""
     return text if text else "NA"
@@ -421,7 +438,7 @@ def build_course_information(data: dict[str, Any], url: str, catalogue_departmen
     if level == "NA":
         level = parse_level(banner["level"])
 
-    description = clean_text(" ".join(fields.get("course description", [])))
+    description = clean_description(clean_text(" ".join(fields.get("course description", []))))
     if not description:
         description = clean_text(data.get("meta_description"))
 
@@ -539,6 +556,20 @@ EXTRACT_JS = r"""
       if (found.length) break;
     }
     fields[lab] = found;
+  }
+
+  // Resource types are not links or list items; each one has its own element.
+  // Without this they were read as one joined string.
+  const typeItems = uniq([...document.querySelectorAll(".learning-resource-type-item")].map(textOf));
+  if (typeItems.length) fields["learning resource types"] = typeItems;
+
+  // The page shows a shortened description with a "Show more" button; the full
+  // text sits in a hidden element. Read that, so the text is not repeated.
+  const expanded = document.querySelector("#expanded-description");
+  if (expanded) {
+    const paragraphs = [...expanded.querySelectorAll("p")].map(textOf).filter(Boolean);
+    const full = paragraphs.length ? paragraphs.join(" ") : textOf(expanded).replace(/\s*Show less$/, "");
+    if (full) fields["course description"] = [full];
   }
 
   // ---- course-scoped links (never global nav, never other courses) ----

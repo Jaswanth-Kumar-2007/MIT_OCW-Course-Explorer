@@ -14,12 +14,9 @@ from pathlib import Path
 from collections import OrderedDict
 
 # Directories
-SOURCE_DIR = Path(
-    "/home/jaswanthkumarkamireddi/Desktop/Inter_IIT/MIT_Data/mit_extractor/mit_course_data/course_data/"
-)
-OUTPUT_DIR = Path(
-    "/home/jaswanthkumarkamireddi/Desktop/Inter_IIT/MIT_Data/mit_extractor/mit_course_data/"
-)
+# Paths are relative to this file, so the script works from any folder.
+OUTPUT_DIR = Path(__file__).resolve().parent
+SOURCE_DIR = OUTPUT_DIR / "course_data"
 OUTPUT_FILE = OUTPUT_DIR / "mit_ocw_courses.json"
 REPORT_FILE = OUTPUT_DIR / "combination_report.json"
 

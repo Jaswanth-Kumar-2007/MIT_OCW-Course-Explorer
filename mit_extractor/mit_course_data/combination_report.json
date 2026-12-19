@@ -1,6 +1,6 @@
 {
-  "source_directory": "/home/jaswanthkumarkamireddi/Desktop/Inter_IIT/MIT_Data/mit_extractor/mit_course_data/course_data",
-  "output_file": "/home/jaswanthkumarkamireddi/Desktop/Inter_IIT/MIT_Data/mit_extractor/mit_course_data/mit_ocw_courses.json",
+  "source_directory": "mit_extractor/mit_course_data/course_data",
+  "output_file": "mit_extractor/mit_course_data/mit_ocw_courses.json",
   "total_files_discovered": 2554,
   "successfully_parsed_records": 2554,
   "invalid_files": {},

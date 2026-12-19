@@ -67,7 +67,7 @@ Run these commands from a terminal.
 1. Navigate to the project directory:
 
 ```bash
-cd /home/jaswanthkumarkamireddi/Desktop/Inter_IIT/MIT_Data/mit_extractor
+cd mit_extractor
 ```
 
 2. (Optional) Create a virtual environment if you do not want to use an existing one:
@@ -139,7 +139,7 @@ The extractor also supports a plain text input file with one MIT OCW course URL 
 All commands below assume you are in:
 
 ```bash
-cd /home/jaswanthkumarkamireddi/Desktop/Inter_IIT/MIT_Data/mit_extractor
+cd mit_extractor
 ```
 
 Activate your virtual environment first if needed:
